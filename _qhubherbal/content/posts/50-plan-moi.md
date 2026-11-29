@@ -2237,3 +2237,135 @@ products: xau-ho-tim-tam-sen
 Tập thể dục buổi tối và giấc ngủ: nghiên cứu nói gì.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-duong-nhan-co-tot-khong
+title: Trà Dưỡng Nhan có tốt không? Đánh giá khách quan ưu, nhược điểm
+desc: Trà Dưỡng Nhan có tốt không: đánh giá khách quan thành phần, hương vị, giá, ưu điểm, nhược điểm, ai nên và không nên dùng, những điều trà không làm được.
+cat: san-pham
+date: 2026-11-30
+products: duong-nhan
++++
+Đánh giá khách quan Trà Dưỡng Nhan: ưu, nhược điểm và ai phù hợp.
+
+[[buy:duong-nhan]]
+
++++
+slug: da-xin-mau
+title: Da xỉn màu: nguyên nhân và khi nào cần gặp bác sĩ da liễu
+desc: Da xỉn màu do đâu: thiếu ngủ, nắng, hút thuốc, tế bào chết, thiếu máu, bệnh lý tuyến giáp; cách chăm sóc da hằng ngày đúng và dấu hiệu cần gặp bác sĩ da liễu.
+cat: cam-nang
+date: 2026-11-30
+products: duong-nhan
++++
+Nguyên nhân da xỉn màu và khi nào nên đi khám da liễu.
+
+[[buy:duong-nhan]]
+
++++
+slug: chang-trai-chon-qua-20-10-cho-me-va
+title: Chàng trai chọn quà 20/10 cho mẹ và người yêu
+desc: Câu chuyện chàng trai chọn quà 20/10 cho mẹ và người yêu: chọn quà theo sở thích, ngân sách, lời chúc chân thành và gợi ý hộp trà hương hoa làm quà tặng.
+cat: cau-chuyen
+date: 2026-11-30
+products: duong-nhan
++++
+Câu chuyện chọn quà 20/10 cho mẹ và người yêu.
+
+[[buy:duong-nhan]]
+
++++
+slug: trao-nguoc-da-day-thoi-quen-an-uong-can
+title: Trào ngược dạ dày: thói quen ăn uống cần thay đổi
+desc: Trào ngược dạ dày nên thay đổi thói quen ăn uống ra sao: bữa tối sớm, khẩu phần nhỏ, thực phẩm hay gây khó chịu, nâng đầu giường, kiểm soát cân nặng và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-11-30
+products: la-oi-mix-la-sen
++++
+Thói quen ăn uống cần thay đổi khi bị trào ngược dạ dày.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: thao-moc-an-than-trong-y-hoc-phuong-dong
+title: Thảo mộc an thần trong y học phương Đông
+desc: Thảo mộc an thần trong y học phương Đông: tâm sen, lạc tiên, táo nhân, đinh lăng, hoa cúc theo quan niệm truyền thống, bằng chứng hiện đại, lưu ý an toàn khi dùng.
+cat: cam-nang
+date: 2026-11-30
+products: duong-tam-an
++++
+Các vị thảo mộc dưỡng tâm theo quan niệm phương Đông và bằng chứng hiện đại.
+
+[[buy:duong-tam-an]]
+
++++
+slug: dinh-lang-va-tri-nho-bang-chung-hien-co
+title: Đinh lăng và trí nhớ: bằng chứng hiện có
+desc: Đinh lăng và trí nhớ: nghiên cứu hiện có về saponin đinh lăng, mức độ bằng chứng trên động vật và người, lưu ý an toàn và cách giữ trí nhớ tốt bằng lối sống.
+cat: cam-nang
+date: 2026-11-30
+products: duong-tam-an
++++
+Đinh lăng và trí nhớ: nghiên cứu nói gì.
+
+[[buy:duong-tam-an]]
+
++++
+slug: ca-phe-co-tot-cho-gan-khong
+title: Cà phê có tốt cho gan không
+desc: Cà phê có tốt cho gan không: nghiên cứu về cà phê và men gan, gan nhiễm mỡ, xơ gan, lượng uống hợp lý, cà phê đường sữa và những ai nên hạn chế caffeine.
+cat: cam-nang
+date: 2026-11-30
+products: ca-gai-diep-ha-chau
++++
+Cà phê và sức khỏe gan: nghiên cứu nói gì.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nhin-an-gian-doan-va-gan-nhiem-mo
+title: Nhịn ăn gián đoạn và gan nhiễm mỡ
+desc: Nhịn ăn gián đoạn có giúp gan nhiễm mỡ không: các kiểu 16:8, 5:2, nghiên cứu lâm sàng, so sánh với giảm năng lượng thông thường, ai không nên nhịn ăn và khi nào đi khám.
+cat: cam-nang
+date: 2026-11-30
+products: ca-gai-diep-ha-chau
++++
+Nhịn ăn gián đoạn và gan nhiễm mỡ: bằng chứng hiện có.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: dan-ong-co-nen-di-kham-suc-khoe-sinh
+title: Đàn ông có nên đi khám sức khỏe sinh sản trước khi có con
+desc: Đàn ông có nên khám sức khỏe sinh sản trước khi có con: khám gì, tinh dịch đồ, xét nghiệm, chuẩn bị trước khám, lối sống ảnh hưởng tinh trùng và khi nào cần khám sớm.
+cat: cam-nang
+date: 2026-11-30
+products: nam-vuong
++++
+Vì sao nam giới nên khám sức khỏe sinh sản trước khi có con.
+
+[[buy:nam-vuong]]
+
++++
+slug: nhiet-do-phong-ngu-ly-tuong-la-bao-nhieu
+title: Nhiệt độ phòng ngủ lý tưởng là bao nhiêu
+desc: Nhiệt độ phòng ngủ lý tưởng là bao nhiêu độ: nghiên cứu về nhiệt độ cơ thể và giấc ngủ, cách cài điều hòa, độ ẩm, chăn gối, phòng ngủ cho trẻ nhỏ và người cao tuổi.
+cat: cam-nang
+date: 2026-11-30
+products: xau-ho-tim-tam-sen
++++
+Nhiệt độ phòng ngủ và giấc ngủ: nên để bao nhiêu độ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: di-boi-di-du-lich-khi-den-thang
+title: Đi bơi, đi du lịch khi đến tháng
+desc: Đi bơi, đi du lịch khi đến tháng có sao không: chọn tampon, cốc nguyệt san, quần bơi kỳ kinh, chuẩn bị hành lý, vệ sinh khi di chuyển và dấu hiệu cần đi khám.
+cat: cam-nang
+date: 2026-11-30
+products: ngay-dau-ve
++++
+Kinh nghiệm đi bơi, đi du lịch trong kỳ kinh nguyệt.
+
+[[buy:ngay-dau-ve]]

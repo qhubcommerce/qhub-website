@@ -3012,3 +3012,215 @@ NEW_RULES18.append(('n18_aikhongxht', ['không nên uống trà xấu hổ', 'se
 
 
 RULES[:0] = NEW_RULES18
+
+
+# Đêm 19 (30/11/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch, không mở bằng WebFetch/curl)
+NEW_RULES19 = []
+
+# ===== duong-nhan =====
+# --- tra-duong-nhan-co-tot-khong ---
+SRC['n19_dntot'] = [
+    ('Memorial Sloan Kettering Cancer Center – Lycium (Kỷ tử): chuyên khảo thảo mộc, tương tác warfarin', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+    ('Memorial Sloan Kettering Cancer Center – Cordyceps (Đông trùng hạ thảo): chuyên khảo thảo mộc và lưu ý an toàn', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cordyceps'),
+    ('NCCIH – Chamomile: Usefulness and Safety (Cúc La Mã: công dụng và an toàn, lưu ý dị ứng họ Cúc)', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (Khuyến nghị giảm đường tự do)', 'https://www.who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+NEW_RULES19.append(('n19_dntot', ['nhược điểm', 'ưu điểm', 'hậu vị cỏ ngọt', 'tự pha', 'tỷ lệ phần trăm', 'mua lẻ'], 10))
+
+# --- da-xin-mau ---
+SRC['n19_daxin'] = [
+    ('Sundelin T. và cs. (2013), Sleep – Cues of fatigue: effects of sleep deprivation on facial appearance (Dấu hiệu mệt mỏi: tác động của thiếu ngủ lên gương mặt)', 'https://pubmed.ncbi.nlm.nih.gov/23997369/'),
+    ('American Academy of Dermatology – How to safely exfoliate at home (Tẩy da chết an toàn tại nhà)', 'https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home'),
+    ('American Academy of Dermatology – How to decode sunscreen labels (Cách đọc nhãn kem chống nắng)', 'https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels'),
+    ('WHO – Anaemia: fact sheet (Thiếu máu: thông tin cơ bản)', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+    ('NHS – Iron deficiency anaemia (Thiếu máu do thiếu sắt)', 'https://www.nhs.uk/conditions/iron-deficiency-anaemia'),
+    ('Mayo Clinic – Hypothyroidism (underactive thyroid): symptoms (Suy giáp: triệu chứng)', 'https://www.mayoclinic.org/health/hypothyroidism/ds00353'),
+]
+NEW_RULES19.append(('n19_daxin', ['xỉn màu', 'tẩy da chết', 'suy giáp', 'sundelin', 'tuyến giáp'], 15))
+
+# --- chang-trai-chon-qua-20-10-cho-me-va ---
+SRC['n19_qua2010'] = [
+    ('Bảo tàng Lịch sử Quốc gia – Lịch sử Ngày Phụ nữ Việt Nam 20/10', 'https://baotanglichsu.vn/vi/Articles/2002/68205/lich-su-ngay-phu-nu-viet-nam-20-10.html'),
+    ('VietnamPlus (TTXVN) – Nguồn gốc và ý nghĩa của ngày Phụ nữ Việt Nam 20/10', 'https://www.vietnamplus.vn/nguon-goc-va-y-nghia-cua-ngay-phu-nu-viet-nam-2010/824646.vnp'),
+    ('University of Toronto – The science of gift giving (Chan & Mogilner, Journal of Consumer Research: quà trải nghiệm gắn kết hơn quà vật chất)', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+    ('Stanford GSB (2011) – Give Them the Gift They\'re Expecting (Gino & Flynn: người nhận trân trọng món quà mình từng mong muốn)', 'https://www.gsb.stanford.edu/insights/give-them-gift-theyre-expecting'),
+    ('Memorial Sloan Kettering Cancer Center – Lycium (Kỷ tử): chuyên khảo thảo mộc, tương tác warfarin', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+    ('NCCIH – Chamomile: Usefulness and Safety (Cúc La Mã: công dụng và an toàn, lưu ý dị ứng họ Cúc)', 'https://www.nccih.nih.gov/health/chamomile'),
+]
+NEW_RULES19.append(('n19_qua2010', ['20/10', 'lời chúc', 'quà trải nghiệm', 'phụ nữ phản đế', '8/3'], 12))
+
+# ===== la-oi-mix-la-sen =====
+# --- gao-lut-rang-co-tac-dung-gi ---
+SRC['n19_nuocgaolut'] = [
+    ('FDA – What You Can Do to Limit Exposure to Arsenic (Cách hạn chế phơi nhiễm asen: nấu gạo với 6–10 phần nước rồi chắt bỏ, đa dạng ngũ cốc), Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ', 'https://www.fda.gov/food/environmental-contaminants-food/what-you-can-do-limit-exposure-arsenic'),
+    ('Consumer Reports (2014) – How Much Arsenic Is in Your Rice? (Gạo lứt có asen vô cơ cao hơn khoảng 80% so với gạo trắng cùng loại)', 'https://www.consumerreports.org/cro/magazine/2015/01/how-much-arsenic-is-in-your-rice/'),
+    ('University of Sheffield (2020) – New way of cooking rice removes arsenic and retains mineral nutrients (Cách nấu luộc sơ – cạn nước PBA giảm asen, giữ khoáng chất)', 'https://www.sheffield.ac.uk/sustainable-food/news/new-way-cooking-rice-removes-arsenic-and-retains-mineral-nutrients-study-shows'),
+    ('FDA – Acrylamide and Diet, Food Storage, and Food Preparation (Acrylamide khi chiên, rang, nướng và cách hạn chế), Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ', 'https://www.fda.gov/food/process-contaminants-food/acrylamide-and-diet-food-storage-and-food-preparation'),
+    ('NIH Office of Dietary Supplements – Magnesium: Fact Sheet for Health Professionals (Magie: nhu cầu và nguồn thực phẩm, có gạo lứt)', 'https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/'),
+    ('Aune D và cộng sự (2016) – Whole grain consumption and risk of cardiovascular disease, cancer, and all cause and cause specific mortality (Ngũ cốc nguyên hạt và nguy cơ bệnh tim mạch, tử vong: phân tích gộp), BMJ', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4908315/'),
+]
+NEW_RULES19.append(('n19_nuocgaolut', ['nước gạo lứt', 'thay bữa', 'chắt bỏ', 'pyrazine', 'sheffield', 'consumer reports'], 22))   # bài này 31, bài khác cao nhất 13
+
+# --- trao-nguoc-da-day-thoi-quen-an-uong-can ---
+SRC['n19_traonguoc'] = [
+    ('Katz PO, Dunbar KB, Schnoll-Sussman FH và cộng sự (2022) – ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease (Hướng dẫn của Hội Tiêu hóa Hoa Kỳ về trào ngược dạ dày – thực quản), The American Journal of Gastroenterology', 'https://pmc.ncbi.nlm.nih.gov/articles/8754510'),
+    ('NIDDK (NIH) – Symptoms & Causes of GER & GERD (Triệu chứng, nguyên nhân trào ngược và khi nào cần đi khám)', 'https://niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/symptoms-causes'),
+    ('Nirwan JS và cộng sự (2020) – Global Prevalence and Risk Factors of Gastro-oesophageal Reflux Disease: Systematic Review with Meta-analysis (Tỷ lệ mắc GERD toàn cầu khoảng 14%), Scientific Reports', 'https://pubmed.ncbi.nlm.nih.gov/32242117/'),
+    ('Fujiwara Y và cộng sự (2005) – Association between dinner-to-bed time and gastro-esophageal reflux disease (Khoảng cách bữa tối – giờ ngủ và GERD), American Journal of Gastroenterology', 'https://pubmed.ncbi.nlm.nih.gov/16393212/'),
+    ('Ness-Jensen E và cộng sự (2013) – Weight loss and reduction in gastroesophageal reflux: the HUNT study (Giảm trọng lượng và giảm triệu chứng trào ngược: nghiên cứu đoàn hệ HUNT, Na Uy), American Journal of Gastroenterology', 'https://pubmed.ncbi.nlm.nih.gov/23358462/'),
+    ('IARC (WHO) (2016) – IARC Monographs evaluate drinking coffee, maté, and very hot beverages (Đồ uống rất nóng trên 65 °C và ung thư thực quản, nhóm 2A)', 'https://www.iarc.who.int/en/media-centre/pr/2016/pdfs/pr244_E.pdf'),
+]
+NEW_RULES19.append(('n19_traonguoc', ['đầu giường', 'nhật ký ăn uống', 'cơ thắt', 'acg', 'hunt', 'nghiêng trái', 'fujiwara'], 20))   # bài này 27, bài khác cao nhất 12
+
+# --- giao-co-lam-uong-luc-nao ---
+SRC['n19_giaocolamgio'] = [
+    ('Huyen VTT và cộng sự (2010) – Antidiabetic effect of Gynostemma pentaphyllum tea in randomly assigned type 2 diabetic patients (Thử nghiệm trà giảo cổ lam ở người đái tháo đường type 2 tại Hà Nội), Hormone and Metabolic Research 42(5):353-357', 'https://www.thieme-connect.com/products/all/doi/10.1055/s-0030-1248298'),
+    ('ClinicalTrials.gov NCT00808860 – Anti-Diabetic Effect of Gynostemma Pentaphyllum Tea as add-on Therapy With Sulfonylureas in Type 2 Diabetic Patients (Giảo cổ lam dùng thêm cùng thuốc sulfonylurea)', 'https://clinicaltrials.gov/study/NCT00808860'),
+    ('Park SH và cộng sự (2014) – Antiobesity effect of Gynostemma pentaphyllum extract (actiponin): a randomized, double-blind, placebo-controlled trial (Chiết xuất giảo cổ lam ở người béo phì), Obesity', 'https://pubmed.ncbi.nlm.nih.gov/23804546/'),
+    ('Tổng quan hệ thống (2022) – Gynostemma pentaphyllum for dyslipidemia: a systematic review of randomized controlled trials (Giảo cổ lam và rối loạn lipid máu), Frontiers in Pharmacology', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9459123'),
+    ('RxList – Jiaogulan: Health Benefits, Side Effects, Uses, Dose & Precautions (Giảo cổ lam: liều, tác dụng phụ, thận trọng khi mang thai, phẫu thuật, tương tác thuốc)', 'https://www.rxlist.com/supplements/jiaogulan.htm'),
+    ('NCCIH (NIH) – Herb-Drug Interactions (Tương tác giữa thảo dược và thuốc: cần báo cho nhân viên y tế mọi sản phẩm thảo dược đang dùng)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions/'),
+]
+NEW_RULES19.append(('n19_giaocolamgio', ['lúc đói', 'hạ đường huyết', 'giờ vàng', 'sulfonylurea', 'thời điểm uống', 'ức chế miễn dịch'], 19))   # bài này 25, bài khác cao nhất 12
+
+# ===== duong-tam-an =====
+# --- thao-moc-an-than-trong-y-hoc-phuong-dong ---
+SRC['n19_thaomocanthan'] = [
+    ('NCCIH – Passionflower: Usefulness and Safety (Lạc tiên tây/passionflower: hiệu quả và an toàn)', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+    ('Frontiers in Pharmacology (2024) – Phytochemical, pharmacological, pharmacokinetic and toxicological characteristics of Ziziphi Spinosae Semen: a review (Tổng quan về toan táo nhân)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11639084/'),
+    ('Frontiers in Pharmacology (2024) – Polygalae Radix: review of metabolites, pharmacological activities and toxicology (Tổng quan về viễn chí: hoạt chất, dược lý, độc tính)', 'https://www.frontiersin.org/articles/10.3389/fphar.2024.1420853/full'),
+    ('Plumula Nelumbinis: A review of traditional uses, phytochemistry, pharmacology, pharmacokinetics and safety (Tổng quan về tâm sen: công dụng truyền thống, hoạt chất, an toàn)', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Liu J và cộng sự (2008) – Mercury in traditional medicines: is cinnabar toxicologically similar to common mercurials? (Thủy ngân trong chu sa và thuốc truyền thống), Experimental Biology and Medicine', 'https://pubmed.ncbi.nlm.nih.gov/18445765/'),
+    ('Qaseem A và cộng sự, American College of Physicians (2016) – Management of Chronic Insomnia Disorder in Adults (Hướng dẫn xử trí mất ngủ mạn tính: CBT-I là lựa chọn đầu tay)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+]
+NEW_RULES19.append(('n19_thaomocanthan', ['trọng trấn', 'chu sa', 'bá tử nhân', 'viễn chí', 'lá vông', 'tâm tàng thần'], 15))
+
+# --- tra-hoa-cuc-uong-luc-nao ---
+SRC['n19_hoacucluc'] = [
+    ('NCCIH – Chamomile: Usefulness and Safety (Cúc La Mã: hiệu quả, an toàn, dị ứng họ Cúc, tương tác warfarin, cyclosporine)', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+    ('Complementary Therapies in Medicine (2024) – Effects of chamomile (Matricaria chamomilla L.) on sleep: A systematic review and meta-analysis of clinical trials (Tổng quan hệ thống, phân tích gộp về chamomile và giấc ngủ)', 'https://pubmed.ncbi.nlm.nih.gov/39106912/'),
+    ('Nutrients (2023) – Chrysanthemum morifolium and Its Bioactive Substance Enhanced the Sleep Quality in Rodent Models via Cl− Channel Activation (Cúc hoa và giấc ngủ trên mô hình gặm nhấm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10059900/'),
+    ('The American Journal of Chinese Medicine (2020) – Chrysanthemum indicum L.: A Comprehensive Review of its Botany, Phytochemistry and Pharmacology (Tổng quan về cúc hoa vàng)', 'https://pubmed.ncbi.nlm.nih.gov/32431180/'),
+    ('Segal R, Pilote L (2006) – Warfarin interaction with Matricaria chamomilla (Ca chảy máu do tương tác warfarin và chamomile), CMAJ', 'https://www.cmaj.ca/content/174/9/1281'),
+    ('American Academy of Ophthalmology – Nation\'s ophthalmologists offer tips for easing eye strain from too much screen time (Quy tắc 20-20-20 khi làm việc với màn hình)', 'https://aao.org/newsroom/news-releases/detail/protect-your-eyes-in-home-office'),
+]
+NEW_RULES19.append(('n19_hoacucluc', ['20-20-20', 'cyclosporine', 'hãm loãng', '1–3 tách', 'tách nhỏ', 'trà hoa cúc'], 20))
+
+# --- dinh-lang-va-tri-nho-bang-chung-hien-co ---
+SRC['n19_dinhlangtrinho'] = [
+    ('Śliwińska AA, Tomiczak K (2025) – Advancing the Potential of Polyscias fruticosa as a Source of Bioactive Compounds: Biotechnological and Pharmacological Perspectives (Tổng quan về đinh lăng), Molecules', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12430459/'),
+    ('Alzheimer\'s Drug Discovery Foundation – Cognitive Vitality: Dinh lang (Polyscias fruticosa) (Đánh giá bằng chứng về đinh lăng và sức khỏe nhận thức)', 'https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Dinh-lang-Cognitive-Vitality-For-Researchers.pdf'),
+    ('International Journal of Molecular Sciences (2026) – Metabolite Composition of Stem and Root Extracts of 5-Year-Old Polyscias fruticosa (L.) Harms and Insights into Their Neuroprotective Properties Using Model Systems of Alzheimer\'s Disease (Chiết xuất thân, rễ đinh lăng trên mô hình thí nghiệm Alzheimer)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC13802871/'),
+    ('WHO (2019) – Risk Reduction of Cognitive Decline and Dementia: WHO Guidelines (Hướng dẫn giảm nguy cơ suy giảm nhận thức và sa sút trí tuệ)', 'https://www.who.int/news/item/14-05-2019-adopting-a-healthy-lifestyle-helps-reduce-the-risk-of-dementia'),
+    ('Livingston G và cộng sự (2024) – Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission (14 yếu tố nguy cơ có thể thay đổi, khoảng 45% ca có thể phòng ngừa hoặc trì hoãn)', 'https://discovery.ucl.ac.uk/id/eprint/10196488/1/Livingston_Lancet%20Commission%20accepted%20version.pdf'),
+    ('NCCIH – Things To Know About Dietary Supplements for Cognitive Function, Dementia, and Alzheimer\'s Disease (Thực phẩm bổ sung và trí nhớ: những điều cần biết)', 'https://www.nccih.nih.gov/health/tips/things-to-know-about-dietary-supplements-for-cognitive-function-dementia-and-alzheimers-disease'),
+]
+NEW_RULES19.append(('n19_dinhlangtrinho', ['sa sút trí tuệ', 'ủy ban lancet', 'ginkgo', 'addf', '14 yếu tố', 'polyscias'], 15))
+
+# ===== ca-gai-diep-ha-chau =====
+# --- ca-phe-co-tot-cho-gan-khong ---
+SRC['n19_caphegan'] = [
+    ('Kennedy OJ và cộng sự (2016) – Systematic review with meta-analysis: coffee consumption and the risk of cirrhosis (Tổng quan, phân tích gộp: cà phê và nguy cơ xơ gan)', 'https://pubmed.ncbi.nlm.nih.gov/26806124/'),
+    ('Kennedy OJ và cộng sự (2017), BMJ Open – Coffee and the risk of hepatocellular carcinoma (Cà phê và nguy cơ ung thư biểu mô tế bào gan – phân tích gộp)', 'https://pubmed.ncbi.nlm.nih.gov/28490552/'),
+    ('Kennedy OJ và cộng sự (2021), BMC Public Health – All coffee types decrease the risk of adverse clinical outcomes in chronic liver disease: a UK Biobank study (Mọi loại cà phê và bệnh gan mạn – dữ liệu UK Biobank)', 'https://pubmed.ncbi.nlm.nih.gov/34154561/'),
+    ('Saab S và cộng sự (2014), Liver International – Impact of coffee on liver diseases: a systematic review (Ảnh hưởng của cà phê với các bệnh gan)', 'https://pubmed.ncbi.nlm.nih.gov/24102757/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều – mức 400 mg/ngày)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('ACOG Committee Opinion No. 462 – Moderate caffeine consumption during pregnancy (Caffeine mức vừa phải trong thai kỳ)', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+]
+NEW_RULES19.append(('n19_caphegan', ['cà phê sữa', 'uk biobank', 'kennedy', 'cà phê đen', 'tách cà phê', 'cà phê phin'], 15))
+
+# --- tra-ca-gai-leo-uong-bao-lau ---
+SRC['n19_cagaibaolau'] = [
+    ('NIDDK (2022) – LiverTox: online resource for information on drug-induced liver injury (LiverTox – tổn thương gan do thuốc, thảo mộc và thực phẩm bổ sung)', 'https://www.niddk.nih.gov/news/archive/2022/livertox-online-resource-information-drug-induced-liver-injury'),
+    ('Cochrane – Phyllanthus species for chronic hepatitis B virus infection (Các loài Phyllanthus cho viêm gan B mạn – tổng quan hệ thống)', 'https://www.cochrane.org/evidence/CD008960_phyllanthus-species-chronic-hepatitis-b-virus-infection'),
+    ('Cochrane – Phyllanthus species versus antiviral drugs for chronic hepatitis B virus infection (Phyllanthus so với thuốc kháng virus cho viêm gan B mạn)', 'https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD009004.pub2/pdf/CDSR/CD009004/CD009004_abstract.pdf'),
+    ('NIDDK – Treatment for NAFLD & NASH (Điều trị gan nhiễm mỡ: giảm 3–5% và 7–10% trọng lượng cơ thể)', 'https://niddk.nih.gov/health-information/liver-disease/nafld-nash/treatment'),
+    ('Rinella ME và cộng sự (2023), AASLD – Practice Guidance on the clinical assessment and management of nonalcoholic fatty liver disease (Hướng dẫn thực hành AASLD về gan nhiễm mỡ)', 'https://pubmed.ncbi.nlm.nih.gov/36727674/'),
+]
+NEW_RULES19.append(('n19_cagaibaolau', ['men gan xuống', 'bao lâu thì', 'cà gai leo uống', 'hạ men gan', 'uống bao lâu'], 14))
+
+# --- nhin-an-gian-doan-va-gan-nhiem-mo ---
+SRC['n19_nhinangan'] = [
+    ('Wei X và cộng sự (2023) – Effects of Time-Restricted Eating on Nonalcoholic Fatty Liver Disease: The TREATY-FLD Randomized Clinical Trial (Ăn giới hạn thời gian và gan nhiễm mỡ – thử nghiệm TREATY-FLD)', 'https://pubmed.ncbi.nlm.nih.gov/36930148/'),
+    ('Holmer M và cộng sự (2021), JHEP Reports – Treatment of NAFLD with intermittent calorie restriction or low-carb high-fat diet: a randomised controlled trial (Chế độ 5:2 hoặc ít tinh bột nhiều chất béo cho gan nhiễm mỡ)', 'https://pubmed.ncbi.nlm.nih.gov/33898960/'),
+    ('Ezpeleta M và cộng sự (2023), Cell Metabolism – Alternate-day fasting combined with exercise in adults with obesity and NAFLD (Nhịn ăn cách ngày kết hợp tập luyện ở người gan nhiễm mỡ)', 'https://pubmed.ncbi.nlm.nih.gov/36549296/'),
+    ('NIDDK – Treatment for NAFLD & NASH (Giảm trọng lượng cơ thể trong gan nhiễm mỡ)', 'https://niddk.nih.gov/health-information/liver-disease/nafld-nash/treatment'),
+    ('AASLD (2023) – Clinical Assessment and Management of Metabolic Dysfunction-Associated Steatotic Liver Disease (Hướng dẫn thực hành về MASLD)', 'https://www.aasld.org/practice-guidelines/clinical-assessment-and-management-nonalcoholic-fatty-liver-disease'),
+    ('NIDDK – Patients and Intermittent Fasting (Lưu ý khi người bệnh đái tháo đường nhịn ăn gián đoạn)', 'https://www.niddk.nih.gov/health-information/professionals/diabetes-discoveries-practice/patients-intermittent-fasting'),
+]
+NEW_RULES19.append(('n19_nhinangan', ['nhịn ăn', '16:8', '5:2', 'treaty-fld', 'khung nhịn'], 20))
+
+# ===== nam-vuong =====
+# --- tra-nam-vuong-uong-bao-lau ---
+SRC['n19_nvbaolau'] = [
+    ('FDA – Tainted Sexual Enhancement and Energy Products (Cảnh báo sản phẩm tăng cường tình dục và năng lượng bị pha tạp)', 'https://www.fda.gov/drugs/medication-health-fraud/tainted-sexual-enhancement-and-energy-products'),
+    ('FDA – Medication Health Fraud Notifications (Thông báo công khai về sản phẩm chứa thành phần thuốc ẩn)', 'https://www.fda.gov/drugs/medication-health-fraud/medication-health-fraud-notifications'),
+    ('NCCIH – Herb-Drug Interactions: What the Science Says (Tương tác giữa thảo dược và thuốc: khoa học nói gì)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('Morinda officinalis How. – A comprehensive review of traditional uses, phytochemistry and pharmacology (Tổng quan về ba kích: công dụng truyền thống, hóa học, dược lý)', 'https://pubmed.ncbi.nlm.nih.gov/29126988/'),
+    ('Bioactive Components, Pharmacological Properties, and Applications of Cistanche deserticola: A Comprehensive Review (Tổng quan về nhục thung dung)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12073562/'),
+    ('Phytochemical and Pharmacological Profile of Desmodium styracifolium (Osbeck) Merr: Updated Review (Tổng quan cập nhật về kim tiền thảo)', 'https://ouci.dntb.gov.ua/works/45w0Ap39'),
+]
+NEW_RULES19.append(('n19_nvbaolau', ['liệu trình', 'mốc thời gian', 'pha tạp', 'thuốc ẩn', 'sildenafil', 'uống 7 ngày'], 10))
+
+# --- dan-ong-co-nen-di-kham-suc-khoe-sinh ---
+SRC['n19_khamsinhsan'] = [
+    ('WHO (2023) – 1 in 6 people globally affected by infertility (Khoảng 1/6 người trên thế giới gặp vô sinh)', 'https://www.who.int/en/news/item/04-04-2023-1-in-6-people-globally-affected-by-infertility'),
+    ('WHO (2021) – WHO laboratory manual for the examination and processing of human semen, 6th ed (Cẩm nang xét nghiệm và xử lý tinh dịch người, bản thứ 6)', 'https://who.int/publications/i/item/9789240030787'),
+    ('AUA/ASRM – Diagnosis and Treatment of Infertility in Men: AUA/ASRM Guideline Part I (Hướng dẫn chẩn đoán và xử trí vô sinh nam)', 'https://asrm.org/globalassets/_asrm/practice-guidance/practice-guidelines/pdf/diagnosis_and_treatment_of_infertility_in_men-aua-asrm_guideline_part_1.pdf'),
+    ('NICE NG257 – Advice about factors that can affect fertility (Tư vấn về các yếu tố ảnh hưởng khả năng sinh sản)', 'https://www.nice.org.uk/guidance/NG257/chapter/advice-about-factors-that-can-affect-fertility'),
+    ('BMI in relation to sperm count: an updated systematic review and collaborative meta-analysis (Chỉ số khối cơ thể và số lượng tinh trùng: tổng quan hệ thống, phân tích gộp)', 'https://pubmed.ncbi.nlm.nih.gov/23242914/'),
+    ('Suppression of Spermatogenesis by Exogenous Testosterone (Testosterone ngoại sinh ức chế sinh tinh)', 'https://pubmed.ncbi.nlm.nih.gov/33292112/'),
+]
+NEW_RULES19.append(('n19_khamsinhsan', ['tinh dịch đồ', 'sinh tinh', 'kiêng xuất tinh', 'thừng tinh', 'hiếm muộn', 'ngoại sinh'], 12))
+# Nguồn dự phòng (đã nhắc trong bài, chưa đưa vào cụm vì giới hạn 6):
+#   WHO (2025) – WHO issues first global guideline on infertility: https://www.who.int/news/item/28-11-2025-who-issues-first-global-guideline-on-infertility
+#   CDC – Complications of Mumps: https://www.cdc.gov/mumps/about/complications.html
+
+# ===== xau-ho-tim-tam-sen =====
+# --- nhiet-do-phong-ngu-ly-tuong-la-bao-nhieu ---
+SRC['n19_nhietdophong'] = [
+    ('Sleep Foundation – The Best Temperature for Sleep (Nhiệt độ phòng ngủ phù hợp cho giấc ngủ)', 'https://www.sleepfoundation.org/bedroom-environment/best-temperature-for-sleep'),
+    ('Baniassadi A. và cs. (2023), Science of the Total Environment – Nighttime ambient temperature and sleep in community-dwelling older adults (Nhiệt độ phòng ban đêm và giấc ngủ ở người cao tuổi)', 'https://pubmed.ncbi.nlm.nih.gov/37474050/'),
+    ('Okamoto-Mizuno K., Mizuno K. (2012), Journal of Physiological Anthropology – Effects of thermal environment on sleep and circadian rhythm (Môi trường nhiệt, giấc ngủ và nhịp sinh học)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3427038/'),
+    ('The Lullaby Trust – What is the ideal baby room temperature? (Nhiệt độ phòng ngủ phù hợp cho trẻ sơ sinh)', 'https://www.lullabytrust.org.uk/safer-sleep-advice/baby-room-temperature/'),
+    ('Haghayegh S. và cs. (2019), Sleep Medicine Reviews – Before-bedtime passive body heating by warm shower or bath to improve sleep (Tắm nước ấm trước giờ ngủ: tổng quan hệ thống và phân tích gộp)', 'https://pubmed.ncbi.nlm.nih.gov/31102877/'),
+    ('Chỉ thị 20/CT-TTg (2023) của Thủ tướng Chính phủ về tăng cường tiết kiệm điện giai đoạn 2023–2025 và các năm tiếp theo', 'https://luatvietnam.vn/cong-nghiep/chi-thi-20-ct-ttg-2023-ve-tang-cuong-tiet-kiem-dien-moi-nhat-254969-d1.html'),
+]
+NEW_RULES19.append(('n19_nhietdophong', ['°c', 'điều hòa', 'độ ẩm', 'baniassadi', 'lullaby', 'nhiệt độ phòng'], 30))
+
+# --- ke-hoach-14-ngay-lay-lai-giac-ngu ---
+SRC['n19_kehoach14'] = [
+    ('Qaseem A. và cs. (2016), Annals of Internal Medicine – Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians (Hướng dẫn của ACP về mất ngủ mạn tính)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('Edinger J.D. và cs. (2021), Journal of Clinical Sleep Medicine – Behavioral and psychological treatments for chronic insomnia disorder in adults: an AASM clinical practice guideline (Hướng dẫn AASM về liệu pháp hành vi cho mất ngủ mạn tính)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203'),
+    ('Drake C. và cs. (2013), Journal of Clinical Sleep Medicine – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (Caffeine uống 0, 3 hoặc 6 giờ trước khi ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Sleep Foundation – Sleep Restriction Therapy (Liệu pháp hạn chế giấc ngủ: cách làm và đối tượng cần thận trọng)', 'https://www.sleepfoundation.org/insomnia/treatment/sleep-restriction-therapy'),
+    ('Stanford Health Care – Stimulus Control (Kiểm soát kích thích trong CBT-I)', 'https://stanfordhealthcare.org/medical-treatments/c/cognitive-behavioral-therapy-insomnia/procedures/stimulus-control.html'),
+    ('RACGP (2019), Australian Journal of General Practice – Insomnia: theory and assessment (Định nghĩa, tiêu chí chẩn đoán mất ngủ)', 'https://www.racgp.org.au/ajgp/2019/april/insomnia-theory-and-assessment'),
+]
+NEW_RULES19.append(('n19_kehoach14', ['giờ hạ cánh', 'hạ cánh', 'cửa sổ ngủ', '14 ngày', 'lịch 14', 'quy tắc 20 phút'], 12))
+
+# ===== ngay-dau-ve =====
+# --- di-boi-di-du-lich-khi-den-thang ---
+SRC['n19_boidulich'] = [
+    ('FDA – Tampons (Tampon: lựa chọn, thay mỗi 4–8 giờ, hội chứng sốc nhiễm độc)', 'https://www.fda.gov/medical-devices/menstrual-product-options-facts-and-safe-use/tampons'),
+    ('FDA – Menstrual Cups (Cốc nguyệt san: sử dụng và vệ sinh an toàn)', 'https://www.fda.gov/medical-devices/menstrual-product-options-facts-and-safe-use/menstrual-cups'),
+    ('NHS – Toxic shock syndrome (Hội chứng sốc nhiễm độc: triệu chứng và khi nào cần cấp cứu)', 'https://www.nhs.uk/conditions/toxic-shock-syndrome/'),
+    ('NHS Specialist Pharmacy Service – Choosing a medicine to delay periods (Chọn thuốc dời kinh)', 'https://www.sps.nhs.uk/articles/choosing-a-medicine-to-delay-periods/'),
+    ('CDC – Understanding Your Risk for Blood Clots with Travel (Nguy cơ cục máu đông khi đi xa)', 'https://www.cdc.gov/blood-clots/risk-factors/travel.html'),
+    ('Lawson CC và cộng sự (2011) – Rotating shift work and menstrual cycle characteristics (Làm ca xoay vòng và đặc điểm chu kỳ kinh, Nurses\' Health Study II)', 'https://stacks.cdc.gov/view/cdc/44155'),
+]
+NEW_RULES19.append(('n19_boidulich', ['quần bơi', 'du lịch', 'máy bay', 'lệch múi giờ', 'dời kinh', 'hồ bơi', 'bơi'], 30))
+
+# --- cach-nau-che-gung-tao-do ---
+SRC['n19_gungtaodo'] = [
+    ('Daily JW và cộng sự (2015), Pain Medicine – Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis (Gừng và đau bụng kinh nguyên phát: tổng quan hệ thống, phân tích gộp)', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Tổng quan hệ thống và phân tích gộp (2021) – Efficacy of Ginger in the Treatment of Primary Dysmenorrhea (Hiệu quả của gừng trên đau bụng kinh nguyên phát)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8021506/'),
+    ('Journal of Integrative and Complementary Medicine (2024) – Ginger for Pain Management in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis (Gừng trong kiểm soát đau bụng kinh nguyên phát)', 'https://pubmed.ncbi.nlm.nih.gov/38770631/'),
+    ('Memorial Sloan Kettering Cancer Center – Ginger (Gừng: tác dụng phụ và tương tác thuốc)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger'),
+    ('AAFP (2007) – Ginger: An Overview (Tổng quan về gừng, lưu ý an toàn)', 'https://www.aafp.org/pubs/afp/issues/2007/0601/p1689.html'),
+    ('AAFP (2021) – Dysmenorrhea: Rapid Evidence Review (Đau bụng kinh: tổng quan bằng chứng nhanh)', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+]
+NEW_RULES19.append(('n19_gungtaodo', ['trà gừng táo đỏ', 'bột gừng', 'gừng táo đỏ', 'cốt gừng', 'sỏi mật', 'táo đỏ khô'], 18))
+
+
+RULES[:0] = NEW_RULES19

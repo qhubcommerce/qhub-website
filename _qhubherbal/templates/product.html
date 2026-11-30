@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "_order.html" import order_section, card, price, vnd, post_card %}
-{% block head %}<script>gtag('event','view_item',{currency:'VND',value:{{ site.price_sale }},items:[{item_id:'{{ p.slug }}',item_name:{{ p.name|tojson }},price:{{ site.price_sale }}}]});</script><script type="application/ld+json">{{ product_ld|safe }}</script><script type="application/ld+json">{{ bc_ld|safe }}</script>{% endblock %}
+{% block head %}<script>gtag('event','view_item',{currency:'VND',value:{{ site.price_sale }},items:[{item_id:'{{ p.slug }}',item_name:{{ p.name|tojson }},price:{{ site.price_sale }}}]});</script><script type="application/ld+json">{{ product_ld|safe }}</script><script type="application/ld+json">{{ bc_ld|safe }}</script>{% if faq_ld %}<script type="application/ld+json">{{ faq_ld|safe }}</script>{% endif %}{% endblock %}
 {% block main %}
 <section class="pd" style="--c: {{ p.color }}; --t: {{ p.tint }}">
   <img class="leafblur leaf--tl" src="/assets/img/leaf-p-{{ p.slug }}-1.webp" alt="" aria-hidden="true" style="left:-255px;top:-170px;width:360px">
@@ -21,6 +21,7 @@
       <p class="eyebrow">{{ p.no }} · Trà thảo mộc túi lọc · {{ p.cat }}</p>
       <h1>{{ p.name }}</h1>
       <p class="pd__tag">{{ p.tagline }}</p>
+      <div class="pd__mini"><div class="pd__mini-p"><b>{{ vnd(site.price_sale) }}</b> <s>{{ vnd(site.price_list) }}</s> <span class="promo-tag">Mua 2 tặng 1</span></div><a class="btn btn--sm btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2">Đặt ngay</a></div>
       <ul class="bens pd__benefits">{% for b in p.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
       <p class="pd__intro">{{ p.intro }}</p>
       <p class="keyslab">Thành phần chính</p>
@@ -153,6 +154,29 @@
     </div>
   </div>
 </section>
+
+{% if p.faq %}
+<section class="sec sec--dew" id="hoi-dap-sp" style="--c: {{ p.color }}; --t: {{ p.tint }}">
+  <div class="wrap pdq">
+    <div class="pdq__faq">
+      <p class="eyebrow">Hỏi nhanh – đáp gọn</p>
+      <h2>Câu hỏi thường gặp về {{ p.name }}</h2>
+      <div class="faq">{% for q, ans in p.faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ ans }}</p></details>{% endfor %}</div>
+    </div>
+    {% if p.gift %}
+    <aside class="pdq__gift">
+      <img src="/assets/img/products/thumb/{{ p.slug }}.webp" alt="Hộp {{ p.name }}" width="110" height="158" loading="lazy">
+      <h3>{{ p.gift.title }}</h3>
+      <p>{{ p.gift.text }}</p>
+      <ul>{% for t in p.gift.points %}<li>{{ t }}</li>{% endfor %}</ul>
+      <div class="pdq__price">{{ price(site) }}</div>
+      <a class="btn btn--block btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2">Mua 2 tặng 1 · {{ vnd(site.price_sale*2) }}</a>
+      <a class="btn btn--block btn--zalo" href="{{ site.zalo_url }}" target="_blank" rel="noopener" style="margin-top:8px">Hỏi nhanh qua Zalo</a>
+    </aside>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
 
 {% if posts_for %}
 <section class="sec sec--dew">

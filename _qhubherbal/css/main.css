@@ -1293,3 +1293,46 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 @media (prefers-reduced-motion:reduce){.oq__promo,.oq__tag,.oq__add,.oq__submit,.oq__gift.pop{animation:none!important}}
 .oq__call{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#f1f7f3;border:1px dashed #b9d6c3;color:#1f4d3a;font-size:13px;line-height:1.5}
 .oq__call svg{flex:none;margin-top:2px;color:#2e7a4c}
+/* ===== v13 · ĐẨY NAM VƯƠNG (30/11/2026) ===== */
+.pd__mini{display:none}
+@media (max-width:900px){
+  /* điện thoại: tên + giá + ưu đãi + nút đặt hiện ngay đầu trang, rồi mới tới ảnh */
+  .pd__grid{display:flex;flex-direction:column;gap:14px}
+  .pd__info{display:contents}
+  .pd__info>.eyebrow{order:1;margin:0}
+  .pd__info>h1{order:2;margin:0}
+  .pd__info>.pd__tag{order:3;margin:0}
+  .pd__mini{order:4;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.85);border:1px solid rgba(31,77,58,.12)}
+  .pd__mini-p{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 8px}
+  .pd__mini-p b{font-size:22px;color:var(--sale)}
+  .pd__mini-p s{color:var(--muted);font-size:13px}
+  .pd__mini .btn{flex:none}
+  .pd__media{order:5;width:100%;min-width:0}
+  .pd__buy,.pd__facts{width:100%;box-sizing:border-box}
+  .pd__buy{order:6}
+  .pd__info>.pd__benefits{order:7}
+  .pd__info>.pd__intro{order:8}
+  .pd__info>.keyslab{order:9;margin-bottom:0}
+  .pd__info>.pd__keys{order:10}
+  .pd__facts{order:11}
+}
+.pdq{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:start}
+.pdq__faq h2{margin-bottom:18px}
+.pdq__gift{position:sticky;top:96px;padding:24px;border-radius:24px;background:linear-gradient(160deg,#fff 0,var(--t,#eef6f1) 100%);border:1px solid rgba(255,255,255,.9);box-shadow:var(--shadow);text-align:center}
+.pdq__gift img{display:block;margin:0 auto 10px;filter:drop-shadow(0 14px 16px rgba(23,63,53,.22))}
+.pdq__gift h3{font-size:20px;margin:0 0 8px;color:var(--c)}
+.pdq__gift p{font-size:14.5px;color:var(--muted);margin:0 0 10px}
+.pdq__gift ul{list-style:none;padding:0;margin:0 0 12px;text-align:left;font-size:14px}
+.pdq__gift li{position:relative;padding:4px 0 4px 22px}
+.pdq__gift li::before{content:"";position:absolute;left:2px;top:10px;width:10px;height:10px;border-radius:50%;background:var(--c);opacity:.75}
+.pdq__price .price{justify-content:center;margin-bottom:10px}
+@media (max-width:900px){.pdq{grid-template-columns:minmax(0,1fr)}.pdq__gift{position:static}}
+.spot{padding:56px 0 8px}
+.spot__card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:44px;align-items:center;padding:28px;border-radius:32px;background:linear-gradient(135deg,#fff 0,var(--t,#eef3fb) 100%);border:1px solid rgba(255,255,255,.95);box-shadow:var(--shadow)}
+.spot__img img{display:block;width:100%;height:auto;border-radius:24px}
+.spot__txt h2{color:var(--c);margin:6px 0 12px;font-size:clamp(28px,3vw,40px)}
+.spot__p{color:var(--ink);font-size:16.5px;margin:0 0 14px}
+.spot__buy{display:flex;align-items:center;flex-wrap:wrap;gap:10px 14px;margin:16px 0}
+.spot__buy .price{margin:0}
+.spot__cta{display:flex;flex-wrap:wrap;gap:12px}
+@media (max-width:900px){.spot{padding:36px 0 0}.spot__card{grid-template-columns:minmax(0,1fr);gap:18px;padding:16px;border-radius:24px}.spot__cta .btn{flex:1 1 100%}}

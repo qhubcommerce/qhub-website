@@ -43,6 +43,24 @@
   </ul>
 </section>
 
+{% if spot %}{% set sp = spot.p %}
+<section class="spot" aria-labelledby="spot-title" style="--c: {{ sp.color }}; --t: {{ sp.tint }}">
+  <div class="wrap spot__card">
+    <a class="spot__img" href="/san-pham/{{ sp.slug }}/"><img src="/assets/img/products/{{ sp.slug }}-scene.webp" alt="Hộp {{ sp.name }} cùng các vị thảo mộc {{ sp.ingredients_text|lower }}" width="900" height="900" loading="lazy"></a>
+    <div class="spot__txt">
+      <p class="eyebrow">{{ spot.eyebrow }}</p>
+      <h2 id="spot-title">{{ spot.title }}</h2>
+      <p class="spot__p">{{ spot.text }}</p>
+      <ul class="bens">{% for b in sp.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
+      <div class="spot__buy">{{ price(site, True) }}<span class="promo-tag">Mua 2 tặng 1</span></div>
+      <div class="spot__cta">
+        <a class="btn btn--lg btn--buy" href="#dat-hang" data-order="{{ sp.slug }}" data-qty="2">Đặt {{ sp.short }} · Mua 2 tặng 1</a>
+        <a class="btn btn--lg btn--ghost" href="/san-pham/{{ sp.slug }}/">Xem chi tiết</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endif %}
 <section class="sec sec--dew" id="chon-tra" aria-labelledby="ct-title">
   <div class="wrap">
     <div class="sec__head center">

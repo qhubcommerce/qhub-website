@@ -185,7 +185,7 @@ for i in range(4):
 _vid = site.get('video_youtube', '').strip()
 _m = re.search(r'(?:v=|youtu\.be/|embed/|shorts/)([\w-]{11})', _vid)
 video_id = _m.group(1) if _m else (_vid if re.fullmatch(r'[\w-]{11}', _vid) else '')
-render('index.html', '/', slider=slider, posts_total=len(POSTS), video_id=video_id, latest=[x for pair in zip(_sp,_tm) for x in pair], title='QHUB HERBAL – Trà thảo mộc túi lọc 100% thiên nhiên',
+render('index.html', '/', spot=dict(data.SPOTLIGHT, p=bys[data.SPOTLIGHT['slug']]) if getattr(data, 'SPOTLIGHT', None) else None, slider=slider, posts_total=len(POSTS), video_id=video_id, latest=[x for pair in zip(_sp,_tm) for x in pair], title='QHUB HERBAL – Trà thảo mộc túi lọc 100% thiên nhiên',
        description=f"Kế thừa tinh hoa y học thảo mộc phương Đông ngàn đời, đúc kết cùng các nghiên cứu khoa học hiện đại, QHUB HERBAL chắt lọc {len(products)} công thức trà thảo mộc tinh túy, 100% thiên nhiên – an yên trong từng tách trà.")
 render('list.html', '/san-pham/', section='sp', title='Tất cả sản phẩm – Trà thảo mộc túi lọc QHUB HERBAL',
        description=f"Danh sách trà thảo mộc túi lọc QHUB HERBAL, hộp 30 túi × 3 g, không thêm đường. Giá niêm yết {vnd_s(site['price_list'])}đ, giá ưu đãi {vnd_s(site['price_sale'])}đ/hộp.")
@@ -204,11 +204,19 @@ for p in products:
         {"@type": "ListItem", "position": 2, "name": "Sản phẩm", "item": site['domain'] + "/san-pham/"},
         {"@type": "ListItem", "position": 3, "name": p['name'], "item": site['domain'] + f"/san-pham/{p['slug']}/"}]}, ensure_ascii=False)
     others = [o for o in products if o['slug'] != p['slug']]
+    _mine = [a for a in POSTS if p in a['products']]
+    if p.get('rel_kw'):  # ưu tiên bài sát chủ đề sản phẩm nhất (tiêu đề nặng gấp 3 mô tả), bài dài trước
+        def _score(a, kw=p['rel_kw']):
+            t, d = a.get('title', '').lower(), a.get('desc', '').lower()
+            return sum(3 for k in kw if k in t) + sum(1 for k in kw if k in d)
+        _mine = sorted(_mine, key=lambda a: (_score(a) > 0, bool(a.get('long')), _score(a)), reverse=True)
+    faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in p['faq']]}, ensure_ascii=False) if p.get('faq') else ''
     render('product.html', f"/san-pham/{p['slug']}/", p=p, others=others[:4] if len(others) > 4 else others,
-           title=f"{p['name']} – {p['tagline'].rstrip('.')} | QHUB HERBAL",
-           description=f"{p['name']}: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ (niêm yết {vnd_s(site['price_list'])}đ).",
+           title=p.get('seo_title') or f"{p['name']} – {p['tagline'].rstrip('.')} | QHUB HERBAL",
+           description=p.get('seo_desc') or f"{p['name']}: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ (niêm yết {vnd_s(site['price_list'])}đ).",
            og_type='product', og_image=f"{site['domain']}/assets/img/og/{p['slug']}.jpg", product_ld=ld, bc_ld=bc_ld, section='sp',
-           posts_for=[a for a in POSTS if p in a['products']][:6], posts_n=sum(1 for a in POSTS if p in a['products']))
+           posts_for=_mine[:6], posts_n=len(_mine), faq_ld=faq_ld)
 
 post_cats = [(k, v, sum(1 for a in POSTS if a['cat_slug'] == k)) for k, v in CATS.items()]
 post_cats = [c for c in post_cats if c[2]]

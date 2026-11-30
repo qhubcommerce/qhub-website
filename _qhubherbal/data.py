@@ -299,3 +299,38 @@ TRUST = [
   ("Thật thà về giới hạn của trà", "Trà là thức uống chăm sóc mỗi ngày, không phải thuốc. Khi cơ thể có dấu hiệu bất thường, QHUB sẽ khuyên bạn đi khám trước – rồi mới nói chuyện trà."),
   ("Hỏi gì cũng được, cả sau khi mua", "Gọi hoặc nhắn Hotline/Zalo 0941 255 055: chọn trà nào, uống lúc nào, kết hợp ra sao – QHUB trả lời như trả lời người thân, không vội chốt đơn."),
 ]
+
+# ===== Đẩy Trà Nam Vương (30/11/2026) – sản phẩm được tìm & xem nhiều nhất trên cả 2 website (GA4 13–29/11) =====
+_NV = next(p for p in PRODUCTS if p['slug'] == 'nam-vuong')
+_NV.update({
+    "seo_title": "Trà Nam Vương – Trà thảo mộc cho nam giới, mua 2 tặng 1 | QHUB HERBAL",
+    "seo_desc": "Trà Nam Vương QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 105.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
+    # từ khóa để chọn bài viết liên quan nhất hiện dưới trang sản phẩm
+    "rel_kw": ["nam vương", "nam giới", "đàn ông", "phái mạnh", "con trai", "ba kích", "nhục thung dung", "ngọc cẩu", "mú từn",
+               "kim tiền thảo", "thận", "lưng", "gối", "chồng", "người cha", "quà", "sức bền", "phong độ", "trung niên", "tuổi 40"],
+    "gift": {
+        "title": "Món quà cho người đàn ông của gia đình",
+        "text": "Bố, chồng hay anh trai thường ít khi than mệt. Một hộp trà ấm mỗi sáng là cách nói “con thương bố”, “em lo cho anh” mà không cần nhiều lời.",
+        "points": ["Hộp xanh navy ánh vàng, trang nhã khi biếu tặng",
+                   "Mua 2 tặng 1: biếu bố một hộp, tặng chồng một hộp, thêm một hộp tự chọn",
+                   "Giao tận nơi miễn phí toàn quốc, nhận hàng mới trả tiền"],
+    },
+    "faq": [
+        ("Trà Nam Vương giá bao nhiêu?", "Giá ưu đãi 105.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền."),
+        ("Mua Trà Nam Vương chính hãng ở đâu?", "Đặt trực tiếp trên website qhubherbal.com hoặc gọi/nhắn Zalo 0941 255 055. Trà còn bán tại gian hàng QHUB HERBAL trên Shopee và TikTok Shop (ưu đãi trên sàn là mua 3 tặng 1). Hộp chính hãng in số tự công bố 24/ANH KHOI/2026 và mã vạch 8936244311553."),
+        ("Trà Nam Vương gồm những thành phần gì?", "Bảy vị thảo mộc: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Không thêm đường, không caffeine; vị ngọt nhẹ đến từ cỏ ngọt."),
+        ("Uống Trà Nam Vương thế nào, lúc nào là hợp?", "Hãm 1 túi lọc với 200 ml nước sôi 95–100 °C trong 5 phút. Hợp uống buổi sáng hoặc đầu giờ chiều như một thói quen mỗi ngày; nên hạn chế uống sát giờ ngủ."),
+        ("Một hộp Trà Nam Vương dùng được bao lâu?", "Mỗi hộp có 30 túi lọc. Nếu mỗi ngày dùng 1 túi, một hộp dùng được khoảng một tháng; mua 2 tặng 1 (3 hộp) đủ dùng đều đặn khoảng ba tháng."),
+        ("Trà Nam Vương có phải là thuốc không?", "Không. Trà Nam Vương là thực phẩm (trà thảo mộc túi lọc), sản xuất tại nhà máy đạt ISO 22000:2018. Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh."),
+        ("Ai không nên dùng Trà Nam Vương?", "Không dùng cho trẻ em, phụ nữ mang thai hoặc cho con bú, người mẫn cảm với bất kỳ thành phần nào. Người có bệnh thận, bệnh mạn tính hoặc đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng."),
+        ("Có nên mua Trà Nam Vương làm quà biếu bố, biếu chồng không?", "Có thể. Hộp xanh navy ánh vàng, trang nhã khi biếu tặng; QHUB giao tận nơi miễn phí. Nếu muốn mix vị khác hoặc đổi hộp quà tặng, bạn cứ báo nhân viên khi được gọi xác nhận đơn."),
+    ],
+})
+
+# Khối nổi bật trên trang chủ
+SPOTLIGHT = {
+    "slug": "nam-vuong",
+    "eyebrow": "Được quan tâm nhiều nhất",
+    "title": "Trà Nam Vương – vững vàng từ bên trong",
+    "text": "Anh ít khi than mệt, nhưng đôi gối mỏi và những buổi sáng rã rời thì không giấu được. Trà Nam Vương phối bảy vị thảo mộc phương Đông – ba kích, nhục thung dung, nấm ngọc cẩu… – thành một tách trà ấm mỗi sáng cho người đàn ông của gia đình.",
+}

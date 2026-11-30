@@ -1245,7 +1245,7 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 .oform--quick{padding:24px}
 .oform--quick fieldset{margin:0 0 16px}
 .oform--quick legend{font-size:16px;margin-bottom:10px}
-.oq__promo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 16px;padding:10px 12px;border-radius:14px;background:linear-gradient(90deg,#fff3ea,#fffaf5);border:1.5px dashed #e9a27a;animation:glow 2.4s ease-in-out infinite}
+.oq__promo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 16px;padding:10px 12px;border-radius:14px;background:linear-gradient(90deg,#fff3ea,#fffaf5);border:1.5px dashed #e9a27a}
 .oq__tag{animation:oqtag 1.8s ease-in-out infinite}
 @keyframes oqtag{0%,100%{transform:none;filter:none}50%{transform:scale(1.07);filter:brightness(1.12)}}
 .oq__price{font-size:14px;color:#5c2312}
@@ -1283,7 +1283,8 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 .oq__lines li.is-gift{color:#1f5a33;font-weight:700}
 .oq__lines li.is-ship{color:var(--muted)}
 .oq__submit{font-size:18px;animation:breathe 4.8s ease-in-out infinite}
-.oq__consent{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.oq__consent{font-size:11.5px;line-height:1.5;color:var(--muted);margin:8px 0 0;text-align:center}
+.oq__submit{white-space:nowrap;letter-spacing:.01em}
 .oq__consent a{text-decoration:underline}
 /* điện thoại: form lên trước phần giới thiệu */
 @media (max-width:900px){.order--quick .oform{order:-1}.order--quick{padding:40px 0}}

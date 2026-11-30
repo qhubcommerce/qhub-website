@@ -73,7 +73,7 @@
     });
     var g = Math.floor(n / 2);
     $('#osum').textContent = fmt(n * QH.price);
-    $('#ocount').textContent = n ? (n + ' hộp' + (g ? ' + tặng ' + g + ' hộp = nhận ' + (n + g) + ' hộp' : '') + ' · tiết kiệm ' + fmt(n * (QH.list - QH.price) + g * QH.list) + ' so với giá niêm yết') : 'Chưa chọn sản phẩm';
+    $('#ocount').textContent = n ? ('Nhận ' + (n + g) + ' hộp' + (g ? ' (tặng ' + g + ')' : '') + ' · tiết kiệm ' + fmt(n * (QH.list - QH.price) + g * QH.list)) : 'Chưa chọn sản phẩm';
     var hint = $('#ohint');
     if (hint) { hint.hidden = !(n % 2 === 1); hint.textContent = n === 1 ? 'Thêm 1 hộp nữa (loại nào cũng được) để được TẶNG 1 hộp bạn tự chọn.' : 'Thêm 1 hộp nữa để được tặng thêm 1 hộp.'; }
     // Thanh tiến độ quà tặng (đúng theo số hộp đã chọn, không đếm ngược, không số ảo)
@@ -99,6 +99,9 @@
       if (g) { var e2 = document.createElement('li'); e2.className = 'is-gift'; e2.textContent = 'Quà tặng: ' + g + ' hộp (0đ)'; ol.appendChild(e2); }
       if (li.length) { var e3 = document.createElement('li'); e3.className = 'is-ship'; e3.textContent = 'Phí giao hàng: miễn phí'; ol.appendChild(e3); }
     }
+    // nút đặt hàng hiện luôn số tiền cần trả
+    var ob = $('#osubmit', form);
+    if (ob && !ob.disabled) { var lb = n ? 'Đặt hàng · ' + fmt(n * QH.price) : 'Đặt hàng ngay'; ob.setAttribute('data-label', lb); ob.textContent = lb; }
     renderGifts(g);
   }
   var gbox = $('#ogift', form), glist = $('#ogiftl', form), gtpl = $('#ogiftt', form);

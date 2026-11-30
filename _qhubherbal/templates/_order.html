@@ -35,7 +35,7 @@
       <div class="oq__promo">
         <span class="promo-tag oq__tag">Mua 2 tặng 1</span>
         <span class="oq__price"><b>{{ vnd(site.price_sale) }}</b>/hộp <s>{{ vnd(site.price_list) }}</s></span>
-        <span class="oq__usp">Miễn phí giao hàng · Nhận hàng mới trả tiền</span>
+        <span class="oq__usp">Miễn phí giao hàng · Nhận hàng mới trả tiền · Đổi trả {{ site.return_days }} ngày</span>
       </div>
 
       <fieldset class="oform__products">
@@ -88,9 +88,8 @@
         <small id="ocount">Chưa chọn sản phẩm</small>
         <ul class="oq__lines" id="olines"></ul>
       </div>
-      <button class="btn btn--block btn--lg btn--buy oq__submit" type="submit" id="osubmit">Đặt hàng ngay</button>
-      <ul class="assure"><li>Miễn phí giao hàng toàn quốc</li><li>Đổi trả {{ site.return_days }} ngày</li><li>Nhận hàng mới trả tiền</li></ul>
-      <p class="oq__consent">Bấm “Đặt hàng ngay” là bạn đồng ý để QHUB HERBAL dùng họ tên, số điện thoại (và địa chỉ nếu có) của bạn chỉ để gọi xác nhận và giao đơn hàng này, theo <a href="/chinh-sach-bao-mat/" target="_blank">Chính sách bảo mật</a> và <a href="/dieu-khoan/" target="_blank">Điều khoản mua hàng</a>. Thanh toán khi nhận hàng (COD).</p>
+      <button class="btn btn--block btn--lg btn--buy oq__submit" type="submit" id="osubmit" data-label="Đặt hàng ngay">Đặt hàng ngay</button>
+      <p class="oq__consent">Bấm đặt hàng là bạn đồng ý cho QHUB HERBAL dùng tên, SĐT (và địa chỉ nếu có) chỉ để xác nhận và giao đơn này · <a href="/chinh-sach-bao-mat/" target="_blank">Bảo mật</a> · <a href="/dieu-khoan/" target="_blank">Điều khoản</a></p>
       <p class="oform__fail" id="ofail" hidden>Chưa gửi được đơn do lỗi kết nối. Bạn vui lòng thử lại, hoặc gọi/nhắn Zalo <a href="{{ site.zalo_url }}" target="_blank" rel="noopener">{{ site.hotline }}</a> để QHUB nhận đơn ngay.</p>
     </form>
   </div>

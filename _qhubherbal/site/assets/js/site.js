@@ -76,6 +76,29 @@
     $('#ocount').textContent = n ? (n + ' hộp' + (g ? ' + tặng ' + g + ' hộp = nhận ' + (n + g) + ' hộp' : '') + ' · tiết kiệm ' + fmt(n * (QH.list - QH.price) + g * QH.list) + ' so với giá niêm yết') : 'Chưa chọn sản phẩm';
     var hint = $('#ohint');
     if (hint) { hint.hidden = !(n % 2 === 1); hint.textContent = n === 1 ? 'Thêm 1 hộp nữa (loại nào cũng được) để được TẶNG 1 hộp bạn tự chọn.' : 'Thêm 1 hộp nữa để được tặng thêm 1 hộp.'; }
+    // Thanh tiến độ quà tặng (đúng theo số hộp đã chọn, không đếm ngược, không số ảo)
+    var gp = $('#ogprog', form);
+    if (gp) {
+      var odd = n % 2 === 1, msg;
+      if (!n) msg = 'Chọn 2 hộp bất kỳ để được TẶNG 1 hộp';
+      else if (odd) msg = 'Thêm 1 hộp nữa (vị nào cũng được) là được TẶNG ' + (g ? 'thêm ' : '') + '1 hộp';
+      else msg = 'Đã mở quà: TẶNG ' + g + ' hộp tự chọn – nhận ' + (n + g) + ' hộp';
+      $('#ogmsg', form).textContent = msg;
+      $('#ogbar', form).style.width = (!n ? 0 : odd ? 50 : 100) + '%';
+      $('#ogadd', form).hidden = !odd;
+      var was = gp.classList.contains('is-won');
+      gp.classList.toggle('is-won', n > 0 && !odd);
+      if (!was && n > 0 && !odd) { gp.classList.remove('pop'); void gp.offsetWidth; gp.classList.add('pop'); }
+    }
+    var ol = $('#olines', form);
+    if (ol) {
+      var li = [];
+      items.forEach(function (it) { var cb = $('input[type=checkbox]', it); if (cb.checked) li.push(cb.value + ' × ' + Math.max(1, parseInt($('.qty__n', it).value, 10) || 1)); });
+      ol.innerHTML = '';
+      li.forEach(function (t) { var e = document.createElement('li'); e.textContent = t; ol.appendChild(e); });
+      if (g) { var e2 = document.createElement('li'); e2.className = 'is-gift'; e2.textContent = 'Quà tặng: ' + g + ' hộp (0đ)'; ol.appendChild(e2); }
+      if (li.length) { var e3 = document.createElement('li'); e3.className = 'is-ship'; e3.textContent = 'Phí giao hàng: miễn phí'; ol.appendChild(e3); }
+    }
     renderGifts(g);
   }
   var gbox = $('#ogift', form), glist = $('#ogiftl', form), gtpl = $('#ogiftt', form);
@@ -110,6 +133,13 @@
     $('input[type=checkbox]', it).addEventListener('change', function () { $('[data-err=sp]', form).hidden = true; recalc(); });
   });
 
+  var addb = $('#ogadd', form);
+  if (addb) addb.addEventListener('click', function () {
+    var on = $$('.pick__item', form).filter(function (it) { return $('input[type=checkbox]', it).checked; });
+    var it = on[on.length - 1]; if (!it) return;
+    var q = $('.qty__n', it); q.value = Math.min(99, (parseInt(q.value, 10) || 1) + 1); recalc();
+  });
+
   function select(slugs, qty) {
     slugs.forEach(function (s) {
       var cb = $('input[data-slug="' + s + '"]', form);
@@ -130,6 +160,7 @@
     if (!sessionStorage.getItem('qh_land')) sessionStorage.setItem('qh_land', location.pathname + ' | ref: ' + (document.referrer || 'trực tiếp'));
   } catch (e) {}
 
+  ['ten', 'sdt'].forEach(function (k) { var f = form.elements[k]; if (f) f.addEventListener('input', function () { var el = $('[data-err=' + k + ']', form); if (el && !el.hidden) { el.hidden = true; f.classList.remove('is-bad'); } }); });
   function showErr(name, show) { var el = $('[data-err=' + name + ']', form); if (el) el.hidden = !show; var f = form.elements[name]; if (f && f.classList) f.classList.toggle('is-bad', show); }
 
   form.addEventListener('submit', function (e) {
@@ -145,23 +176,23 @@
     showErr('sp', !lines.length); if (!lines.length) ok = false;
     showErr('ten', ten.length < 2); if (ten.length < 2) ok = false;
     var badPhone = !/^0\d{9}$/.test(sdt); showErr('sdt', badPhone); if (badPhone) ok = false;
-    showErr('diachi', dc.length < 6); if (dc.length < 6) ok = false;
-    var agree = form.dongy && form.dongy.checked; showErr('dongy', !agree); if (!agree) ok = false;
+    if (form.dongy) { var agree = form.dongy.checked; showErr('dongy', !agree); if (!agree) ok = false; }
     if (!ok) { var first = $('.oform__err:not([hidden])', form); first && first.scrollIntoView({ behavior: 'smooth', block: 'center' }); return; }
     if (form.website.value) return; // chặn bot
 
-    var btn = $('#osubmit'), fail = $('#ofail');
+    var btn = $('#osubmit'), fail = $('#ofail'), BTN = btn.getAttribute('data-label') || btn.textContent;
+    btn.setAttribute('data-label', BTN);
     fail.hidden = true; btn.disabled = true; btn.textContent = 'Đang gửi đơn…';
     var src = ''; try { src = (sessionStorage.getItem('qh_land') || '') + (sessionStorage.getItem('qh_src') ? ' | ' + sessionStorage.getItem('qh_src') : ''); } catch (x) {}
     var sdtFmt = sdt.slice(0, 4) + ' ' + sdt.slice(4, 7) + ' ' + sdt.slice(7);
     var gl = giftLine(), gn = Math.floor(n / 2);
-    var data = { ten: ten, sdt: sdtFmt, diachi: dc, sp: lines.join('; ') + (gl ? ' | TẶNG (mua 2 tặng 1): ' + gl : ''), tong: n + ' hộp – ' + fmt(n * QH.price) + (gn ? ' (+ tặng ' + gn + ' hộp)' : ''), nguon: location.pathname + (src ? ' | ' + src : '') };
+    var data = { ten: ten, sdt: sdtFmt, diachi: dc || '(Chưa ghi – QHUB hỏi khi gọi xác nhận)', sp: lines.join('; ') + (gl ? ' | TẶNG (mua 2 tặng 1): ' + gl : ''), tong: n + ' hộp – ' + fmt(n * QH.price) + (gn ? ' (+ tặng ' + gn + ' hộp)' : ''), nguon: location.pathname + (src ? ' | ' + src : '') };
     var body = new URLSearchParams();
     Object.keys(QH.fields).forEach(function (k) { if (data[k] !== undefined) body.append(QH.fields[k], data[k]); });
 
-    if (!QH.formAction) { btn.disabled = false; btn.textContent = 'Gửi đơn đặt hàng'; fail.hidden = false; return; }
+    if (!QH.formAction) { btn.disabled = false; btn.textContent = BTN; fail.hidden = false; return; }
     var done = false;
-    var timer = setTimeout(function () { if (!done) { done = true; btn.disabled = false; btn.textContent = 'Gửi đơn đặt hàng'; fail.hidden = false; } }, 15000);
+    var timer = setTimeout(function () { if (!done) { done = true; btn.disabled = false; btn.textContent = BTN; fail.hidden = false; } }, 15000);
     fetch(QH.formAction, { method: 'POST', mode: 'no-cors', body: body })
       .then(function () {
         if (done) return; done = true; clearTimeout(timer);
@@ -169,7 +200,7 @@
         if (window.gtag) { var its = lines.map(function (l) { var m = l.match(/^(.*) x (\d+)$/); return { item_name: m ? m[1] : l, quantity: m ? +m[2] : 1, price: QH.price }; }); gtag('event', 'generate_lead', { currency: 'VND', value: n * QH.price }); gtag('event', 'purchase', { transaction_id: 'W' + Date.now(), currency: 'VND', value: n * QH.price, items: its }); }
         location.href = '/cam-on/';
       })
-      .catch(function () { if (done) return; done = true; clearTimeout(timer); btn.disabled = false; btn.textContent = 'Gửi đơn đặt hàng'; fail.hidden = false; });
+      .catch(function () { if (done) return; done = true; clearTimeout(timer); btn.disabled = false; btn.textContent = BTN; fail.hidden = false; });
   });
   }
   var slot = $('#order-slot');

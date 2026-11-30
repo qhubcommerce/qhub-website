@@ -1239,3 +1239,54 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 .sec--mint,.sec--forest,.order{background:linear-gradient(180deg,rgba(255,255,255,0) 0,rgba(226,242,235,.62) 18%,rgba(226,242,235,.62) 82%,rgba(255,255,255,0) 100%)}
 .hero--garden{background:linear-gradient(180deg,#eef3f1 0,#f5f9f7 72%,rgba(246,250,248,0) 100%)}
 @media (min-width:1200px){.hg__stage::after{background:linear-gradient(90deg,rgba(244,248,246,.9) 0,rgba(244,248,246,.7) 22%,rgba(244,248,246,0) 40%)}}
+/* ===== v12 · FORM ĐẶT HÀNG RÚT GỌN (30/11/2026) =====
+   Chỉ bắt buộc: chọn trà + tên + SĐT. Hiệu ứng thúc đẩy đều dựa trên thông tin thật
+   (ưu đãi mua 2 tặng 1, số hộp khách đã chọn) – không đếm ngược, không "sắp hết hàng", không số người xem ảo. */
+.oform--quick{padding:24px}
+.oform--quick fieldset{margin:0 0 16px}
+.oform--quick legend{font-size:16px;margin-bottom:10px}
+.oq__promo{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 16px;padding:10px 12px;border-radius:14px;background:linear-gradient(90deg,#fff3ea,#fffaf5);border:1.5px dashed #e9a27a;animation:glow 2.4s ease-in-out infinite}
+.oq__tag{animation:oqtag 1.8s ease-in-out infinite}
+@keyframes oqtag{0%,100%{transform:none;filter:none}50%{transform:scale(1.07);filter:brightness(1.12)}}
+.oq__price{font-size:14px;color:#5c2312}
+.oq__price b{font-size:18px;color:var(--sale,#b14f2a)}
+.oq__price s{color:var(--muted);font-size:13px;margin-left:2px}
+.oq__usp{flex-basis:100%;font-size:13px;font-weight:600;color:#7a4a35}
+.pick--quick{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pick--quick .pick__item{padding:8px 10px;border-radius:12px;column-gap:8px}
+.pick--quick .pick__item img{width:24px}
+.pick--quick .pick__name{font-size:13.5px}
+.pick--quick .pick__item::after{right:8px;top:8px;width:16px;height:16px}
+.oq__gift{margin:12px 0 0;padding:10px 12px;border-radius:12px;background:#fff6ec;border:1.5px solid #f3d3bd;color:#8a2f16;transition:background .3s,border-color .3s}
+.oq__gift-t{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13.5px;font-weight:700}
+.oq__gift-t span{flex:1 1 160px}
+.oq__add{border:0;border-radius:999px;padding:6px 12px;font:800 13px var(--font);color:#fff;background:linear-gradient(90deg,#d23a2c,#e8603a);cursor:pointer;animation:oqtag 1.6s ease-in-out infinite}
+.oq__bar{height:6px;border-radius:99px;background:rgba(210,58,44,.12);margin-top:8px;overflow:hidden}
+.oq__bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#e8603a,#d23a2c);transition:width .45s ease}
+.oq__gift.is-won{background:#eef8ef;border-color:#9fd0a8;color:#1f5a33}
+.oq__gift.is-won .oq__bar{background:rgba(46,133,80,.15)}
+.oq__gift.is-won .oq__bar i{background:linear-gradient(90deg,#46a35f,#2e8550)}
+.oq__gift.pop{animation:oqpop .6s ease}
+@keyframes oqpop{0%{transform:scale(1)}35%{transform:scale(1.04)}70%{transform:scale(.99)}100%{transform:none}}
+.oform--quick .ogift{padding:12px;margin:0 0 16px}
+.oform--quick .ogift__h{float:left;width:100%;font-size:14px;margin:0 0 8px;padding:0}
+.oform--quick .ogift__list{clear:both}
+.oq__row{display:grid;grid-template-columns:1fr 1fr;gap:0 10px}
+.oform--quick .field{margin-bottom:10px}
+.oform--quick .field span{font-size:13.5px;margin-bottom:4px}
+.oform--quick .field input{padding:12px 13px}
+.field--opt em{font-style:normal;font-weight:400;color:var(--muted)}
+.oform--quick .oform__sum{margin-bottom:12px;padding:12px 14px}
+.oq__lines{grid-column:1/-1;list-style:none;margin:6px 0 0;padding:6px 0 0;border-top:1px dashed rgba(31,77,58,.18);font-size:13px;color:var(--ink)}
+.oq__lines:empty{display:none}
+.oq__lines li{padding:1px 0}
+.oq__lines li.is-gift{color:#1f5a33;font-weight:700}
+.oq__lines li.is-ship{color:var(--muted)}
+.oq__submit{font-size:18px;animation:breathe 4.8s ease-in-out infinite}
+.oq__consent{font-size:12px;line-height:1.5;color:var(--muted);margin:10px 0 0}
+.oq__consent a{text-decoration:underline}
+/* điện thoại: form lên trước phần giới thiệu */
+@media (max-width:900px){.order--quick .oform{order:-1}.order--quick{padding:40px 0}}
+@media (max-width:480px){.oform--quick{padding:16px 14px}.pick--quick{grid-template-columns:repeat(2,minmax(0,1fr))}.pick--quick .qty__b{width:26px;height:26px}.pick--quick .qty__n{width:32px;height:26px}}
+@media (max-width:340px){.oq__row{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.oq__promo,.oq__tag,.oq__add,.oq__submit,.oq__gift.pop{animation:none!important}}

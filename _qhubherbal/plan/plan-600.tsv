@@ -335,23 +335,23 @@ night	product	kind	cat	slug	title	status
 19	xau-ho-tim-tam-sen	viet-lai	san-pham	ke-hoach-14-ngay-lay-lai-giac-ngu	Kế hoạch 14 ngày lấy lại giấc ngủ ngon	done 2026-11-30 01:38
 19	ngay-dau-ve	moi	cam-nang	di-boi-di-du-lich-khi-den-thang	Đi bơi, đi du lịch khi đến tháng	done 2026-11-30 01:38
 19	ngay-dau-ve	viet-lai	thao-moc	cach-nau-che-gung-tao-do	"Cách nấu trà gừng táo đỏ ấm bụng cho những ngày ""đèn đỏ"""	done 2026-11-30 01:38
-20	duong-nhan	moi	san-pham	gia-tra-duong-nhan-bao-nhieu	Giá Trà Dưỡng Nhan bao nhiêu? Mua chính hãng ở đâu	todo
-20	duong-nhan	moi	cam-nang	quang-tham-mat	Quầng thâm mắt: do thiếu ngủ, di truyền hay lý do khác	todo
-20	duong-nhan	moi	cau-chuyen	co-thu-ngan-sieu-thi-va-nhung-ca-lam	Cô thu ngân siêu thị và những ca làm tối	todo
-20	duong-tam-an	viet-lai	thao-moc	cach-pha-tra-lac-tien	Cách pha trà lạc tiên thơm ngon, dễ uống	todo
-20	duong-tam-an	moi	cam-nang	tam-an-theo-quan-niem-phuong-dong-duong-tam	Tâm an theo quan niệm phương Đông: dưỡng tâm, an thần	todo
+20	duong-nhan	moi	san-pham	gia-tra-duong-nhan-bao-nhieu	Giá Trà Dưỡng Nhan bao nhiêu? Mua chính hãng ở đâu	done 2026-12-01 01:39
+20	duong-nhan	moi	cam-nang	quang-tham-mat	Quầng thâm mắt: do thiếu ngủ, di truyền hay lý do khác	done 2026-12-01 01:39
+20	duong-nhan	moi	cau-chuyen	co-thu-ngan-sieu-thi-va-nhung-ca-lam	Cô thu ngân siêu thị và những ca làm tối	done 2026-12-01 01:39
+20	duong-tam-an	viet-lai	thao-moc	cach-pha-tra-lac-tien	Cách pha trà lạc tiên thơm ngon, dễ uống	done 2026-12-01 01:39
+20	duong-tam-an	moi	cam-nang	tam-an-theo-quan-niem-phuong-dong-duong-tam	Tâm an theo quan niệm phương Đông: dưỡng tâm là gì	done 2026-12-01 01:39
 20	duong-tam-an	viet-lai	thao-moc	la-dinh-lang-pha-tra	Lá đinh lăng pha trà: cách làm và lưu ý	todo
-20	ca-gai-diep-ha-chau	viet-lai	san-pham	uong-tra-ca-gai-leo-buoi-toi-duoc-khong	Uống trà cà gai leo buổi tối được không? Thời điểm uống hợp lý	todo
-20	ca-gai-diep-ha-chau	moi	cam-nang	giam-5-10-can-nang-thay-doi-gan-the	Giảm 5–10% cân nặng thay đổi gan thế nào	todo
+20	ca-gai-diep-ha-chau	viet-lai	san-pham	uong-tra-ca-gai-leo-buoi-toi-duoc-khong	Uống trà cà gai leo buổi tối được không? Thời điểm uống hợp lý	done 2026-12-01 01:39
+20	ca-gai-diep-ha-chau	moi	cam-nang	giam-5-10-can-nang-thay-doi-gan-the	Giảm 5–10% cân nặng thay đổi gan thế nào	done 2026-12-01 01:39
 20	ca-gai-diep-ha-chau	viet-lai	san-pham	lich-uong-tra-ca-gai-leo-cho-nguoi-ban-ron	Lịch uống trà cà gai leo 7 ngày cho người bận rộn, hay đi công tác	todo
-20	nam-vuong	viet-lai	san-pham	tra-nam-vuong-co-nong-khong	Uống Trà Nam Vương có bị nóng không?	todo
-20	nam-vuong	moi	cam-nang	an-uong-cho-nam-gioi-chuan-bi-lam-bo	Ăn uống cho nam giới chuẩn bị làm bố	todo
-20	nam-vuong	viet-lai	san-pham	dang-dung-thuoc-uong-tra-nam-vuong-duoc-khong	Đang dùng thuốc có uống Trà Nam Vương được không?	todo
-20	xau-ho-tim-tam-sen	moi	cam-nang	goi-nem-va-tu-the-ngu-anh-huong-giac	Gối, nệm và tư thế ngủ ảnh hưởng giấc ngủ thế nào	todo
-20	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	me-toi-va-nhung-dem-mat-ngu	Mẹ tôi và những đêm mất ngủ không ai biết	todo
-20	ngay-dau-ve	moi	cam-nang	goi-dau-tam-khi-den-thang-kieng-hay-khong	Gội đầu, tắm khi đến tháng: kiêng hay không	todo
-20	ngay-dau-ve	viet-lai	san-pham	tra-cho-phu-nu-ky-kinh-loai-nao-tot	Trà cho phụ nữ những ngày kinh nguyệt loại nào tốt? Cách chọn đúng	todo
-20	la-oi-mix-la-sen	moi	cam-nang	o-hoi-sinh-bung-sau-an-nguyen-nhan	Ợ hơi, sình bụng sau ăn: nguyên nhân	todo
+20	nam-vuong	viet-lai	san-pham	tra-nam-vuong-co-nong-khong	Uống Trà Nam Vương có bị nóng không?	done 2026-12-01 01:39
+20	nam-vuong	moi	cam-nang	an-uong-cho-nam-gioi-chuan-bi-lam-bo	Ăn uống cho nam giới chuẩn bị làm bố	done 2026-12-01 01:39
+20	nam-vuong	viet-lai	san-pham	dang-dung-thuoc-uong-tra-nam-vuong-duoc-khong	Đang dùng thuốc có uống Trà Nam Vương được không?	done 2026-12-01 01:39
+20	xau-ho-tim-tam-sen	moi	cam-nang	goi-nem-va-tu-the-ngu-anh-huong-giac	Gối, nệm và tư thế ngủ ảnh hưởng giấc ngủ thế nào	done 2026-12-01 01:39
+20	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	me-toi-va-nhung-dem-mat-ngu	Mẹ tôi và những đêm mất ngủ không ai biết	done 2026-12-01 01:39
+20	ngay-dau-ve	moi	cam-nang	goi-dau-tam-khi-den-thang-kieng-hay-khong	Gội đầu, tắm khi đến tháng: kiêng hay không	done 2026-12-01 01:39
+20	ngay-dau-ve	viet-lai	san-pham	tra-cho-phu-nu-ky-kinh-loai-nao-tot	Trà cho phụ nữ những ngày kinh nguyệt loại nào tốt? Cách chọn đúng	done 2026-12-01 01:39
+20	la-oi-mix-la-sen	moi	cam-nang	o-hoi-sinh-bung-sau-an-nguyen-nhan	Ợ hơi, sình bụng sau ăn: nguyên nhân	done 2026-12-01 01:39
 20	la-oi-mix-la-sen	viet-lai	thao-moc	bup-oi-non-theo-kinh-nghiem-dan-gian	Búp ổi non trong kinh nghiệm dân gian: dùng thế nào cho đúng?	todo
 21	duong-nhan	moi	san-pham	tra-duong-nhan-lam-qua-8-3-20-10	Trà Dưỡng Nhan làm quà 8/3, 20/10: gợi ý tặng tinh tế	todo
 21	duong-nhan	moi	cam-nang	tay-chan-lanh-o-phu-nu-tre	Tay chân lạnh ở phụ nữ trẻ: nguyên nhân và khi nào lưu ý	todo
@@ -359,9 +359,9 @@ night	product	kind	cat	slug	title	status
 21	ca-gai-diep-ha-chau	moi	cam-nang	mat-ngu-thuc-khuya-va-nhip-sinh-hoc-cua	Mất ngủ, thức khuya và nhịp sinh học của gan	todo
 21	ca-gai-diep-ha-chau	viet-lai	san-pham	tra-ca-gai-diep-ha-chau-vi-the-nao	Trà Cà Gai – Diệp Hạ Châu vị thế nào? Có đắng không, ai uống được?	todo
 21	ca-gai-diep-ha-chau	moi	cam-nang	mun-noi-tiet-mun-do-nong-trong-phan-biet	Mụn nội tiết, mụn do nóng trong: phân biệt và chăm sóc	todo
-21	nam-vuong	moi	cam-nang	lanh-lung-moi-goi-theo-quan-niem-phuong-dong	Lạnh lưng, mỏi gối theo quan niệm phương Đông	todo
-21	nam-vuong	viet-lai	san-pham	tang-tra-nam-vuong-dip-nao	Tặng Trà Nam Vương dịp nào? Gợi ý lời nhắn ý nghĩa cho bố, chồng, đối tác	todo
-21	nam-vuong	moi	cam-nang	than-am-hu-than-duong-hu-hieu-dung-de	Thận âm hư, thận dương hư: hiểu đúng để không lạm dụng thuốc bổ	todo
+21	nam-vuong	moi	cam-nang	lanh-lung-moi-goi-theo-quan-niem-phuong-dong	Lạnh lưng, mỏi gối theo quan niệm phương Đông	done 2026-12-01 01:39
+21	nam-vuong	viet-lai	san-pham	tang-tra-nam-vuong-dip-nao	Tặng Trà Nam Vương dịp nào? Gợi ý lời nhắn ý nghĩa cho bố, chồng, đối tác	done 2026-12-01 01:39
+21	nam-vuong	moi	cam-nang	than-am-hu-than-duong-hu-hieu-dung-de	Thận âm hư, thận dương hư: hiểu đúng để không lạm dụng thuốc bổ	done 2026-12-01 01:39
 21	xau-ho-tim-tam-sen	moi	cam-nang	tieng-on-trang-co-giup-ngu-ngon-khong	Tiếng ồn trắng có giúp ngủ ngon không	todo
 21	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	chi-lan-ke-toan-mua-quyet-toan	Chị Lan kế toán và mùa quyết toán thuế	todo
 21	xau-ho-tim-tam-sen	moi	cam-nang	thien-quet-co-the-truoc-khi-ngu-huong-dan	Thiền quét cơ thể trước khi ngủ: hướng dẫn chi tiết	todo

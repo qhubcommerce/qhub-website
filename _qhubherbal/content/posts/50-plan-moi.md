@@ -2369,3 +2369,135 @@ products: ngay-dau-ve
 Kinh nghiệm đi bơi, đi du lịch trong kỳ kinh nguyệt.
 
 [[buy:ngay-dau-ve]]
+
++++
+slug: gia-tra-duong-nhan-bao-nhieu
+title: Giá Trà Dưỡng Nhan bao nhiêu? Mua chính hãng ở đâu
+desc: Giá Trà Dưỡng Nhan 105.000đ/hộp 30 gói, mua 2 tặng 1 tại website qhubherbal.com; cách nhận biết hàng chính hãng, kênh mua, giao hàng, đổi trả và thanh toán khi nhận hàng.
+cat: san-pham
+date: 2026-12-01
+products: duong-nhan
++++
+Giá bán, ưu đãi và nơi mua Trà Dưỡng Nhan chính hãng.
+
+[[buy:duong-nhan]]
+
++++
+slug: quang-tham-mat
+title: Quầng thâm mắt: do thiếu ngủ, di truyền hay lý do khác
+desc: Quầng thâm mắt do đâu: thiếu ngủ, di truyền, dị ứng, cọ dụi mắt hay tuổi tác; cách chăm sóc tại nhà, che khuyết điểm và dấu hiệu nên đi khám da liễu.
+cat: cam-nang
+date: 2026-12-01
+products: duong-nhan
++++
+Hiểu đúng nguyên nhân quầng thâm mắt và cách chăm sóc hợp lý.
+
+[[buy:duong-nhan]]
+
++++
+slug: co-thu-ngan-sieu-thi-va-nhung-ca-lam
+title: Cô thu ngân siêu thị và những ca làm tối
+desc: Câu chuyện cô thu ngân siêu thị làm ca tối: đứng lâu, ăn vội, ngủ lệch giờ và những thói quen nhỏ để tự chăm sóc bản thân sau mỗi ca làm.
+cat: cau-chuyen
+date: 2026-12-01
+products: duong-nhan
++++
+Câu chuyện về những ca làm tối và thói quen tự chăm sóc.
+
+[[buy:duong-nhan]]
+
++++
+slug: tam-an-theo-quan-niem-phuong-dong-duong-tam
+title: Tâm an theo quan niệm phương Đông: dưỡng tâm là gì
+desc: Tâm an theo quan niệm phương Đông: dưỡng tâm là gì, tâm – thần – giấc ngủ được người xưa nhìn nhận ra sao, các vị thảo mộc truyền thống và góc nhìn khoa học hiện đại.
+cat: cam-nang
+date: 2026-12-01
+products: duong-tam-an
++++
+Dưỡng tâm, tâm an theo quan niệm phương Đông và góc nhìn hiện đại.
+
+[[buy:duong-tam-an]]
+
++++
+slug: giam-5-10-can-nang-thay-doi-gan-the
+title: Giảm 5–10% cân nặng thay đổi gan thế nào
+desc: Giảm 5–10% cân nặng thay đổi gan nhiễm mỡ thế nào theo các nghiên cứu: mức giảm mỡ gan, men gan, xơ hóa; cách giảm bớt cân an toàn và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: ca-gai-diep-ha-chau
++++
+Giảm 5–10% trọng lượng cơ thể và những thay đổi ở gan nhiễm mỡ.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: an-uong-cho-nam-gioi-chuan-bi-lam-bo
+title: Ăn uống cho nam giới chuẩn bị làm bố
+desc: Ăn uống cho nam giới chuẩn bị làm bố: dinh dưỡng, rượu bia, thuốc lá, cân nặng, nhiệt độ, khám tiền hôn nhân – tiền thai và những điều nên tránh theo nghiên cứu.
+cat: cam-nang
+date: 2026-12-01
+products: nam-vuong
++++
+Chế độ ăn uống và lối sống cho nam giới chuẩn bị có con.
+
+[[buy:nam-vuong]]
+
++++
+slug: lanh-lung-moi-goi-theo-quan-niem-phuong-dong
+title: Lạnh lưng, mỏi gối theo quan niệm phương Đông
+desc: Lạnh lưng, mỏi gối theo quan niệm phương Đông được lý giải ra sao, góc nhìn y học hiện đại về đau lưng, thoái hóa khớp gối và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: nam-vuong
++++
+Lạnh lưng, mỏi gối dưới hai góc nhìn phương Đông và hiện đại.
+
+[[buy:nam-vuong]]
+
++++
+slug: than-am-hu-than-duong-hu-hieu-dung-de
+title: Thận âm hư, thận dương hư: hiểu đúng để không lạm dụng thuốc bổ
+desc: Thận âm hư, thận dương hư là gì theo quan niệm phương Đông, khác gì bệnh thận của y học hiện đại, vì sao không nên tự mua thuốc bổ thận và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: nam-vuong
++++
+Hiểu đúng khái niệm thận âm hư, thận dương hư.
+
+[[buy:nam-vuong]]
+
++++
+slug: goi-nem-va-tu-the-ngu-anh-huong-giac
+title: Gối, nệm và tư thế ngủ ảnh hưởng giấc ngủ thế nào
+desc: Gối, nệm và tư thế ngủ ảnh hưởng giấc ngủ thế nào: chọn độ cứng nệm, chiều cao gối, tư thế cho người đau lưng, ngáy, trào ngược, bà bầu và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: xau-ho-tim-tam-sen
++++
+Chọn gối, nệm và tư thế ngủ phù hợp.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: goi-dau-tam-khi-den-thang-kieng-hay-khong
+title: Gội đầu, tắm khi đến tháng: kiêng hay không
+desc: Gội đầu, tắm khi đến tháng có nên kiêng không: quan niệm dân gian, góc nhìn y khoa, cách tắm gội và vệ sinh đúng trong kỳ kinh, dấu hiệu bất thường cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: ngay-dau-ve
++++
+Tắm gội trong kỳ kinh: quan niệm dân gian và khoa học.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: o-hoi-sinh-bung-sau-an-nguyen-nhan
+title: Ợ hơi, sình bụng sau ăn: nguyên nhân
+desc: Ợ hơi, sình bụng sau ăn do đâu: nuốt hơi, ăn nhanh, đồ uống có ga, FODMAP, khó tiêu chức năng, trào ngược; cách điều chỉnh ăn uống và dấu hiệu cần đi khám.
+cat: cam-nang
+date: 2026-12-01
+products: la-oi-mix-la-sen
++++
+Nguyên nhân ợ hơi, sình bụng sau ăn và cách điều chỉnh.
+
+[[buy:la-oi-mix-la-sen]]

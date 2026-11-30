@@ -32,6 +32,12 @@ GTIN={'dhc':'8936244311522','nv':'8936244311553','xht':'8936244311539','ndv':'89
 vnd=lambda n:f"{n:,}".replace(',','.')+'đ'
 pct=round((1-H['price']/H['priceOld'])*100)
 
+TITLE_KEYS = {"ca-gai-diep-ha-chau": "cà gai leo, xạ đen, giảo cổ lam", "nam-vuong": "ba kích, nhục thung dung, nấm ngọc cẩu",
+              "xau-ho-tim-tam-sen": "lạc tiên, đinh lăng, hoa cúc vàng", "ngay-dau-ve": "ích mẫu, ngải cứu, gừng, táo đỏ",
+              "la-oi-mix-la-sen": "giảo cổ lam, gạo lứt", "duong-tam-an": "lạc tiên, tâm sen, đinh lăng", "duong-nhan": "hoa hồng, kỷ tử, táo đỏ"}
+def ptitle(p):
+    k = TITLE_KEYS.get(p['slug'].replace('tra-', '').replace('.html', ''))
+    return f"{p['name']} chính hãng QHUB HERBAL" + (f" – {k}" if k else "")
 def header():
     return '''<header class="site-header" id="top">
   <div class="wrap">
@@ -55,13 +61,14 @@ def header():
 
 def meta_desc(p):
     tail=f" {vnd(H['price'])}/hộp, mua 2 tặng 1, freeship, nhận hàng mới trả tiền."
+    head=f"{p['name']} chính hãng QHUB HERBAL: "
     first=re.split(r'(?<=[.!?])\s',p['desc'])[0].rstrip('.')
-    room=160-len(tail)
+    room=165-len(tail)-len(head)
     if len(first)>room:
         first=first[:room].rsplit(' ',1)[0].rstrip(' ,:;')+'…'
     else:
         first+='.'
-    return first+tail
+    return head+first[0].lower()+first[1:]+tail
 
 def page(p):
     i=p['id']; url='https://qhub.com.vn/'+p['slug']
@@ -90,11 +97,11 @@ def page(p):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(p['name'])} – trà thảo mộc QHUB HERBAL, mua 2 tặng 1</title>
+<title>{e(ptitle(p))}</title>
 <meta name="description" content="{e(meta_desc(p))}">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="product">
-<meta property="og:title" content="{e(p['name'])} — QHUB HERBAL">
+<meta property="og:title" content="{e(ptitle(p))}">
 <meta property="og:description" content="{e(p['tagline'])} {vnd(H['price'])}/hộp (giá gốc {vnd(H['priceOld'])}), mua 2 tặng 1.">
 <meta property="og:url" content="{url}">
 <meta property="og:site_name" content="QHUB Commerce">

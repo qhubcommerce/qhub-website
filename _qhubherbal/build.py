@@ -52,6 +52,9 @@ site_ld = json.dumps({"@context": "https://schema.org", "@type": "WebSite", "nam
 import re, markdown as md
 CATS = {'cam-nang': 'Cẩm nang sống khỏe', 'thao-moc': 'Thảo mộc', 'san-pham': 'Sản phẩm & cách dùng', 'cau-chuyen': 'Câu chuyện', 'top': 'Top & so sánh'}
 CAT_INTRO = {'cam-nang': 'Hiểu đúng những phiền toái thường gặp – nóng trong, mỏi lưng, khó ngủ, đầy bụng, những ngày ấy, căng thẳng – và những thói quen nhỏ giúp cơ thể nhẹ nhõm hơn.', 'thao-moc': 'Từng vị thảo mộc Việt: cách nhận biết, tính vị theo quan niệm phương Đông, cách dùng và những lưu ý.', 'san-pham': 'Thành phần, cách pha, thời điểm uống và cách chọn đúng trà QHUB HERBAL cho bạn.', 'cau-chuyen': 'Những câu chuyện đời thường (nhân vật minh họa) về sức khỏe, gia đình và những tách trà ấm.', 'top': 'Tổng hợp, so sánh các loại trà thảo mộc theo nhu cầu – minh bạch tiêu chí, dễ chọn.'}
+TITLE_KEYS = {"ca-gai-diep-ha-chau": "cà gai leo, xạ đen, giảo cổ lam", "nam-vuong": "ba kích, nhục thung dung, nấm ngọc cẩu",
+              "xau-ho-tim-tam-sen": "lạc tiên, đinh lăng, hoa cúc vàng", "ngay-dau-ve": "ích mẫu, ngải cứu, gừng, táo đỏ",
+              "la-oi-mix-la-sen": "giảo cổ lam, gạo lứt", "duong-tam-an": "lạc tiên, tâm sen, đinh lăng", "duong-nhan": "hoa hồng, kỷ tử, táo đỏ"}
 def load_posts():
     out = []
     for fn in sorted(glob.glob(os.path.join(ROOT, 'content/posts/*.md'))):
@@ -213,8 +216,8 @@ for p in products:
     faq_ld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in p['faq']]}, ensure_ascii=False) if p.get('faq') else ''
     render('product.html', f"/san-pham/{p['slug']}/", p=p, others=others[:4] if len(others) > 4 else others,
-           title=p.get('seo_title') or f"{p['name']} – {p['tagline'].rstrip('.')} | QHUB HERBAL",
-           description=p.get('seo_desc') or f"{p['name']}: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ (niêm yết {vnd_s(site['price_list'])}đ).",
+           title=f"{p['name']} chính hãng QHUB HERBAL – {TITLE_KEYS[p['slug']]}",
+           description=p.get('seo_desc') or f"{p['name']} chính hãng QHUB HERBAL: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ (niêm yết {vnd_s(site['price_list'])}đ).",
            og_type='product', og_image=f"{site['domain']}/assets/img/og/{p['slug']}.jpg", product_ld=ld, bc_ld=bc_ld, section='sp',
            posts_for=_mine[:6], posts_n=len(_mine), faq_ld=faq_ld)
 

@@ -304,7 +304,7 @@ TRUST = [
 _NV = next(p for p in PRODUCTS if p['slug'] == 'nam-vuong')
 _NV.update({
     "seo_title": "Trà Nam Vương – Trà thảo mộc cho nam giới, mua 2 tặng 1 | QHUB HERBAL",
-    "seo_desc": "Trà Nam Vương QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 105.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
+    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 105.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
     # từ khóa để chọn bài viết liên quan nhất hiện dưới trang sản phẩm
     "rel_kw": ["nam vương", "nam giới", "đàn ông", "phái mạnh", "con trai", "ba kích", "nhục thung dung", "ngọc cẩu", "mú từn",
                "kim tiền thảo", "thận", "lưng", "gối", "chồng", "người cha", "quà", "sức bền", "phong độ", "trung niên", "tuổi 40"],

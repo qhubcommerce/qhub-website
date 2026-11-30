@@ -1291,3 +1291,5 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 @media (max-width:480px){.oform--quick{padding:16px 14px}.pick--quick{grid-template-columns:repeat(2,minmax(0,1fr))}.pick--quick .qty__b{width:26px;height:26px}.pick--quick .qty__n{width:32px;height:26px}}
 @media (max-width:340px){.oq__row{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.oq__promo,.oq__tag,.oq__add,.oq__submit,.oq__gift.pop{animation:none!important}}
+.oq__call{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#f1f7f3;border:1px dashed #b9d6c3;color:#1f4d3a;font-size:13px;line-height:1.5}
+.oq__call svg{flex:none;margin-top:2px;color:#2e7a4c}

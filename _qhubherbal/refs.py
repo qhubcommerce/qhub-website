@@ -3457,3 +3457,229 @@ SRC['n20_trakykinh'] = [
 NEW_RULES20.append(('n20_trakykinh', ['cúc la mã', 'dạng viên', 'phân tích gộp', 'bạc hà', 'quế', 'mức bằng chứng', 'tiêu chí'], 36))
 
 RULES[:0] = NEW_RULES20
+
+
+# Đêm 21 (02/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES21 = []
+
+# ===== nv-a =====
+# --- tra-nam-vuong-vi-the-nao ---
+SRC['n21_nvvi'] = [
+    ('BfR – Bundesinstitut für Risikobewertung (2005) – Boiling water a must for herbal teas (Trà thảo mộc phải pha bằng nước sôi)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('BfR (2013) – Food made from leaves and grasses may contain pathogens (Thực phẩm từ lá và cỏ khô có thể nhiễm vi khuẩn gây bệnh)', 'https://www.bfr.bund.de/en/press-release/food-made-from-leaves-and-grasses-may-contain-pathogens/'),
+    ('U.S. FDA – High-Intensity Sweeteners (Chất tạo ngọt cường độ cao, trong đó có steviol glycoside từ cỏ ngọt)', 'https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners'),
+    ('University of Illinois Extension (2016) – How important is the 2 hour rule? (Quy tắc 2 giờ với đồ ăn uống để ở nhiệt độ phòng)', 'https://extension.illinois.edu/blogs/illinois-nutrition-edition/2016-09-16-how-important-2-hour-rule'),
+]
+NEW_RULES21.append(('n21_nvvi', ['hãm lần hai', 'ủ 5–7 phút', 'hổ phách', 'mùi gỗ', 'pha lạnh', 'bình giữ nhiệt', 'hậu ngọt'], 28))
+# kwcount: bai nay = 37 | bai khac cao nhat = 17 (uong-tra-nam-vuong-luc-nao) -> nguong 28
+
+# --- thay-ruou-thuoc-bang-tra ---
+SRC['n21_truou'] = [
+    ('WHO Europe (2023), The Lancet Public Health – No level of alcohol consumption is safe for our health (Không có mức uống rượu nào an toàn cho sức khỏe)', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('WHO (2024) – Over 3 million annual deaths due to alcohol and drug use, majority among men (Hơn 3 triệu ca tử vong mỗi năm do rượu và ma túy, phần lớn là nam giới)', 'https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men'),
+    ('WHO Europe – Alcohol and cancer, fact sheet (Rượu và ung thư)', 'https://www.who.int/europe/news-room/fact-sheets/item/alcohol-and-cancer'),
+    ('Quốc hội (2019) – Luật Phòng, chống tác hại của rượu, bia số 44/2019/QH14', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Luat-Phong-chong-tac-hai-cua-ruou-bia-336620.aspx'),
+    ('MedlinePlus, U.S. National Library of Medicine – Alcohol withdrawal (Hội chứng cai rượu)', 'https://medlineplus.gov/ency/article/000764.htm'),
+    ('VOH – Bộ Y tế khuyến cáo khẩn cấp: Cảnh giác ngộ độc rượu dịp cuối năm', 'https://voh.com.vn/xa-hoi/bo-y-te-khuyen-cao-khan-cap-canh-giac-ngo-doc-ruou-dip-cuoi-nam-571900.html'),
+]
+NEW_RULES21.append(('n21_truou', ['rượu thuốc', 'chén rượu', 'đơn vị cồn', 'từ chối', 'cai rượu', 'ép buộc', 'giảm rượu'], 33))
+# kwcount: bai nay = 51 | bai khac cao nhat = 14 (ruou-ba-kich-hay-tra-ba-kich) -> nguong 33
+# (định nghĩa đơn vị cồn 10 g của Bộ Y tế: nguồn tham khảo phụ https://vtcnews.vn/bo-y-te-khuyen-cao-su-dung-ruou-bia-an-toan-ngay-tet-ar523159.html – chưa đưa vào SRC)
+
+# --- vi-sao-khong-nen-tu-mua-thuoc-tang-cuong ---
+SRC['n21_tbnam'] = [
+    ('U.S. FDA – Wildman may be harmful due to hidden drug ingredients (Thông báo sản phẩm "cho nam" chứa hoạt chất thuốc ẩn, một trong nhiều cảnh báo cùng loại)', 'https://www.fda.gov/drugs/medication-health-fraud/wildman-may-be-harmful-due-hidden-drug-ingredients'),
+    ('U.S. FDA (2015) – Drug Safety Communication: FDA cautions about using testosterone products for low testosterone due to aging (Thận trọng khi dùng testosterone cho testosterone giảm do tuổi tác)', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-cautions-about-using-testosterone-products-low-testosterone-due'),
+    ('PubMed (2020) – Suppression of Spermatogenesis by Exogenous Testosterone (Testosterone ngoại sinh ức chế sinh tinh)', 'https://pubmed.ncbi.nlm.nih.gov/33292112/'),
+    ('Mayo Clinic – Erectile dysfunction: A sign of heart disease? (Rối loạn cương: dấu hiệu bệnh tim?)', 'https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/in-depth/erectile-dysfunction/art-20045141'),
+    ('VOH – Phát hiện Sildenafil và Tadalafil trong nhiều thực phẩm bảo vệ sức khỏe nam giới', 'https://voh.com.vn/suc-khoe/phat-hien-sildenafil-va-tadalafil-trong-nhieu-thuc-pham-bao-ve-suc-khoe-nam-gioi-587858.html'),
+    ('Tuổi Trẻ (2023) – Bộ Y tế cảnh báo hàng loạt thực phẩm bảo vệ sức khỏe quảng cáo như thuốc', 'https://tuoitre.vn/bo-y-te-canh-bao-hang-loat-thuc-pham-bao-ve-suc-khoe-quang-cao-nhu-thuoc-chua-benh-2023120808520505.htm'),
+]
+NEW_RULES21.append(('n21_tbnam', ['sildenafil', 'tadalafil', 'nitrate', 'chất ẩn', 'pde5', 'bổ nam', 'trôi nổi'], 31))
+# kwcount: bai nay = 53 | bai khac cao nhat = 8 (tra-thao-moc-cho-nam-gioi-loai-nao-tot) -> nguong 31
+
+# ===== nv-b =====
+# --- dan-ong-lam-viec-nang-bu-nuoc-va-dien ---
+SRC['n21_bunuocdien'] = [
+    ('NIOSH/CDC (2017) – Heat Stress: Hydration (uống khoảng 1 cốc mỗi 15–20 phút, không quá ~1,4 lít/giờ, đồ uống điện giải khi ra mồ hôi > 2 giờ)', 'https://www.cdc.gov/niosh/docs/2017-126/pdfs/2017-126.pdf'),
+    ('CDC/NIOSH – Heat-related Illnesses (dấu hiệu và sơ cứu chuột rút, kiệt sức do nóng, sốc nhiệt)', 'https://www.cdc.gov/niosh/heat-stress/about/illnesses.html'),
+    ('OSHA – Heat Illness: First Aid (sơ cứu bệnh do nóng nơi làm việc)', 'https://www.osha.gov/index.php/heat-exposure/illness-first-aid'),
+    ('CDC/NIOSH – Heat Stress: Acclimatization (làm quen dần với nóng cho người mới)', 'https://www.cdc.gov/niosh/heat-stress/recommendations/acclimatization.html'),
+    ('AAFP (2021) – Exercise-Associated Hyponatremia: Updated Guidelines from the Wilderness Medical Society (hạ natri máu do uống quá nhiều nước)', 'https://www.aafp.org/pubs/afp/issues/2021/0215/p252.html'),
+    ('WHO Drug Information (2002) – New formula oral rehydration salts (công thức oresol độ thẩm thấu thấp)', 'https://www.rehydrate.org/ors/newformula-studies.html'),
+]
+# kwcount: bai nay = 63 | bai khac cao nhat = 25 (bup-oi-non-theo-kinh-nghiem-dan-gian) -> nguong 45
+NEW_RULES21.append(('n21_bunuocdien', ['oresol', 'sốc nhiệt', 'điện giải', 'niosh', 'hạ natri', 'chuột rút', 'màu nước tiểu'], 45))
+
+# --- tra-cho-nguoi-lao-dong-nang ---
+SRC['n21_laodongnang'] = [
+    ('FDA (Hoa Kỳ) – Spilling the Beans: How Much Caffeine is Too Much? (khoảng 400 mg caffeine/ngày với người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('NCCIH/NIH – Energy Drinks (rủi ro của nước tăng lực, nhất là khi pha với rượu)', 'https://nccih.nih.gov/health/energy-drinks'),
+    ('WHO – Healthy diet fact sheet (đường tự do dưới 10% tổng năng lượng)', 'https://www.who.int/news-room/fact-sheets/detail/healthy-diet'),
+    ('CDC (2016) – 1 in 3 adults don’t get enough sleep (người lớn cần ngủ từ 7 giờ trở lên)', 'https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html'),
+    ('HSE (Anh) – Good handling technique (kỹ thuật nâng vật nặng đúng cách)', 'https://hse.gov.uk/msd/manual-handling/good-handling-technique.htm'),
+]
+# kwcount: bai nay = 57 | bai khac cao nhat = 23 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 41
+NEW_RULES21.append(('n21_laodongnang', ['lao động nặng', 'nước tăng lực', 'người lao động', 'bình giữ nhiệt', 'trà đá', 'chân tay', 'đổi vị'], 41))
+
+# --- dan-ong-lam-van-phong-10-thoi-quen-giu ---
+SRC['n21_vanphonglung'] = [
+    ('WHO – Low back pain fact sheet (khoảng 619 triệu người bị đau thắt lưng năm 2020)', 'https://www.who.int/news-room/fact-sheets/detail/low-back-pain'),
+    ('NHS – Back pain (giữ vận động, dấu hiệu cần đi khám và cấp cứu)', 'https://www.nhs.uk/conditions/back-pain/'),
+    ('WHO (2020) – Guidelines on physical activity and sedentary behaviour: at a glance (150–300 phút/tuần, tập cơ ≥ 2 ngày, hạn chế ngồi)', 'https://www.who.int/europe/publications/i/item/9789240014886'),
+    ('Mayo Clinic – Office ergonomics: Your how-to guide (chỉnh ghế, màn hình, bàn phím)', 'https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/office-ergonomics/art-20046169'),
+    ('Shiri R. và cs. (2010), Am J Med – The association between smoking and low back pain: a meta-analysis (hút thuốc và đau thắt lưng)', 'https://pubmed.ncbi.nlm.nih.gov/20102998/'),
+    ('HSE (Anh) – Good handling technique (kỹ thuật nâng vật nặng đúng cách)', 'https://hse.gov.uk/msd/manual-handling/good-handling-technique.htm'),
+]
+# kwcount: bai nay = 30 | bai khac cao nhat = 14 (dan-ong-35-moi-lung-nhanh-met) -> nguong 23
+NEW_RULES21.append(('n21_vanphonglung', ['cơ lõi', 'cầu mông', 'chim – chó', 'plank', 'thói quen số', 'công thái học', 'bọ chết', 'đứng dậy'], 23))
+
+# ===== dn =====
+# --- tra-duong-nhan-lam-qua-8-3-20-10 ---
+SRC['n21_qua83'] = [
+    ('United Nations – WomenWatch (UN): International Women\'s Day – History (Lịch sử Ngày Quốc tế Phụ nữ)', 'https://un.org/womenwatch/feature/iwd/history.html'),
+    ('United Nations General Assembly (1977) – Resolution 32/142: United Nations Day for Women\'s Rights and International Peace (Nghị quyết Ngày LHQ vì Quyền Phụ nữ và Hòa bình Quốc tế)', 'https://www.refworld.org/legal/resolution/unga/1977/en/26552'),
+    ('Báo Văn Hóa – Ngày này năm xưa: Thành lập Hội Phụ nữ phản đế Việt Nam (20/10/1930)', 'https://baovanhoa.vn/chinh-tri/thanh-lap-hoi-phu-nu-phan-de-viet-nam-1930-277222.html'),
+    ('Báo Hà Tĩnh – Sự ra đời của Hội Liên hiệp Phụ nữ Việt Nam', 'https://baohatinh.vn/su-ra-doi-cua-hoi-lien-hiep-phu-nu-viet-nam-post47100.html'),
+    ('Memorial Sloan Kettering Cancer Center – Lycium (Goji): About Herbs (Kỷ tử: thông tin thảo dược, tương tác warfarin)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+]
+NEW_RULES21.append(('n21_qua83', ['8/3', '20/10', 'lời chúc', 'gói quà', 'người nhận', 'thiệp'], 56))
+# kwcount: bai nay = 77 | bai khac cao nhat = 50 (chang-trai-chon-qua-20-10-cho-me-va) -> nguong 64
+
+# --- tay-chan-lanh-o-phu-nu-tre ---
+SRC['n21_taylanh'] = [
+    ('World Health Organization (WHO) – Anaemia: Fact sheet (Thiếu máu: tờ thông tin của WHO)', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+    ('National Institute of Arthritis and Musculoskeletal and Skin Diseases (NIAMS, NIH) – Overview of Raynaud\'s Phenomenon (Tổng quan hiện tượng Raynaud)', 'https://www.niams.nih.gov/health-topics/raynauds-phenomenon'),
+    ('NHS (UK) – Raynaud\'s (Hiện tượng Raynaud: triệu chứng, khi nào đi khám)', 'https://www.nhs.uk/conditions/raynauds/'),
+    ('National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK, NIH) – Hypothyroidism (Underactive Thyroid) (Suy giáp)', 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism'),
+    ('Mayo Clinic – Iron deficiency anemia: Symptoms and causes (Thiếu máu thiếu sắt: triệu chứng và nguyên nhân)', 'https://www.mayoclinic.org/diseases-conditions/iron-deficiency-anemia/symptoms-causes/syc-20355034'),
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Health Professionals (Sắt: hấp thu sắt heme, non-heme, vitamin C)', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+]
+NEW_RULES21.append(('n21_taylanh', ['phụ nữ trẻ', 'thiếu sắt', 'raynaud', 'suy giáp', 'ferritin', 'ăn kiêng', 'đầu ngón'], 44))
+# kwcount: bai nay = 57 | bai khac cao nhat = 42 (tay-chan-lanh-theo-dong-y) -> nguong 50
+
+# --- co-phat-thanh-vien-day-tu-4-gio-sang ---
+SRC['n21_phatthanh'] = [
+    ('Watson NF và cộng sự (2015), Journal of Clinical Sleep Medicine – Recommended Amount of Sleep for a Healthy Adult: AASM and SRS Joint Consensus Statement (Người trưởng thành nên ngủ từ 7 giờ trở lên)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('American Academy of Sleep Medicine (AASM) – Seven or more hours of sleep per night: A health necessity for adults (Ngủ từ 7 giờ mỗi đêm là nhu cầu sức khỏe)', 'https://aasm.org/seven-or-more-hours-of-sleep-per-night-a-health-necessity-for-adults/embed/'),
+    ('U.S. Food and Drug Administration (FDA) – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('National Institute on Deafness and Other Communication Disorders (NIDCD, NIH) – Hoarseness (Khàn tiếng: nguyên nhân, khi nào đi khám)', 'https://www.nidcd.nih.gov/health/hoarseness'),
+    ('Johns Hopkins Medicine – Vocal Hygiene for Adults (Vệ sinh giọng nói cho người trưởng thành)', 'https://www.hopkinsmedicine.org/-/media/entaa-care/documents/vocal-hygiene/vocal-hygiene-for-adults.pdf'),
+    ('Sleep Foundation – NASA Nap: what the research says (Nghiên cứu giấc ngủ ngắn của NASA trên phi công)', 'https://www.sleepfoundation.org/sleep-hygiene/nasa-nap'),
+]
+NEW_RULES21.append(('n21_phatthanh', ['phát thanh viên', 'khàn tiếng', 'giọng', 'lên sóng', 'dây thanh', '4 giờ'], 47))
+# kwcount: bai nay = 77 | bai khac cao nhat = 16 (co-nhan-vien-ngan-hang-va-ly-tra-sua) -> nguong 47
+
+# ===== cg =====
+# --- lich-uong-tra-ca-gai-leo-cho-nguoi-ban-ron ---
+SRC['n21_lichcg'] = [
+    ('BfR – Viện Đánh giá Rủi ro Liên bang Đức – Boiling water a must for herbal teas (Trà thảo mộc cần pha bằng nước sôi)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('WHO (2023) – No level of alcohol consumption is safe for our health (Không có mức uống rượu bia nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('CDC Yellow Book – Jet Lag Disorder (Rối loạn lệch múi giờ ở người đi lại)', 'https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html'),
+    ('CDC (2023), MMWR – Screening and Testing for Hepatitis B Virus Infection: CDC Recommendations (Khuyến nghị sàng lọc viêm gan B cho người trưởng thành)', 'https://cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm'),
+    ('CDC (2020), MMWR – CDC Recommendations for Hepatitis C Screening Among Adults (Khuyến nghị sàng lọc viêm gan C cho người từ 18 tuổi)', 'https://www.cdc.gov/mmwr/volumes/69/rr/rr6902a1.htm'),
+    ('WHO (2020) – Every move counts towards better health (Hướng dẫn hoạt động thể lực và giảm thời gian ngồi)', 'https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 16 (di-boi-di-du-lich-khi-den-thang) -> nguong 34
+NEW_RULES21.append(('n21_lichcg', ['đi công tác', 'khách sạn', 'ấm siêu tốc', 'bình giữ nhiệt', 'máy bay', 'vali', 'lịch 7 ngày'], 34))
+
+# --- mat-ngu-thuc-khuya-va-nhip-sinh-hoc-cua ---
+SRC['n21_nhipgan'] = [
+    ('NIGMS – NIH – Circadian Rhythms fact sheet (Nhịp sinh học, đồng hồ trung tâm SCN và đồng hồ ngoại vi)', 'https://nigms.nih.gov/education/fact-sheets/Pages/Circadian-Rhythms.aspx'),
+    ('Damiola và cộng sự (2000), Genes & Development – Restricted feeding uncouples circadian oscillators in peripheral tissues from the central pacemaker (Giờ ăn chỉnh đồng hồ ở gan độc lập với SCN)', 'https://genesdev.cshlp.org/content/14/23/2950'),
+    ('Vujović và cộng sự (2022), Cell Metabolism – Late isocaloric eating increases hunger, decreases energy expenditure, and modifies metabolic pathways (Ăn muộn làm tăng đói, giảm tiêu hao năng lượng)', 'https://pubmed.ncbi.nlm.nih.gov/36198293/'),
+    ('Broussard và cộng sự (2012), Annals of Internal Medicine – Impaired insulin signaling in human adipocytes after experimental sleep restriction (Thiếu ngủ làm giảm độ nhạy insulin của tế bào mỡ)', 'https://pubmed.ncbi.nlm.nih.gov/23070488/'),
+    ('BMC Public Health (2023) – Association between night shift work and NAFLD: a prospective analysis of 281,280 UK Biobank participants (Làm ca đêm và gan nhiễm mỡ)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10318710/'),
+    ('Poggiogalle và cộng sự (2018), Metabolism – Circadian regulation of glucose, lipid, and energy metabolism in humans (Nhịp sinh học điều hòa chuyển hóa đường, mỡ)', 'https://pubmed.ncbi.nlm.nih.gov/29195759/'),
+]
+# kwcount: bai nay = 35 | bai khac cao nhat = 18 (an-toi-muon-co-hai-gi) -> nguong 27
+NEW_RULES21.append(('n21_nhipgan', ['đồng hồ gan', 'bmal1', 'lệch nhịp', 'đồng hồ ngoại vi', 'gen đồng hồ', 'giờ sửu', 'ăn muộn', 'kháng insulin'], 27))
+
+# ===== xht =====
+# --- tieng-on-trang-co-giup-ngu-ngon-khong ---
+SRC['n21_tiengontrang'] = [
+    ('Riedy SM, Smith MG, Rocha S, Basner M (2021), Sleep Medicine Reviews – Noise as a sleep aid: A systematic review (Tổng quan hệ thống: tiếng ồn liên tục như công cụ hỗ trợ giấc ngủ, bằng chứng chất lượng thấp)', 'https://pubmed.ncbi.nlm.nih.gov/33007706/'),
+    ('WHO Regional Office for Europe (2009) – Night noise guidelines for Europe (Hướng dẫn tiếng ồn ban đêm, mức 40 dB)', 'https://www.who.int/europe/publications/i/item/9789289041737'),
+    ('Hugh SC và cộng sự (2014), Pediatrics – Infant sleep machines and hazardous sound pressure levels (Máy ru ngủ cho trẻ sơ sinh và mức âm lượng nguy hại)', 'https://www.pubmed.gov/24590753/'),
+    ('Penn Medicine (2026) – Pink noise reduces REM sleep and may harm sleep quality (Tiếng ồn hồng làm giảm giấc ngủ REM, nút tai hạn chế tiếng ồn tốt hơn)', 'https://pennmedicine.org/news/pink-noise-reduces-rem-sleep-and-may-harm-sleep-quality'),
+    ('Papalambros NA và cộng sự (2017), Frontiers in Human Neuroscience – Acoustic Enhancement of Sleep Slow Oscillations and Concomitant Memory Improvement in Older Adults (Xung tiếng ồn hồng đồng bộ sóng chậm ở người lớn tuổi)', 'https://pubmed.ncbi.nlm.nih.gov/28337134/'),
+    ('NIDCD – Noise-Induced Hearing Loss (Mất thính lực do tiếng ồn, ngưỡng 85 dB)', 'https://www.nidcd.nih.gov/health/noise-induced-hearing-loss-0'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 14 (qua-tang-cho-nguoi-hay-mat-ngu) -> nguong 33
+NEW_RULES21.append(('n21_tiengontrang', ['tiếng ồn trắng', 'tiếng ồn hồng', 'tiếng ồn nâu', 'nút tai', 'máy ru ngủ', 'che lấp'], 33))
+
+# --- chi-lan-ke-toan-mua-quyet-toan ---
+SRC['n21_chilanketoan'] = [
+    ('VOH (2026) – 31/3/2026: Thời hạn chậm nhất quyết toán thuế thu nhập doanh nghiệp năm 2025 (Hạn quyết toán thuế năm)', 'https://voh.com.vn/phap-luat/3132026-thoi-han-cham-nhat-quyet-toan-thue-thu-nhap-doanh-nghiep-nam-2025-648400.html'),
+    ('WHO (2019) – Burn-out an "occupational phenomenon": International Classification of Diseases (Kiệt sức là hiện tượng nghề nghiệp trong ICD-11)', 'https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases'),
+    ('WHO, ILO (2021) – Long working hours increasing deaths from heart disease and stroke (Làm việc từ 55 giờ/tuần và nguy cơ đột quỵ, bệnh tim)', 'https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo'),
+    ('American Academy of Ophthalmology – The American Academy of Ophthalmology offers tips to avoid dry, strained eyes (Mỏi mắt màn hình và quy tắc 20-20-20)', 'https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time'),
+    ('OSHA – Computer Workstations eTool: Monitors (Vị trí màn hình, tư thế làm việc với máy tính)', 'https://www.osha.gov/etools/computer-workstations/components/monitors'),
+    ('CDC (2016) – 1 in 3 adults don\'t get enough sleep (Người trưởng thành cần ngủ từ 7 giờ mỗi đêm)', 'https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html'),
+]
+# kwcount: bai nay = 49 | bai khac cao nhat = 6 (co-nang-sang-tao-noi-dung-va-12-tieng) -> nguong 28
+NEW_RULES21.append(('n21_chilanketoan', ['quyết toán', 'kế toán', '20-20-20', 'chị lan', 'burn-out', 'hạn chót'], 28))
+
+# --- la-dinh-lang-pha-tra ---
+SRC['n21_ladinhlang'] = [
+    ('Śliwińska AA, Tomiczak K (2025), Molecules – Advancing the Potential of Polyscias fruticosa as a Source of Bioactive Compounds: Biotechnological and Pharmacological Perspectives (Tổng quan đinh lăng: saponin oleanane, dược lý)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12430459'),
+    ('Rarison RHG và cộng sự (2023), Foods – Antioxidant and Anti-Inflammatory Mechanisms of Lipophilic Fractions from Polyscias fruticosa Leaves (Hoạt chất phân đoạn ưa dầu của lá đinh lăng – nghiên cứu ống nghiệm)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10573055'),
+    ('(2018), Anais da Academia Brasileira de Ciências – Hypoglycemic property of triterpenoid saponin PFS isolated from Polyscias fruticosa leaves (Saponin PFS từ lá đinh lăng và đường huyết – nghiên cứu trên động vật)', 'https://www.scielo.br/j/aabc/a/H9WKVtHZ3wCLMmzx4rVLYNR/?lang=en'),
+    ('Studies on hepatoprotective activity of Polyscias fruticosa based on antioxidant mechanism (Dịch chiết đinh lăng trên mô hình gan tổn thương ở động vật)', 'https://search.bvsalud.org/portal/resource/en/wpr-4163'),
+    ('Alzheimer\'s Drug Discovery Foundation – Cognitive Vitality: Dinh lang (Đánh giá bằng chứng và độ an toàn của đinh lăng, chưa có nghiên cứu trên người)', 'https://www.alzdiscovery.org/uploads/cognitive_vitality_media/Dinh-lang-Cognitive-Vitality-For-Researchers.pdf'),
+    ('Đỗ Tất Lợi – Đinh lăng, trong "Những cây thuốc và vị thuốc Việt Nam" (Tính vị, cách dùng dân gian)', 'https://vnras.com/dinh-lang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/'),
+]
+# kwcount: bai nay = 55 | bai khac cao nhat = 24 (la-tia-to-pha-nuoc-uong) -> nguong 40
+NEW_RULES21.append(('n21_ladinhlang', ['lá đinh lăng', 'say đinh lăng', 'nước lá', 'phơi', 'nhúm nhỏ', 'sao thơm'], 40))
+
+# ===== ndv =====
+# --- an-do-lanh-khi-den-thang-khoa-hoc-noi ---
+SRC['n21_dolanh'] = [
+    ('ACOG – Dysmenorrhea: Painful Periods (Đau bụng kinh: cơ chế prostaglandin, khi nào cần khám)', 'https://www.acog.org/womens-health/faqs/dysmenorrhea-painful-periods'),
+    ('IJERPH (2024) – Cold Exposures in Relation to Dysmenorrhea among Asian and White Women (Tiếp xúc lạnh và đau bụng kinh ở phụ nữ gốc Á và da trắng – nghiên cứu quan sát)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10815354/'),
+    ('Jo J., Lee S.H. (2018), Scientific Reports – Heat therapy for primary dysmenorrhea: A systematic review and meta-analysis (Chườm nóng cho đau bụng kinh nguyên phát)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6214933/'),
+    ('Bajalan Z. và cs. (2019), Gynecologic and Obstetric Investigation – Nutrition as a Potential Factor of Primary Dysmenorrhea (Dinh dưỡng và đau bụng kinh nguyên phát – tổng quan nghiên cứu quan sát)', 'https://pubmed.ncbi.nlm.nih.gov/30630172/'),
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Consumers (Nhu cầu sắt ở phụ nữ)', 'https://ods.od.nih.gov/factsheets/IRON-Consumer/'),
+    ('WHO – Endometriosis fact sheet (Lạc nội mạc tử cung)', 'https://who.int/news-room/fact-sheets/detail/endometriosis'),
+]
+NEW_RULES21.append(('n21_dolanh', ['đồ lạnh', 'nước đá', 'trà sữa đá', 'ăn kem', 'tiếp xúc lạnh', 'hàn ngưng'], 21))
+# kwcount: bai nay = 29 | bai khac cao nhat = 11 (cham-soc-ban-than-nhung-ngay-ay) -> nguong 21
+
+# --- tra-ngay-dau-ve-uong-luc-nao ---
+SRC['n21_ndvluc'] = [
+    ('Mayo Clinic – Menstrual cycle: What\'s normal, what\'s not (Chu kỳ kinh nguyệt bình thường và cách theo dõi)', 'https://mayoclinic.org/healthy-lifestyle/womens-health/in-depth/menstrual-cycle/art-20047186'),
+    ('NCCIH – Ginger (Gừng: độ an toàn, tác dụng không mong muốn trên tiêu hóa)', 'https://www.nccih.nih.gov/health/ginger'),
+    ('NCCIH – Licorice Root (Cam thảo: glycyrrhizin, tăng huyết áp, hạ kali máu)', 'https://www.nccih.nih.gov/health/licoriceroot'),
+    ('MSKCC – Licorice (Cam thảo: tương tác thuốc)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/licorice'),
+    ('European Medicines Agency – Leonuri cardiacae herba (Chuyên luận thảo dược ích mẫu)', 'https://www.ema.europa.eu/en/medicines/herbal/leonuri-cardiacae-herba'),
+    ('Armour M. và cs. (2019), Cochrane – Exercise for dysmenorrhoea (Tập thể dục cho đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+]
+NEW_RULES21.append(('n21_ndvluc', ['uống lúc nào', 'ngày dự kiến', 'bụng đói', 'túi/ngày', 'bình giữ nhiệt', 'chu kỳ 28 ngày', 'cách thuốc'], 12))
+# kwcount: bai nay = 18 | bai khac cao nhat = 10 (giao-co-lam-uong-luc-nao) -> nguong 15
+
+# ===== lo =====
+# --- bup-oi-non-theo-kinh-nghiem-dan-gian ---
+SRC['n21_bupoi'] = [
+    ('Frontiers in Pharmacology (2024) – Ethnobotany, phytochemistry, and biological activities of Psidium guajava in the treatment of diarrhea: a review (tổng quan hệ thống về lá ổi và tiêu chảy)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11377350/'),
+    ('Díaz-de-Cerio E. và cs. (2017), Int J Mol Sci – Health Effects of Psidium guajava L. Leaves: An Overview of the Last Decade (tổng quan thành phần và tác dụng lá ổi)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5412476'),
+    ('Lozoya X. và cs. (2002), J Ethnopharmacol – Intestinal anti-spasmodic effect of a phytodrug of Psidium guajava folia in the treatment of acute diarrheic disease (thử nghiệm chế phẩm lá ổi ở người lớn tiêu chảy cấp)', 'https://pubmed.ncbi.nlm.nih.gov/12413703/'),
+    ('WHO/UNICEF (2004) – Clinical management of acute diarrhoea: joint statement (oresol áp lực thẩm thấu thấp và kẽm)', 'https://www.who.int/publications/i/item/WHO_FCH_CAH_04.7'),
+    ('WHO – Diarrhoeal disease: fact sheet (bệnh tiêu chảy)', 'https://www.who.int/news-room/fact-sheets/detail/Diarrhoeal-Disease'),
+    ('Delimont N.M. và cs. (2017) – The Impact of Tannin Consumption on Iron Bioavailability and Status: A Narrative Review (tanin và hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/29955693/'),
+]
+# kwcount: bai nay = 118 | bai khac cao nhat = 39 (la-oi-co-tac-dung-gi) -> nguong 79
+NEW_RULES21.append(('n21_bupoi', ['búp ổi', 'oresol', 'tanin', 'quercetin', 'mất nước', 'tiêu chảy', 'sắt non-heme'], 79))
+
+# --- men-vi-sinh-va-he-vi-sinh-duong-ruot ---
+SRC['n21_menvisinh'] = [
+    ('Hill C. và cs. (2014), Nat Rev Gastroenterol Hepatol – ISAPP consensus statement on the scope and appropriate use of the term probiotic (định nghĩa probiotic)', 'https://pubmed.ncbi.nlm.nih.gov/24912386/'),
+    ('NCCIH/NIH – Probiotics: Usefulness and Safety (men vi sinh: tác dụng và an toàn)', 'https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety'),
+    ('Sender R., Fuchs S., Milo R. (2016), PLoS Biology – Revised Estimates for the Number of Human and Bacteria Cells in the Body (ước tính số vi khuẩn và tế bào người)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4991899/'),
+    ('Guo Q. và cs. (2019), Cochrane – Probiotics for the prevention of pediatric antibiotic-associated diarrhea (men vi sinh và tiêu chảy do kháng sinh ở trẻ em)', 'https://pubmed.ncbi.nlm.nih.gov/31039287/'),
+    ('Su G.L. và cs. (2020), AGA – Clinical Practice Guidelines on the Role of Probiotics in the Management of Gastrointestinal Disorders (hướng dẫn AGA về probiotic)', 'https://pubmed.ncbi.nlm.nih.gov/32531291/'),
+    ('FDA (2023) – Risk of Invasive Disease in Preterm Infants Given Probiotics Formulated to Contain Live Bacteria or Yeast (cảnh báo probiotic ở trẻ sinh non)', 'https://www.fda.gov/safety/medical-product-safety-information/risk-invasive-disease-preterm-infants-given-probiotics-formulated-contain-live-bacteria-or-yeast'),
+]
+# kwcount: bai nay = 103 | bai khac cao nhat = 16 (an-gi-giam-cang-thang) -> nguong 60
+NEW_RULES21.append(('n21_menvisinh', ['men vi sinh', 'probiotic', 'prebiotic', 'hệ vi sinh', 'chủng', 'lên men', 'postbiotic', 'synbiotic'], 60))
+
+RULES[:0] = NEW_RULES21

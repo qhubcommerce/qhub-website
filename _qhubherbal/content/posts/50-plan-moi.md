@@ -2501,3 +2501,123 @@ products: la-oi-mix-la-sen
 Nguyên nhân ợ hơi, sình bụng sau ăn và cách điều chỉnh.
 
 [[buy:la-oi-mix-la-sen]]
+
++++
+slug: vi-sao-khong-nen-tu-mua-thuoc-tang-cuong
+title: Thuốc bổ nam giới trôi nổi: vì sao không nên tự mua
+desc: Vì sao không nên tự mua thuốc bổ cho nam giới không rõ nguồn gốc: nguy cơ trộn chất cấm, tương tác thuốc, cách tra cứu sản phẩm và khi nào nên đi khám nam khoa.
+cat: cam-nang
+date: 2026-12-02
+products: nam-vuong
++++
+Rủi ro của "thuốc bổ" nam giới trôi nổi và cách tự bảo vệ.
+
+[[buy:nam-vuong]]
+
++++
+slug: dan-ong-lam-viec-nang-bu-nuoc-va-dien
+title: Đàn ông làm việc nặng: bù nước và điện giải đúng cách
+desc: Đàn ông làm việc nặng, lao động ngoài trời nên bù nước và điện giải thế nào: lượng nước theo giờ, dấu hiệu mất nước, say nắng, khi nào cần oresol và lúc phải đi viện.
+cat: cam-nang
+date: 2026-12-02
+products: nam-vuong
++++
+Bù nước, điện giải cho người lao động nặng.
+
+[[buy:nam-vuong]]
+
++++
+slug: dan-ong-lam-van-phong-10-thoi-quen-giu
+title: Đàn ông làm văn phòng: 10 thói quen giữ lưng khỏe
+desc: Đàn ông làm văn phòng ngồi nhiều, hay mỏi lưng: 10 thói quen giữ lưng khỏe từ tư thế ngồi, nghỉ giải lao, bài tập ngắn đến giấc ngủ, kèm dấu hiệu đau lưng cần đi khám.
+cat: cam-nang
+date: 2026-12-02
+products: nam-vuong
++++
+10 thói quen giữ lưng khỏe cho dân văn phòng.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-duong-nhan-lam-qua-8-3-20-10
+title: Trà Dưỡng Nhan làm quà 8/3, 20/10: gợi ý tặng tinh tế
+desc: Trà Dưỡng Nhan làm quà 8/3, 20/10 cho mẹ, vợ, đồng nghiệp: cách chọn, gói quà, viết thiệp, ngân sách, thành phần 9 vị và những ai cần lưu ý trước khi dùng.
+cat: san-pham
+date: 2026-12-02
+products: duong-nhan
++++
+Gợi ý tặng Trà Dưỡng Nhan dịp 8/3, 20/10.
+
+[[buy:duong-nhan]]
+
++++
+slug: tay-chan-lanh-o-phu-nu-tre
+title: Tay chân lạnh ở phụ nữ trẻ: nguyên nhân và khi nào cần lưu ý
+desc: Tay chân lạnh ở phụ nữ trẻ do đâu: tuần hoàn ngoại vi, thiếu máu thiếu sắt, suy giáp, hiện tượng Raynaud; cách giữ ấm hằng ngày và dấu hiệu cần đi khám.
+cat: cam-nang
+date: 2026-12-02
+products: duong-nhan
++++
+Nguyên nhân tay chân lạnh ở phụ nữ trẻ và cách giữ ấm.
+
+[[buy:duong-nhan]]
+
++++
+slug: co-phat-thanh-vien-day-tu-4-gio-sang
+title: Cô phát thanh viên dậy từ 4 giờ sáng
+desc: Chuyện cô phát thanh viên dậy từ 4 giờ sáng: giữ giọng, ngủ bù, ăn sáng và những thói quen tự chăm sóc nhỏ khi lịch làm việc đảo lộn nhịp sinh học.
+cat: cau-chuyen
+date: 2026-12-02
+products: duong-nhan
++++
+Câu chuyện nhịp sống của một phát thanh viên ca sớm.
+
+[[buy:duong-nhan]]
+
++++
+slug: mat-ngu-thuc-khuya-va-nhip-sinh-hoc-cua
+title: Mất ngủ, thức khuya và nhịp sinh học của gan
+desc: Mất ngủ, thức khuya ảnh hưởng nhịp sinh học của gan thế nào: đồng hồ sinh học, chuyển hóa, ăn khuya, ca đêm; cách lấy lại nhịp ngủ và khi nào nên kiểm tra gan.
+cat: cam-nang
+date: 2026-12-02
+products: ca-gai-diep-ha-chau
++++
+Thức khuya, mất ngủ và nhịp sinh học của gan.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tieng-on-trang-co-giup-ngu-ngon-khong
+title: Tiếng ồn trắng có giúp ngủ ngon không? Khoa học nói gì
+desc: Tiếng ồn trắng có giúp ngủ ngon không: bằng chứng nghiên cứu, tiếng ồn hồng, nâu, âm lượng an toàn, cách dùng cho người lớn và trẻ nhỏ, khi nào mất ngủ cần đi khám.
+cat: cam-nang
+date: 2026-12-02
+products: xau-ho-tim-tam-sen
++++
+Tiếng ồn trắng và giấc ngủ: bằng chứng và cách dùng.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: an-do-lanh-khi-den-thang-khoa-hoc-noi
+title: Ăn đồ lạnh khi đến tháng: khoa học nói gì?
+desc: Ăn đồ lạnh, uống nước đá khi đến tháng có làm đau bụng kinh hơn không: quan niệm dân gian, nghiên cứu hiện có, cách ăn uống dễ chịu và dấu hiệu cần đi khám.
+cat: cam-nang
+date: 2026-12-02
+products: ngay-dau-ve
++++
+Đồ lạnh và kỳ kinh: dân gian và khoa học.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: men-vi-sinh-va-he-vi-sinh-duong-ruot
+title: Men vi sinh và hệ vi sinh đường ruột: hiểu đúng, dùng đúng
+desc: Men vi sinh (probiotic) và hệ vi sinh đường ruột: định nghĩa, bằng chứng thật, khác prebiotic, thực phẩm lên men, ai cần thận trọng và khi nào rối loạn tiêu hóa cần đi khám.
+cat: cam-nang
+date: 2026-12-02
+products: la-oi-mix-la-sen
++++
+Hiểu đúng về men vi sinh và hệ vi sinh đường ruột.
+
+[[buy:la-oi-mix-la-sen]]

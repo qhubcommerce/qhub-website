@@ -16,7 +16,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Dịch vụ livestream bán hàng TikTok, Shopee, Facebook](https://qhub.com.vn/dich-vu/livestream-ban-hang/): Dịch vụ livestream bán hàng của QHUB: kịch bản, host, điều phối, ưu đãi và quy trình chốt đơn cho TikTok Shop, Shopee Live và Facebook.
 - [Dịch vụ booking KOC và affiliate TikTok Shop](https://qhub.com.vn/dich-vu/koc-affiliate/): QHUB kết nối và quản lý KOC affiliate cho TikTok Shop, Shopee: chọn đúng tệp, gửi mẫu, brief, theo dõi video, hoa hồng và hiệu quả đơn hàng.
 - [Dịch vụ chạy quảng cáo GMV Max, Shopee Ads, Meta Ads](https://qhub.com.vn/dich-vu/quang-cao-tiktok-shopee/): QHUB vận hành quảng cáo TikTok GMV Max, Shopee Ads và Meta Ads cho doanh nghiệp, tối ưu theo lợi nhuận, phí 7–15% ngân sách thực chạy.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 512 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 520 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -63,6 +63,7 @@ Xây kênh TikTok bán hàng từ con số 0: định vị, thuật toán, lịc
 ## Content TikTok
 Lên ý tưởng, viết kịch bản, quay dựng video ngắn bán hàng; hook, nhịp, CTA và cách nhân bản nội dung thắng.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/content-tiktok/
+- [10 lỗi content khiến video có view mà không có đơn](https://qhub.com.vn/kien-thuc/10-loi-content-khien-video-co-view-ma-khong-co-don/): Video có view không có đơn thường vướng 10 lỗi content: hook lệch sản phẩm, sai tệp, thiếu giỏ, giá mờ, trang yếu. Dấu hiệu, cách sửa và bảng chẩn đoán.
 - [Content livestream cắt clip: tận dụng phiên live thành video ngắn](https://qhub.com.vn/kien-thuc/content-livestream-cat-clip-tan-dung-phien-live-thanh-video-ngan/): Cách cắt clip livestream thành video ngắn: chọn khoảnh khắc, quy trình 5 bước, công cụ CapCut, bản quyền nhạc, gắn giỏ hàng, GMV Max và lịch đăng mẫu.
 - [Bộ nhận diện trong video: màu, font, logo nhất quán](https://qhub.com.vn/kien-thuc/bo-nhan-dien-trong-video-mau-font-logo-nhat-quan/): Nhận diện thương hiệu video cho TikTok: bảng màu, font tiếng Việt, vị trí logo, intro, outro, nhạc hiệu, vùng an toàn 1080×1920, mẫu dựng CapCut và checklist.
 - [Thuê ngoài sản xuất video TikTok: báo giá và cách làm việc](https://qhub.com.vn/kien-thuc/thue-ngoai-san-xuat-video-tiktok-bao-gia-va-cach-lam-viec/): Thuê sản xuất video TikTok: so sánh freelancer, studio, agency, KOC; các khoản trong báo giá, brief mẫu, quy trình nghiệm thu và điều khoản hợp đồng cần có.
@@ -145,6 +146,7 @@ Mở gian hàng, chính sách, điểm hiệu quả, liên kết affiliate và m
 ## Vận hành TikTok Shop
 Vận hành gian hàng TikTok Shop hằng ngày: sản phẩm, giá, kho, livestream, affiliate KOC, chăm sóc đơn và đội ngũ.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/van-hanh-tiktok-shop/
+- [Một ngày làm việc của đội vận hành TikTok Shop tại QHUB](https://qhub.com.vn/kien-thuc/mot-ngay-lam-viec-cua-doi-van-hanh-tiktok-shop-tai-qhub/): Một ngày vận hành TikTok Shop tại QHUB theo từng khung giờ: đọc số, điểm gian hàng, xử lý đơn, CSKH, duyệt video, GMV Max, livestream tối và báo cáo cuối ngày.
 - [Rủi ro vận hành TikTok Shop và kế hoạch dự phòng](https://qhub.com.vn/kien-thuc/rui-ro-van-hanh-tiktok-shop-va-ke-hoach-du-phong/): Rủi ro TikTok Shop gồm chín nhóm: vi phạm, khóa gian hàng, giữ tiền, đổi phí, phụ thuộc KOC, đứt kho, hoàn hàng, quảng cáo, nhân sự. Có ma trận dự phòng.
 - [Công cụ hỗ trợ vận hành TikTok Shop nên dùng](https://qhub.com.vn/kien-thuc/cong-cu-ho-tro-van-hanh-tiktok-shop-nen-dung/): Công cụ vận hành TikTok Shop nên dùng: công cụ sẵn trong Seller Center, phần mềm đa sàn, CapCut, bảng đối soát, chat, hóa đơn điện tử và bảng chọn theo quy mô.
 - [Vận hành TikTok Shop cho ngành mỹ phẩm](https://qhub.com.vn/kien-thuc/van-hanh-tiktok-shop-cho-nganh-my-pham/): Vận hành TikTok Shop mỹ phẩm 2026: hồ sơ phiếu công bố, phí ngành làm đẹp, nội dung không nói như thuốc, KOC, LIVE, đổi trả, chống hàng giả và lịch việc tuần.
@@ -184,11 +186,11 @@ Vận hành gian hàng TikTok Shop hằng ngày: sản phẩm, giá, kho, livest
 - [Phòng tăng trưởng thuê ngoài là gì? Khác gì agency và đơn vị tư vấn](https://qhub.com.vn/kien-thuc/phong-tang-truong-thue-ngoai-la-gi-khac-gi-agency-va-don-vi-tu-van/): Phòng tăng trưởng thuê ngoài là gì, khác agency và đơn vị tư vấn ở đâu, khi nào doanh nghiệp nên dùng và cách đặt chỉ tiêu, báo cáo để không mất kiểm soát.
 - [Có nên thuê agency vận hành TikTok Shop hay tự xây đội?](https://qhub.com.vn/kien-thuc/co-nen-thue-agency-van-hanh-tiktok-shop-hay-tu-xay-doi/): Nên thuê agency TikTok Shop hay tự xây đội? So sánh chi phí, tốc độ, rủi ro, quyền kiểm soát, kèm bảng chấm điểm và mô hình lai cho doanh nghiệp.
 - [Cách đọc báo cáo lãi lỗ gian hàng TikTok Shop và Shopee theo tuần](https://qhub.com.vn/kien-thuc/cach-doc-bao-cao-lai-lo-gian-hang-tiktok-shop-va-shopee-theo-tuan/): Cách đọc báo cáo lãi lỗ gian hàng TikTok Shop, Shopee theo tuần: mẫu 10 dòng, lấy số ở đâu, ví dụ tính lãi đóng góp, dấu hiệu cảnh báo và đối soát cuối tháng.
-- [Vận hành TikTok Shop là gì: bản đồ công việc hằng ngày, tuần, tháng](https://qhub.com.vn/kien-thuc/van-hanh-tiktok-shop-la-gi-ban-do-cong-viec-hang-ngay-tuan-thang/): Vận hành TikTok Shop là gì và gồm những việc nào: bản đồ công việc hằng ngày, hằng tuần, hằng tháng kèm checklist, chỉ số cần theo dõi và cách chia nhân sự.
 
 ## Quảng cáo TikTok & GMV Max
 Chạy GMV Max cho sản phẩm và LIVE, ROI mục tiêu, sáng tạo quảng cáo, đọc báo cáo và tối ưu ngân sách.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/quang-cao-tiktok/
+- [Lộ trình học chạy quảng cáo TikTok Shop cho nhân viên mới](https://qhub.com.vn/kien-thuc/lo-trinh-hoc-chay-quang-cao-tiktok-shop-cho-nhan-vien-moi/): Học chạy quảng cáo TikTok Shop năm 2026 là học GMV Max: lộ trình 6 tuần cho nhân viên mới, quyền cần cấp, cách đọc ROI, bài tập và checklist giao ngân sách.
 - [Tự động hóa và quy tắc quảng cáo trên TikTok](https://qhub.com.vn/kien-thuc/tu-dong-hoa-va-quy-tac-quang-cao-tren-tiktok/): Tự động hóa quảng cáo TikTok bằng quy tắc tự động: điều kiện, hành động, tần suất kiểm tra, mẫu quy tắc dùng ngay, giới hạn với GMV Max, Smart+ và lỗi hay gặp.
 - [Báo cáo quảng cáo tuần gửi chủ doanh nghiệp: mẫu đơn giản](https://qhub.com.vn/kien-thuc/bao-cao-quang-cao-tuan-gui-chu-doanh-nghiep-mau-don-gian/): Mẫu báo cáo quảng cáo tuần một trang gửi chủ doanh nghiệp: tiền đã chi, doanh thu, ROI so với hòa vốn, lợi nhuận sau quảng cáo, 3 việc tuần tới và rủi ro.
 - [Quảng cáo và tăng trưởng tự nhiên: cân bằng ra sao](https://qhub.com.vn/kien-thuc/quang-cao-va-tang-truong-tu-nhien-can-bang-ra-sao/): Cân bằng quảng cáo và tự nhiên trên TikTok Shop: đo tổng doanh thu trên chi quảng cáo, tỉ trọng đơn tự nhiên, chia ngân sách theo giai đoạn, thử giảm quảng cáo.
@@ -257,6 +259,7 @@ Các loại phí TikTok Shop, cách tính trên từng đơn, cách định giá
 ## Vận hành Shopee
 Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho vận, đánh giá, chỉ số shop và Shopee Mall.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/van-hanh-shopee/
+- [Câu hỏi thường gặp khi vận hành Shopee](https://qhub.com.vn/kien-thuc/cau-hoi-thuong-gap-khi-van-hanh-shopee/): Hỏi đáp Shopee cho người vận hành gian hàng: đăng ký, đăng sản phẩm, giao hàng, Sao Quả Tạ, khuyến mãi, quảng cáo, đơn hoàn và phí, kèm mốc quy định 2026.
 - [Từ 0 đến 1.000 đơn/tháng trên Shopee: lộ trình cụ thể](https://qhub.com.vn/kien-thuc/tu-0-den-1-000-don-thang-tren-shopee-lo-trinh-cu/): Tăng đơn Shopee từ 0 lên 1.000 đơn/tháng theo 3 giai đoạn: việc cần làm, giá sau phí 2026, đánh giá thật, voucher, Shopee Ads, affiliate, video, live và bảng KPI.
 - [Bảo vệ thương hiệu trên Shopee: Shopee Brand Protection](https://qhub.com.vn/kien-thuc/bao-ve-thuong-hieu-tren-shopee-shopee-brand-protection/): Bảo vệ thương hiệu Shopee: đăng ký nhãn hiệu trước, dùng Brand IP Portal báo cáo hàng giả, shop nhái ảnh, chương trình BPP, Shopee Mall, hồ sơ và quy trình.
 - [Shop Shopee bị khóa hoặc hạn chế: nguyên nhân và cách khôi phục](https://qhub.com.vn/kien-thuc/shop-bi-khoa-hoac-han-che-tren-shopee-nguyen-nhan-cach-khoi-phuc/): Shop Shopee bị khóa hoặc bị hạn chế: phân biệt 4 mức xử lý, nguyên nhân hay gặp, cách đọc thông báo, chuẩn bị bằng chứng và gửi khiếu nại đúng kênh.
@@ -296,11 +299,11 @@ Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho v
 - [Thuê ngoài vận hành Shopee: khi nào nên thuê và cần chuẩn bị gì](https://qhub.com.vn/kien-thuc/thue-ngoai-van-hanh-shopee-khi-nao-nen-thue-va-can-chuan-bi-gi/): Thuê vận hành Shopee khi nào là hợp lý, doanh nghiệp cần chuẩn bị tài khoản, hàng hóa, giấy tờ, số liệu gì và 30 ngày đầu làm việc với đơn vị vận hành ra sao.
 - [Hợp đồng vận hành gian hàng thương mại điện tử: các điều khoản cần chú ý](https://qhub.com.vn/kien-thuc/hop-dong-van-hanh-gian-hang-thuong-mai-dien-tu-cac-dieu-khoan/): Hợp đồng vận hành gian hàng cần điều khoản nào: phạm vi việc, phí, chỉ tiêu, quyền sở hữu tài khoản và nội dung, dữ liệu, tuân thủ luật mới, chấm dứt, bàn giao.
 - [Chi phí thuê vận hành gian hàng Shopee và cách đánh giá hiệu quả](https://qhub.com.vn/kien-thuc/chi-phi-thue-van-hanh-gian-hang-shopee-va-cach-danh-gia-hieu-qua/): Chi phí vận hành Shopee khi thuê ngoài gồm những khoản nào, các mô hình tính phí, cách quy về chi phí trên mỗi đơn và bộ chỉ số đánh giá hiệu quả hằng tháng.
-- [Vận hành shop Shopee cho doanh nghiệp: bản đồ công việc 2026](https://qhub.com.vn/kien-thuc/van-hanh-shop-shopee-cho-doanh-nghiep-ban-do-cong-viec-2026/): Vận hành Shopee cho doanh nghiệp năm 2026: các mảng việc, checklist hằng ngày, tuần, tháng, chỉ số cần theo dõi, chia nhân sự và lỗi hay gặp khi phí sàn tăng.
 
 ## Quảng cáo Shopee
 Shopee Ads: quảng cáo tìm kiếm, khám phá, Shop+ Ads, GMV Max, giá thầu, từ khóa và cách đọc ROAS.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/quang-cao-shopee/
+- [Lộ trình học Shopee Ads cho nhân viên mới](https://qhub.com.vn/kien-thuc/lo-trinh-hoc-shopee-ads-cho-nhan-vien-moi/): Học quảng cáo Shopee cho nhân viên mới theo lộ trình 8 tuần: nguồn học chính thức, các loại Shopee Ads 2026, chỉ số cần hiểu, bài tập và checklist đánh giá.
 - [Mẫu báo cáo quảng cáo Shopee hằng tuần](https://qhub.com.vn/kien-thuc/mau-bao-cao-quang-cao-shopee-hang-tuan/): Mẫu báo cáo Shopee Ads hằng tuần: bảng theo chiến dịch, giải thích CTR, CPC, ROAS, ACOS, cách lấy số trong Kênh Người Bán và tô màu theo ROAS hòa vốn 2026.
 - [Tính ROAS hòa vốn trên Shopee sau phí sàn](https://qhub.com.vn/kien-thuc/tinh-roas-hoa-von-tren-shopee-sau-phi-san/): Cách tính ROAS hòa vốn Shopee sau phí cố định, phí xử lý giao dịch 6%, phí hạ tầng, Voucher Xtra, voucher shop và đơn hoàn hủy, kèm bảng ví dụ ba ngành hàng.
 - [Quảng cáo Shopee cho Shopee Mall và thương hiệu lớn](https://qhub.com.vn/kien-thuc/quang-cao-shopee-cho-shopee-mall-va-thuong-hieu-lon/): Quảng cáo Shopee Mall cho thương hiệu lớn: chọn loại Shopee Ads, giữ từ khóa thương hiệu, chia ngân sách theo phễu, đo lường gia tăng, phối hợp affiliate và live.
@@ -366,6 +369,7 @@ Phí cố định, phí xử lý giao dịch, gói dịch vụ, Voucher Xtra và
 ## Bán hàng Facebook
 Bán hàng trên Facebook: fanpage, nhóm, livestream, quảng cáo Meta, inbox chốt đơn và chăm sóc khách cũ.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/ban-hang-facebook/
+- [Lộ trình bán hàng Facebook 90 ngày cho thương hiệu mới](https://qhub.com.vn/kien-thuc/lo-trinh-ban-hang-facebook-90-ngay-cho-thuong-hieu-moi/): Lộ trình bán hàng Facebook 90 ngày cho thương hiệu mới: 3 giai đoạn 30 ngày, mục tiêu và chỉ số từng giai đoạn, lịch 13 tuần, công thức chi phí mỗi đơn hòa vốn.
 - [Tối ưu chi phí mỗi tin nhắn khi chạy quảng cáo Facebook](https://qhub.com.vn/kien-thuc/toi-uu-chi-phi-moi-tin-nhan-khi-chay-quang-cao/): Chi phí mỗi tin nhắn Facebook bao nhiêu là chấp nhận được? Cách Meta đếm cuộc trò chuyện, công thức tính trần từ tỷ lệ chốt và 6 đòn bẩy giảm chi phí.
 - [Facebook Marketplace: có nên bán hàng ở đây không?](https://qhub.com.vn/kien-thuc/facebook-marketplace-co-nen-ban-hang-o-day/): Facebook Marketplace hợp với ai, hàng nào bị cấm, đăng tin ra sao, cách tránh lừa đảo và nghĩa vụ pháp lý khi bán qua mạng xã hội từ 01/7/2026.
 - [Xây thương hiệu trên Facebook thay vì chỉ chạy quảng cáo](https://qhub.com.vn/kien-thuc/xay-thuong-hieu-tren-facebook-thay-vi-chi-chay-quang-cao/): Xây thương hiệu Facebook song song quảng cáo: 4 trụ cột Fanpage, Reels, nhóm, Messenger; xác minh trang, Nghị định 147, bảng chia ngân sách và cách đo.
@@ -498,6 +502,7 @@ Dùng Threads để xây cộng đồng và kéo khách: cách viết, nhịp đ
 ## Website chuẩn SEO
 Xây website bán hàng chuẩn SEO và dễ được AI như ChatGPT, Gemini nhắc tới: cấu trúc, nội dung, kỹ thuật, đo lường.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/website-seo/
+- [Lộ trình 6 tháng SEO cho website doanh nghiệp](https://qhub.com.vn/kien-thuc/lo-trinh-6-thang-seo-cho-website-doanh-nghiep/): Lộ trình SEO 6 tháng cho website doanh nghiệp: kỹ thuật và từ khóa, nội dung trụ cột, liên kết, E-E-A-T, GEO, đo bằng Search Console và GA4, có bảng lịch từng tháng.
 - [Checklist SEO website trước khi ra mắt](https://qhub.com.vn/kien-thuc/checklist-seo-website-truoc-khi-ra-mat/): Checklist SEO trước khi ra mắt website: kỹ thuật, nội dung on-page, đo lường và 7 ngày đầu, kèm bảng kiểm tra, công cụ và cột đạt/chưa để tick từng mục.
 - [Bảo mật website bán hàng: HTTPS, sao lưu, chống spam](https://qhub.com.vn/kien-thuc/bao-mat-website-ban-hang-https-sao-luu-chong-spam/): Bảo mật website bán hàng cho shop nhỏ: cài HTTPS miễn phí, cập nhật, mật khẩu và xác thực 2 lớp, sao lưu 3-2-1, chống spam form, bảo vệ dữ liệu khách.
 - [Thuê dịch vụ SEO website và làm web: báo giá và cách chọn](https://qhub.com.vn/kien-thuc/thue-lam-website-va-seo-bao-gia-va-cach-chon/): Thuê dịch vụ SEO website và làm web: báo giá tham khảo 11/2026, vì sao giá chênh nhau, tiêu chí chọn đơn vị, điều khoản hợp đồng và lưu ý về GEO.
@@ -538,6 +543,7 @@ Xây website bán hàng chuẩn SEO và dễ được AI như ChatGPT, Gemini nh
 ## Lịch sale & chiến dịch
 Ngày sale đôi, sale giữa tháng, ngày lương, ngày thường: chuẩn bị gì, chạy gì, đo gì trên TikTok Shop và Shopee.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/lich-sale/
+- [Một năm vận hành sale: bài học từ đội QHUB](https://qhub.com.vn/kien-thuc/mot-nam-van-hanh-sale-bai-hoc-tu-doi-qhub/): Kinh nghiệm chạy sale sau một năm của đội QHUB: chuẩn bị hàng, định giá sau phí, ngân sách quảng cáo, livestream, KOC, CSKH, đọc số và lịch sale 2027.
 - [Ngày sale cho thương hiệu nhỏ: chọn chiến trường đúng sức](https://qhub.com.vn/kien-thuc/ngay-sale-cho-thuong-hieu-nho-chon-chien-truong-dung-suc/): Thương hiệu nhỏ chạy sale thế nào cho đúng sức: chọn vài ngày sale, một sàn chính, 1–2 sản phẩm chủ lực, tính giá sau phí, kèm ma trận chọn và ví dụ QHUB HERBAL.
 - [Đếm ngược ngày sale: nội dung teaser 7 ngày](https://qhub.com.vn/kien-thuc/dem-nguoc-ngay-sale-noi-dung-teaser-7-ngay/): Lịch nội dung teaser trước ngày sale 7 ngày cho 12.12.2026 và các ngày sale 2027: đăng gì trên TikTok, Shopee, Facebook, Zalo, kịch bản mẫu và lỗi hay gặp.
 - [Chăm sóc khách hàng trong ngày sale: kịch bản trả lời nhanh](https://qhub.com.vn/kien-thuc/cham-soc-khach-hang-trong-ngay-sale-kich-ban-tra-loi-nhanh/): Chăm sóc khách ngày sale 12.12: cách phân ca trực chat, chỉ số phản hồi của TikTok Shop và Shopee, cài tin tự động và 14 kịch bản trả lời nhanh kèm lưu ý.
@@ -577,4 +583,3 @@ Ngày sale đôi, sale giữa tháng, ngày lương, ngày thường: chuẩn b�
 - [Kịch bản livestream 12 tiếng cho ngày mega sale](https://qhub.com.vn/kien-thuc/kich-ban-livestream-12-tieng-cho-ngay-mega-sale/): Kịch bản livestream ngày sale 12 tiếng: chia 4 ca, xoay host, mốc ưu đãi theo giờ, câu chuyển ca, chia tồn kho. Kèm bảng lịch mẫu cho thứ Bảy 12/12/2026.
 - [Chuẩn bị kho và đóng gói trước ngày sale: tránh trễ đơn, phạt giao chậm](https://qhub.com.vn/kien-thuc/chuan-bi-kho-va-dong-goi-truoc-ngay-sale-tranh-tre-don-phat-giao-cham/): Chuẩn bị kho ngày sale từ D-14 đến D+3: dự báo đơn, kiểm kho, đóng sẵn combo, chia ca, in phiếu – đóng – bàn giao để không giao trễ trên TikTok Shop, Shopee.
 - [Cách tính ngân sách quảng cáo cho ngày sale đôi để không đốt tiền](https://qhub.com.vn/kien-thuc/cach-tinh-ngan-sach-quang-cao-cho-ngay-sale-doi-de-khong-dot-tien/): Tính ngân sách quảng cáo ngày sale đôi từ biên lãi sau phí sàn, ROAS hòa vốn và doanh thu mục tiêu; chia theo giai đoạn, khung giờ, có điểm dừng lỗ cho 12.12.
-- [Ngày sale đôi TikTok Shop: livestream, GMV Max và affiliate chạy thế nào](https://qhub.com.vn/kien-thuc/ngay-sale-doi-tren-tiktok-shop-livestream-gmv-max-va-affiliate-chay/): Sale đôi TikTok Shop cần phối livestream, Product GMV Max, LIVE GMV Max và affiliate theo từng mốc giờ. Bảng lịch theo giờ cho 12.12.2026 và cách tính chi phí chồng.

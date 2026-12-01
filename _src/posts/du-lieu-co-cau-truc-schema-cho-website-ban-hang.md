@@ -84,7 +84,7 @@ Các trang sản phẩm QHUB HERBAL trên qhub.com.vn, ví dụ [Trà Dưỡng T
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Trà Dưỡng Tâm An",
-  "image": ["https://qhub.com.vn/g-dta-1.jpg"],
+  "image": ["https://qhub.com.vn/tra-duong-tam-an-combo-mua-2-tang-1.jpg"],
   "description": "Bốn vị tinh gọn: lạc tiên, tâm sen, đinh lăng, hoa cúc.",
   "brand": { "@type": "Brand", "name": "QHUB HERBAL" },
   "category": "Trà thảo mộc túi lọc",

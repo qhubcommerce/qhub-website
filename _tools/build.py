@@ -117,6 +117,8 @@ def head(title, desc, url, og_type="website", image=SITE + "/og-qhub.png", extra
 """
 
 
+HERBAL_LINKS = re.findall(r'slug: "(tra-[a-z-]+\.html)".*?name: "([^"]+)"', open(os.path.join(ROOT, "products.js"), encoding="utf-8").read(), flags=re.S)
+
 FOOT = f"""<footer class="footer">
   <div class="wrap">
     <div>
@@ -135,6 +137,7 @@ FOOT = f"""<footer class="footer">
       <h4>&nbsp;</h4>
       <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in TOPICS[8:])}<li><a href="/gioi-thieu/">Giới thiệu QHUB</a></li><li><a href="/dich-vu/">Dịch vụ</a></li><li><a href="/chinh-sach.html">Chính sách</a></li></ul>
     </div>
+    <div class="foot-herbal"><h4>Trà thảo mộc QHUB HERBAL chính hãng</h4><ul>{''.join(f'<li><a href="/{sl}">{e(n)}</a></li>' for sl, n in HERBAL_LINKS)}<li><a href="/qhub-herbal.html">Xem cả bảy vị</a></li></ul></div>
     <div class="legal"><span>© {dt.date.today().year} QHUB Commerce.</span><span>qhub.com.vn</span></div>
   </div>
 </footer>

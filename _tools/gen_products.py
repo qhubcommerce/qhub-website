@@ -29,6 +29,10 @@ STORY={
 }
 # Mã vạch EAN-13 in trên hộp (theo hồ sơ tự công bố)
 GTIN={'dhc':'8936244311522','nv':'8936244311553','xht':'8936244311539','ndv':'8936244311560','loi':'8936244311546','dta':'8936244311577','dn':'8936244311836'}
+IMGBASE={'dhc': 'tra-ca-gai-diep-ha-chau', 'nv': 'tra-nam-vuong', 'xht': 'tra-xau-ho-tim-tam-sen', 'ndv': 'tra-ngay-dau-ve', 'loi': 'tra-la-oi-mix-la-sen', 'dta': 'tra-duong-tam-an', 'dn': 'tra-duong-nhan'}
+IMGLAB={1: 'combo-mua-2-tang-1', 2: 'thanh-phan', 3: 'ly-do-nen-chon', 4: 'cach-pha', 5: 'cam-ket'}
+def fix_imgs(h):
+    return re.sub(r'\bg-(dhc|nv|xht|ndv|loi|dta|dn)-([1-5])\.jpg', lambda m: f"{IMGBASE[m.group(1)]}-{IMGLAB[int(m.group(2))]}.jpg", h)
 vnd=lambda n:f"{n:,}".replace(',','.')+'đ'
 pct=round((1-H['price']/H['priceOld'])*100)
 
@@ -87,6 +91,19 @@ def page(p):
                       "shippingDestination":{"@type":"DefinedRegion","addressCountry":"VN"},
                       "deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":1,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":2,"maxValue":5,"unitCode":"DAY"}}},
                   "hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","applicableCountry":"VN","returnPolicyCategory":"https://schema.org/MerchantReturnFiniteReturnWindow","merchantReturnDays":7,"returnMethod":"https://schema.org/ReturnByMail","returnFees":"https://schema.org/ReturnFeesCustomerResponsibility","merchantReturnLink":"https://qhub.com.vn/chinh-sach.html#doi-tra"}}}
+    ing_names=[re.sub(r'\s*\d+%','',x) for x in p['ing']]
+    sweet=(" Vị ngọt nhẹ đến từ cỏ ngọt." if any('Cỏ ngọt' in x for x in ing_names) else "")
+    faq=[
+     (f"{p['name']} chính hãng giá bao nhiêu?", f"{vnd(H['price'])}/hộp 30 túi lọc (giá niêm yết {vnd(H['priceOld'])}), cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1: trả 210.000đ nhận 3 hộp. Trên TikTok Shop và Shopee là mua 3 tặng 1: trả 315.000đ nhận 4 hộp. Hộp tặng được chọn vị khác."),
+     (f"Trong túi {p['name']} có những gì?", f"{len(ing_names)} vị: {', '.join(x.lower() if j else x for j,x in enumerate(ing_names))}. Thành phần in đầy đủ trên hộp, theo hồ sơ tự công bố số {p['tcb']}."),
+     (f"Pha {p['name']} thế nào cho ngon?", "Cho 1 túi lọc vào cốc, rót khoảng 200 ml nước sôi 95–100 °C, hãm 5 phút rồi thưởng thức khi còn ấm. Có thể hãm thêm nước lần hai nếu thích vị nhạt hơn."),
+     (f"{p['name']} có thêm đường không?", "Không thêm đường."+sweet+" Mỗi túi lọc 3 g, hộp 30 túi, khối lượng tịnh 90 g."),
+     (f"Ai không nên dùng {p['name']}?", p['note']+" Sản phẩm là thực phẩm, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh."),
+     (f"Làm sao biết {p['name']} là hàng chính hãng?", f"Hộp chính hãng in logo QHUB HERBAL, tên CÔNG TY TNHH QHUB COMMERCE, số tự công bố {p['tcb']}, mã vạch {GTIN[i]}, số lô, NSX và HSD dưới đáy hộp. Nên mua tại qhubherbal.com, qhub.com.vn hoặc gian hàng chính thức QHUB HERBAL trên TikTok Shop, Shopee; cần kiểm tra thì gọi hoặc nhắn Zalo 0856 510 113."),
+     ("Giao hàng và đổi trả thế nào?", "Miễn phí giao hàng toàn quốc, nhận hàng 2–5 ngày, được kiểm hàng rồi mới thanh toán (COD). Đổi trả trong 7 ngày khi lỗi sản xuất, hộp móp méo, giao sai, hoặc đổi ý nếu hộp còn nguyên seal."),
+    ]
+    faq_ld={"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":q,"acceptedAnswer":{"@type":"Answer","text":a}} for q,a in faq]}
+    faq_html=''.join(f'<details class="pd-q"><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q,a in faq)
     crumbs={"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"QHUB Commerce","item":"https://qhub.com.vn/"},
         {"@type":"ListItem","position":2,"name":"QHUB HERBAL","item":"https://qhub.com.vn/qhub-herbal.html"},
@@ -118,6 +135,7 @@ def page(p):
 <link rel="stylesheet" href="styles.css?v={V}">
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False)}</script>
 <script type="application/ld+json">{json.dumps(crumbs,ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(faq_ld,ensure_ascii=False)}</script>
 </head>
 <body class="h-body pd" style="--pc:{p['color']};--pt:{p['tint']}">
 <a class="skip" href="#main">Bỏ qua tới nội dung</a>
@@ -222,6 +240,37 @@ def page(p):
   </div>
 </section>
 
+<section class="pd-sec pd-auth">
+  <div class="wrap pd-two top">
+    <div>
+      <h2>Nhận biết {e(p['name'])} chính hãng</h2>
+      <p class="sub">Hộp trà QHUB HERBAL chính hãng có đủ những dấu hiệu dưới đây.</p>
+      <ul class="pd-check">
+        <li><b>Logo QHUB HERBAL</b>và tên CÔNG TY TNHH QHUB COMMERCE trên hộp</li>
+        <li><b>Số tự công bố {e(p['tcb'])}</b>in trên nhãn</li>
+        <li><b>Mã vạch {GTIN[i]}</b>quét ra đúng tên sản phẩm</li>
+        <li><b>Số lô, NSX, HSD</b>in dưới đáy hộp, hạn dùng 24 tháng</li>
+        <li><b>Hộp 30 gói × 3 g</b>khối lượng tịnh 90 g, seal nguyên vẹn</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Mua chính hãng ở đâu</h2>
+      <ul class="pd-check">
+        <li><b>Website</b>qhubherbal.com hoặc ngay trên trang này – mua 2 tặng 1</li>
+        <li><b>TikTok Shop, Shopee</b>gian hàng chính thức QHUB HERBAL – mua 3 tặng 1</li>
+        <li><b>Zalo / Hotline 0856 510 113</b>đặt hàng, kiểm tra hộp trà bạn đang có</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="pd-sec pd-faq">
+  <div class="wrap">
+    <h2>Câu hỏi thường gặp về {e(p['name'])}</h2>
+    <div class="pd-qs">{faq_html}</div>
+  </div>
+</section>
+
 <section class="pd-sec pd-more-wrap">
   <div class="wrap">
     <div class="pd-more-head"><h2>Các vị khác của QHUB HERBAL</h2><a class="link-forest" href="qhub-herbal.html#san-pham">Xem cả bảy vị</a></div>
@@ -236,5 +285,5 @@ def page(p):
 </html>
 '''
 for p in P:
-    open(f"{SITE}/{p['slug']}",'w',encoding='utf-8').write(page(p))
+    open(f"{SITE}/{p['slug']}",'w',encoding='utf-8').write(fix_imgs(page(p)))
     print('wrote',p['slug'])

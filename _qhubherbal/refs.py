@@ -3683,3 +3683,236 @@ SRC['n21_menvisinh'] = [
 NEW_RULES21.append(('n21_menvisinh', ['men vi sinh', 'probiotic', 'prebiotic', 'hệ vi sinh', 'chủng', 'lên men', 'postbiotic', 'synbiotic'], 60))
 
 RULES[:0] = NEW_RULES21
+
+
+# Đêm 22 (03/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES22 = []
+
+# ===== nv-a =====
+# --- chi-van-anh-hieu-tuoi-45 ---
+SRC['n22_chongmet45'] = [
+    ('Mayo Clinic – Fatigue: Causes (Mệt mỏi: các nguyên nhân thường gặp)', 'https://www.mayoclinic.org/symptoms/fatigue/basics/causes/sym-20050894'),
+    ('Mayo Clinic – When is it time to get fatigue checked out? (Khi nào mệt mỏi cần đi khám)', 'https://www.mayoclinic.org/connected-care/when-is-it-time-to-get-fatigue-checked-out/cpt-20537513'),
+    ('CDC – About Sleep (Người trưởng thành cần ngủ bao lâu)', 'https://cdc.gov/sleep/about/'),
+    ('NHLBI/NIH – Sleep Apnea: Symptoms (Dấu hiệu ngưng thở khi ngủ)', 'https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms'),
+    ('NIMH – Men and Mental Health (Nam giới và sức khỏe tâm thần, trầm cảm ở nam)', 'https://www.nimh.nih.gov/health/topics/men-and-mental-health'),
+    ('Bhasin S và cộng sự, Endocrine Society (2018) – Testosterone Therapy in Men With Hypogonadism (Hướng dẫn chẩn đoán, xử trí suy sinh dục nam)', 'https://pubmed.ncbi.nlm.nih.gov/29562364/'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 5 (uong-tra-nam-vuong-luc-nao) -> nguong 17
+NEW_RULES22.append(('n22_chongmet45', ['chị vân', 'giờ của hai đứa', 'anh mệt lắm phải không', 'mệt mỏi kéo dài', 'tuổi 45', 'anh hiếu'], 17))
+
+# --- anh-chi-hoa-mai-va-cuoc-tro-chuyen ---
+SRC['n22_trochuyenkho'] = [
+    ('The Gottman Institute – Softening Startup (Mở đầu mềm trong cuộc trò chuyện khó của vợ chồng)', 'https://www.gottman.com/blog/softening-startup/'),
+    ('NPR (2024) – The secret to lasting love might just be knowing how to fight (Bí quyết giữ tình yêu bền lâu là biết cách tranh luận)', 'https://www.npr.org/2024/02/24/1233730322/the-secret-to-lasting-love-might-just-be-knowing-how-to-fight'),
+    ('Mayo Clinic – Erectile dysfunction: A sign of heart disease? (Rối loạn cương: dấu hiệu của bệnh tim?)', 'https://www.mayoclinic.org/diseases-conditions/erectile-dysfunction/in-depth/erectile-dysfunction/art-20045141'),
+    ('FDA – X10 Natural Enhancement supplement may be harmful due to hidden drug ingredients (Cảnh báo sản phẩm cho nam giới chứa hoạt chất thuốc ẩn)', 'https://www.fda.gov/drugs/medication-health-fraud-notifications/x10-natural-enhancement-supplement-may-be-harmful-due-hidden-drug-ingredients'),
+    ('VOH – Phát hiện Sildenafil và Tadalafil trong nhiều thực phẩm bảo vệ sức khỏe nam giới', 'https://voh.com.vn/suc-khoe/phat-hien-sildenafil-va-tadalafil-trong-nhieu-thuc-pham-bao-ve-suc-khoe-nam-gioi-587858.html'),
+    ('Cleveland Clinic – 5 Signs You May Need Marriage Counseling (Dấu hiệu nên tìm tư vấn hôn nhân)', 'https://health.clevelandclinic.org/5-signs-you-may-need-marriage-counseling/'),
+]
+# kwcount: bai nay = 21 | bai khac cao nhat = 7 (stress-cong-viec-va-suc-khoe-tinh-duc-goc) -> nguong 14
+NEW_RULES22.append(('n22_trochuyenkho', ['trò chuyện khó trong hôn nhân', 'mở đầu mềm', 'né tránh', 'tư vấn hôn nhân', 'thuốc trôi nổi', 'khám nam khoa', 'năm năm im lặng'], 14))
+
+# --- chong-toi-khong-chiu-di-kham ---
+SRC['n22_chongdikham'] = [
+    ('Cleveland Clinic (2019) – Survey: Men Will Do Almost Anything to Avoid Going to the Doctor (Khảo sát: đàn ông tìm mọi cách tránh đi khám)', 'https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor/'),
+    ('Cleveland Clinic (2018) – Survey: Spouses, Significant Others Play an Influential Role in Getting Men to Take Their Health Seriously (Vai trò của vợ/người bạn đời)', 'https://newsroom.clevelandclinic.org/2018/09/05/cleveland-clinic-survey-spouses-significant-others-play-an-influential-role-in-getting-men-to-take-their-health-seriously/'),
+    ('WHO (2019) – Uneven access to health services drives life expectancy gaps (Chênh lệch tuổi thọ nam – nữ và việc tiếp cận dịch vụ y tế)', 'https://www.who.int/news/item/04-04-2019-uneven-access-to-health-services-drives-life-expectancy-gaps-who'),
+    ('USPSTF (2021) – Screening for Prediabetes and Type 2 Diabetes (Tầm soát tiền đái tháo đường, đái tháo đường type 2)', 'https://pubmed.ncbi.nlm.nih.gov/34427594/'),
+    ('USPSTF (2021) – Hypertension in Adults: Screening (Tầm soát tăng huyết áp ở người trưởng thành)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening'),
+    ('CDC (2023) – Screening and Testing for Hepatitis B Virus Infection (Khuyến nghị xét nghiệm viêm gan B cho người trưởng thành)', 'https://www.cdc.gov/mmwr/volumes/72/rr/rr7201a1.htm'),
+]
+# kwcount: bai nay = 23 | bai khac cao nhat = 10 (tuyen-tien-liet-kien-thuc-co-ban-cho-dan) -> nguong 17
+NEW_RULES22.append(('n22_chongdikham', ['anh quang', 'khỏe như voi', 'lịch tái khám', 'uspstf', 'tầm soát', 'không chịu đi khám'], 17))
+
+
+# ===== nv-b =====
+# --- ngam-chan-thao-duoc-cho-nam-gioi-cach-lam ---
+SRC['n22_ngamchan'] = [
+    ('Haghayegh S. và cộng sự (2019) – Before-bedtime passive body heating by warm shower or bath to improve sleep: A systematic review and meta-analysis (Tắm nước ấm trước giờ ngủ và giấc ngủ: tổng quan hệ thống, Sleep Medicine Reviews)', 'https://pubmed.ncbi.nlm.nih.gov/31102877/'),
+    ('Sung E.J., Tochihara Y. (2000) – Effects of bathing and hot footbath on sleep in winter (Tác động của tắm và ngâm chân nước nóng lên giấc ngủ mùa đông)', 'https://pubmed.ncbi.nlm.nih.gov/10979246/'),
+    ('BMC Geriatrics (2024) – The effect of foot bath on sleep quality in the elderly: a systematic review (Ngâm chân và chất lượng giấc ngủ ở người cao tuổi: tổng quan hệ thống)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10898139/'),
+    ('A Systematic Review and Meta-Analysis of Footbath Effects and Optimal Procedures to Improve Sleep in Older Adults (Tổng quan và phân tích gộp về quy trình ngâm chân và giấc ngủ người cao tuổi)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12449616/'),
+    ('NIDDK – Diabetes & Foot Problems (Tiểu đường và các vấn đề ở bàn chân)', 'https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/foot-problems'),
+    ('NHS – Varicose veins (Suy giãn tĩnh mạch chân)', 'https://www.nhs.uk/conditions/varicose-veins/'),
+]
+# kwcount: bai nay = 89 | bai khac cao nhat = 35 (ngam-chan-nuoc-am-buoi-toi) -> nguong 62
+NEW_RULES22.append(('n22_ngamchan', ['ngâm chân', 'nước ngâm', 'chậu nước', 'kẽ ngón', 'nhiệt kế', 'bàn chân', 'ngâm chân thảo dược'], 62))
+
+# --- mua-dong-dan-ong-nen-an-gi-giu-am ---
+SRC['n22_anmuadong'] = [
+    ('Castellani J.W., Young A.J. (2016) – Human physiological responses to cold exposure: Acute responses and acclimatization to prolonged exposure (Phản ứng sinh lý của con người với lạnh)', 'https://pubmed.ncbi.nlm.nih.gov/26924539/'),
+    ('Westerterp K.R. (2004) – Diet induced thermogenesis (Sinh nhiệt do thức ăn, Nutrition & Metabolism)', 'https://pubmed.ncbi.nlm.nih.gov/15507147/'),
+    ('Cleveland Clinic – Having a cold one out in the cold? 5 safety tips (Uống rượu khi trời lạnh: rủi ro hạ thân nhiệt)', 'https://health.clevelandclinic.org/having-a-cold-one-out-in-the-cold-5-safety-tips'),
+    ('Tennessee Department of Health (2012) – A drink to keep warm: a dangerous falsehood (Uống rượu cho ấm – một quan niệm sai nguy hiểm)', 'https://www.tn.gov/news/2012/12/10/a-drink-to-keep-warm-a-dangerous-falsehood.html'),
+    ('WHO – Salt reduction fact sheet (Giảm muối: khuyến nghị dưới 5 g muối/ngày)', 'https://www.who.int/news-room/fact-sheets/detail/salt-reduction'),
+    ('Mayo Clinic – Gout diet: What\'s allowed, what\'s not (Chế độ ăn cho người gút)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/gout-diet/art-20048524'),
+]
+# kwcount: bai nay = 49 | bai khac cao nhat = 26 (giu-am-that-lung-mua-dong) -> nguong 38
+NEW_RULES22.append(('n22_anmuadong', ['giữ ấm', 'mùa đông', 'sinh nhiệt', 'hạ thân nhiệt', 'món ấm', 'thực đơn', 'tính ấm', 'nước dùng'], 38))
+
+# --- dan-ong-it-tam-su-nhan-biet-tram-cam ---
+SRC['n22_tramcamnam'] = [
+    ('NIMH – Men and Depression: Signs and symptoms (Nam giới và trầm cảm: dấu hiệu, triệu chứng)', 'https://www.nimh.nih.gov/health/topics/depression/men-and-depression/signs-and-symptoms-of-depression/index.shtml'),
+    ('Mayo Clinic – Male depression: Understanding the issues (Trầm cảm ở nam giới)', 'https://www.mayoclinic.org/diseases-conditions/depression/in-depth/male-depression/art-20046216'),
+    ('WHO (2025) – Over a billion people living with mental health conditions – services require urgent scale-up (Hơn một tỷ người sống với tình trạng sức khỏe tâm thần)', 'https://www.who.int/news/item/02-09-2025-over-a-billion-people-living-with-mental-health-conditions-services-require-urgent-scale-up'),
+    ('WHO (2021) – One in 100 deaths is by suicide (Cứ 100 ca tử vong có 1 ca do tự tử)', 'https://www.who.int/news/item/17-06-2021-one-in-100-deaths-is-by-suicide'),
+    ('WHO – Depressive disorder (depression) fact sheet (Rối loạn trầm cảm)', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 47 (khi-nao-can-gap-chuyen-gia-tam-ly) -> nguong 56
+NEW_RULES22.append(('n22_tramcamnam', ['trầm cảm', 'tâm sự', 'mở lời', 'tự tử', 'tâm thần', 'cáu gắt', 'khẩn cấp', 'sức khỏe tâm thần'], 56))
+
+
+# ===== dn =====
+# --- me-sau-sinh-dang-cho-con-bu-co-uong ---
+SRC['n22_me_cho_con_bu'] = [
+    ('NLM/NIH – LactMed: Jasmine (Hoa nhài – cơ sở dữ liệu thuốc, thảo dược và việc cho con bú)', 'https://www.ncbi.nlm.nih.gov/books/NBK501843/'),
+    ('Shrivastav và cộng sự (1988) – Suppression of puerperal lactation using jasmine flowers (Jasminum sambac) (Ức chế tiết sữa sau sinh bằng hoa nhài)', 'https://pubmed.ncbi.nlm.nih.gov/3214386/'),
+    ('NLM/NIH – LactMed: Chamomile (Hoa cúc La Mã khi cho con bú)', 'https://www.ncbi.nlm.nih.gov/books/NBK501808/'),
+    ('Memorial Sloan Kettering Cancer Center – Lycium (Kỷ tử: thông tin thảo dược và tương tác warfarin)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+    ('Mayo Clinic – Breastfeeding nutrition: Tips for moms (Dinh dưỡng và uống nước khi cho con bú)', 'https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/breastfeeding-nutrition/art-20046912'),
+    ('WHO (2022) – WHO recommendations on maternal and newborn care for a positive postnatal experience (Khuyến nghị chăm sóc mẹ và trẻ sau sinh)', 'https://who.int/publications/i/item/9789240045989'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 24 (kinh-nguyet-sau-sinh-bao-lau-thi-co-lai) -> nguong 38
+NEW_RULES22.append(('n22_me_cho_con_bu', ['lactmed', 'mẹ cho con bú', 'tiết sữa', 'lợi sữa', 'cho con bú', 'tự ý uống'], 38))
+
+# --- bua-sang-du-chat-cho-phu-nu-van-phong ---
+SRC['n22_bua_sang'] = [
+    ('Harvard T.H. Chan School of Public Health – Healthy Eating Plate (Đĩa ăn lành mạnh)', 'https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/'),
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Health Professionals (Nhu cầu sắt và hấp thu sắt)', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+    ('CDC – Women Need 400 micrograms of Folic Acid Every Day (Phụ nữ cần 400 microgam axit folic mỗi ngày)', 'https://www.cdc.gov/ncbddd/folicacid/features/folic-acid.html'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (Khuyến nghị giảm đường tự do)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('Hurrell và cộng sự (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Thức uống chứa polyphenol làm giảm hấp thu sắt không heme)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('WHO – Anaemia fact sheet (Thiếu máu: tờ thông tin)', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+]
+# kwcount: bai nay = 46 | bai khac cao nhat = 13 (lich-uong-tra-ca-gai-leo-cho-nguoi-ban-ron) -> nguong 30
+NEW_RULES22.append(('n22_bua_sang', ['bữa sáng', 'ăn sáng', 'thực đơn 10 phút', 'phụ nữ văn phòng', 'axit folic', 'folate', 'hấp thu sắt', 'chuẩn bị cuối tuần'], 30))
+
+# --- me-chong-nang-dau-va-am-tra-chieu-cuoi ---
+SRC['n22_me_chong_nang_dau'] = [
+    ('WHO (2025) – Social connection linked to improved health and reduced risk of early death (Kết nối xã hội và sức khỏe)', 'https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO – Commission on Social Connection (Ủy ban Kết nối Xã hội của WHO)', 'https://www.who.int/groups/commission-on-social-connection'),
+    ('Utah State University Extension – Effective Communication Skills: "I" Messages and Beyond (Kỹ năng giao tiếp: câu "tôi")', 'https://extension.usu.edu/relationships/research/effective-communication-skills-i-message-and-beyond.php'),
+    ('University of Iowa – Conflict Management: I-Statements (Câu "tôi" trong giải quyết bất đồng)', 'https://conflictmanagement.org.uiowa.edu/i-statements'),
+    ('USPSTF – Osteoporosis to Prevent Fractures: Screening (Khuyến nghị tầm soát loãng xương)', 'https://www.uspreventiveservicestaskforce.org/Page/Document/UpdateSummaryFinal/osteoporosis-screening'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 31 (lam-viec-tu-xa-va-cam-giac-co-don) -> nguong 36
+NEW_RULES22.append(('n22_me_chong_nang_dau', ['mẹ chồng', 'nàng dâu', 'trà chiều', 'câu "tôi"', 'lắng nghe chủ động', 'cô đơn', 'kết nối xã hội', 'nhiều thế hệ'], 36))
+
+
+# ===== cg-lo =====
+# --- tra-ca-gai-diep-ha-chau-vi-the-nao ---
+SRC['n22_vi_dhc'] = [
+    ('BfR (2005) – Boiling water a must for herbal teas (Trà thảo mộc phải pha bằng nước sôi)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('BfR (2013) – Food made from leaves and grasses may contain pathogens (Thực phẩm từ lá, cỏ khô có thể nhiễm vi khuẩn gây bệnh)', 'https://www.bfr.bund.de/en/press-release/food-made-from-leaves-and-grasses-may-contain-pathogens/'),
+    ('University of Illinois Extension – Leftovers (Bảo quản đồ ăn uống đã nấu, quy tắc 2 giờ)', 'https://extension.illinois.edu/food-safety/leftovers'),
+    ('Patel JR và cs. (2011) – Phyllanthus amarus: ethnomedicinal uses, phytochemistry and pharmacology: a review (Tổng quan về diệp hạ châu)', 'https://pubmed.ncbi.nlm.nih.gov/21982793/'),
+    ('NCCIH – Tips: How herbs can interact with medicines (Thảo mộc có thể tương tác với thuốc)', 'https://nccih.nih.gov/health/tips/tips-how-herbs-can-interact-with-medicines'),
+    ('FDA – Aspartame and Other Sweeteners in Food (Chất tạo ngọt trong thực phẩm, gồm steviol glycoside)', 'https://www.fda.gov/food/food-additives-petitions/aspartame-and-other-sweeteners-food'),
+]
+# kwcount: bai nay = 30 | bai khac cao nhat = 8 (uong-tra-ca-gai-leo-luc-nao) -> nguong 19
+NEW_RULES22.append(('n22_vi_dhc', ['đắng nhẹ', 'anh lộc', 'trà cà gai – diệp hạ châu', 'sợ đắng', 'chị thảo', 'đắng như thuốc'], 19))
+
+# --- mun-noi-tiet-mun-do-nong-trong-phan-biet ---
+SRC['n22_mun_noitiet'] = [
+    ('American Academy of Dermatology – Adult acne (Mụn ở người trưởng thành)', 'https://www.aad.org/public/diseases/acne/really-acne/adult-acne'),
+    ('American Academy of Dermatology – Can the right diet get rid of acne? (Chế độ ăn và mụn)', 'https://www.aad.org/public/diseases/acne-and-rosacea/can-the-right-diet-get-rid-of-acne'),
+    ('NHS – Acne (Mụn trứng cá: nguyên nhân, chăm sóc, khi nào đi khám)', 'https://www.nhs.uk/conditions/acne/'),
+    ('WHO – Polycystic ovary syndrome, fact sheet (Hội chứng buồng trứng đa nang)', 'https://www.who.int/news-room/fact-sheets/detail/polycystic-ovary-syndrome'),
+    ('Smith RN và cs. (2007) – A low-glycemic-load diet improves symptoms in acne vulgaris patients: a randomized controlled trial (Chế độ ăn tải đường huyết thấp và mụn)', 'https://pubmed.ncbi.nlm.nih.gov/17616769/'),
+    ('Juhl CR và cs. (2018) – Dairy Intake and Acne Vulgaris: A Systematic Review and Meta-Analysis of 78,529 Children, Adolescents, and Young Adults (Sữa và mụn trứng cá)', 'https://pubmed.ncbi.nlm.nih.gov/30096883/'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 16 (noi-mun-truoc-ky-kinh-cham-soc-da-theo) -> nguong 24
+NEW_RULES22.append(('n22_mun_noitiet', ['mụn nội tiết', 'mụn do nóng trong', 'cằm, quai hàm', 'buồng trứng đa nang', 'bác sĩ da liễu', 'chỉ số đường huyết cao', 'mụn trứng cá', 'c. acnes'], 24))
+
+# --- co-ngot-stevia-co-an-toan-khong ---
+SRC['n22_stevia_antoan'] = [
+    ('FDA – Import Alert 45-06 (Lá cỏ ngọt và chiết xuất thô không phải phụ gia được phê duyệt)', 'https://www.accessdata.fda.gov/cms_IA/importalert_119.html'),
+    ('JECFA/WHO – Steviol glycosides, database entry (ADI 0–4 mg/kg tính theo steviol)', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/267'),
+    ('EFSA (2010) – Scientific Opinion on the safety of steviol glycosides for the proposed uses as a food additive (Đánh giá an toàn steviol glycoside)', 'https://efsa.europa.eu/en/efsajournal/pub/1537'),
+    ('WHO (2023) – WHO advises not to use non-sugar sweeteners for weight control in newly released guideline (Khuyến nghị về chất tạo ngọt không đường)', 'https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline'),
+    ('Anton SD và cs. (2010) – Effects of stevia, aspartame, and sucrose on food intake, satiety, and postprandial glucose and insulin levels (Stevia và đường huyết sau ăn)', 'https://pubmed.ncbi.nlm.nih.gov/20303371/'),
+    ('Kasti AN và cs. (2022) – The Effects of Stevia Consumption on Gut Bacteria: Friend or Foe? (Stevia và vi khuẩn đường ruột)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9028423/'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 17 (co-ngot-stevia-la-gi) -> nguong 25
+NEW_RULES22.append(('n22_stevia_antoan', ['cỏ ngọt có an toàn không', 'steviol glycoside tinh khiết', 'adi 4 mg/kg', 'lá thô', 'chiết xuất thô', 'dị ứng cây họ cúc', 'chất tạo ngọt không đường', 'tính theo steviol'], 25))
+
+
+# ===== xht-a =====
+# --- thien-quet-co-the-truoc-khi-ngu-huong-dan ---
+SRC['n22_body_scan'] = [
+    ('Ong JC và cộng sự (2014) – A randomized controlled trial of mindfulness meditation for chronic insomnia (Thử nghiệm ngẫu nhiên thiền chánh niệm cho mất ngủ mạn tính, tạp chí Sleep)', 'https://pubmed.ncbi.nlm.nih.gov/25142566/'),
+    ('Black DS và cộng sự (2015) – Mindfulness meditation and improvement in sleep quality and daytime impairment among older adults with sleep disturbances (Thiền chánh niệm và chất lượng giấc ngủ ở người cao tuổi, JAMA Internal Medicine)', 'https://pubmed.ncbi.nlm.nih.gov/25686304/'),
+    ('American College of Physicians (2016) – Management of Chronic Insomnia Disorder in Adults (Hướng dẫn lâm sàng xử trí mất ngủ mạn tính ở người trưởng thành, CBT-I là biện pháp ban đầu)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('NCCIH – Mind and Body Practices for Sleep Disorders (Các liệu pháp tâm trí – cơ thể cho rối loạn giấc ngủ: khoa học nói gì)', 'https://www.nccih.nih.gov/health/providers/digest/mind-and-body-practices-for-sleep-disorders'),
+    ('Greater Good Science Center, UC Berkeley – Body Scan Meditation (Hướng dẫn thực hành thiền quét cơ thể)', 'https://ggia.berkeley.edu/practice/body_scan_meditation'),
+    ('Tang NKY và cộng sự (2007) – Sleeping with the enemy: clock monitoring in the maintenance of insomnia (Thói quen canh đồng hồ góp phần duy trì mất ngủ)', 'https://pubmed.ncbi.nlm.nih.gov/16793001/'),
+]
+# kwcount: bai nay = 27 | bai khac cao nhat = 8 (thien-cho-nguoi-ban-ron-bat-dau-tu-3) -> nguong 18
+NEW_RULES22.append(('n22_body_scan', ['quét cơ thể', 'thiền quét', 'kịch bản 20 phút', 'kịch bản 10 phút', 'body scan'], 18))
+
+# --- viet-danh-sach-viec-ngay-mai-giup-ngu-nhanh ---
+SRC['n22_todo_list'] = [
+    ('Scullin MK và cộng sự (2018) – The effects of bedtime writing on difficulty falling asleep: a polysomnographic study comparing to-do lists and completed activity lists (Viết danh sách việc trước giờ ngủ và thời gian vào giấc, J Exp Psychol Gen)', 'https://pubmed.ncbi.nlm.nih.gov/29058942/'),
+    ('Baylor University (2018) – Can Writing Your To-Do\'s Help You to Doze? (Thông cáo của Đại học Baylor về nghiên cứu viết danh sách việc trước khi ngủ)', 'https://news.web.baylor.edu/news/story/2018/can-writing-your-dos-help-you-doze-baylor-study-suggests-jotting-down-tasks-can'),
+    ('Wood AM và cộng sự (2009) – Gratitude influences sleep through the mechanism of pre-sleep cognitions (Lòng biết ơn, suy nghĩ trước khi ngủ và giấc ngủ, J Psychosom Res)', 'https://pubmed.ncbi.nlm.nih.gov/19073292/'),
+    ('Mielenterveystalo (HUS, Phần Lan) – Self-help program for insomnia: Worry time (Chương trình tự giúp cho mất ngủ: giờ lo âu)', 'https://www.mielenterveystalo.fi/en/self-help/self-help-program-insomnia/9-worry-time'),
+    ('American College of Physicians (2016) – ACP Recommends Cognitive Behavioral Therapy as Initial Treatment for Chronic Insomnia (ACP khuyến nghị CBT-I là biện pháp ban đầu cho mất ngủ mạn tính)', 'https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia'),
+    ('NHS – Insomnia (Mất ngủ: triệu chứng, nguyên nhân và khi nào cần gặp bác sĩ)', 'https://www.nhs.uk/conditions/insomnia/'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 14 (nhat-ky-biet-on-truoc-khi-ngu) -> nguong 27
+NEW_RULES22.append(('n22_todo_list', ['danh sách việc', 'việc ngày mai', 'giờ lo âu', 'worry time', 'scullin', 'viết 5 phút', 'ghi chép biết ơn', 'cuốn sổ'], 27))
+
+
+# ===== xht-b =====
+# --- anh-dieu-duong-lam-ca-dem ---
+SRC['n22_dieuduongcadem'] = [
+    ('IARC/WHO (2019) – Night Shift Work, IARC Monographs Volume 124: Q&A (Làm việc ca đêm – xếp nhóm 2A)', 'https://www.iarc.who.int/wp-content/uploads/2019/07/QA_Monographs_Volume124.pdf'),
+    ('Cleveland Clinic – Shift Work Sleep Disorder (Rối loạn giấc ngủ do làm ca)', 'https://my.clevelandclinic.org/health/diseases/12146-shift-work-sleep-disorder'),
+    ('AASM (2025) – New guideline provides recommendations on managing shift work disorder (Hướng dẫn mới về quản lý rối loạn giấc ngủ do làm ca)', 'https://aasm.org/new-guideline-provides-recommendations-on-managing-shift-work-disorder/'),
+    ('NIOSH/CDC – Training for Nurses on Shift Work and Long Work Hours (Đào tạo điều dưỡng về làm ca và giờ làm dài)', 'https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod7/06.html'),
+    ('NIGMS/NIH – Circadian Rhythms (Nhịp sinh học)', 'https://nigms.nih.gov/education/fact-sheets/Pages/Circadian-Rhythms.aspx'),
+    ('Drake C. và cs. (2013) – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (Caffeine uống 0, 3, 6 giờ trước khi ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 41 (lam-ca-dem-ngu-the-nao) -> nguong 52
+NEW_RULES22.append(('n22_dieuduongcadem', ['ca đêm', 'ngủ ban ngày', 'làm ca', 'rối loạn giấc ngủ do làm ca', 'điều dưỡng', 'rèm cản sáng', 'kính râm', 'chợp mắt trước ca'], 52))
+
+# --- sinh-vien-mua-thi-va-tach-tra-cua-me ---
+SRC['n22_muathinamcuoi'] = [
+    ('Yoo S.S. và cs. (2007) – A deficit in the ability to form new human memories without sleep (Suy giảm khả năng hình thành trí nhớ mới khi thiếu ngủ), Nature Neuroscience', 'https://pubmed.ncbi.nlm.nih.gov/17293859/'),
+    ('Diekelmann S., Born J. (2010) – The memory function of sleep (Vai trò của giấc ngủ với trí nhớ), Nature Reviews Neuroscience', 'https://www.nature.com/articles/nrn2762.pdf'),
+    ('Hershner S.D., Chervin R.D. (2014) – Causes and consequences of sleepiness among college students (Nguyên nhân và hậu quả của buồn ngủ ở sinh viên)', 'https://pubmed.ncbi.nlm.nih.gov/25018659/'),
+    ('FDA – Spilling the Beans: How Much Caffeine Is Too Much? (Bao nhiêu caffeine là quá nhiều?)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('EFSA (2015) – Scientific Opinion on the safety of caffeine (Ý kiến khoa học về an toàn của caffeine)', 'https://efsa.europa.eu/en/efsajournal/pub/4102'),
+    ('NHS – Student stress (Căng thẳng ở sinh viên)', 'https://www.nhs.uk/conditions/stress-anxiety-depression/student-stress/'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 28 (co-sinh-vien-nam-ba-va-mua-thi-thuc) -> nguong 33
+NEW_RULES22.append(('n22_muathinamcuoi', ['mùa thi', 'khóa luận', 'ôn thi', 'sinh viên năm cuối', 'thức khuya ôn thi', 'củng cố trí nhớ', 'nước tăng lực', 'phòng tư vấn tâm lý'], 33))
+
+
+# ===== dta =====
+# --- khi-nao-can-gap-chuyen-gia-tam-ly ---
+SRC['n22_gapchuyengia'] = [
+    ('WHO (2025) – Over a billion people living with mental health conditions – services require urgent scale-up (Hơn một tỷ người sống chung với vấn đề sức khỏe tâm thần)', 'https://www.who.int/news/item/02-09-2025-over-a-billion-people-living-with-mental-health-conditions-services-require-urgent-scale-up'),
+    ('WHO – Mental disorders, fact sheet (Rối loạn tâm thần: cứ 8 người có 1 người mắc)', 'https://www.who.int/mediacentre/factsheets/fs396/en/'),
+    ('WHO – Depressive disorder (depression), fact sheet (Trầm cảm: dấu hiệu và mốc hai tuần)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Depression'),
+    ('NIMH – Tips for Talking With Your Health Care Provider About Your Mental Health (Cách trao đổi với người chăm sóc sức khỏe về sức khỏe tâm thần)', 'https://www.nimh.nih.gov/health/publications/tips-for-talking-with-your-health-care-provider'),
+    ('American Psychological Association – Psychotherapy professionals (Phân biệt các nhóm chuyên gia tâm lý, tâm thần)', 'https://www.apa.org/ptsd-guideline/patients-and-families/psychotherapy-professionals'),
+    ('Quốc hội (2023) – Luật số 15/2023/QH15 (chức danh tâm lý lâm sàng phải có giấy phép hành nghề)', 'https://luatvietnam.vn/y-te/luat-15-2023-qh15-242305-d1.html'),
+]
+# kwcount: bai nay = 30 | bai khac cao nhat = 8 (mat-ngu-va-tram-cam-con-ga-va-qua) -> nguong 19
+NEW_RULES22.append(('n22_gapchuyengia', ['chuyên gia tâm lý', 'nhà tâm lý lâm sàng', 'chuyên viên tham vấn', 'bác sĩ chuyên khoa tâm thần', 'buổi gặp đầu tiên', 'tìm hỗ trợ', 'liệu pháp tâm lý', 'ý nghĩ làm hại bản thân'], 19))
+
+# --- tam-sen-uong-ban-ngay-co-buon-ngu-khong ---
+SRC['n22_tamsenbanngay'] = [
+    ('Journal of Ethnopharmacology (2021) – Plumula Nelumbinis: A review of traditional uses, phytochemistry, pharmacology, pharmacokinetics and safety (Tổng quan về tâm sen)', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Biomolecules (2025) – Pharmacological Potential and Mechanisms of Bisbenzylisoquinoline Alkaloids from Lotus Seed Embryos (Alkaloid neferine, liensinine, isoliensinine từ tâm sen)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12562030/'),
+    ('Yen và cộng sự, Nutrients (2020) – Potential Risk of Higenamine Misuse in Sports: Evaluation of Lotus Plumule Extract Products and a Human Study (Higenamine trong tâm sen và xét nghiệm doping)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070534/'),
+    ('Higenamine in Plants as a Source of Unintentional Doping (Higenamine trong thực vật – nguồn doping ngoài ý muốn)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8838985/'),
+    ('Nelumbo nucifera promotes non-rapid eye movement sleep by regulating GABAergic receptors in rat model (Chiết xuất sen và giấc ngủ trên chuột cống)', 'https://ouci.dntb.gov.ua/works/45EYzr24'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 30 (tam-sen-co-tac-dung-gi) -> nguong 36
+NEW_RULES22.append(('n22_tamsenbanngay', ['tâm sen ban ngày', 'buồn ngủ ban ngày', 'higenamine', 'neferine', 'liensinine', 'tâm sen và caffeine', 'lái xe', 'liên tâm'], 36))
+
+RULES[:0] = NEW_RULES22

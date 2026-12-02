@@ -357,29 +357,29 @@ night	product	kind	cat	slug	title	status
 21	duong-nhan	moi	cam-nang	tay-chan-lanh-o-phu-nu-tre	Tay chân lạnh ở phụ nữ trẻ: nguyên nhân và khi nào lưu ý	done 2026-12-02 01:40
 21	duong-nhan	moi	cau-chuyen	co-phat-thanh-vien-day-tu-4-gio-sang	Cô phát thanh viên dậy từ 4 giờ sáng	done 2026-12-02 01:40
 21	ca-gai-diep-ha-chau	moi	cam-nang	mat-ngu-thuc-khuya-va-nhip-sinh-hoc-cua	Mất ngủ, thức khuya và nhịp sinh học của gan	done 2026-12-02 01:40
-21	ca-gai-diep-ha-chau	viet-lai	san-pham	tra-ca-gai-diep-ha-chau-vi-the-nao	Trà Cà Gai – Diệp Hạ Châu vị thế nào? Có đắng không, ai uống được?	todo
-21	ca-gai-diep-ha-chau	moi	cam-nang	mun-noi-tiet-mun-do-nong-trong-phan-biet	Mụn nội tiết, mụn do nóng trong: phân biệt và chăm sóc	todo
+21	ca-gai-diep-ha-chau	viet-lai	san-pham	tra-ca-gai-diep-ha-chau-vi-the-nao	Trà Cà Gai – Diệp Hạ Châu vị thế nào? Có đắng không, ai uống được?	done 2026-12-03 01:38
+21	ca-gai-diep-ha-chau	moi	cam-nang	mun-noi-tiet-mun-do-nong-trong-phan-biet	Mụn nội tiết, mụn do nóng trong: phân biệt và chăm sóc	done 2026-12-03 01:38
 21	nam-vuong	moi	cam-nang	lanh-lung-moi-goi-theo-quan-niem-phuong-dong	Lạnh lưng, mỏi gối theo quan niệm phương Đông	done 2026-12-01 01:39
 21	nam-vuong	viet-lai	san-pham	tang-tra-nam-vuong-dip-nao	Tặng Trà Nam Vương dịp nào? Gợi ý lời nhắn ý nghĩa cho bố, chồng, đối tác	done 2026-12-01 01:39
 21	nam-vuong	moi	cam-nang	than-am-hu-than-duong-hu-hieu-dung-de	Thận âm hư, thận dương hư: hiểu đúng để không lạm dụng thuốc bổ	done 2026-12-01 01:39
 21	xau-ho-tim-tam-sen	moi	cam-nang	tieng-on-trang-co-giup-ngu-ngon-khong	Tiếng ồn trắng có giúp ngủ ngon không	done 2026-12-02 01:40
 21	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	chi-lan-ke-toan-mua-quyet-toan	Chị Lan kế toán và mùa quyết toán thuế	done 2026-12-02 01:40
-21	xau-ho-tim-tam-sen	moi	cam-nang	thien-quet-co-the-truoc-khi-ngu-huong-dan	Thiền quét cơ thể trước khi ngủ: hướng dẫn chi tiết	todo
+21	xau-ho-tim-tam-sen	moi	cam-nang	thien-quet-co-the-truoc-khi-ngu-huong-dan	Thiền quét cơ thể trước khi ngủ: hướng dẫn chi tiết	done 2026-12-03 01:38
 21	ngay-dau-ve	moi	cam-nang	an-do-lanh-khi-den-thang-khoa-hoc-noi	Ăn đồ lạnh khi đến tháng: khoa học nói gì	done 2026-12-02 01:40
 21	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-uong-luc-nao	Trà Ngày Dâu Về uống lúc nào, uống mấy ngày là hợp lý?	done 2026-12-02 01:40
 21	la-oi-mix-la-sen	moi	cam-nang	men-vi-sinh-va-he-vi-sinh-duong-ruot	Men vi sinh và hệ vi sinh đường ruột	done 2026-12-02 01:40
-21	la-oi-mix-la-sen	viet-lai	thao-moc	co-ngot-stevia-co-an-toan-khong	Cỏ ngọt (stevia) có an toàn không? Ai dùng được?	todo
-21	duong-tam-an	moi	cam-nang	khi-nao-can-gap-chuyen-gia-tam-ly	Khi nào cần gặp chuyên gia tâm lý	todo
-21	duong-tam-an	viet-lai	thao-moc	tam-sen-uong-ban-ngay-co-buon-ngu-khong	Uống tâm sen ban ngày có buồn ngủ không?	todo
-22	duong-nhan	moi	san-pham	me-sau-sinh-dang-cho-con-bu-co-uong	Mẹ sau sinh, đang cho con bú có uống Trà Dưỡng Nhan được không	todo
-22	duong-nhan	moi	cam-nang	bua-sang-du-chat-cho-phu-nu-van-phong	Bữa sáng đủ chất cho phụ nữ văn phòng bận rộn	todo
-22	duong-nhan	moi	cau-chuyen	me-chong-nang-dau-va-am-tra-chieu-cuoi	Mẹ chồng, nàng dâu và ấm trà chiều cuối tuần	todo
+21	la-oi-mix-la-sen	viet-lai	thao-moc	co-ngot-stevia-co-an-toan-khong	Cỏ ngọt (stevia) có an toàn không? Ai dùng được?	done 2026-12-03 01:38
+21	duong-tam-an	moi	cam-nang	khi-nao-can-gap-chuyen-gia-tam-ly	Khi nào cần gặp chuyên gia tâm lý	done 2026-12-03 01:38
+21	duong-tam-an	viet-lai	thao-moc	tam-sen-uong-ban-ngay-co-buon-ngu-khong	Uống tâm sen ban ngày có buồn ngủ không?	done 2026-12-03 01:38
+22	duong-nhan	moi	san-pham	me-sau-sinh-dang-cho-con-bu-co-uong	Mẹ sau sinh, đang cho con bú có uống Trà Dưỡng Nhan được không	done 2026-12-03 01:38
+22	duong-nhan	moi	cam-nang	bua-sang-du-chat-cho-phu-nu-van-phong	Bữa sáng đủ chất cho phụ nữ văn phòng bận rộn	done 2026-12-03 01:38
+22	duong-nhan	moi	cau-chuyen	me-chong-nang-dau-va-am-tra-chieu-cuoi	Mẹ chồng, nàng dâu và ấm trà chiều cuối tuần	done 2026-12-03 01:38
 22	nam-vuong	viet-lai	san-pham	tra-nam-vuong-vi-the-nao	Trà Nam Vương vị thế nào? Mẹo pha cho ngon	done 2026-12-02 01:40
 22	nam-vuong	moi	cam-nang	vi-sao-khong-nen-tu-mua-thuoc-tang-cuong	"Vì sao không nên tự mua thuốc ""bổ"" cho nam giới trôi nổi"	done 2026-12-02 01:40
 22	nam-vuong	viet-lai	san-pham	thay-ruou-thuoc-bang-tra	Thay rượu thuốc bằng trà: chuyện của những người đàn ông muốn sống khỏe	done 2026-12-02 01:40
-22	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	anh-dieu-duong-lam-ca-dem	Anh điều dưỡng ca đêm và giấc ngủ giữa ban ngày	todo
-22	xau-ho-tim-tam-sen	moi	cam-nang	viet-danh-sach-viec-ngay-mai-giup-ngu-nhanh	Viết danh sách việc ngày mai giúp ngủ nhanh hơn	todo
-22	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	sinh-vien-mua-thi-va-tach-tra-cua-me	Mùa thi năm cuối và tách trà mẹ gửi lên thành phố	todo
+22	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	anh-dieu-duong-lam-ca-dem	Anh điều dưỡng ca đêm và giấc ngủ giữa ban ngày	done 2026-12-03 01:38
+22	xau-ho-tim-tam-sen	moi	cam-nang	viet-danh-sach-viec-ngay-mai-giup-ngu-nhanh	Viết danh sách việc ngày mai giúp ngủ nhanh hơn	done 2026-12-03 01:38
+22	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	sinh-vien-mua-thi-va-tach-tra-cua-me	Mùa thi năm cuối và tách trà mẹ gửi lên thành phố	done 2026-12-03 01:38
 22	ngay-dau-ve	moi	cam-nang	uong-tra-khi-den-thang-loai-nao-nen-loai	Uống trà khi đến tháng: loại nào nên, loại nào tránh	todo
 22	ngay-dau-ve	viet-lai	san-pham	gia-tra-ngay-dau-ve	Giá Trà Ngày Dâu Về bao nhiêu? Một hộp dùng được bao lâu?	todo
 22	ngay-dau-ve	moi	cam-nang	gung-va-dau-bung-kinh-cac-nghien-cuu-lam	Gừng và đau bụng kinh: các nghiên cứu lâm sàng	todo
@@ -422,7 +422,7 @@ night	product	kind	cat	slug	title	status
 24	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chi-van-va-nhung-bua-com-khach	"Chị Vân và những bữa cơm khách của chồng: ""Thương anh thì nói khéo"""	todo
 24	ca-gai-diep-ha-chau	moi	cam-nang	uong-nuoc-gi-giai-nhiet-mua-he-cho-ca	Uống nước gì giải nhiệt mùa hè cho cả nhà	todo
 24	nam-vuong	moi	cam-nang	dan-ong-lam-van-phong-10-thoi-quen-giu	Đàn ông làm văn phòng: 10 thói quen giữ lưng khỏe	done 2026-12-02 01:40
-24	nam-vuong	viet-lai	cau-chuyen	chi-van-anh-hieu-tuoi-45	"""Anh mệt, em biết"": chuyện vợ chồng chị Vân – anh Hiếu tuổi 45"	todo
+24	nam-vuong	viet-lai	cau-chuyen	chi-van-anh-hieu-tuoi-45	"""Anh mệt, em biết"": chuyện vợ chồng chị Vân – anh Hiếu tuổi 45"	done 2026-12-03 01:38
 24	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	co-chu-quan-ca-phe-mat-ngu	Cô chủ quán cà phê bị mất ngủ vì… cà phê	todo
 24	xau-ho-tim-tam-sen	moi	cam-nang	lac-tien-trong-nghien-cuu-hien-dai-bang-chung	Lạc tiên trong nghiên cứu hiện đại: bằng chứng an thần	todo
 25	duong-nhan	moi	cam-nang	ca-phe-sua-da-va-duong	Cà phê sữa đá và đường: uống thế nào cho hợp lý	todo
@@ -437,8 +437,8 @@ night	product	kind	cat	slug	title	status
 25	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	bo-toi-va-chai-ruou-thuoc	Bố tôi và chai rượu ngâm trong góc bếp	todo
 25	ca-gai-diep-ha-chau	moi	cam-nang	nuoc-mat-dan-gian-viet-nam-rau-ngo-rau	Nước mát dân gian Việt Nam: râu ngô, rau má, mã đề, cà gai leo	todo
 25	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chang-trai-startup-thuc-khuya	Minh – chàng trai startup và những đêm 3 giờ sáng	todo
-25	nam-vuong	moi	cam-nang	ngam-chan-thao-duoc-cho-nam-gioi-cach-lam	Ngâm chân thảo dược cho nam giới: cách làm đúng	todo
-25	nam-vuong	viet-lai	cau-chuyen	anh-chi-hoa-mai-va-cuoc-tro-chuyen	Anh Hòa – chị Mai và cuộc trò chuyện họ né tránh suốt 5 năm	todo
+25	nam-vuong	moi	cam-nang	ngam-chan-thao-duoc-cho-nam-gioi-cach-lam	Ngâm chân thảo dược cho nam giới: cách làm đúng	done 2026-12-03 01:38
+25	nam-vuong	viet-lai	cau-chuyen	anh-chi-hoa-mai-va-cuoc-tro-chuyen	Anh Hòa – chị Mai và cuộc trò chuyện họ né tránh suốt 5 năm	done 2026-12-03 01:38
 25	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	vo-chong-va-chiec-dien-thoai-tren-giuong	Vợ chồng và chiếc điện thoại trên giường	todo
 25	xau-ho-tim-tam-sen	moi	cam-nang	tam-sen-hat-sen-ngo-sen-khac-nhau-the	Tâm sen, hạt sen, ngó sen: khác nhau thế nào	todo
 25	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-va-tra-gung-thuong	Trà Ngày Dâu Về khác gì trà gừng thông thường?	todo
@@ -452,9 +452,9 @@ night	product	kind	cat	slug	title	status
 26	ca-gai-diep-ha-chau	moi	cam-nang	tiec-cuoi-nam-lich-cham-soc-co-the-30	Tiệc cuối năm: lịch chăm sóc cơ thể 30 ngày	todo
 26	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	me-chong-va-am-nuoc-la	Mẹ chồng tôi và ấm nước lá mỗi sáng	todo
 26	ca-gai-diep-ha-chau	moi	cau-chuyen	nguoi-hay-tiep-khach-nen-kham-suc-khoe-dinh	Người hay tiếp khách nên khám sức khỏe định kỳ những gì	todo
-26	nam-vuong	moi	cam-nang	mua-dong-dan-ong-nen-an-gi-giu-am	Mùa đông, đàn ông nên ăn gì giữ ấm	todo
-26	nam-vuong	viet-lai	cau-chuyen	chong-toi-khong-chiu-di-kham	"""Chồng tôi không chịu đi khám"" – chị Thu đã làm gì?"	todo
-26	nam-vuong	moi	cam-nang	dan-ong-it-tam-su-nhan-biet-tram-cam	Đàn ông ít tâm sự: nhận biết trầm cảm ở nam giới	todo
+26	nam-vuong	moi	cam-nang	mua-dong-dan-ong-nen-an-gi-giu-am	Mùa đông, đàn ông nên ăn gì giữ ấm	done 2026-12-03 01:38
+26	nam-vuong	viet-lai	cau-chuyen	chong-toi-khong-chiu-di-kham	"""Chồng tôi không chịu đi khám"" – chị Thu đã làm gì?"	done 2026-12-03 01:38
+26	nam-vuong	moi	cam-nang	dan-ong-it-tam-su-nhan-biet-tram-cam	Đàn ông ít tâm sự: nhận biết trầm cảm ở nam giới	done 2026-12-03 01:38
 26	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	nguoi-me-lo-cho-con-du-hoc	Người mẹ thao thức vì con đi du học xa	todo
 26	xau-ho-tim-tam-sen	moi	cam-nang	cay-xau-ho-trinh-nu-trong-dan-gian-va	Cây xấu hổ (trinh nữ) trong dân gian và nghiên cứu	todo
 26	ngay-dau-ve	viet-lai	san-pham	ngay-dau-ve-ket-hop-duong-tam-an	Kết hợp Trà Ngày Dâu Về và Trà Dưỡng Tâm An cho tháng nhẹ nhàng	todo

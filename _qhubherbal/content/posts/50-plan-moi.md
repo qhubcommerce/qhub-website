@@ -2621,3 +2621,125 @@ products: la-oi-mix-la-sen
 Hiểu đúng về men vi sinh và hệ vi sinh đường ruột.
 
 [[buy:la-oi-mix-la-sen]]
+
++++
+slug: mun-noi-tiet-mun-do-nong-trong-phan-biet
+title: Mụn nội tiết, mụn do nóng trong: phân biệt và chăm sóc
+desc: Mụn nội tiết và mụn "do nóng trong" khác nhau thế nào: vị trí, thời điểm, nguyên nhân theo y học hiện đại và quan niệm phương Đông, cách chăm sóc và khi nào cần gặp bác sĩ da liễu.
+cat: cam-nang
+date: 2026-12-03
+products: ca-gai-diep-ha-chau
++++
+Phân biệt mụn nội tiết và mụn "nóng trong", chăm sóc đúng cách.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: thien-quet-co-the-truoc-khi-ngu-huong-dan
+title: Thiền quét cơ thể trước khi ngủ: hướng dẫn chi tiết
+desc: Thiền quét cơ thể (body scan) trước khi ngủ: cách làm từng bước 10–20 phút, bằng chứng nghiên cứu về chánh niệm và giấc ngủ, lỗi hay gặp và khi nào mất ngủ cần đi khám.
+cat: cam-nang
+date: 2026-12-03
+products: xau-ho-tim-tam-sen
++++
+Hướng dẫn thiền quét cơ thể trước giờ ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: khi-nao-can-gap-chuyen-gia-tam-ly
+title: Khi nào cần gặp chuyên gia tâm lý? Dấu hiệu nên tìm hỗ trợ
+seo_title: Khi nào cần gặp chuyên gia tâm lý?
+desc: Khi nào cần gặp chuyên gia tâm lý: dấu hiệu căng thẳng, lo âu, trầm cảm kéo dài; khác nhau giữa nhà tâm lý và bác sĩ tâm thần; chuẩn bị buổi gặp đầu tiên và nơi tìm hỗ trợ.
+cat: cam-nang
+date: 2026-12-03
+products: duong-tam-an
++++
+Dấu hiệu nên tìm đến chuyên gia tâm lý và cách bắt đầu.
+
+[[buy:duong-tam-an]]
+
++++
+slug: me-sau-sinh-dang-cho-con-bu-co-uong
+title: Mẹ sau sinh, đang cho con bú có uống Trà Dưỡng Nhan được không?
+seo_title: Mẹ cho con bú có uống Trà Dưỡng Nhan được không?
+desc: Mẹ sau sinh, đang cho con bú có nên uống Trà Dưỡng Nhan? Phân tích từng vị theo dữ liệu an toàn khi cho con bú, vì sao cần hỏi bác sĩ trước, và thức uống ấm phù hợp giai đoạn này.
+cat: san-pham
+date: 2026-12-03
+products: duong-nhan
++++
+Mẹ đang cho con bú và câu hỏi về Trà Dưỡng Nhan.
+
+[[buy:duong-nhan]]
+
++++
+slug: bua-sang-du-chat-cho-phu-nu-van-phong
+title: Bữa sáng đủ chất cho phụ nữ văn phòng bận rộn
+desc: Bữa sáng đủ chất cho phụ nữ văn phòng: công thức đĩa ăn cân đối, 10 thực đơn 10 phút, chuẩn bị trước cuối tuần, đồ uống không đường thay trà sữa và lỗi bữa sáng hay gặp.
+cat: cam-nang
+date: 2026-12-03
+products: duong-nhan
++++
+Bữa sáng nhanh, đủ chất cho phụ nữ đi làm.
+
+[[buy:duong-nhan]]
+
++++
+slug: me-chong-nang-dau-va-am-tra-chieu-cuoi
+title: Mẹ chồng, nàng dâu và ấm trà chiều cuối tuần
+desc: Câu chuyện minh họa về mẹ chồng và nàng dâu tìm được tiếng nói chung bên ấm trà chiều cuối tuần, kèm gợi ý giao tiếp trong gia đình nhiều thế hệ và cách giữ phút riêng cho mình.
+cat: cau-chuyen
+date: 2026-12-03
+products: duong-nhan
++++
+Ấm trà chiều cuối tuần của hai thế hệ phụ nữ.
+
+[[buy:duong-nhan]]
+
++++
+slug: viet-danh-sach-viec-ngay-mai-giup-ngu-nhanh
+title: Viết danh sách việc ngày mai giúp ngủ nhanh hơn?
+desc: Viết danh sách việc ngày mai trước khi ngủ có giúp vào giấc nhanh hơn: nghiên cứu Scullin 2018, cách viết 5 phút, mẫu danh sách, "giờ lo âu" và khi nào mất ngủ cần đi khám.
+cat: cam-nang
+date: 2026-12-03
+products: xau-ho-tim-tam-sen
++++
+Năm phút viết danh sách việc trước giờ ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: ngam-chan-thao-duoc-cho-nam-gioi-cach-lam
+title: Ngâm chân thảo dược cho nam giới: cách làm đúng
+desc: Ngâm chân thảo dược cho nam giới: nhiệt độ, thời gian, các vị quen dùng như gừng, ngải cứu, muối; ai không nên ngâm (tiểu đường, suy tĩnh mạch) và cách kết hợp với nếp ngủ tốt.
+cat: cam-nang
+date: 2026-12-03
+products: nam-vuong
++++
+Cách ngâm chân thảo dược an toàn cho cánh mày râu.
+
+[[buy:nam-vuong]]
+
++++
+slug: mua-dong-dan-ong-nen-an-gi-giu-am
+title: Mùa đông, đàn ông nên ăn gì giữ ấm?
+desc: Mùa đông đàn ông nên ăn gì để giữ ấm: vì sao cơ thể thấy lạnh, nhóm thực phẩm và món ăn gợi ý, rượu không làm ấm như ta tưởng, thực đơn mẫu một tuần và lưu ý cho người có bệnh nền.
+cat: cam-nang
+date: 2026-12-03
+products: nam-vuong
++++
+Ăn gì cho ấm người khi trời lạnh.
+
+[[buy:nam-vuong]]
+
++++
+slug: dan-ong-it-tam-su-nhan-biet-tram-cam
+title: Đàn ông ít tâm sự: nhận biết trầm cảm ở nam giới
+desc: Trầm cảm ở nam giới thường biểu hiện qua cáu gắt, làm việc quá sức, rượu bia thay vì buồn bã. Dấu hiệu nhận biết, cách mở lời với chồng, bố và nơi tìm hỗ trợ chuyên môn.
+cat: cam-nang
+date: 2026-12-03
+products: nam-vuong
++++
+Nhận biết trầm cảm ở đàn ông ít nói.
+
+[[buy:nam-vuong]]

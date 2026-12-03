@@ -2743,3 +2743,124 @@ products: nam-vuong
 Nhận biết trầm cảm ở đàn ông ít nói.
 
 [[buy:nam-vuong]]
+
++++
+slug: noi-me-day-khi-troi-nong-nguyen-nhan-va
+title: Nổi mề đay khi trời nóng: nguyên nhân và cách xử lý
+desc: Nổi mề đay khi trời nóng, đổ mồ hôi: phân biệt mày đay do nhiệt (cholinergic), rôm sảy và dị ứng; cách xử lý tại nhà, phòng tránh và dấu hiệu phải đi cấp cứu ngay.
+cat: cam-nang
+date: 2026-12-04
+products: ca-gai-diep-ha-chau
++++
+Hiểu đúng mề đay do nóng và khi nào cần đi khám.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tra-duong-tam-an-uong-gio-nao-trong-ngay
+title: Trà Dưỡng Tâm An uống giờ nào trong ngày là hợp lý?
+desc: Trà Dưỡng Tâm An uống giờ nào trong ngày là hợp lý: gợi ý khung giờ chiều tối, cách pha, lượng nước buổi tối, ai cần hỏi bác sĩ và vì sao trà không thay cho nếp ngủ lành mạnh.
+cat: san-pham
+date: 2026-12-04
+products: duong-tam-an
++++
+Gợi ý khung giờ uống Trà Dưỡng Tâm An theo nhịp sinh hoạt.
+
+[[buy:duong-tam-an]]
+
++++
+slug: chat-xo-hoa-tan-va-khong-hoa-tan
+title: Chất xơ hòa tan và không hòa tan khác nhau thế nào?
+desc: Chất xơ hòa tan và không hòa tan khác nhau ra sao, có trong thực phẩm nào, mỗi ngày cần bao nhiêu gam, cách tăng chất xơ không bị đầy hơi và ai cần hỏi bác sĩ trước.
+cat: cam-nang
+date: 2026-12-04
+products: la-oi-mix-la-sen
++++
+Phân biệt hai loại chất xơ và cách ăn đủ mỗi ngày.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: gung-va-dau-bung-kinh-cac-nghien-cuu-lam
+title: Gừng và đau bụng kinh: các nghiên cứu lâm sàng nói gì
+desc: Gừng và đau bụng kinh: các thử nghiệm lâm sàng, tổng quan hệ thống nói gì về liều, thời điểm, giới hạn bằng chứng; ai không nên dùng gừng liều cao và khi nào cần đi khám phụ khoa.
+cat: cam-nang
+date: 2026-12-04
+products: ngay-dau-ve
++++
+Đọc đúng bằng chứng về gừng và đau bụng kinh.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: uong-tra-khi-den-thang-loai-nao-nen-loai
+title: Uống trà khi đến tháng: loại nào nên, loại nào tránh
+desc: Uống trà khi đến tháng: trà có caffeine, trà thảo mộc ấm, trà lạnh nhiều đường khác nhau thế nào; vị nào cần thận trọng khi ra kinh nhiều, dùng thuốc chống đông và khi nào nên đi khám.
+cat: cam-nang
+date: 2026-12-04
+products: ngay-dau-ve
++++
+Chọn đồ uống phù hợp trong những ngày hành kinh.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: bua-phu-lanh-manh-thay-tra-sua-va-banh
+title: Bữa phụ lành mạnh thay trà sữa và bánh ngọt
+desc: Bữa phụ lành mạnh thay trà sữa và bánh ngọt: vì sao 3–4 giờ chiều hay thèm ngọt, lượng đường trong một ly trà sữa, 20 gợi ý bữa phụ dưới 200 kcal và cách đổi thói quen bền vững.
+cat: cam-nang
+date: 2026-12-04
+products: duong-nhan
++++
+Gợi ý bữa phụ buổi chiều ít đường, dễ chuẩn bị.
+
+[[buy:duong-nhan]]
+
++++
+slug: tra-duong-nhan-cho-hoc-sinh-sinh-vien
+title: Trà Dưỡng Nhan cho học sinh, sinh viên: có nên dùng?
+seo_title: Trà Dưỡng Nhan cho sinh viên: có nên dùng?
+desc: Trà Dưỡng Nhan cho học sinh, sinh viên: thành phần, ai nên hỏi phụ huynh và bác sĩ trước, cách dùng thay ly trà sữa mùa thi, giới hạn đường cho tuổi teen và những điều trà không làm được.
+cat: san-pham
+date: 2026-12-04
+products: duong-nhan
++++
+Có nên dùng Trà Dưỡng Nhan ở tuổi đi học.
+
+[[buy:duong-nhan]]
+
++++
+slug: uong-tra-duong-nhan-bao-lau-thi-cam-nhan
+title: Uống Trà Dưỡng Nhan bao lâu thì cảm nhận được?
+desc: Uống Trà Dưỡng Nhan bao lâu thì cảm nhận được? Nói thật về kỳ vọng: trà là thức uống hương hoa không đường, không làm đẹp da; điều bạn cảm nhận được là hương vị và thói quen mới.
+cat: san-pham
+date: 2026-12-04
+products: duong-nhan
++++
+Kỳ vọng đúng khi bắt đầu uống Trà Dưỡng Nhan.
+
+[[buy:duong-nhan]]
+
++++
+slug: ngu-ngay-va-ngung-tho-khi-ngu-o-nam
+title: Ngủ ngáy và ngưng thở khi ngủ ở nam giới
+desc: Ngủ ngáy và ngưng thở khi ngủ ở nam giới: vì sao đàn ông trung niên dễ mắc, dấu hiệu vợ nhận ra trước, đo đa ký giấc ngủ, rượu bia, cân nặng và khi nào cần đi khám ngay.
+cat: cam-nang
+date: 2026-12-04
+products: nam-vuong
++++
+Nhận biết ngưng thở khi ngủ ở đàn ông.
+
+[[buy:nam-vuong]]
+
++++
+slug: benh-gut-o-nam-gioi-an-uong-va-ruou
+title: Bệnh gút ở nam giới: ăn uống và rượu bia
+desc: Bệnh gút ở nam giới: vì sao đàn ông trung niên dễ mắc, axit uric, bia rượu, nội tạng, nước ngọt có fructose ảnh hưởng thế nào, thực đơn gợi ý và khi nào phải đi khám ngay.
+cat: cam-nang
+date: 2026-12-04
+products: nam-vuong
++++
+Ăn uống và rượu bia với người bệnh gút.
+
+[[buy:nam-vuong]]

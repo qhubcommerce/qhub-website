@@ -3916,3 +3916,219 @@ SRC['n22_tamsenbanngay'] = [
 NEW_RULES22.append(('n22_tamsenbanngay', ['tâm sen ban ngày', 'buồn ngủ ban ngày', 'higenamine', 'neferine', 'liensinine', 'tâm sen và caffeine', 'lái xe', 'liên tâm'], 36))
 
 RULES[:0] = NEW_RULES22
+
+
+# Đêm 23 (04/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES23 = []
+
+# ===== nva =====
+# --- ngu-ngay-va-ngung-tho-khi-ngu-o-nam ---
+SRC['n23_ngungthonam'] = [
+    ('Peppard và cộng sự (2013), American Journal of Epidemiology – Increased prevalence of sleep-disordered breathing in adults (tỷ lệ rối loạn thở khi ngủ ở nam cao hơn nữ, Wisconsin Sleep Cohort)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3639722/'),
+    ('Bixler và cộng sự (2001) – Prevalence of sleep-disordered breathing in women: effects of gender (khác biệt giới và vai trò mãn kinh)', 'https://pubmed.ncbi.nlm.nih.gov/11254512/'),
+    ('Simou và cộng sự (2018), Sleep Medicine – Alcohol and the risk of sleep apnoea: a systematic review and meta-analysis (rượu và nguy cơ ngưng thở khi ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5840512'),
+    ('Logan và cộng sự (2001) – High prevalence of unrecognized sleep apnoea in drug-resistant hypertension (ngưng thở khi ngủ ở người tăng huyết áp kháng trị)', 'https://pubmed.ncbi.nlm.nih.gov/11725173/'),
+    ('Tregear và cộng sự (2010), Sleep – CPAP reduces risk of motor vehicle crash among drivers with obstructive sleep apnea (CPAP và nguy cơ tai nạn giao thông)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2941424'),
+    ('AASM (2017) – Clinical practice guideline for diagnostic testing for adult obstructive sleep apnea (hướng dẫn đo đa ký giấc ngủ, đo tại nhà)', 'https://aasm.org/wp-content/uploads/2017/07/diagnostic-testing-OSA.pdf'),
+]
+# kwcount: bai nay = 78 | bai khac cao nhat = 61 (ngu-ngay-ngung-tho-khi-ngu-dau-hieu-can) -> nguong 70
+NEW_RULES23.append(('n23_ngungthonam', ['ngưng thở khi ngủ', 'ngáy', 'đa ký giấc ngủ', 'cpap', 'vòng cổ', 'nam giới', 'đàn ông', 'quãng ngừng thở'], 70))
+# --- anh-tai-xe-cong-nghe-moi-lung ---
+SRC['n23_taixecongnghe'] = [
+    ('Burström, Nilsson, Wahlström (2015), Int Arch Occup Environ Health – Whole-body vibration and the risk of low back pain and sciatica: a systematic review and meta-analysis (rung toàn thân và đau thắt lưng)', 'https://pubmed.ncbi.nlm.nih.gov/25142739/'),
+    ('Joseph và cộng sự (2020), Journal of Occupational Health – Prevalence of musculoskeletal pain among professional drivers: A systematic review (đau cơ xương ở tài xế chuyên nghiệp)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7434558/'),
+    ('Prevalence and factors associated with low back pain among motorcycle drivers in Porto-Novo, Benin (đau thắt lưng ở người chạy xe máy chở khách)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6560951/'),
+    ('NHS Scotland – Serious lumbar spine conditions (dấu hiệu cờ đỏ của đau thắt lưng)', 'https://www.rightdecisions.scot.nhs.uk/msk-pathways/spine-pathways/lumbar-spine-pathways/supporting-information-on-relevant-conditions/serious-lumbar-spine-conditions'),
+    ('NHTSA – Drowsy Driving (buồn ngủ khi lái xe)', 'https://www.nhtsa.gov/risky-driving/drowsy-driving'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (giới hạn caffeine 400 mg/ngày)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+]
+# kwcount: bai nay = 36 | bai khac cao nhat = 20 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 28
+NEW_RULES23.append(('n23_taixecongnghe', ['tài xế', 'yên xe', 'cuốc xe', 'rung toàn thân', 'chạy xe', 'giãn cơ', 'nước tăng lực', 'xe công nghệ'], 28))
+# --- nguoi-cha-lam-xay-dung ---
+SRC['n23_chathoxay'] = [
+    ('CDC/NIOSH – Heat-related Illnesses (bệnh do nóng ở người lao động: dấu hiệu, sơ cứu)', 'https://www.cdc.gov/niosh/heat-stress/about/illnesses.html'),
+    ('CDC/NIOSH – Revised NIOSH Lifting Equation (phương trình nâng vật của NIOSH)', 'https://cdc.gov/niosh/ergonomics/about/RNLE.html'),
+    ('Texas Department of Insurance / OSHA – OSHA Fatal Four (bốn nguyên nhân tử vong hàng đầu trong xây dựng)', 'https://tdi.texas.gov/tips/safety/oshafatal4.html'),
+    ('WHO Châu Âu (2023) – No level of alcohol consumption is safe for our health (không có mức rượu bia an toàn)', 'https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('Luật An toàn, vệ sinh lao động số 84/2015/QH13 (khám sức khỏe định kỳ cho người lao động)', 'https://luatvietnam.vn/lao-dong/luat-84-2015-qh13-quoc-hoi-96265-d1.html'),
+    ('VnEconomy – Ngành xây dựng xảy ra tai nạn lao động nhiều nhất', 'https://vneconomy.vn/nganh-xay-dung-xay-ra-tai-nan-lao-dong-nhieu-nhat.htm'),
+]
+# kwcount: bai nay = 35 | bai khac cao nhat = 7 (dan-ong-lam-viec-nang-bu-nuoc-va-dien) -> nguong 21
+NEW_RULES23.append(('n23_chathoxay', ['thợ xây', 'công trường', 'giàn giáo', 'sốc nhiệt', 'nâng vác', 'say nắng', 'mũ bảo hộ', 'dây an toàn'], 21))
+
+# ===== nvb =====
+# --- benh-gut-o-nam-gioi-an-uong-va-ruou ---
+SRC['n23_gut-nam-gioi'] = [
+    ('Choi HK và cộng sự (2004), The Lancet – Alcohol intake and risk of incident gout in men: a prospective study (rượu bia và nguy cơ gút ở nam giới)', 'https://www.healthday.com/health-news/general-health/to-avoid-gout-avoid-stout-518423.html'),
+    ('Choi HK và cộng sự (2004), New England Journal of Medicine – Purine-rich foods, dairy and protein intake, and the risk of gout in men (thực phẩm giàu purine, sữa, đạm và nguy cơ gút)', 'https://pubmed.ncbi.nlm.nih.gov/15014182/'),
+    ('Choi HK và cộng sự (2008), BMJ – Soft drinks, fructose consumption, and the risk of gout in men (nước ngọt, fructose và nguy cơ gút)', 'https://pubmed.ncbi.nlm.nih.gov/18244959/'),
+    ('American College of Rheumatology (2020) – 2020 Guideline for the Management of Gout (hướng dẫn quản lý bệnh gút, mục tiêu urat)', 'https://pubmed.ncbi.nlm.nih.gov/32391934/'),
+    ('ScienceDaily (2012) – Eating cherries lowers risk of gout attacks by 35%, study suggests (cherry và nguy cơ lên cơn gút)', 'https://www.sciencedaily.com/releases/2012/09/120928085354.htm'),
+    ('NHS – Gout: symptoms (triệu chứng gút, khi nào cần khám khẩn cấp)', 'https://www.nhs.uk/conditions/gout/symptoms/'),
+    ('Mayo Clinic – Can diuretics taken to control high blood pressure raise the risk of gout? (thuốc lợi tiểu và nguy cơ gút)', 'https://mayoclinic.org/diseases-conditions/gout/expert-answers/diuretics-and-gout/FAQ-20058146?p=1'),
+]
+# kwcount: bai nay = 90 | bai khac cao nhat = 9 (mua-dong-dan-ong-nen-an-gi-giu-am) -> nguong 50
+NEW_RULES23.append(('n23_gut-nam-gioi', ['bệnh gút', 'axit uric', 'urat', 'purine', 'fructose', 'cơn gút', 'thuốc hạ urat', 'tophi'], 50))
+# --- bo-vo-ve-huu ---
+SRC['n23_ve-huu-co-don'] = [
+    ('WHO (2025) – Social connection linked to improved health and reduced risk of early death (báo cáo Ủy ban Kết nối Xã hội: 1/6 người bị ảnh hưởng bởi cô đơn, ~871.000 ca tử vong/năm)', 'https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO (2021) – Social isolation and loneliness among older people: advocacy brief (cách ly xã hội và cô đơn ở người cao tuổi)', 'https://www.who.int/publications/i/item/9789240030749'),
+    ('WHO – Mental health of older adults (sức khỏe tâm thần người cao tuổi)', 'https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults'),
+    ('WHO (2020) – Guidelines on physical activity and sedentary behaviour (khuyến nghị vận động cho người lớn tuổi)', 'https://ncbi.nlm.nih.gov/books/NBK566046'),
+    ('Max Planck Institute for Demographic Research – Volunteering during early retirement reduces depression (tình nguyện đầu thời kỳ nghỉ hưu và trầm cảm)', 'https://www.demogr.mpg.de/en/publications_databases_6118/publications_1904/journal_articles/volunteering_during_early_retirement_reduces_depression_8239'),
+    ('Volunteering and Its Association with Depression, Loneliness, and Lifestyle of Older Adults: Insights from a Japanese Cross-Sectional Study (tình nguyện, trầm cảm và cô đơn ở người cao tuổi Nhật Bản)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11545050/'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 29 (lam-viec-tu-xa-va-cam-giac-co-don) -> nguong 38
+NEW_RULES23.append(('n23_ve-huu-co-don', ['về hưu', 'nghỉ hưu', 'hụt hẫng', 'cách ly xã hội', 'người cao tuổi', 'hội người cao tuổi', 'tình nguyện', 'cô đơn'], 38))
+# --- chang-re-va-qua-bieu-bo-vo ---
+SRC['n23_qua-ra-mat-bo-vo'] = [
+    ('WHO châu Âu (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu bia nào an toàn)', 'https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('NCCIH – Tips: How Herbs Can Interact With Medicines (thảo mộc có thể tương tác với thuốc)', 'https://nccih.nih.gov/health/tips/tips-how-herbs-can-interact-with-medicines'),
+    ('NCCIH – Herb-Drug Interactions: What the Science Says (tương tác thảo dược – thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('MedlinePlus Magazine – Did you know supplements and medications can interact in unexpected ways? (thực phẩm bổ sung và thuốc có thể tương tác)', 'https://magazine.medlineplus.gov/article/did-you-know-supplements-and-medications-can-interact-in-unexpected-ways'),
+]
+# kwcount: bai nay = 34 | bai khac cao nhat = 18 (chang-trai-chon-qua-20-10-cho-me-va) -> nguong 26
+NEW_RULES23.append(('n23_qua-ra-mat-bo-vo', ['ra mắt', 'bố vợ tương lai', 'quà biếu', 'chàng rể', 'người yêu', 'lời chúc', 'gói quà', 'ngân sách'], 26))
+
+# ===== dn =====
+# --- bua-phu-lanh-manh-thay-tra-sua-va-banh ---
+SRC['n23_buaphu'] = [
+    ('WHO (2015) – Guideline: sugars intake for adults and children (Hướng dẫn về lượng đường cho người lớn và trẻ em)', 'https://www.who.int/publications/i/Item/9789241549028'),
+    ('Liu và cộng sự (2023), Frontiers in Nutrition – Sugar labeling information and online marketing strategies for hand-shaken tea drinks in northern Taiwan (Nhãn đường của trà pha lắc ở miền Bắc Đài Loan)', 'https://pubmed.ncbi.nlm.nih.gov/38035354/'),
+    ('Centre for Food Safety Hong Kong – Sugar and energy in tea based beverages (Đường và năng lượng trong đồ uống pha từ trà)', 'https://www.cfs.gov.hk/english/programme/programme_rafs/files/Sugar_and_energy_in_tea_based_beverages.pdf'),
+    ('Greer, Goldstein, Walker (2013), Nature Communications – The impact of sleep deprivation on food desire in the human brain (Thiếu ngủ và ham muốn ăn trong não người)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3763921/'),
+    ('Spaeth và cộng sự (2013), Sleep – Effects of experimental sleep restriction on weight gain, caloric intake, and meal timing in healthy adults (Hạn chế giấc ngủ và lượng năng lượng nạp vào)', 'https://pubmed.ncbi.nlm.nih.gov/23814334/'),
+    ('University of Missouri (2015) – Snacking on protein can improve appetite control and diet quality in teens (Bữa phụ giàu đạm và kiểm soát thèm ăn ở thanh thiếu niên)', 'https://munewsarchives.missouri.edu/news-releases/2015/0521-snacking-on-protein-can-improve-appetite-control-and-diet-quality-in-teens/index.html'),
+]
+# kwcount: bai nay = 49 | bai khac cao nhat = 21 (them-do-ngot-truoc-ky-kinh-ly-do-khoa) -> nguong 35
+NEW_RULES23.append(('n23_buaphu', ['bữa phụ', 'thèm ngọt', 'bánh ngọt', 'khoai lang luộc', 'tàu hũ', 'sữa chua không đường', 'luộc sẵn trứng', '15 giờ 30'], 35))
+# --- tra-duong-nhan-cho-hoc-sinh-sinh-vien ---
+SRC['n23_dnhocsinh'] = [
+    ('Health Canada – Caffeine in foods (Caffeine trong thực phẩm – mức tối đa 2,5 mg/kg/ngày cho trẻ em, thanh thiếu niên)', 'https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods.html'),
+    ('Committee on Nutrition and the Council on Sports Medicine and Fitness, AAP (2011), Pediatrics – Sports drinks and energy drinks for children and adolescents: are they appropriate? (Nước thể thao, nước tăng lực cho trẻ em và thanh thiếu niên)', 'https://pubmed.ncbi.nlm.nih.gov/21624882/'),
+    ('Cleveland Clinic – Is caffeine bad for kids? (Caffeine có hại cho trẻ không – mức tham khảo cho tuổi 12–18)', 'https://health.clevelandclinic.org/is-caffeine-bad-for-kids'),
+    ('Harvard T.H. Chan School of Public Health (2016) – Healthy kids "sweet enough" without added sugars (Khuyến nghị AHA: trẻ 2–18 tuổi dưới 25 g đường bổ sung/ngày)', 'https://nutritionsource.hsph.harvard.edu/2016/08/23/aha-added-sugar-limits-children/'),
+    ('Paruthi và cộng sự (2016), Journal of Clinical Sleep Medicine – Recommended amount of sleep for pediatric populations: AASM consensus (Thời lượng ngủ khuyến nghị cho trẻ em, thanh thiếu niên)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308/'),
+    ('Tuổi Trẻ (03/2026) – Hơn 40% học sinh TP.HCM thừa cân, béo phì, "điểm tên" trà sữa, nước ngọt, đồ ăn nhanh', 'https://tuoitre.vn/hon-40-hoc-sinh-tp-hcm-thua-can-beo-phi-diem-ten-tra-sua-nuoc-ngot-do-an-nhanh-20260312143419591.htm'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 31 (co-sinh-vien-nam-ba-va-mua-thi-thuc) -> nguong 44
+NEW_RULES23.append(('n23_dnhocsinh', ['học sinh', 'sinh viên', 'nước tăng lực', 'tuổi teen', 'phụ huynh', 'dưới 18 tuổi', 'ký túc xá', 'mùa thi'], 44))
+# --- uong-tra-duong-nhan-bao-lau-thi-cam-nhan ---
+SRC['n23_dnbaolau'] = [
+    ('Healthline – Skin regeneration: how long does it take? (Chu kỳ thay mới của da)', 'https://healthline.com/health/skin-regeneration'),
+    ('Hughes và cộng sự (2013), Annals of Internal Medicine – Sunscreen and prevention of skin aging: a randomized trial (Kem chống nắng hằng ngày và lão hóa da – thử nghiệm Nambour)', 'https://www.acponline.org/acp-newsroom/daily-sunscreen-use-slows-skin-aging-even-in-middle-age'),
+    ("FTC (2020) – Tea marketer misled consumers, didn't adequately disclose payments to well-known influencers, FTC alleges (FTC xử lý quảng cáo trà detox)", 'https://www.ftc.gov/news-events/news/press-releases/2020/03/tea-marketer-misled-consumers-didnt-adequately-disclose-payments-well-known-influencers-ftc-alleges'),
+    ('Tuổi Trẻ (12/2023) – Bộ Y tế cảnh báo hàng loạt thực phẩm bảo vệ sức khỏe quảng cáo như thuốc chữa bệnh', 'https://tuoitre.vn/bo-y-te-canh-bao-hang-loat-thuc-pham-bao-ve-suc-khoe-quang-cao-nhu-thuoc-chua-benh-2023120808520505.htm'),
+    ('Boskabady và cộng sự (2011), Iranian Journal of Basic Medical Sciences – Pharmacological effects of Rosa damascena (Tác dụng dược lý của hoa hồng Damask – tổng quan)', 'https://pubmed.ncbi.nlm.nih.gov/23493250/'),
+    ('Jędrejko và cộng sự (2021), Foods – Cordyceps militaris: an overview of its chemical constituents in relation to biological activity (Tổng quan thành phần hóa học và hoạt tính của Cordyceps militaris)', 'https://pubmed.ncbi.nlm.nih.gov/34828915/'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 25 (tra-duong-nhan-co-tot-khong) -> nguong 33
+NEW_RULES23.append(('n23_dnbaolau', ['cảm nhận được', 'liệu trình', 'da sau', 'chăm sóc da', 'trắng da', 'đẹp da', 'trà dưỡng nhan', 'kế hoạch 4 tuần'], 33))
+
+# ===== dhc =====
+# --- noi-me-day-khi-troi-nong-nguyen-nhan-va ---
+SRC['n23_medaynong'] = [
+    ('Cleveland Clinic – Cholinergic Urticaria (Mày đay cholinergic: mày đay do nhiệt, đổ mồ hôi)', 'https://my.clevelandclinic.org/health/diseases/cholinergic-urticaria'),
+    ('DermNet – Cholinergic urticaria (Mày đay cholinergic: biểu hiện, tác nhân khởi phát)', 'https://dermnetnz.org/topics/cholinergic-urticaria'),
+    ('StatPearls – Chronic Urticaria (Mày đay mạn tính: kéo dài trên 6 tuần, vai trò tế bào mast và histamine)', 'https://www.statpearls.com/ArticleLibrary/viewarticle/43025'),
+    ('StatPearls – Solar Urticaria (Mày đay do ánh nắng)', 'https://pubmed.ncbi.nlm.nih.gov/28723015/'),
+    ('Mayo Clinic – Heat rash: Symptoms and causes (Rôm sảy: do ống tuyến mồ hôi bị bít)', 'https://www.mayoclinic.org/diseases-conditions/heat-rash/symptoms-causes/syc-20373276'),
+    ('NHS – Hives: treatment (Mề đay: xử lý, hỏi dược sĩ về thuốc kháng histamine, khi nào cần cấp cứu)', 'https://www.nhs.uk/conditions/hives/treatment/'),
+    ('Cleveland Clinic – Anaphylaxis (Phản vệ: dấu hiệu và xử trí cấp cứu bằng epinephrine)', 'https://my.clevelandclinic.org/health/diseases/8619-anaphylaxis'),
+]
+# kwcount: bai nay = 88 | bai khac cao nhat = 11 (tia-to-trong-bua-com-viet) -> nguong 50
+NEW_RULES23.append(('n23_medaynong', ['mề đay', 'mày đay do nhiệt', 'cholinergic', 'histamine', 'tế bào mast', 'rôm sảy', 'phản vệ', 'mày đay do ánh nắng'], 50))
+# --- tra-thao-moc-cho-nguoi-cao-tuoi-hay-nong-trong ---
+SRC['n23_tranguoicaotuoi'] = [
+    ('NIDDK – Symptoms & Causes of Constipation (Táo bón: định nghĩa, nguyên nhân, khi nào cần đi khám)', 'https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/symptoms-causes'),
+    ('American Family Physician (2005) – Treatment of Constipation in Older Adults (Táo bón ở người cao tuổi và các nhóm thuốc liên quan)', 'https://www.aafp.org/pubs/afp/issues/2005/1201/p2277.html'),
+    ('NIDCR – Dry Mouth and Older Adults (Khô miệng ở người cao tuổi, thường do tác dụng phụ của thuốc)', 'https://www.nidcr.nih.gov/sites/default/files/2023-12/dry-mouth-and-older-adults.pdf'),
+    ('Cleveland Clinic – Dehydration is an often overlooked health risk for seniors (Người cao tuổi giảm cảm giác khát, dễ thiếu nước)', 'https://health.clevelandclinic.org/drink-up-dehydration-is-an-often-overlooked-health-risk-for-seniors/'),
+    ('NCCIH – Herb-Drug Interactions: What the Science Says (Tương tác giữa thảo mộc và thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('NCCIH – Licorice Root (Cam thảo: dùng lượng lớn có thể gây tăng huyết áp, hạ kali máu)', 'https://www.nccih.nih.gov/health/licoriceroot'),
+    ('NHS – Who can and cannot take senna (Phan tả diệp/senna: đối tượng không nên tự dùng)', 'https://www.nhs.uk/medicines/senna/who-can-and-cannot-take-senna/'),
+]
+# kwcount: bai nay = 84 | bai khac cao nhat = 34 (mat-ngu-o-nguoi-cao-tuoi-dung-nhieu-thuoc) -> nguong 59
+NEW_RULES23.append(('n23_tranguoicaotuoi', ['người cao tuổi', 'ông bà', 'táo bón', 'phan tả diệp', 'khô miệng', 'tương tác', 'răng giả', 'nóng trong'], 59))
+
+# ===== dta =====
+# --- tra-duong-tam-an-uong-gio-nao-trong-ngay ---
+SRC['n23_dta_gio_uong'] = [
+    ('Drake C. và cộng sự (2013) – Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed, Journal of Clinical Sleep Medicine (caffeine trước giờ ngủ 0, 3, 6 tiếng)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('American Academy of Sleep Medicine (2013) – Late afternoon and early evening caffeine can disrupt sleep at night (caffeine chiều muộn, tối sớm và giấc ngủ)', 'https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep-at-night/'),
+    ('Cleveland Clinic – How to Stop a Full Bladder From Killing Your Sleep (hạn chế tiểu đêm)', 'https://health.clevelandclinic.org/stop-full-bladder-killing-sleep/'),
+    ('European Association of Urology – Self-management of nocturia symptoms (tự chăm sóc khi tiểu đêm, thông tin cho người bệnh)', 'https://patients.uroweb.org/condition/nocturia/treatment-options-nocturia/self-management-of-nocturia-symptoms'),
+    ('NCCIH – Passionflower (lạc tiên/passionflower: tác dụng không mong muốn, lưu ý an toàn)', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 18 (xau-ho-tim-hay-duong-tam-an) -> nguong 29
+NEW_RULES23.append(('n23_dta_gio_uong', ['trà dưỡng tâm an', 'trà buổi tối', 'lên giường', 'chiều muộn', 'trước giờ ngủ', 'lịch mẫu', 'lái xe', 'uống giờ nào'], 29))
+# --- thao-moc-giup-thu-gian ---
+SRC['n23_thao_moc_thu_gian'] = [
+    ('NCCIH – Chamomile (cúc La Mã: bằng chứng, dị ứng họ Cúc, tương tác warfarin, cyclosporine)', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('Miyasaka L.S. và cộng sự (2007) – Passiflora for anxiety disorder, Cochrane Database of Systematic Reviews (tổng quan lạc tiên/passionflower và lo âu)', 'https://pubmed.ncbi.nlm.nih.gov/17253512/'),
+    ('NCCIH – Lavender (oải hương: viên Silexan, hương thơm, tác dụng không mong muốn)', 'https://www.nccih.nih.gov/health/lavender?nav=govd'),
+    ('Kennedy D.O. và cộng sự (2004) – Attenuation of Laboratory-Induced Stress in Humans After Acute Administration of Melissa officinalis (Lemon Balm), Psychosomatic Medicine (tía tô đất và căng thẳng)', 'https://pubmed.ncbi.nlm.nih.gov/15272110/'),
+    ('NIH Office of Dietary Supplements – Valerian Fact Sheet (rễ nữ lang: bằng chứng và an toàn)', 'https://ods.od.nih.gov/factsheets/Valerian/'),
+    ('NCCIH – Kava (kava và nguy cơ tổn thương gan)', 'https://www.nccih.nih.gov/health/kava'),
+]
+# kwcount: bai nay = 44 | bai khac cao nhat = 17 (8-thao-moc-giup-ngu-ngon) -> nguong 31
+NEW_RULES23.append(('n23_thao_moc_thu_gian', ['tía tô đất', 'oải hương', 'nữ lang', 'kava', 'lemon balm', 'silexan', 'phút thư giãn'], 31))
+
+# ===== loi =====
+# --- chat-xo-hoa-tan-va-khong-hoa-tan ---
+SRC['n23_chat_xo'] = [
+    ('WHO (2023) – Carbohydrate intake for adults and children: WHO guideline (Hướng dẫn về lượng carbohydrate: người trưởng thành nên ăn ít nhất 25 g chất xơ tự nhiên và ít nhất 400 g rau quả mỗi ngày)', 'https://www.who.int/publications/i/item/9789240073593'),
+    ('Mayo Clinic – Dietary fiber: Essential for a healthy diet (Chất xơ hòa tan và không hòa tan, mức tham khảo theo giới, cách tăng dần)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/fiber/art-20043983'),
+    ('Cleveland Clinic – What’s the difference between soluble and insoluble fiber? (Khác biệt giữa chất xơ hòa tan và không hòa tan)', 'https://health.clevelandclinic.org/whats-the-difference-between-soluble-and-insoluble-fiber'),
+    ('Tổng quan (2020) – SCFA: mechanisms and functional importance in the gut (Axit béo chuỗi ngắn từ quá trình lên men chất xơ: cơ chế và vai trò ở ruột)', 'https://pubmed.ncbi.nlm.nih.gov/32238208/'),
+    ('Bijkerk CJ và cộng sự (2009) – Soluble or insoluble fibre in irritable bowel syndrome in primary care? Randomised placebo controlled trial, BMJ (Psyllium so với cám lúa mì ở người hội chứng ruột kích thích)', 'https://www.bmj.com/content/339/BMJ.b3154.full.pdf'),
+    ('NIDDK – Eating Right for Chronic Kidney Disease (Ăn uống cho người bệnh thận mạn: điều chỉnh kali, phốt pho theo xét nghiệm)', 'https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/eating-nutrition'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 11 (men-vi-sinh-va-he-vi-sinh-duong-ruot) -> nguong 27
+NEW_RULES23.append(('n23_chat_xo', ['chất xơ hòa tan', 'chất xơ không hòa tan', 'tạo gel', 'khối phân', 'lên men', 'axit béo chuỗi ngắn', 'psyllium', 'beta-glucan'], 27))
+# --- tra-la-oi-loai-nao-tot ---
+SRC['n23_chon_tra_la_oi'] = [
+    ('Kumar M và cộng sự (2021) – Guava (Psidium guajava L.) Leaves: Nutritional Composition, Phytochemical Profile, and Health-Promoting Bioactivities (Lá ổi: thành phần dinh dưỡng, polyphenol, tanin và hoạt tính sinh học), Foods', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066327/'),
+    ('Deguchi Y, Miyazaki K (2010) – Anti-hyperglycemic and anti-hyperlipidemic effects of guava leaf extract (Tổng quan về chiết xuất lá ổi và trà lá ổi FOSHU Bansoureicha), Nutrition & Metabolism', 'https://pubmed.ncbi.nlm.nih.gov/20181067/'),
+    ('WebMD – Guava: uses, side effects, interactions (Ổi: lưu ý tương tác với thuốc hạ đường huyết)', 'https://www.webmd.com/vitamins/ai/ingredientmono-1133/guava'),
+    ('WHO (2007) – WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues (Hướng dẫn đánh giá chất lượng dược liệu về chất ô nhiễm và tồn dư)', 'https://www.who.int/publications/i/item/9789241594448'),
+    ('Đại học McGill (2019) – Plastic Teabags Release Billions of Microparticles and Nanoparticles into Tea, Environmental Science & Technology (Túi trà nhựa giải phóng vi nhựa khi ngâm nước nóng – nghiên cứu Đại học McGill)', 'https://pubmed.ncbi.nlm.nih.gov/31552738/'),
+    ('Chính phủ – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (quy định tự công bố sản phẩm thực phẩm)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?tab=1'),
+]
+# kwcount: bai nay = 27 | bai khac cao nhat = 9 (la-oi-la-gi) -> nguong 18
+NEW_RULES23.append(('n23_chon_tra_la_oi', ['chọn trà lá ổi', 'lá bánh tẻ', 'búp non', 'tỷ lệ lá ổi', 'checklist', 'kim loại nặng', 'trà lá ổi túi lọc', 'lá ổi khô'], 18))
+
+# ===== ndv =====
+# --- gung-va-dau-bung-kinh-cac-nghien-cuu-lam ---
+SRC['n23_gungdaukinh'] = [
+    ('Ozgoli G. và cộng sự (2009) – Comparison of effects of ginger, mefenamic acid, and ibuprofen on pain in women with primary dysmenorrhea (So sánh gừng, axit mefenamic và ibuprofen với đau bụng kinh nguyên phát)', 'https://pubmed.ncbi.nlm.nih.gov/19216660/'),
+    ('Rahnama P. và cộng sự (2012) – Effect of Zingiber officinale R. rhizomes (ginger) on pain relief in primary dysmenorrhea: a placebo randomized trial (Gừng so với giả dược trong đau bụng kinh nguyên phát), BMC Complementary and Alternative Medicine', 'https://www.biomedcentral.com/1472-6882/12/92'),
+    ('Daily J.W. và cộng sự (2015) – Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis of Randomized Clinical Trials (Tổng quan hệ thống, phân tích gộp về gừng và đau bụng kinh nguyên phát), Pain Medicine', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Pattanittum P. và cộng sự (2016) – Dietary supplements for dysmenorrhoea (Tổng quan Cochrane: thực phẩm bổ sung cho đau bụng kinh, bằng chứng chất lượng thấp)', 'https://pubmed.ncbi.nlm.nih.gov/27000311/'),
+    ('Memorial Sloan Kettering Cancer Center – Ginger (Chuyên khảo thảo mộc: gừng, tác dụng phụ và tương tác thuốc chống đông)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger'),
+    ('NICHD (NIH Hoa Kỳ) – What are the symptoms of endometriosis? (Triệu chứng lạc nội mạc tử cung)', 'https://www.nichd.nih.gov/health/topics/endometri/conditioninfo/symptoms'),
+]
+# kwcount: bai nay = 67 | bai khac cao nhat = 37 (diep-ha-chau-trong-nghien-cuu-hien-dai-bang) -> nguong 52
+NEW_RULES23.append(('n23_gungdaukinh', ['bột gừng', 'ozgoli', 'rahnama', 'shirvani', 'axit mefenamic', 'liều gừng', 'thử nghiệm', 'giả dược'], 52))
+# --- uong-tra-khi-den-thang-loai-nao-nen-loai ---
+SRC['n23_uongtradenthang'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Hàm lượng caffeine: cà phê pha khoảng 96 mg, trà đen khoảng 47 mg, trà xanh khoảng 28 mg mỗi 240 ml)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Chin J.M. và cộng sự (2008) – Caffeine content of brewed teas (Hàm lượng caffeine của các loại trà pha; trà thảo mộc không phát hiện caffeine), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Hurrell R.F. và cộng sự (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Đồ uống chứa polyphenol, gồm trà đen và trà thảo mộc, ức chế hấp thu sắt không heme), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('CDC Hoa Kỳ – About Heavy Menstrual Bleeding (Dấu hiệu kinh ra nhiều cần đi khám)', 'https://cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+    ('WebMD – Safflower: uses, side effects, interactions (Hồng hoa: không dùng khi mang thai, có thể làm chậm đông máu)', 'https://www.webmd.com/vitamins/ai/ingredientmono-96/safflower'),
+    ('Tuổi Trẻ (2023) – Bộ Y tế cảnh báo hàng loạt thực phẩm bảo vệ sức khỏe quảng cáo như thuốc', 'https://tuoitre.vn/bo-y-te-canh-bao-hang-loat-thuc-pham-bao-ve-suc-khoe-quang-cao-nhu-thuoc-chua-benh-2023120808520505.htm'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 28 (tra-cho-phu-nu-ky-kinh-loai-nao-tot) -> nguong 45
+NEW_RULES23.append(('n23_uongtradenthang', ['ra kinh nhiều', 'đến tháng', 'hồng hoa', 'thu sắt', 'trà đá', 'trà xanh', 'trà đen', 'loại trà'], 45))
+# --- gia-tra-ngay-dau-ve ---
+SRC['n23_giandv'] = [
+    ("Office on Women's Health (HHS Hoa Kỳ) – Your menstrual cycle (Chu kỳ kinh trung bình 28 ngày, 21–35 ngày ở người trưởng thành; hành kinh 2–7 ngày)", 'https://womenshealth.gov/menstrual-cycle/your-menstrual-cycle'),
+    ('Chính phủ Việt Nam – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (Nội dung bắt buộc trên nhãn thực phẩm)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx?temp=d'),
+    ('Chính phủ Việt Nam – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (Tự công bố sản phẩm thực phẩm)', 'https://thuvienphapluat.vn/van-ban/the-thao-y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('WHO (2007) – WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues (Hướng dẫn đánh giá chất lượng dược liệu: chất ô nhiễm và tồn dư)', 'https://www.who.int/publications/i/item/9789241594448'),
+]
+# kwcount: bai nay = 61 | bai khac cao nhat = 31 (gia-tra-nam-vuong) -> nguong 46
+NEW_RULES23.append(('n23_giandv', ['giá trà ngày dâu về', 'ngày dâu về', 'chi phí mỗi', 'quanh kỳ kinh', 'mua lẻ', 'một hộp', 'hộp tặng', '2.333đ'], 46))
+
+RULES[:0] = NEW_RULES23

@@ -392,18 +392,18 @@ night	product	kind	cat	slug	title	status
 23	duong-nhan	moi	san-pham	tra-duong-nhan-cho-hoc-sinh-sinh-vien	Trà Dưỡng Nhan cho học sinh, sinh viên: có nên dùng	done 2026-12-04
 23	duong-nhan	moi	cam-nang	bua-phu-lanh-manh-thay-tra-sua-va-banh	Bữa phụ lành mạnh thay trà sữa và bánh ngọt	done 2026-12-04
 23	duong-nhan	moi	san-pham	uong-tra-duong-nhan-bao-lau-thi-cam-nhan	Uống Trà Dưỡng Nhan bao lâu thì cảm nhận được	done 2026-12-04
-23	xau-ho-tim-tam-sen	moi	cam-nang	thoi-quen-luot-dien-thoai-tren-giuong-cach-bo	Thói quen lướt điện thoại trên giường: cách bỏ	todo
-23	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	ba-ngoai-va-giac-ngu-ngan	Bà ngoại và giấc ngủ ngắn ở tuổi 80	todo
-23	xau-ho-tim-tam-sen	moi	cam-nang	mat-ngu-theo-quan-niem-phuong-dong-tam-ty	Mất ngủ theo quan niệm phương Đông: tâm tỳ hư, tâm thận bất giao	todo
-23	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-vi-the-nao	Trà Ngày Dâu Về vị thế nào? Có cay gừng quá không?	todo
-23	ngay-dau-ve	moi	cam-nang	ich-mau-trong-nghien-cuu-hien-dai	Ích mẫu trong nghiên cứu hiện đại	todo
-23	ngay-dau-ve	viet-lai	san-pham	ai-khong-nen-uong-tra-ngay-dau-ve	Ai không nên uống Trà Ngày Dâu Về?	todo
-23	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-uong-truoc-hay	Trà Lá Ổi Mix Lá Sen uống trước hay sau bữa ăn	todo
-23	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-sen-tui-loc-loai-nao-tot	Trà lá sen túi lọc loại nào tốt? Những điều cần kiểm tra	todo
-23	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-cho-nguoi-tieu	Trà Lá Ổi Mix Lá Sen cho người tiểu đường có được không	todo
-23	duong-tam-an	moi	san-pham	tra-duong-tam-an-co-dung-duoc-khi-dang	Trà Dưỡng Tâm An có dùng được khi đang lái xe không	todo
-23	duong-tam-an	viet-lai	thao-moc	oai-huong-va-huong-thom-thu-gian	Oải hương, hoa cúc và liệu pháp hương thơm thư giãn tại nhà	todo
-23	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chuyen-anh-hieu-mua-tat-nien	"Chuyện anh Hiếu và mùa tất niên: ""Năm nay anh muốn khỏe để đón Tết"""	todo
+23	xau-ho-tim-tam-sen	moi	cam-nang	thoi-quen-luot-dien-thoai-tren-giuong-cach-bo	Thói quen lướt điện thoại trên giường: cách bỏ	done 2026-12-05
+23	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	ba-ngoai-va-giac-ngu-ngan	Bà ngoại và giấc ngủ ngắn ở tuổi 80	done 2026-12-05
+23	xau-ho-tim-tam-sen	moi	cam-nang	mat-ngu-theo-quan-niem-phuong-dong-tam-ty	Mất ngủ theo quan niệm phương Đông: tâm tỳ hư, tâm thận bất giao	done 2026-12-05
+23	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-vi-the-nao	Trà Ngày Dâu Về vị thế nào? Có cay gừng quá không?	done 2026-12-05
+23	ngay-dau-ve	moi	cam-nang	ich-mau-trong-nghien-cuu-hien-dai	Ích mẫu trong nghiên cứu hiện đại	done 2026-12-05
+23	ngay-dau-ve	viet-lai	san-pham	ai-khong-nen-uong-tra-ngay-dau-ve	Ai không nên uống Trà Ngày Dâu Về?	done 2026-12-05
+23	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-uong-truoc-hay	Trà Lá Ổi Mix Lá Sen uống trước hay sau bữa ăn	done 2026-12-05
+23	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-sen-tui-loc-loai-nao-tot	Trà lá sen túi lọc loại nào tốt? Những điều cần kiểm tra	done 2026-12-05
+23	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-cho-nguoi-tieu	Trà Lá Ổi Mix Lá Sen cho người tiểu đường có được không	done 2026-12-05
+23	duong-tam-an	moi	san-pham	tra-duong-tam-an-co-dung-duoc-khi-dang	Trà Dưỡng Tâm An có dùng được khi đang lái xe không	done 2026-12-05
+23	duong-tam-an	viet-lai	thao-moc	oai-huong-va-huong-thom-thu-gian	Oải hương, hoa cúc và liệu pháp hương thơm thư giãn tại nhà	done 2026-12-05
+23	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chuyen-anh-hieu-mua-tat-nien	"Chuyện anh Hiếu và mùa tất niên: ""Năm nay anh muốn khỏe để đón Tết"""	done 2026-12-05
 23	ca-gai-diep-ha-chau	moi	cam-nang	tao-bon-nhiet-mieng-mun-co-the-dang-bao	Táo bón, nhiệt miệng, mụn: cơ thể đang báo hiệu điều gì	todo
 23	nam-vuong	moi	cam-nang	dan-ong-lam-viec-nang-bu-nuoc-va-dien	Đàn ông làm việc nặng: bù nước và điện giải đúng cách	done 2026-12-02 01:40
 23	nam-vuong	viet-lai	san-pham	tra-cho-nguoi-lao-dong-nang	Người lao động nặng, làm việc chân tay nên uống trà gì cho khỏe?	done 2026-12-02 01:40
@@ -482,7 +482,7 @@ night	product	kind	cat	slug	title	status
 28	duong-nhan	moi	cam-nang	sua-va-mun-trung-ca	Sữa và mụn trứng cá: bằng chứng hiện có	todo
 28	duong-nhan	moi	cam-nang	detox-co-that-khong	Detox có thật không? Hiểu đúng về cơ chế thải độc của cơ thể	todo
 28	duong-nhan	moi	cam-nang	nhin-an-de-dep-da	Nhịn ăn để đẹp da: vì sao lợi bất cập hại	todo
-28	nam-vuong	moi	cam-nang	tam-soat-ung-thu-tuyen-tien-liet-psa-la	Tầm soát ung thư tuyến tiền liệt: PSA là gì	todo
+28	nam-vuong	moi	cam-nang	tam-soat-ung-thu-tuyen-tien-liet-psa-la	Tầm soát ung thư tuyến tiền liệt: PSA là gì	done 2026-12-05
 28	nam-vuong	viet-lai	cau-chuyen	bo-vo-ve-huu	Bố vợ về hưu và những buổi sáng không biết làm gì	done 2026-12-04
 28	nam-vuong	moi	cam-nang	benh-gut-o-nam-gioi-an-uong-va-ruou	Bệnh gút ở nam giới: ăn uống và rượu bia	done 2026-12-04
 28	xau-ho-tim-tam-sen	moi	cam-nang	hoa-cuc-vang-va-hoa-cuc-la-ma-khac	Hoa cúc vàng và hoa cúc La Mã: khác biệt khi pha trà	todo
@@ -514,7 +514,7 @@ night	product	kind	cat	slug	title	status
 29	ca-gai-diep-ha-chau	moi	cam-nang	uong-tra-ca-gai-leo-khi-dang-uong-thuoc	Uống trà cà gai leo khi đang uống thuốc tây được không	todo
 29	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	vo-chong-tre-thoi-quen-buoi-sang	Vợ chồng trẻ và thói quen 10 phút buổi sáng	todo
 29	nam-vuong	viet-lai	cau-chuyen	chang-re-va-qua-bieu-bo-vo	Chàng rể và món quà biếu bố vợ lần đầu ra mắt	done 2026-12-04
-29	nam-vuong	moi	san-pham	tra-nam-vuong-co-nong-khong-nguoi-nong-trong	Trà Nam Vương có nóng không, người nóng trong uống được không	todo
+29	nam-vuong	moi	san-pham	tra-nam-vuong-co-nong-khong-nguoi-nong-trong	Trà Nam Vương có nóng không, người nóng trong uống được không	done 2026-12-05
 30	duong-nhan	moi	cam-nang	duong-nhan-theo-quan-niem-phuong-dong	Dưỡng nhan theo quan niệm phương Đông: ăn, ngủ và giữ tâm	todo
 30	duong-nhan	moi	cam-nang	che-duong-nhan-la-gi	Chè dưỡng nhan là gì? Thành phần, cách nấu và lưu ý đường	todo
 30	ngay-dau-ve	viet-lai	cau-chuyen	co-giao-tre-va-tiet-hoc-ngay-dau	Cô giáo trẻ và tiết học vào ngày đầu tiên của kỳ	todo
@@ -528,8 +528,8 @@ night	product	kind	cat	slug	title	status
 30	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-vi-the-nao	Trà Dưỡng Tâm An vị thế nào?	todo
 30	ca-gai-diep-ha-chau	moi	san-pham	tra-ca-gai-leo-dang-tui-loc-cao-vien	Trà cà gai leo dạng túi lọc, cao, viên: nên chọn loại nào	todo
 30	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	ong-noi-va-vuon-thuoc-nam	Ông nội và khu vườn thuốc nam sau nhà	todo
-30	nam-vuong	viet-lai	cau-chuyen	doi-vo-chong-cung-tap-the-duc	"Đôi vợ chồng U50 cùng nhau tập thể dục và câu chuyện ""tuổi xuân thứ hai"""	todo
-30	nam-vuong	moi	san-pham	tra-nam-vuong-uong-cung-ruou-duoc-khong	Trà Nam Vương uống cùng rượu được không	todo
+30	nam-vuong	viet-lai	cau-chuyen	doi-vo-chong-cung-tap-the-duc	"Đôi vợ chồng U50 cùng nhau tập thể dục và câu chuyện ""tuổi xuân thứ hai"""	done 2026-12-05
+30	nam-vuong	moi	san-pham	tra-nam-vuong-uong-cung-ruou-duoc-khong	Trà Nam Vương uống cùng rượu được không	done 2026-12-05
 30	xau-ho-tim-tam-sen	moi	cam-nang	uong-tra-buoi-toi-co-lam-tieu-dem-khong	Uống trà buổi tối có làm tiểu đêm không	todo
 30	xau-ho-tim-tam-sen	viet-lai	top	top-tra-cho-nguoi-lam-ca-dem	Top 5 đồ uống cho người làm ca đêm	todo
 30	ca-gai-diep-ha-chau	moi	san-pham	tra-ca-gai-leo-co-dang-khong-cach-pha	Trà cà gai leo có đắng không, cách pha dễ uống	todo
@@ -542,8 +542,8 @@ night	product	kind	cat	slug	title	status
 31	ca-gai-diep-ha-chau	viet-lai	san-pham	ket-hop-tra-ca-gai-va-tra-la-oi	Kết hợp Trà Cà Gai – Diệp Hạ Châu và Trà Lá Ổi Mix Lá Sen thế nào cho hợp lý?	todo
 31	ca-gai-diep-ha-chau	moi	san-pham	tra-ca-gai-diep-ha-chau-cho-nguoi-tieu	Trà cà gai – diệp hạ châu cho người tiểu đường có được không	todo
 31	ca-gai-diep-ha-chau	viet-lai	san-pham	doc-nhan-tra-thao-moc-dung-cach	Đọc nhãn trà thảo mộc đúng cách: 7 thông tin bạn phải kiểm tra	todo
-31	nam-vuong	viet-lai	cau-chuyen	ky-su-cong-trinh-xa-nha	Anh kỹ sư công trình xa nhà và cuộc gọi lúc 9 giờ tối	todo
-31	nam-vuong	moi	san-pham	tra-nam-vuong-cho-nguoi-cao-huyet-ap-co	Trà Nam Vương cho người cao huyết áp có được không	todo
+31	nam-vuong	viet-lai	cau-chuyen	ky-su-cong-trinh-xa-nha	Anh kỹ sư công trình xa nhà và cuộc gọi lúc 9 giờ tối	done 2026-12-05
+31	nam-vuong	moi	san-pham	tra-nam-vuong-cho-nguoi-cao-huyet-ap-co	Trà Nam Vương cho người cao huyết áp có được không	done 2026-12-05
 31	xau-ho-tim-tam-sen	moi	san-pham	tra-xau-ho-tim-tam-sen-nen-uong-truoc	Trà Xấu Hổ Tím – Tâm Sen nên uống trước khi ngủ bao lâu	todo
 31	xau-ho-tim-tam-sen	moi	san-pham	tra-xau-ho-tim-tam-sen-cho-nguoi-cao	Trà Xấu Hổ Tím – Tâm Sen cho người cao tuổi có được không	todo
 31	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-cho-tuoi-day-thi-co	Trà Ngày Dâu Về cho tuổi dậy thì có được không	todo

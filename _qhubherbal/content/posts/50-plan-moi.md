@@ -2864,3 +2864,123 @@ products: nam-vuong
 Ăn uống và rượu bia với người bệnh gút.
 
 [[buy:nam-vuong]]
+
++++
+slug: thoi-quen-luot-dien-thoai-tren-giuong-cach-bo
+title: Thói quen lướt điện thoại trên giường: cách bỏ
+desc: Thói quen lướt điện thoại trên giường làm giấc ngủ đến muộn: vì sao khó bỏ, ánh sáng màn hình, nội dung kích thích và lộ trình 4 tuần đưa điện thoại ra khỏi giường ngủ.
+cat: cam-nang
+date: 2026-12-05
+products: xau-ho-tim-tam-sen
++++
+Cách bỏ thói quen lướt điện thoại trên giường.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: mat-ngu-theo-quan-niem-phuong-dong-tam-ty
+title: Mất ngủ theo quan niệm phương Đông: tâm tỳ hư, tâm thận bất giao
+desc: Mất ngủ theo quan niệm phương Đông: tâm tỳ hư, tâm thận bất giao, can uất hóa hỏa là gì, biểu hiện từng thể, đối chiếu với y học hiện đại và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-05
+products: xau-ho-tim-tam-sen
++++
+Các thể mất ngủ theo quan niệm phương Đông.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: ich-mau-trong-nghien-cuu-hien-dai
+title: Ích mẫu trong nghiên cứu hiện đại
+desc: Ích mẫu trong nghiên cứu hiện đại: hoạt chất leonurine, stachydrine, nghiên cứu đã có và giới hạn bằng chứng, độc tính, tương tác và ai không nên dùng ích mẫu.
+cat: cam-nang
+date: 2026-12-05
+products: ngay-dau-ve
++++
+Ích mẫu dưới góc nhìn nghiên cứu hiện đại.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-la-oi-mix-la-sen-uong-truoc-hay
+title: Trà Lá Ổi Mix Lá Sen uống trước hay sau bữa ăn
+desc: Trà Lá Ổi Mix Lá Sen uống trước hay sau bữa ăn là hợp lý: tanin và hấp thu sắt, khoảng cách với bữa ăn, lịch uống gợi ý trong ngày và ai nên lưu ý.
+cat: san-pham
+date: 2026-12-05
+products: la-oi-mix-la-sen
++++
+Thời điểm uống Trà Lá Ổi Mix Lá Sen quanh bữa ăn.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-la-oi-mix-la-sen-cho-nguoi-tieu
+title: Trà Lá Ổi Mix Lá Sen cho người tiểu đường có được không
+desc: Người tiểu đường uống Trà Lá Ổi Mix Lá Sen được không: trà không đường, cỏ ngọt, nghiên cứu về lá ổi, tương tác với thuốc hạ đường huyết và điều cần hỏi bác sĩ.
+cat: san-pham
+date: 2026-12-05
+products: la-oi-mix-la-sen
++++
+Người tiểu đường và Trà Lá Ổi Mix Lá Sen.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-duong-tam-an-co-dung-duoc-khi-dang
+title: Trà Dưỡng Tâm An có dùng được khi đang lái xe không
+desc: Trà Dưỡng Tâm An có uống được trước khi lái xe không: thành phần, vì sao nên dành cho buổi tối, buồn ngủ khi lái xe nguy hiểm thế nào và mẹo giữ tỉnh táo trên đường.
+cat: san-pham
+date: 2026-12-05
+products: duong-tam-an
++++
+Uống Trà Dưỡng Tâm An và lái xe.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tam-soat-ung-thu-tuyen-tien-liet-psa-la
+title: Tầm soát ung thư tuyến tiền liệt: PSA là gì
+desc: Tầm soát ung thư tuyến tiền liệt bằng xét nghiệm PSA: PSA là gì, ai nên xét nghiệm, ở tuổi nào, lợi ích và hạn chế, đọc kết quả ra sao và khi nào cần gặp bác sĩ tiết niệu.
+cat: cam-nang
+date: 2026-12-05
+products: nam-vuong
++++
+Hiểu về xét nghiệm PSA ở nam giới.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-nam-vuong-co-nong-khong-nguoi-nong-trong
+title: Trà Nam Vương có nóng không, người nóng trong uống được không
+desc: Trà Nam Vương có nóng không: tính vị từng vị theo quan niệm phương Đông, cách phối ấm và mát trong công thức, người hay nóng trong nên pha, uống thế nào và khi nào cần hỏi bác sĩ.
+cat: san-pham
+date: 2026-12-05
+products: nam-vuong
++++
+Tính ấm mát của Trà Nam Vương.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-nam-vuong-uong-cung-ruou-duoc-khong
+title: Trà Nam Vương uống cùng rượu được không
+desc: Trà Nam Vương uống cùng rượu được không: vì sao không nên pha trà với rượu, rượu ảnh hưởng gan, giấc ngủ, huyết áp ra sao, giới hạn uống rượu an toàn và cách dùng trà thay ly rượu.
+cat: san-pham
+date: 2026-12-05
+products: nam-vuong
++++
+Trà Nam Vương và rượu bia.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-nam-vuong-cho-nguoi-cao-huyet-ap-co
+title: Trà Nam Vương cho người cao huyết áp có được không
+desc: Người cao huyết áp uống Trà Nam Vương được không: thành phần, trà không caffeine, lưu ý thuốc huyết áp và lợi tiểu, chế độ ăn giảm muối và khi nào cần hỏi bác sĩ trước khi dùng.
+cat: san-pham
+date: 2026-12-05
+products: nam-vuong
++++
+Người cao huyết áp và Trà Nam Vương.
+
+[[buy:nam-vuong]]

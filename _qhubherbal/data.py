@@ -31,9 +31,9 @@ SITE = {
     "ship_transit": (1, 4),       # ngày vận chuyển  -> tổng 2–5 ngày
     "return_days": 7,             # đổi trả 7 ngày, kể cả không lỗi
     # Kênh chính thức: hiện ở footer + khai báo sameAs trong schema
-    "social": {"youtube": "https://www.youtube.com/@QHUBHERBAL", "facebook": "", "tiktok": ""},
-    # Gian hàng sàn: chỉ khai báo sameAs (không hiện link, tránh kéo khách khỏi website)
-    "marketplaces": {"shopee": "", "tiktok_shop": ""},
+    "social": {"youtube": "https://www.youtube.com/@QHUBHERBAL", "facebook": "https://www.facebook.com/qhubherbalofficial", "tiktok": "https://www.tiktok.com/@qhubherbal.com"},
+    # Gian hàng sàn: hiện ở footer ("Mua trên sàn") + khai báo sameAs (05/12/2026 anh Quang yêu cầu gắn link)
+    "marketplaces": {"shopee": "https://shopee.vn/qhubherbal", "tiktok_shop": "https://www.tiktok.com/@qhubherbal.com"},
     "promo_unit": 70000,
     "manufacturer": "Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi",
     "manufacturer_addr": "Số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa",

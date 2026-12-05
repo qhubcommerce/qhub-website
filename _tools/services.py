@@ -26,14 +26,15 @@ SERVICES = [
                   ("Chốt hợp đồng", "phạm vi công việc, tỷ lệ phần trăm, cách tính doanh thu, cách đối soát và điều kiện chấm dứt được ghi rõ."),
                   ("Thiết lập và vận hành", "QHUB thiết lập gian hàng miễn phí rồi vận hành theo nhịp ngày, tuần, tháng.")],
         "pricing": ("Không thu phí cố định hằng tháng và không thu phí chẩn đoán, thiết lập ban đầu. QHUB thu một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra, "
-                    "đối soát hằng tháng theo số liệu trên sàn. Mức phần trăm tùy ngành hàng, biên lợi nhuận và phạm vi công việc, được trao đổi trực tiếp và ghi rõ trong hợp đồng. "
-                    "Các khoản ngoài phần việc của QHUB như giá vốn, phí sàn, phí vận chuyển, hàng mẫu gửi KOC và ngân sách quảng cáo (nếu chạy) do chủ shop chi trực tiếp; QHUB tư vấn để các khoản này hợp lý."),
+                    "đối soát hằng tháng theo số liệu trên sàn. Có 2 cách chia chi phí để chủ shop chọn. Cách 1 – chủ shop tự chi: ngân sách quảng cáo, hàng mẫu gửi KOC và các chi phí bán hàng do chủ shop chi trực tiếp, QHUB thu tỷ lệ phần trăm thấp hơn. "
+                    "Cách 2 – QHUB cùng chi: QHUB chi một phần hoặc toàn bộ ngân sách quảng cáo và hàng mẫu gửi KOC theo kế hoạch đã thống nhất, đổi lại tỷ lệ phần trăm cao hơn. "
+                    "Ở cả hai cách, phí sàn do sàn tự khấu trừ trên từng đơn, giá vốn và vận chuyển theo chính sách của shop. Mức phần trăm của từng cách tùy ngành hàng, biên lợi nhuận và phạm vi công việc, được trao đổi trực tiếp và ghi rõ trong hợp đồng."),
         "topic": ("hop-tac-van-hanh", "Kiến thức hợp tác và thuê ngoài vận hành"),
         "faq": [("Hợp tác chia doanh thu có mất phí gì ban đầu không?", "Không. Buổi chẩn đoán và phần thiết lập ban đầu do QHUB hỗ trợ miễn phí. QHUB chỉ thu phần trăm khi gian hàng có doanh thu từ phần việc QHUB vận hành."),
                 ("Tỷ lệ phần trăm là bao nhiêu?", "Tùy ngành hàng, biên lợi nhuận và phạm vi công việc. QHUB trao đổi trực tiếp sau buổi chẩn đoán và ghi rõ trong hợp đồng, kèm cách tính doanh thu và cách đối soát."),
                 ("Shop nào phù hợp với gói này?", "Shop có sản phẩm hợp pháp, giấy tờ đầy đủ, nguồn hàng ổn định và biên lợi nhuận đủ để chia. Nếu chưa phù hợp, QHUB nói thẳng và gợi ý việc cần chuẩn bị trước."),
                 ("Ai sở hữu gian hàng và dữ liệu?", "Gian hàng, tài khoản và dữ liệu khách hàng đứng tên chủ shop. QHUB được cấp quyền vận hành; mọi số liệu hiển thị trên dashboard chung."),
-                ("Ngân sách quảng cáo ai chi?", "Nếu chạy quảng cáo, chủ shop nạp ngân sách trực tiếp vào tài khoản quảng cáo của mình. QHUB đề xuất mức ngân sách và tối ưu theo lợi nhuận.")],
+                ("Ngân sách quảng cáo và hàng mẫu KOC ai chi?", "Có 2 cách. Cách 1: chủ shop tự chi quảng cáo và hàng mẫu, QHUB thu tỷ lệ phần trăm thấp hơn. Cách 2: QHUB cùng chi theo kế hoạch thống nhất, tỷ lệ phần trăm cao hơn. Phí sàn do sàn tự khấu trừ trên từng đơn. Hai bên chọn cách phù hợp sau buổi chẩn đoán.")],
     },
     {
         "slug": "van-hanh-tiktok-shop",

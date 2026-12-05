@@ -39,8 +39,29 @@ TOPICS = [
     ("threads", "Phát triển Threads", "Dùng Threads để xây cộng đồng và kéo khách: cách viết, nhịp đăng, liên kết với Instagram và bán hàng mềm."),
     ("website-seo", "Website chuẩn SEO", "Xây website bán hàng chuẩn SEO và dễ được AI như ChatGPT, Gemini nhắc tới: cấu trúc, nội dung, kỹ thuật, đo lường."),
     ("lich-sale", "Lịch sale & chiến dịch", "Ngày sale đôi, sale giữa tháng, ngày lương, ngày thường: chuẩn bị gì, chạy gì, đo gì trên TikTok Shop và Shopee."),
+    # Kế hoạch 1.000 bài (từ 05/12/2026) – nhóm chủ shop
+    ("hop-tac-van-hanh", "Hợp tác & thuê ngoài vận hành", "Thuê ngoài vận hành gian hàng, mô hình chia doanh thu, cách chọn đối tác, hợp đồng, đối soát và phối hợp hằng tuần."),
+    ("khoi-nghiep-online", "Bắt đầu bán hàng online", "Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ A đến Z và những sai lầm người mới hay gặp."),
+    ("thue-phap-ly", "Thuế & pháp lý bán hàng online", "Thuế hộ kinh doanh và cá nhân bán hàng online, hóa đơn, đăng ký kinh doanh, giấy tờ theo ngành, khuyến mại và quảng cáo đúng luật."),
+    ("nganh-hang", "Bán hàng theo ngành hàng", "Cách bán từng ngành hàng trên TikTok Shop, Shopee: thực phẩm, trà, mỹ phẩm, mẹ và bé, thời trang, gia dụng, đặc sản và hơn thế nữa."),
+    ("livestream", "Livestream bán hàng", "Setup phòng live, kịch bản, host, chỉ số và những lỗi vi phạm cần tránh khi livestream bán hàng trên TikTok Shop, Shopee, Facebook."),
+    ("affiliate-koc", "Affiliate & KOC", "Chạy affiliate, booking KOC cho thương hiệu và hướng dẫn làm affiliate cho nhà sáng tạo: hoa hồng, brief, hợp đồng, đo hiệu quả."),
+    ("thuong-hieu", "Xây thương hiệu & sản phẩm riêng", "Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra mắt sản phẩm và bảo vệ thương hiệu trên sàn."),
+    # Nhóm người tiêu dùng – trà thảo mộc
+    ("tra-thao-moc", "Hiểu đúng & chọn mua trà thảo mộc", "Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm."),
+    ("nguyen-lieu-thao-moc", "Thảo mộc Việt: chọn, dùng, bảo quản", "Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy và bảo quản tại nhà, ai cần thận trọng với từng vị."),
+    ("cong-thuc-tra", "Cách pha & công thức đồ uống", "Pha trà túi lọc đúng cách, trà lạnh, trà hoa quả, mocktail, trà sữa ít đường và món ăn dùng trà, làm được ngay ở nhà."),
+    ("qua-tang", "Quà tặng trà & quà Tết", "Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo người nhận và ngân sách, cách gói và lời chúc."),
+    ("tra-theo-nhu-cau", "Trà cho từng người, từng khoảnh khắc", "Chọn vị trà theo nhóm người, thời điểm trong ngày và khẩu vị: dân văn phòng, nam giới bận rộn, người lớn tuổi, ngày Tết, buổi tối."),
 ]
 TOPIC = {k: {"slug": k, "name": n, "desc": d} for k, n, d in TOPICS}
+CONSUMER = {"tra-thao-moc", "nguyen-lieu-thao-moc", "cong-thuc-tra", "qua-tang", "tra-theo-nhu-cau"}
+SELLER_TOPICS = [t for t in TOPICS if t[0] not in CONSUMER]
+CONSUMER_TOPICS = [t for t in TOPICS if t[0] in CONSUMER]
+FOOT_SELLER = ["hop-tac-van-hanh", "van-hanh-tiktok-shop", "van-hanh-shopee", "khoi-nghiep-online", "thue-phap-ly", "livestream", "affiliate-koc", "quang-cao-tiktok"]
+# Từ cấm tuyệt đối với bài trà thảo mộc (thực phẩm thông thường)
+BANNED_CONSUMER = r"thần dược|tráng dương|cường dương|ích tinh|cam kết 100|khỏi bệnh|chữa khỏi|đặc trị|Đông y"
+NEW_RULES_FROM = dt.date(2026, 12, 5)
 
 AUTHOR = {
     "name": "Nguyễn Văn Quang",
@@ -130,12 +151,12 @@ FOOT = f"""<footer class="footer">
       <p>Email: <a href="mailto:qhubcommerce@gmail.com">qhubcommerce@gmail.com</a></p>
     </div>
     <div>
-      <h4>Kiến thức</h4>
-      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in TOPICS[:8])}</ul>
+      <h4>Kiến thức bán hàng</h4>
+      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(TOPIC[k]["name"])}</a></li>' for k in FOOT_SELLER)}<li><a href="/kien-thuc/">Tất cả chủ đề</a></li></ul>
     </div>
     <div>
-      <h4>&nbsp;</h4>
-      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in TOPICS[8:])}<li><a href="/gioi-thieu/">Giới thiệu QHUB</a></li><li><a href="/dich-vu/">Dịch vụ</a></li><li><a href="/chinh-sach.html">Chính sách</a></li></ul>
+      <h4>Kiến thức trà thảo mộc</h4>
+      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in CONSUMER_TOPICS)}<li><a href="/dich-vu/hop-tac-chia-doanh-thu/">Hợp tác chia doanh thu</a></li><li><a href="/gioi-thieu/">Giới thiệu QHUB</a></li><li><a href="/dich-vu/">Dịch vụ</a></li><li><a href="/chinh-sach.html">Chính sách</a></li></ul>
     </div>
     <div class="foot-herbal"><h4>Trà thảo mộc QHUB HERBAL chính hãng</h4><ul>{''.join(f'<li><a href="/{sl}">{e(n)}</a></li>' for sl, n in HERBAL_LINKS)}<li><a href="/qhub-herbal.html">Xem cả bảy vị</a></li></ul></div>
     <div class="legal"><span>© {dt.date.today().year} QHUB Commerce.</span><span>qhub.com.vn</span></div>
@@ -220,6 +241,20 @@ def load_posts():
         alltxt = " ".join([meta["title"], meta["description"], meta["body_md"]] + [f.get("q", "") + " " + f.get("a", "") for f in meta["faq"]] + list(meta["summary"]))
         if re.search(r"\bQH\b", alltxt):
             errors.append(f"{fn}: có chữ viết tắt sai 'QH' — tên chuẩn là QHUB Commerce / QHUB")
+        # Quy tắc cho kế hoạch 1.000 bài (bài đăng từ 05/12/2026)
+        if meta["topic"] in CONSUMER or meta["topic"] == "thue-phap-ly":
+            if len(meta["sources"]) < 2:
+                errors.append(f"{fn}: bài trà thảo mộc / thuế – pháp lý cần ít nhất 2 nguồn")
+        if meta["topic"] in CONSUMER:
+            m2 = re.search(BANNED_CONSUMER, alltxt, re.I)
+            if m2:
+                errors.append(f"{fn}: bài trà thảo mộc có từ cấm '{m2.group(0)}' (xem mục 8 WRITING-GUIDE)")
+        d0 = meta.get("date")
+        if isinstance(d0, dt.date) and d0 >= NEW_RULES_FROM:
+            for sent in re.split(r"(?<=[.!?\n])", alltxt):
+                if re.search(r"mua 2 tặng 1", sent, re.I) and re.search(r"TikTok|Shopee|\bsàn\b", sent) and not re.search(r"website|qhubherbal\.com", sent, re.I):
+                    errors.append(f"{fn}: câu nói 'mua 2 tặng 1' gắn với sàn — trên TikTok Shop/Shopee là MUA 3 TẶNG 1: {sent.strip()[:120]}")
+                    break
         posts.append(meta)
     posts.sort(key=lambda p: (p["date"], p.get("order", 0), p["slug"]), reverse=True)
     return posts, errors
@@ -256,8 +291,25 @@ CTA = """<aside class="kt-cta">
     <p>QHUB Commerce là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. Đội QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website: nội dung, livestream, affiliate, quảng cáo, dữ liệu. Buổi chẩn đoán đầu tiên 60 phút, miễn phí.</p>
     <a class="btn btn-primary" href="/#dat-lich">Đặt lịch chẩn đoán miễn phí</a>
     <a class="kt-cta-link" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113</a>
+    <a class="kt-cta-link" href="/dich-vu/hop-tac-chia-doanh-thu/">Hoặc xem gói hợp tác chia doanh thu: không phí cố định</a>
   </div>
 </aside>"""
+
+HERBAL_CTA = """<aside class="kt-cta">
+  <img src="/herbal-symbol-forest.png" alt="" width="64" height="64">
+  <div>
+    <h2>Trà thảo mộc QHUB HERBAL</h2>
+    <p>Bảy vị trà thảo mộc túi lọc do đội QHUB tự xây dựng, mỗi hộp 30 gói × 3 g, giá 105.000đ/hộp (niêm yết 140.000đ). Trên TikTok Shop và Shopee đang có ưu đãi mua 3 tặng 1; trên website qhubherbal.com là mua 2 tặng 1. Trà là thực phẩm, không phải là thuốc.</p>
+    <a class="btn btn-primary" href="/qhub-herbal.html">Xem bảy vị trà</a>
+    <a class="kt-cta-link" href="https://qhubherbal.com/" target="_blank" rel="noopener">Hoặc mua tại qhubherbal.com</a>
+  </div>
+</aside>"""
+
+HEALTH_NOTE = '<p class="kt-note"><em>Thông tin trong bài mang tính tham khảo, không thay thế tư vấn y khoa. Trà thảo mộc là thực phẩm, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh. Người đang mang thai, cho con bú, trẻ em và người đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng.</em></p>'
+
+
+def cta_for(topic):
+    return HERBAL_CTA if topic in CONSUMER else CTA
 
 
 def author_box():
@@ -304,7 +356,8 @@ def build_post(p, posts, published):
             f'<li><a href="{e(s["url"])}" target="_blank" rel="noopener nofollow">{e(s["title"])}</a></li>' for s in p["sources"]) + "</ul></section>"
     rel = [q for q in posts if q["topic"] == p["topic"] and q["slug"] != p["slug"]][:4]
     if len(rel) < 4:
-        rel += [q for q in posts if q["topic"] != p["topic"] and q["slug"] != p["slug"]][: 4 - len(rel)]
+        same_group = lambda q: (q["topic"] in CONSUMER) == (p["topic"] in CONSUMER)
+        rel += [q for q in posts if q["topic"] != p["topic"] and q["slug"] != p["slug"] and same_group(q)][: 4 - len(rel)]
     rel_html = ('<section class="kt-rel"><h2>Đọc tiếp</h2><div class="kt-grid">' + "".join(card(q) for q in rel) + "</div></section>") if rel else ""
     upd = f' · Cập nhật {vi_date(p["updated"])}' if p["updated"] != p["date"] else ""
     page = head(p["title"] if len(p["title"]) > 56 else f'{p["title"]} | {BRAND}', p["description"], url, "article", extra=extra)
@@ -322,11 +375,12 @@ def build_post(p, posts, published):
 {toc_html}
 <div class="kt-body-text">
 {body}
+{HEALTH_NOTE if p["topic"] in CONSUMER else ""}
 </div>
 {faq_html}
 {src_html}
 {author_box()}
-{CTA}
+{cta_for(p["topic"])}
 </article>
 {rel_html}
 </div>
@@ -348,7 +402,8 @@ def build_topic(t, posts):
     page = head(f"{t['name']}: kiến thức thực chiến | {BRAND}", t["desc"], url, extra=ld(coll) + ld(crumbs(items)),
                 robots="index,follow" if tp else "noindex,follow")
     grid = "".join(card(p) for p in tp) or '<p class="kt-empty">Bài viết cho chủ đề này đang được đội QHUB biên soạn và sẽ lên trong vài ngày tới.</p>'
-    others = "".join(f'<a href="/kien-thuc/chu-de/{k}/"{" aria-current=\"page\"" if k == t["slug"] else ""}>{e(n)}</a>' for k, n, _ in TOPICS)
+    group = CONSUMER_TOPICS if t["slug"] in CONSUMER else SELLER_TOPICS
+    others = "".join(f'<a href="/kien-thuc/chu-de/{k}/"{" aria-current=\"page\"" if k == t["slug"] else ""}>{e(n)}</a>' for k, n, _ in group)
     page += f"""<main id="main" class="kt-main">
 <div class="wrap">
 {crumb_html(items)}
@@ -360,7 +415,7 @@ def build_topic(t, posts):
 <nav class="kt-topics" aria-label="Chủ đề">{others}</nav>
 <div class="kt-filter"><label for="kt-q" class="sr-only">Tìm trong chủ đề</label><input id="kt-q" type="search" placeholder="Tìm bài trong chủ đề này…" autocomplete="off"></div>
 <div class="kt-grid" id="kt-list">{grid}</div>
-{CTA}
+{cta_for(t["slug"])}
 </div>
 </main>
 """
@@ -378,7 +433,9 @@ def build_hub(posts):
     coll = {"@context": "https://schema.org", "@type": "CollectionPage", "name": "Kiến thức thương mại điện tử", "description": desc, "url": url,
             "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#organization"}}
     page = head("Kiến thức thương mại điện tử thực chiến | QHUB Commerce", desc, url, extra=ld(coll) + ld(crumbs(items)))
-    topics = "".join(f'<a class="kt-topic" href="/kien-thuc/chu-de/{k}/"><b>{e(n)}</b><span>{e(d)}</span><i>{counts[k]} bài</i></a>' for k, n, d in TOPICS)
+    tile = lambda k, n, d: f'<a class="kt-topic" href="/kien-thuc/chu-de/{k}/"><b>{e(n)}</b><span>{e(d)}</span><i>{counts[k]} bài</i></a>'
+    topics = "".join(tile(*t) for t in SELLER_TOPICS)
+    topics_tea = "".join(tile(*t) for t in CONSUMER_TOPICS)
     latest = "".join(card(p) for p in posts[:30]) or '<p class="kt-empty">Bài viết đầu tiên sẽ lên trong ít ngày tới.</p>'
     page += f"""<main id="main" class="kt-main">
 <div class="wrap">
@@ -388,7 +445,8 @@ def build_hub(posts):
   <p>Những gì đội QHUB học được khi trực tiếp vận hành gian hàng, livestream và quảng cáo cho doanh nghiệp. Viết lại thật cụ thể để anh chị áp dụng được ngay: TikTok Shop, Shopee, phí sàn, GMV Max, lịch sale, Facebook, YouTube, Instagram, Threads và website.</p>
   <p class="kt-count">{len(posts)} bài viết · {len(TOPICS)} chủ đề</p>
 </header>
-<section aria-labelledby="kt-t"><h2 id="kt-t" class="kt-h2">Chọn chủ đề</h2><div class="kt-topic-grid">{topics}</div></section>
+<section aria-labelledby="kt-t"><h2 id="kt-t" class="kt-h2">Dành cho chủ shop và doanh nghiệp</h2><div class="kt-topic-grid">{topics}</div></section>
+<section aria-labelledby="kt-tra" id="tra-thao-moc"><h2 id="kt-tra" class="kt-h2">Trà thảo mộc cho người dùng</h2><p>Chọn mua, cách pha, công thức, quà tặng và cách chọn vị trà cho từng người, viết bởi đội đứng sau thương hiệu <a href="/qhub-herbal.html">QHUB HERBAL</a>.</p><div class="kt-topic-grid">{topics_tea}</div></section>
 <section aria-labelledby="kt-l"><h2 id="kt-l" class="kt-h2">Bài mới</h2>
 <div class="kt-filter"><label for="kt-q" class="sr-only">Tìm bài viết</label><input id="kt-q" type="search" placeholder="Tìm bài viết, ví dụ: phí sàn, GMV Max, 11.11…" autocomplete="off"></div>
 <div class="kt-grid" id="kt-list">{latest}</div></section>
@@ -609,6 +667,14 @@ def sync_home_org():
         open(path, "w", encoding="utf-8").write(h2)
 
 
+DEFAULT_STEPS = [
+    ("Trao đổi 60 phút", "QHUB lắng nghe tình trạng doanh nghiệp và xác nhận hai bên có phù hợp không. Không phí, không áp lực."),
+    ("Chẩn đoán sơ bộ", "xác định điểm nghẽn và lộ trình 12 tháng."),
+    ("Đề xuất hợp tác", "phạm vi, KPI theo tháng và mô hình phí được chốt rõ ràng."),
+    ("Bắt đầu vận hành", "đội QHUB làm việc theo nhịp ngày, tuần, tháng, báo cáo trên dashboard chung."),
+]
+
+
 def build_services():
     hub_url = SITE + "/dich-vu/"
     cards = ""
@@ -625,6 +691,7 @@ def build_services():
         faqs = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in sv["faq"])
         others = "".join(f'<li><a href="/dich-vu/{o["slug"]}/">{e(o["title"])}</a></li>' for o in SERVICES if o["slug"] != sv["slug"])
         tk, tn = sv["topic"]
+        steps = "".join(f"<li><strong>{e(a)}:</strong> {e(b)}</li>" for a, b in sv.get("steps", DEFAULT_STEPS))
         page += f"""<main id="main" class="kt-main">
 <div class="wrap kt-narrow">
 {crumb_html(items)}
@@ -639,14 +706,9 @@ def build_services():
 <h2>QHUB làm gì trong dịch vụ này</h2>
 <ul>{do}</ul>
 <h2>Cách bắt đầu</h2>
-<ol>
-<li><strong>Trao đổi 60 phút:</strong> QHUB lắng nghe tình trạng doanh nghiệp và xác nhận hai bên có phù hợp không. Không phí, không áp lực.</li>
-<li><strong>Chẩn đoán sơ bộ:</strong> xác định điểm nghẽn và lộ trình 12 tháng.</li>
-<li><strong>Đề xuất hợp tác:</strong> phạm vi, KPI theo tháng và mô hình phí được chốt rõ ràng.</li>
-<li><strong>Bắt đầu vận hành:</strong> đội QHUB làm việc theo nhịp ngày, tuần, tháng, báo cáo trên dashboard chung.</li>
-</ol>
+<ol>{steps}</ol>
 <h2>Chi phí</h2>
-<p>{e(PRICING)}</p>
+<p>{e(sv.get('pricing', PRICING))}</p>
 <h2>Đội ngũ thực hiện</h2>
 <p>Dự án do <a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a>, Founder &amp; CEO, trực tiếp phụ trách chiến lược, cùng bốn đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC và đội host livestream. QHUB đang đồng hành cùng các thương hiệu CHEF BIGGY, Quang Linh Food, Muse, Bübchen và tự xây dựng thương hiệu QHUB HERBAL. <a href="/gioi-thieu/">Xem giới thiệu QHUB Commerce</a>.</p>
 <h2>Câu hỏi thường gặp</h2>
@@ -675,7 +737,7 @@ def build_services():
   <p>QHUB Commerce là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. Doanh nghiệp có thể thuê từng dịch vụ hoặc giao cả hệ thống cho đội QHUB vận hành, với phí gắn với doanh thu.</p>
 </header>
 <div class="kt-grid">{cards}</div>
-<section class="kt-body-text kt-narrow" style="margin-top:32px"><h2>Mô hình phí</h2><p>{e(PRICING)}</p></section>
+<section class="kt-body-text kt-narrow" style="margin-top:32px"><h2>Mô hình phí</h2><p>{e(PRICING)}</p><p>Với shop và doanh nghiệp chưa muốn gánh chi phí cố định, QHUB có <a href="/dich-vu/hop-tac-chia-doanh-thu/">gói hợp tác chia doanh thu</a>: hỗ trợ miễn phí chẩn đoán và thiết lập ban đầu, không thu phí cố định hằng tháng, chỉ thu một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra.</p></section>
 {CTA}
 </div>
 </main>

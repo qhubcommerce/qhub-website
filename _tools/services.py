@@ -8,6 +8,34 @@ PRICING = ("QHUB làm theo mô hình gắn với kết quả: khoảng 2–4% do
 
 SERVICES = [
     {
+        "slug": "hop-tac-chia-doanh-thu",
+        "name": "Hợp tác chia doanh thu",
+        "title": "Hợp tác vận hành chia doanh thu: không phí cố định, chỉ thu %",
+        "desc": "QHUB hỗ trợ miễn phí chẩn đoán và thiết lập ban đầu, không thu phí cố định hằng tháng, chỉ thu % trên doanh thu do phần việc QHUB vận hành tạo ra.",
+        "lead": "Gói hợp tác chia doanh thu của QHUB Commerce dành cho chủ shop, hộ kinh doanh và doanh nghiệp có sản phẩm tốt nhưng chưa muốn gánh chi phí cố định cho một đội vận hành. QHUB hỗ trợ miễn phí phần chẩn đoán và thiết lập ban đầu, không thu phí cố định hằng tháng, và chỉ nhận một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra. Mức phần trăm tùy ngành hàng, biên lợi nhuận và phạm vi công việc, được trao đổi trực tiếp và ghi rõ trong hợp đồng.",
+        "fit": ["Chủ shop, hộ kinh doanh có sản phẩm hợp pháp, giấy tờ đầy đủ nhưng chưa có đội vận hành",
+                "Nhà xưởng, thương hiệu nhỏ muốn lên TikTok Shop, Shopee mà chưa muốn trả phí cố định khi chưa có đơn",
+                "Doanh nghiệp muốn đơn vị vận hành cùng chịu trách nhiệm về doanh thu: có doanh thu thì hai bên cùng hưởng"],
+        "do": [("Chẩn đoán miễn phí", "Xem sản phẩm, giá vốn, giấy tờ, gian hàng hiện tại và chỉ ra điểm nghẽn, kể cả khi hai bên chưa hợp tác."),
+               ("Thiết lập ban đầu miễn phí", "Chuẩn hóa gian hàng, ảnh, tiêu đề, giá, combo và chính sách theo checklist của đội QHUB."),
+               ("Vận hành hằng ngày", "Nội dung video, livestream, kết nối KOC affiliate và quảng cáo theo phạm vi đã thống nhất."),
+               ("Đối soát minh bạch", "Doanh thu tính theo số liệu trên sàn, đối soát hằng tháng, trừ đơn hoàn hủy theo cách ghi trong hợp đồng."),
+               ("Báo cáo", "KPI hằng tuần và lãi lỗ hằng tháng trên dashboard chung, chủ shop xem được mọi số liệu.")],
+        "steps": [("Trao đổi 60 phút", "miễn phí, QHUB lắng nghe tình trạng shop và sản phẩm."),
+                  ("Đánh giá hai chiều", "QHUB xem sản phẩm, giấy tờ, giá vốn và biên lợi nhuận; chủ shop xem cách QHUB làm việc. Nếu chưa phù hợp, QHUB nói thẳng và gợi ý việc cần chuẩn bị."),
+                  ("Chốt hợp đồng", "phạm vi công việc, tỷ lệ phần trăm, cách tính doanh thu, cách đối soát và điều kiện chấm dứt được ghi rõ."),
+                  ("Thiết lập và vận hành", "QHUB thiết lập gian hàng miễn phí rồi vận hành theo nhịp ngày, tuần, tháng.")],
+        "pricing": ("Không thu phí cố định hằng tháng và không thu phí chẩn đoán, thiết lập ban đầu. QHUB thu một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra, "
+                    "đối soát hằng tháng theo số liệu trên sàn. Mức phần trăm tùy ngành hàng, biên lợi nhuận và phạm vi công việc, được trao đổi trực tiếp và ghi rõ trong hợp đồng. "
+                    "Các khoản ngoài phần việc của QHUB như giá vốn, phí sàn, phí vận chuyển, hàng mẫu gửi KOC và ngân sách quảng cáo (nếu chạy) do chủ shop chi trực tiếp; QHUB tư vấn để các khoản này hợp lý."),
+        "topic": ("hop-tac-van-hanh", "Kiến thức hợp tác và thuê ngoài vận hành"),
+        "faq": [("Hợp tác chia doanh thu có mất phí gì ban đầu không?", "Không. Buổi chẩn đoán và phần thiết lập ban đầu do QHUB hỗ trợ miễn phí. QHUB chỉ thu phần trăm khi gian hàng có doanh thu từ phần việc QHUB vận hành."),
+                ("Tỷ lệ phần trăm là bao nhiêu?", "Tùy ngành hàng, biên lợi nhuận và phạm vi công việc. QHUB trao đổi trực tiếp sau buổi chẩn đoán và ghi rõ trong hợp đồng, kèm cách tính doanh thu và cách đối soát."),
+                ("Shop nào phù hợp với gói này?", "Shop có sản phẩm hợp pháp, giấy tờ đầy đủ, nguồn hàng ổn định và biên lợi nhuận đủ để chia. Nếu chưa phù hợp, QHUB nói thẳng và gợi ý việc cần chuẩn bị trước."),
+                ("Ai sở hữu gian hàng và dữ liệu?", "Gian hàng, tài khoản và dữ liệu khách hàng đứng tên chủ shop. QHUB được cấp quyền vận hành; mọi số liệu hiển thị trên dashboard chung."),
+                ("Ngân sách quảng cáo ai chi?", "Nếu chạy quảng cáo, chủ shop nạp ngân sách trực tiếp vào tài khoản quảng cáo của mình. QHUB đề xuất mức ngân sách và tối ưu theo lợi nhuận.")],
+    },
+    {
         "slug": "van-hanh-tiktok-shop",
         "name": "Vận hành TikTok Shop",
         "title": "Dịch vụ vận hành TikTok Shop trọn gói cho doanh nghiệp",

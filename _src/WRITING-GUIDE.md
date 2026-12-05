@@ -71,6 +71,8 @@ Kế hoạch `_src/plan.csv` có 1.520 dòng: id 1–520 đã viết xong; id 52
 - `product`: vị QHUB HERBAL nên dùng làm ví dụ/giới thiệu cuối bài (ưu tiên cột này hơn quy tắc chia theo id ở dưới).
 - `angle`: đề cương ngắn – câu hỏi chính, các mục bắt buộc, số liệu phải kiểm tra, điểm nối dịch vụ/sản phẩm. BẮT BUỘC đọc và bám theo; được mở rộng sâu hơn, không được bỏ ý.
 
+**Giới hạn 10 bài/ngày (anh Quang chốt 05/12/2026):** trước khi viết, đếm số file trong `_src/posts/` có `date` bằng ngày hôm nay (giờ Việt Nam). Nếu đã có từ 10 bài trở lên thì KHÔNG viết thêm, không commit, không gửi thông báo, kết thúc lượt chạy. Nếu có dưới 10 thì chỉ viết đủ phần còn thiếu cho tròn 10 bài trong ngày.
+
 Các bước:
 1. `git pull`, đọc `_src/plan.csv`. Chọn 10 dòng đầu tiên, sắp theo `night` rồi `id`, mà chưa có file trong `_src/posts/`.
 2. Với mỗi bài: tra cứu (chỉ WebSearch), viết theo `angle`, lưu file.

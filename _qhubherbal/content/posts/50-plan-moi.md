@@ -2984,3 +2984,159 @@ products: nam-vuong
 Người cao huyết áp và Trà Nam Vương.
 
 [[buy:nam-vuong]]
+
++++
+slug: tao-bon-nhiet-mieng-mun-co-the-dang-bao
+title: Táo bón, nhiệt miệng, mụn: cơ thể đang báo hiệu điều gì
+desc: Táo bón, nhiệt miệng, mụn cùng xuất hiện nói gì về ăn uống, giấc ngủ, căng thẳng? Nguyên nhân thường gặp, cách điều chỉnh lối sống và dấu hiệu cần đi khám.
+cat: cam-nang
+date: 2026-12-06
+products: ca-gai-diep-ha-chau
++++
+Táo bón, nhiệt miệng, mụn và lối sống.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: uong-nuoc-gi-giai-nhiet-mua-he-cho-ca
+title: Uống nước gì giải nhiệt mùa hè cho cả nhà
+desc: Uống nước gì giải nhiệt mùa hè: lượng nước cho từng thành viên, nước lọc, nước điện giải, đồ uống thảo mộc, cách hạn chế đồ ngọt và dấu hiệu say nắng cần xử trí.
+cat: cam-nang
+date: 2026-12-06
+products: ca-gai-diep-ha-chau
++++
+Đồ uống mùa hè cho cả nhà.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: chat-tao-ngot-tu-nhien-va-nhan-tao-khac
+title: Chất tạo ngọt tự nhiên và nhân tạo khác nhau thế nào
+desc: Chất tạo ngọt tự nhiên (cỏ ngọt, la hán quả) và nhân tạo (aspartame, sucralose) khác nhau thế nào: độ ngọt, mức ADI, khuyến nghị WHO 2023 và cách dùng hợp lý.
+cat: cam-nang
+date: 2026-12-06
+products: duong-nhan
++++
+Chất tạo ngọt tự nhiên và nhân tạo.
+
+[[buy:duong-nhan]]
+
++++
+slug: tra-duong-nhan-uong-lanh-duoc-khong
+title: Trà Dưỡng Nhan uống lạnh được không? Cách pha bình mát mùa hè
+desc: Trà Dưỡng Nhan uống lạnh được không: cách pha nóng rồi làm lạnh, ủ lạnh qua đêm, bảo quản trong tủ lạnh bao lâu, công thức bình trà hoa mát mùa hè không thêm đường.
+cat: san-pham
+date: 2026-12-06
+products: duong-nhan
++++
+Pha Trà Dưỡng Nhan uống lạnh.
+
+[[buy:duong-nhan]]
+
++++
+slug: nuoc-ep-trai-cay-co-tot-hon-nuoc-ngot
+title: Nước ép trái cây có tốt hơn nước ngọt không
+desc: Nước ép trái cây có tốt hơn nước ngọt không: so sánh đường tự do, chất xơ, vitamin, khuyến nghị WHO, mỗi ngày uống bao nhiêu và vì sao nên ăn nguyên quả hơn.
+cat: cam-nang
+date: 2026-12-06
+products: duong-nhan
++++
+Nước ép trái cây và nước ngọt.
+
+[[buy:duong-nhan]]
+
++++
+slug: ngai-cuu-tac-dung-luu-y-va-ai-khong
+title: Ngải cứu: tác dụng, lưu ý và ai không nên dùng
+desc: Ngải cứu là gì, theo quan niệm phương Đông dùng thế nào, nghiên cứu hiện đại nói gì, thujone và độc tính, ai không nên dùng ngải cứu và cách ăn ngải cứu an toàn.
+cat: cam-nang
+date: 2026-12-06
+products: ngay-dau-ve
++++
+Ngải cứu: tác dụng và lưu ý.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tao-do-va-long-nhan-mon-boi-bo-quen
+title: Táo đỏ và long nhãn: món bồi bổ quen thuộc của phụ nữ
+desc: Táo đỏ và long nhãn: thành phần dinh dưỡng, lượng đường, công năng theo quan niệm phương Đông, cách dùng cho phụ nữ, ai cần hạn chế và các món chè, trà dễ làm.
+cat: cam-nang
+date: 2026-12-06
+products: ngay-dau-ve
++++
+Táo đỏ và long nhãn.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-la-oi-mix-la-sen-co-gay-tao
+title: Trà Lá Ổi Mix Lá Sen có gây táo bón không
+desc: Trà Lá Ổi Mix Lá Sen có gây táo bón không: tanin trong lá ổi, ai dễ bị, cách pha nhạt, uống bao nhiêu, ăn đủ chất xơ, nước và khi nào nên tạm ngưng, đi khám.
+cat: san-pham
+date: 2026-12-06
+products: la-oi-mix-la-sen
++++
+Lá ổi, tanin và táo bón.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-duong-tam-an-cho-nguoi-cao-tuoi
+title: Trà Dưỡng Tâm An cho người cao tuổi
+desc: Người cao tuổi uống Trà Dưỡng Tâm An được không: thành phần, cách pha nhạt, giờ uống hợp lý, lưu ý tiểu đêm, thuốc đang dùng và thói quen ngủ lành mạnh tuổi già.
+cat: san-pham
+date: 2026-12-06
+products: duong-tam-an
++++
+Trà Dưỡng Tâm An và người cao tuổi.
+
+[[buy:duong-tam-an]]
+
++++
+slug: lac-tien-trong-nghien-cuu-hien-dai-bang-chung
+title: Lạc tiên trong nghiên cứu hiện đại: bằng chứng đến đâu
+desc: Lạc tiên (Passiflora) trong nghiên cứu hiện đại: các thử nghiệm về lo âu, giấc ngủ, an thần, mức độ bằng chứng, an toàn, tương tác thuốc và cách hiểu đúng.
+cat: cam-nang
+date: 2026-12-06
+products: xau-ho-tim-tam-sen
++++
+Lạc tiên và nghiên cứu hiện đại.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: phu-nu-uong-tra-nam-vuong-duoc-khong
+title: Phụ nữ uống trà Nam Vương được không
+desc: Phụ nữ uống Trà Nam Vương được không: thành phần từng vị, ai nên tránh (mang thai, cho con bú), cách pha cho cả nhà và gợi ý trà phù hợp hơn cho chị em.
+cat: cam-nang
+date: 2026-12-06
+products: nam-vuong
++++
+Phụ nữ và Trà Nam Vương.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-nam-vuong-uong-bao-nhieu-tui-mot-ngay
+title: Trà Nam Vương uống bao nhiêu túi một ngày
+desc: Trà Nam Vương uống bao nhiêu túi một ngày: lượng gợi ý, cách hãm, giờ uống, 1 hộp dùng bao lâu, người cao tuổi, người dùng thuốc cần lưu ý gì và khi nào ngưng.
+cat: san-pham
+date: 2026-12-06
+products: nam-vuong
++++
+Lượng dùng Trà Nam Vương.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-nam-vuong-va-ruou-ba-kich-chon-gi
+title: Trà Nam Vương và rượu ba kích: chọn gì cho người lớn tuổi
+desc: Trà Nam Vương hay rượu ba kích cho bố, ông: so sánh cách dùng, rủi ro của rượu ngâm với người lớn tuổi, thuốc đang uống và cách chọn quà an toàn, tinh tế.
+cat: san-pham
+date: 2026-12-06
+products: nam-vuong
++++
+Trà Nam Vương và rượu ba kích.
+
+[[buy:nam-vuong]]

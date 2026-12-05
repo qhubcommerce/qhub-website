@@ -63,7 +63,7 @@ sources:                  # bắt buộc ≥ 2 với bài phí sàn, quảng cá
 - Khẳng định công dụng chữa bệnh cho bất kỳ sản phẩm nào, kể cả khi lấy ví dụ ngành thực phẩm hay mỹ phẩm.
 - Nói xấu, so sánh hạ thấp đối thủ hay đơn vị khác.
 
-## 7. Quy trình mỗi lượt (từ 05/12/2026: 10 bài/ngày, 1 lượt)
+## 7. Quy trình mỗi lượt (từ 05/12/2026: 10 bài/ngày, 1 lượt lúc 15:13 giờ Việt Nam)
 Kế hoạch `_src/plan.csv` có 1.520 dòng: id 1–520 đã viết xong; id 521–1520 là kế hoạch 1.000 bài mới (anh Quang duyệt 05/12/2026), 500 bài cho chủ shop và 500 bài trà thảo mộc cho người tiêu dùng, xếp sẵn theo cột `night` (26–125), mỗi `night` 10 bài (5 + 5). Các cột thêm:
 - `group`: `chu-shop` hoặc `nguoi-tieu-dung`.
 - `priority`: 1 cao, 2 vừa, 3 bổ trợ (đã dùng để xếp lịch).

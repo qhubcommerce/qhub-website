@@ -411,27 +411,27 @@ night	product	kind	cat	slug	title	status
 24	duong-nhan	moi	san-pham	tra-duong-nhan-uong-lanh-duoc-khong	Trà Dưỡng Nhan uống lạnh được không? Cách pha bình mát mùa hè	done 2026-12-06
 24	duong-nhan	moi	cam-nang	nuoc-ep-trai-cay-co-tot-hon-nuoc-ngot	Nước ép trái cây có tốt hơn nước ngọt không	done 2026-12-06
 24	ngay-dau-ve	moi	cam-nang	ngai-cuu-tac-dung-luu-y-va-ai-khong	Ngải cứu: tác dụng, lưu ý và ai không nên dùng	done 2026-12-06
-24	ngay-dau-ve	viet-lai	san-pham	qua-tang-ban-gai-nhung-ngay-dau	"Quà tặng bạn gái những ngày ""đèn đỏ"": 9 gợi ý tinh tế"	todo
+24	ngay-dau-ve	viet-lai	san-pham	qua-tang-ban-gai-nhung-ngay-dau	"Quà tặng bạn gái những ngày ""đèn đỏ"": 9 gợi ý tinh tế"	done 2026-12-07
 24	ngay-dau-ve	moi	cam-nang	tao-do-va-long-nhan-mon-boi-bo-quen	Táo đỏ và long nhãn: món bồi bổ quen thuộc của phụ nữ	done 2026-12-06
 24	la-oi-mix-la-sen	viet-lai	san-pham	gia-tra-la-oi-mix-la-sen	Giá Trà Lá Ổi Mix Lá Sen bao nhiêu? Mua ở đâu?	done 2026-12-06
 24	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-co-gay-tao	Trà Lá Ổi Mix Lá Sen có gây táo bón không	done 2026-12-06
-24	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-mix-la-sen-uong-luc-nao	Trà Lá Ổi Mix Lá Sen uống lúc nào là hợp lý?	todo
+24	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-mix-la-sen-uong-luc-nao	Trà Lá Ổi Mix Lá Sen uống lúc nào là hợp lý?	done 2026-12-07
 24	duong-tam-an	moi	san-pham	tra-duong-tam-an-cho-nguoi-cao-tuoi	Trà Dưỡng Tâm An cho người cao tuổi	done 2026-12-06
 24	duong-tam-an	viet-lai	thao-moc	cuc-vang-va-cuc-la-ma-khac-nhau	Hoa cúc vàng Việt Nam và cúc La Mã (chamomile) khác nhau thế nào?	done 2026-12-06
-24	duong-tam-an	moi	san-pham	tra-duong-tam-an-va-tra-xau-ho-tim	Trà Dưỡng Tâm An và Trà Xấu Hổ Tím – Tâm Sen: chọn loại nào	todo
-24	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chi-van-va-nhung-bua-com-khach	"Chị Vân và những bữa cơm khách của chồng: ""Thương anh thì nói khéo"""	todo
+24	duong-tam-an	moi	san-pham	tra-duong-tam-an-va-tra-xau-ho-tim	Trà Dưỡng Tâm An và Trà Xấu Hổ Tím – Tâm Sen: chọn loại nào	done 2026-12-07
+24	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	chi-van-va-nhung-bua-com-khach	"Chị Vân và những bữa cơm khách của chồng: ""Thương anh thì nói khéo"""	done 2026-12-07
 24	ca-gai-diep-ha-chau	moi	cam-nang	uong-nuoc-gi-giai-nhiet-mua-he-cho-ca	Uống nước gì giải nhiệt mùa hè cho cả nhà	done 2026-12-06
 24	nam-vuong	moi	cam-nang	dan-ong-lam-van-phong-10-thoi-quen-giu	Đàn ông làm văn phòng: 10 thói quen giữ lưng khỏe	done 2026-12-02 01:40
 24	nam-vuong	viet-lai	cau-chuyen	chi-van-anh-hieu-tuoi-45	"""Anh mệt, em biết"": chuyện vợ chồng chị Vân – anh Hiếu tuổi 45"	done 2026-12-03 01:38
-24	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	co-chu-quan-ca-phe-mat-ngu	Cô chủ quán cà phê bị mất ngủ vì… cà phê	todo
+24	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	co-chu-quan-ca-phe-mat-ngu	Cô chủ quán cà phê bị mất ngủ vì… cà phê	done 2026-12-07
 24	xau-ho-tim-tam-sen	moi	cam-nang	lac-tien-trong-nghien-cuu-hien-dai-bang-chung	Lạc tiên trong nghiên cứu hiện đại: bằng chứng đến đâu	done 2026-12-06
-25	duong-nhan	moi	cam-nang	ca-phe-sua-da-va-duong	Cà phê sữa đá và đường: uống thế nào cho hợp lý	todo
-25	duong-nhan	moi	cam-nang	phu-nu-tuoi-30	Phụ nữ tuổi 30: những thay đổi của làn da và cơ thể	todo
-25	duong-nhan	moi	cam-nang	lao-hoa-da-do-anh-nang-photoaging-la-gi	Lão hóa da do ánh nắng (photoaging) là gì	todo
-25	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-cho-nguoi-huyet	Trà Lá Ổi Mix Lá Sen cho người huyết áp thấp	todo
-25	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-la-sen-co-giam-can-khong	Trà lá ổi lá sen có giúp xuống cân không? Sự thật bạn nên biết	todo
-25	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-uong-lanh-duoc	Trà Lá Ổi Mix Lá Sen uống lạnh được không	todo
-25	duong-tam-an	viet-lai	thao-moc	an-than-trong-dong-y-la-gi	"""An thần"" trong quan niệm phương Đông là gì? Hiểu đúng để không nhầm với thuốc ngủ"	todo
+25	duong-nhan	moi	cam-nang	ca-phe-sua-da-va-duong	Cà phê sữa đá và đường: uống thế nào cho hợp lý	done 2026-12-07
+25	duong-nhan	moi	cam-nang	phu-nu-tuoi-30	Phụ nữ tuổi 30: những thay đổi của làn da và cơ thể	done 2026-12-07
+25	duong-nhan	moi	cam-nang	lao-hoa-da-do-anh-nang-photoaging-la-gi	Lão hóa da do ánh nắng (photoaging) là gì	done 2026-12-07
+25	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-cho-nguoi-huyet	Trà Lá Ổi Mix Lá Sen cho người huyết áp thấp	done 2026-12-07
+25	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-la-sen-co-giam-can-khong	Trà lá ổi lá sen có giúp xuống cân không? Sự thật bạn nên biết	done 2026-12-07
+25	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-uong-lanh-duoc	Trà Lá Ổi Mix Lá Sen uống lạnh được không	done 2026-12-07
+25	duong-tam-an	viet-lai	thao-moc	an-than-trong-dong-y-la-gi	"""An thần"" trong quan niệm phương Đông là gì? Hiểu đúng để không nhầm với thuốc ngủ"	done 2026-12-07
 25	duong-tam-an	moi	san-pham	tra-duong-tam-an-cho-hoc-sinh-sinh-vien	Trà Dưỡng Tâm An cho học sinh, sinh viên	todo
 25	duong-tam-an	viet-lai	thao-moc	tra-thao-moc-cho-dan-van-phong	Trà thảo mộc cho dân văn phòng: chọn loại nào theo từng khung giờ?	todo
 25	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	bo-toi-va-chai-ruou-thuoc	Bố tôi và chai rượu ngâm trong góc bếp	todo
@@ -573,8 +573,8 @@ night	product	kind	cat	slug	title	status
 33	ca-gai-diep-ha-chau	moi	cam-nang	ca-gai-leo-moc-o-dau-vung-trong-duoc	Cà gai leo mọc ở đâu, vùng trồng dược liệu nổi tiếng Việt Nam	todo
 33	ca-gai-diep-ha-chau	viet-lai	top	cach-chon-tra-thao-moc-uy-tin	Cách chọn trà thảo mộc uy tín: 8 tiêu chí ai cũng tự kiểm tra được	todo
 33	nam-vuong	moi	san-pham	tra-nam-vuong-va-ruou-ba-kich-chon-gi	Trà Nam Vương và rượu ba kích: chọn gì cho người lớn tuổi	done 2026-12-06
-33	nam-vuong	viet-lai	top	top-qua-tang-suc-khoe-cho-bo-me	Top 10 quà tặng sức khỏe ý nghĩa cho bố mẹ	todo
-33	nam-vuong	moi	cam-nang	qua-tet-cho-bo-vo-goi-y-theo-ngan	Quà Tết cho bố vợ: gợi ý theo ngân sách	todo
+33	nam-vuong	viet-lai	top	top-qua-tang-suc-khoe-cho-bo-me	Top 10 quà tặng sức khỏe ý nghĩa cho bố mẹ	done 2026-12-07
+33	nam-vuong	moi	cam-nang	qua-tet-cho-bo-vo-goi-y-theo-ngan	Quà Tết cho bố vợ: gợi ý theo ngân sách	done 2026-12-07
 33	xau-ho-tim-tam-sen	moi	cam-nang	ke-hoach-30-ngay-xay-thoi-quen-ngu-truoc	Kế hoạch 30 ngày xây thói quen ngủ trước 23 giờ	todo
 33	xau-ho-tim-tam-sen	moi	cam-nang	lich-ngu-cho-nguoi-lam-ca-ba-ca	Lịch ngủ cho người làm ca ba ca	todo
 33	xau-ho-tim-tam-sen	moi	cam-nang	ngu-ngon-mua-thi-thuc-don-va-lich-hoc	Ngủ ngon mùa thi: thực đơn và lịch học cho sĩ tử	todo
@@ -586,10 +586,10 @@ night	product	kind	cat	slug	title	status
 33	duong-tam-an	viet-lai	san-pham	mua-tra-duong-tam-an-chinh-hang	Mua Trà Dưỡng Tâm An chính hãng ở đâu?	todo
 33	la-oi-mix-la-sen	viet-lai	cau-chuyen	me-bim-va-giam-can-sau-sinh	Mẹ bỉm và hành trình lấy lại vóc dáng sau khi cai sữa	todo
 33	ca-gai-diep-ha-chau	moi	cam-nang	nhan-biet-ca-gai-leo-that-va-cay-giong	Nhận biết cà gai leo thật và cây giống cà gai leo	todo
-33	nam-vuong	viet-lai	top	top-qua-tang-doi-tac-sep	Top 8 quà tặng sếp, đối tác lịch sự, ý nghĩa	todo
-34	nam-vuong	moi	cam-nang	qua-sinh-nhat-cho-chong-y-nghia-va-tot	Quà sinh nhật cho chồng ý nghĩa và tốt cho sức khỏe	todo
-34	nam-vuong	viet-lai	top	top-tra-cho-nguoi-moi-lung	Top 5 thảo mộc phương Đông quen dùng cho người hay mỏi lưng, mỏi gối	todo
-34	nam-vuong	moi	cam-nang	qua-ngay-cua-cha-nhung-mon-y-nghia	Quà Ngày của Cha: những món ý nghĩa	todo
+33	nam-vuong	viet-lai	top	top-qua-tang-doi-tac-sep	Top 8 quà tặng sếp, đối tác lịch sự, ý nghĩa	done 2026-12-07
+34	nam-vuong	moi	cam-nang	qua-sinh-nhat-cho-chong-y-nghia-va-tot	Quà sinh nhật cho chồng ý nghĩa và tốt cho sức khỏe	done 2026-12-07
+34	nam-vuong	viet-lai	top	top-tra-cho-nguoi-moi-lung	Top 5 thảo mộc phương Đông quen dùng cho người hay mỏi lưng, mỏi gối	done 2026-12-07
+34	nam-vuong	moi	cam-nang	qua-ngay-cua-cha-nhung-mon-y-nghia	Quà Ngày của Cha: những món ý nghĩa	done 2026-12-07
 34	xau-ho-tim-tam-sen	moi	cam-nang	ngu-ngon-khi-di-cong-tac-khach-san-la	Ngủ ngon khi đi công tác, khách sạn lạ	todo
 34	xau-ho-tim-tam-sen	moi	cau-chuyen	meo-ngu-ngon-cho-nguoi-song-chung-phong	Mẹo ngủ ngon cho người sống chung phòng	todo
 34	xau-ho-tim-tam-sen	moi	cam-nang	mat-ngu-thoi-man-kinh-boc-hoa-ve-dem	Mất ngủ thời mãn kinh: bốc hỏa về đêm	todo

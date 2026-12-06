@@ -4554,3 +4554,205 @@ SRC['n25_lac_tien_nghien_cuu'] = [
 NEW_RULES25.append(('n25_lac_tien_nghien_cuu', ['passiflora incarnata', 'passionflower', 'thử nghiệm', 'lo âu trước phẫu thuật', 'cochrane', 'giả dược', 'chiết xuất'], 62))
 
 RULES[:0] = NEW_RULES25
+
+# Đêm 26 (07/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES26 = []
+# --- an-than-trong-dong-y-la-gi ---
+SRC['n26_an_than_khai_niem'] = [
+    ('FDA (2019) – Cảnh báo đóng khung cho eszopiclone, zaleplon, zolpidem vì hành vi phức tạp khi ngủ', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia'),
+    ('FDA (2020) – Cập nhật cảnh báo đóng khung cho nhóm benzodiazepine: lạm dụng, nghiện, lệ thuộc, phản ứng cai', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class'),
+    ('American Geriatrics Society (2023) – Tiêu chí Beers: benzodiazepine và nhóm Z nên tránh ở người cao tuổi', 'https://pubmed.ncbi.nlm.nih.gov/37139824/'),
+    ('Qaseem và cộng sự, ACP (2016) – Hướng dẫn xử trí mất ngủ mạn tính ở người trưởng thành: CBT-I là lựa chọn đầu tay', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('Edinger và cộng sự, AASM (2021) – Hướng dẫn can thiệp hành vi và tâm lý cho mất ngủ mạn tính', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7853203'),
+    ('Mayo Clinic – Sleep tips: 6 steps to better sleep (vệ sinh giấc ngủ)', 'https://mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep/art-20048379'),
+]
+# kwcount: bai nay = 26 | bai khac cao nhat = 25 (thao-moc-an-than-trong-y-hoc-phuong-dong) -> nguong 26
+NEW_RULES26.append(('n26_an_than_khai_niem', ['trọng trấn', 'dưỡng tâm an thần', 'dì út', 'chu sa', 'thuốc an thần', 'vỉ thuốc', 'tâm tàng thần'], 26))
+# --- ca-phe-sua-da-va-duong ---
+SRC['n26_cpsuada'] = [
+    ('FDA (Hoa Kỳ) – Spilling the Beans: How Much Caffeine is Too Much? (mức 400 mg caffeine/ngày cho người trưởng thành khỏe mạnh, caffeine trong một tách cà phê, dấu hiệu dùng quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10% năng lượng, lý tưởng dưới 5% ở người lớn và trẻ em', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('USDA FoodData (qua MyFoodData) – Sữa đặc có đường: thành phần dinh dưỡng, khoảng 54 g đường/100 g', 'https://tools.myfooddata.com/nutrition-facts/171275/100g/1'),
+    ('Drake C. và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine dùng 0, 3 và 6 giờ trước khi ngủ làm xáo trộn giấc ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('AASM (2013) – Caffeine cuối buổi chiều, đầu buổi tối có thể làm xáo trộn giấc ngủ ban đêm', 'https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep-at-night/'),
+    ('ACOG Committee Opinion No. 462 – Tiêu thụ caffeine vừa phải (dưới 200 mg/ngày) trong thai kỳ', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+]
+# kwcount: bai nay = 45 | bai khac cao nhat = 13 (duong-tu-do-la-gi) -> nguong 29
+NEW_RULES26.append(('n26_cpsuada', ['sữa đặc', 'sữa để riêng', 'cà phê sữa đá', '54 g', '40 g sữa đặc', 'đong sữa', 'robusta'], 29))
+# --- chi-van-va-nhung-bua-com-khach ---
+SRC['n26_chi_van_bua_com_khach'] = [
+    ('WHO châu Âu (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu bia an toàn; rượu là chất gây ung thư nhóm 1)', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('Rinella ME và cộng sự (2023) – A multisociety Delphi consensus statement on new fatty liver disease nomenclature (đổi tên NAFLD thành MASLD, nhóm MetALD)', 'https://pubmed.ncbi.nlm.nih.gov/37363821'),
+    ('Cẩm nang MSD – Alcohol-Related Liver Disease (ba giai đoạn bệnh gan do rượu: gan nhiễm mỡ, viêm gan, xơ gan)', 'https://www.msdmanuals.com/home/liver-and-gallbladder-disorders/alcohol-related-liver-disease/alcohol-related-liver-disease'),
+    ('AAFP (1999), American Family Physician – Special Considerations in Interpreting Liver Function Tests (tỷ lệ AST/ALT, GGT ở người uống rượu)', 'https://www.aafp.org/pubs/afp/issues/1999/0415/p2223.html'),
+    ('Harvard Health Publishing – 12 ways to curb your drinking (mẹo giảm lượng rượu: đặt mục tiêu, ghi chép, xen nước, ngày không cồn)', 'https://www.health.harvard.edu/staying-healthy/12-ways-to-curb-your-drinking'),
+    ('Thư viện Pháp luật (2026) – Cập nhật mức phạt vi phạm nồng độ cồn theo Nghị định 168/2024/NĐ-CP', 'https://thuvienphapluat.vn/chinh-sach-phap-luat-moi/vn/iThong/107183/cap-nhat-muc-phat-vi-pham-nong-do-con-moi-nhat-2026'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 20 (thoi-quen-cho-nguoi-hay-tiep-khach) -> nguong 32
+NEW_RULES26.append(('n26_chi_van_bua_com_khach', ['chị vân', 'anh tùng', 'xưởng', 'tiếp khách', 'bớt nhậu', 'bàn nhậu', 'nói khéo', 'góc trà'], 32))
+# --- co-chu-quan-ca-phe-mat-ngu ---
+SRC['n26_ca_phe_mat_ngu'] = [
+    ('Drake và cộng sự (2013), Journal of Clinical Sleep Medicine – 400 mg caffeine 0, 3, 6 giờ trước giờ ngủ đều làm xáo trộn giấc ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('AASM (2013) – Caffeine cuối buổi chiều, đầu buổi tối có thể làm rối giấc ngủ ban đêm (thông cáo về nghiên cứu Drake)', 'https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep-at-night/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (400 mg/ngày, dấu hiệu dùng quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Specialty Coffee Association – Cupping protocol (quy trình nếm thử cà phê chuẩn hóa)', 'https://sca.coffee/s/SCA_CuppingWhitepaper_V5.pdf'),
+    ('Qaseem và cộng sự, ACP (2016) – CBT-I là lựa chọn đầu tay cho mất ngủ mạn tính', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('Mayo Clinic – Sleep tips: 6 steps to better sleep', 'https://mayoclinic.org/healthy-lifestyle/adult-health/in-depth/sleep/art-20048379'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 4 (tra-ngay-dau-ve-vi-the-nao) -> nguong 27
+NEW_RULES26.append(('n26_ca_phe_mat_ngu', ['nếm – nhổ', 'người làm quán', 'cold brew', 'giờ giới nghiêm', 'cupping', 'ly nhổ', 'nếm'], 27))
+# --- lao-hoa-da-do-anh-nang-photoaging-la-gi ---
+SRC['n26_photoaging'] = [
+    ('Flament F. và cộng sự (2013), Clinical, Cosmetic and Investigational Dermatology – Ánh nắng và dấu hiệu lão hóa nhìn thấy trên khuôn mặt (khoảng 80%)', 'https://pubmed.ncbi.nlm.nih.gov/24101874/'),
+    ('Hughes M.C.B. và cộng sự (2013), Annals of Internal Medicine – Bôi kem chống nắng hằng ngày làm chậm lão hóa da (thử nghiệm Nambour, Úc)', 'https://www.acponline.org/acp-newsroom/daily-sunscreen-use-slows-skin-aging-even-in-middle-age'),
+    ('PubMed – Matrix-degrading metalloproteinases in photoaging (enzyme MMP phá vỡ collagen do tia UV)', 'https://pubmed.ncbi.nlm.nih.gov/19675548/'),
+    ('American Academy of Dermatology – ABCDE nhận biết dấu hiệu ung thư hắc tố (melanoma)', 'https://www.aad.org/public/diseases/skin-cancer/find/at-risk/abcdes'),
+    ('American Academy of Dermatology – Cách đọc nhãn kem chống nắng: phổ rộng, SPF 30 trở lên, bôi lại', 'https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels'),
+    ('Báo Nhân Dân – Chỉ số tia UV ở Hà Nội, Đà Nẵng ở mức gây hại rất cao', 'https://nhandan.vn/chi-so-tia-uv-o-ha-noi-da-nang-tiep-tuc-o-muc-gay-hai-rat-cao-post608111.html'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 25 (chong-nang-moi-ngay) -> nguong 38
+NEW_RULES26.append(('n26_photoaging', ['photoaging', 'uva', 'uvb', 'đốm nâu', 'elastin', 'lão hóa nội sinh', 'abcde', 'nếp nhăn'], 38))
+# --- phu-nu-tuoi-30 ---
+SRC['n26_phunu30'] = [
+    ('WHO (2020) – Hướng dẫn hoạt động thể lực: người trưởng thành 150–300 phút cường độ vừa/tuần, tập sức mạnh ≥ 2 ngày/tuần', 'https://www.who.int/europe/publications/i/item/9789240014886'),
+    ('NIAMS/NIH – Khối xương đỉnh (peak bone mass) và phụ nữ: phần lớn đạt khối xương đỉnh quanh tuổi 30', 'https://webarchive.library.unt.edu/web/20121002175125/http://www.niams.nih.gov/Health_Info/Bone/Osteoporosis/bone_mass.asp'),
+    ('Harvard Health Publishing – Preserve your muscle mass (sau tuổi 30 có thể mất 3–5% khối cơ mỗi thập kỷ)', 'https://www.health.harvard.edu/staying-healthy/preserve-your-muscle-mass'),
+    ('WHO (2021) – Khuyến nghị mới về tầm soát ung thư cổ tử cung: xét nghiệm HPV DNA, bắt đầu từ 30 tuổi, mỗi 5–10 năm', 'https://www.who.int/news/item/06-07-2021-new-recommendations-for-screening-and-treatment-to-prevent-cervical-cancer'),
+    ('ACOG Committee Opinion No. 589 – Suy giảm khả năng sinh sản theo tuổi ở phụ nữ', 'https://pubmed.ncbi.nlm.nih.gov/24559617/'),
+    ('AASM & SRS (2015) – Đồng thuận về thời lượng ngủ: người trưởng thành nên ngủ từ 7 giờ mỗi đêm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 11 (phu-nu-30-va-ap-luc-vo-hinh) -> nguong 25
+NEW_RULES26.append(('n26_phunu30', ['tuổi 30', 'khối xương', 'tứ thất', 'ngũ thất', 'hpv', 'tầm soát ung thư cổ tử cung', 'phụ nữ tuổi 30'], 25))
+# --- qua-ngay-cua-cha-nhung-mon-y-nghia ---
+SRC['n26_ngaycuacha'] = [
+    ("Father's Day 2027: Sunday, June 20, 2027 (Ngày của Cha 2027 – Chủ nhật thứ ba tháng 6)", 'https://www.calendardate.com/fathers_day_2027.htm'),
+    ("Spokesman-Review (2017) – It started here: Sonora Dodd, the Spokane mother of Father's Day (Nguồn gốc Ngày của Cha, Spokane 1910)", 'https://spokesman.com/stories/2017/jun/18/it-started-here-sonora-dodd-the-spokane-mother-of-'),
+    ('Cổng PBGDPL Cần Thơ – Quyết định số 72/2001/QĐ-TTg chọn ngày 28/6 hằng năm là Ngày Gia đình Việt Nam', 'https://pbgdpl.cantho.gov.vn/quyet-dinh-so-722001qd-ttg-chon-ngay-286-hang-nam-la-ngay-gia-dinh-viet-nam-286'),
+    ('WHO (30/6/2025) – Social connection linked to improved health and reduced risk of early death (Báo cáo Ủy ban Kết nối Xã hội: 1/6 người bị cô đơn, khoảng 871.000 ca tử vong mỗi năm)', 'https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO – Falls fact sheet (Té ngã: người trên 60 tuổi chịu nhiều ca tử vong do té ngã nhất)', 'https://www.who.int/news-room/fact-sheets/detail/falls'),
+    ('University of Toronto – The science of gift giving: U of T research on the best kind of present to receive (quà trải nghiệm và sự gắn kết)', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 6 (than-am-hu-than-duong-hu-hieu-dung-de) -> nguong 19
+NEW_RULES26.append(('n26_ngaycuacha', ['ngày của cha', 'ông lâm', 'minh anh', '20/6', 'sonora', 'phỏng vấn bố', 'album', 'lời hẹn'], 19))
+# --- qua-sinh-nhat-cho-chong-y-nghia-va-tot ---
+SRC['n26_sinhnhatchong'] = [
+    ("Stanford Graduate School of Business (2011) – Give Them the Gift They're Expecting (Flynn F. & Gino F.: người nhận trân trọng món quà họ đã mong muốn hơn người tặng nghĩ)", 'https://www.gsb.stanford.edu/insights/give-them-gift-theyre-expecting'),
+    ('University of Toronto – The science of gift giving: U of T research on the best kind of present to receive (Chan C. & Mogilner C.: quà trải nghiệm giúp gắn kết hơn quà vật chất)', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+    ('Cleveland Clinic (2019) – Survey: Men will do almost anything to avoid going to the doctor (khảo sát nam giới trì hoãn đi khám)', 'https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor/'),
+    ('Cleveland Clinic (2018) – Survey: Spouses, significant others play an influential role in getting men to take their health seriously (vai trò của vợ/người bạn đời với sức khỏe nam giới)', 'https://newsroom.clevelandclinic.org/2018/09/05/cleveland-clinic-survey-spouses-significant-others-play-an-influential-role-in-getting-men-to-take-their-health-seriously/'),
+    ('WHO – Physical activity fact sheet (150–300 phút vận động cường độ vừa mỗi tuần, tập tăng cơ ít nhất 2 ngày)', 'https://www.who.int/news-room/fact-sheets/detail/physical-activity'),
+    ('USPSTF (2021) – Hypertension in Adults: Screening (tầm soát tăng huyết áp cho người trưởng thành từ 18 tuổi, xác nhận bằng đo ngoài phòng khám)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening'),
+]
+# kwcount: bai nay = 33 | bai khac cao nhat = 18 (tra-duong-nhan-lam-qua-8-3-20-10) -> nguong 26
+NEW_RULES26.append(('n26_sinhnhatchong', ['sinh nhật', 'anh tuấn', 'chị thảo', 'quà sinh nhật', 'hộp quà ba lớp', 'quà trải nghiệm', 'thiệp', 'ngân sách'], 26))
+# --- qua-tang-ban-gai-nhung-ngay-dau ---
+SRC['n26_qua_tang_ban_gai_ngay_dau'] = [
+    ('ACOG (2018) – Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent (phân loại đau bụng kinh, NSAID, khi nào nghĩ đến lạc nội mạc tử cung)', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('Jo J, Lee SH (2018), Scientific Reports – Heat therapy for primary dysmenorrhea: tổng quan hệ thống và phân tích gộp về chườm nhiệt với mức đau và chất lượng cuộc sống', 'https://www.nature.com/articles/s41598-018-34303-z'),
+    ('Armour M và cộng sự (2019), Cochrane – Exercise for dysmenorrhoea (vận động đều đặn với cường độ đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('NIH Office of Dietary Supplements – Iron Fact Sheet for Health Professionals (nhu cầu sắt ở phụ nữ, sắt heme và không heme, vitamin C, polyphenol trong trà)', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+    ('WHO – Endometriosis fact sheet (lạc nội mạc tử cung: triệu chứng, tỷ lệ, chẩn đoán chậm)', 'https://www.who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('CDC – About Heavy Menstrual Bleeding (dấu hiệu ra kinh quá nhiều cần đi khám)', 'https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+]
+# kwcount: bai nay = 44 | bai khac cao nhat = 22 (qua-sinh-nhat-cho-chong-y-nghia-va-tot) -> nguong 33
+NEW_RULES26.append(('n26_qua_tang_ban_gai_ngay_dau', ['quà tặng bạn gái', 'những ngày đèn đỏ', 'túi chườm', 'miếng dán giữ nhiệt', 'đi khám cùng', 'bình giữ nhiệt', 'món quà', 'lạc nội mạc tử cung'], 33))
+# --- qua-tet-cho-bo-vo-goi-y-theo-ngan ---
+SRC['n26_qua_tet_bo_vo'] = [
+    ('VTC News (26/11/2026) – Tết Nguyên đán 2027 là ngày nào dương lịch (mùng 1 Tết Đinh Mùi: 6/2/2027)', 'https://vtcnews.vn/tet-nguyen-dan-2027-la-ngay-nao-duong-lich-ar1053523.html'),
+    ('Báo Pháp luật Việt Nam – "Mùng 3 Tết thầy": phong tục đẹp của người Việt ngày đầu năm mới', 'https://baophapluat.vn/mung-3-tet-thay-phong-tuc-dep-cua-nguoi-viet-ngay-dau-nam-moi-post381782.html'),
+    ('VnExpress – Cuộc đua quà Tết của các chàng rể', 'https://vnexpress.net/cuoc-dua-qua-tet-cua-cac-chang-re-3528104.html'),
+    ('WHO/Europe (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('LuatVietnam – Từ năm 2020, đã uống rượu bia thì không được lái xe (Luật Phòng, chống tác hại của rượu, bia 2019)', 'https://luatvietnam.vn/tin-van-ban-moi/tu-nam-2020-da-uong-ruou-bia-thi-khong-duoc-lai-xe-186-21583-article.html'),
+    ('American Heart Association – Monitoring your blood pressure at home (máy đo huyết áp bắp tay tại nhà)', 'https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home'),
+]
+# kwcount: bai nay = 53 | bai khac cao nhat = 10 (chang-re-va-qua-bieu-bo-vo) -> nguong 32
+NEW_RULES26.append(('n26_qua_tet_bo_vo', ['anh bảo', 'ông phúc', 'phụng hiệp', 'bố vợ', 'con rể', 'biếu tết', 'nội ngoại', 'mùng 2'], 32))
+# --- top-qua-tang-doi-tac-sep ---
+SRC['n26_qua_doi_tac'] = [
+    ('Báo Pháp luật Việt Nam – Không thể từ chối, cán bộ nộp lại quà sau 5 ngày được biếu tặng (Nghị định 59/2019/NĐ-CP)', 'https://baophapluat.vn/khong-the-tu-choi-can-bo-nop-lai-qua-sau-5-ngay-duoc-bieu-tang-post311517.html'),
+    ('LuatVietnam – Chỉ sử dụng tài chính công để tặng quà vì mục đích từ thiện (Nghị định 59/2019/NĐ-CP)', 'https://luatvietnam.vn/tin-van-ban-moi/chi-su-dung-tai-chinh-cong-de-tang-qua-vi-muc-dich-tu-thien-186-21567-article.html'),
+    ('Tuổi Trẻ (25/12/2025) – Ban Bí thư yêu cầu không tổ chức thăm, chúc Tết cấp trên và lãnh đạo các cấp', 'https://tuoitre.vn/ban-bi-thu-yeu-cau-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-20251225185806967.htm'),
+    ('VKSND tối cao – Tội phạm tham nhũng ngoài nhà nước theo pháp luật (Bộ luật Hình sự 2015)', 'https://vksndtc.gov.vn/tin-tuc/cong-tac-kiem-sat/toi-pham-tham-nhung-ngoai-nha-nuoc-theo-phap-luat--d10-t13551.html'),
+    ('South China Morning Post – Gifts you must avoid giving in Chinese culture: clocks and shoes, pears and why (điều kiêng khi tặng quà người Hoa)', 'https://www.scmp.com/lifestyle/chinese-culture/article/3316324/gifts-you-must-avoid-giving-chinese-culture-clocks-and-shoes-pears-and-why'),
+    ('japan-guide.com – Giving Gifts (phép tặng quà ở Nhật: tránh số 4, gói quà, trao bằng hai tay)', 'https://japan-guide.com/e/e2004.html'),
+]
+# kwcount: bai nay = 58 | bai khac cao nhat = 18 (top-qua-tet-suc-khoe) -> nguong 38
+NEW_RULES26.append(('n26_qua_doi_tac', ['chị diệp', 'anh hải', 'đối tác', 'sếp', 'nghị định 59', 'phòng, chống tham nhũng', 'quà công việc', 'người hoa'], 38))
+# --- top-qua-tang-suc-khoe-cho-bo-me ---
+SRC['n26_qua_bo_me'] = [
+    ('WHO – Falls (fact sheet về té ngã, vấn đề sức khỏe cộng đồng ở người cao tuổi)', 'https://who.int/news-room/fact-sheets/detail/falls'),
+    ('CDC STEADI – Check for Safety: bảng kiểm phòng té ngã trong nhà cho người cao tuổi (đèn ngủ, thảm chống trượt, tay vịn)', 'https://www.cdc.gov/steadi/pdf/steadi_checkforsafety_brochure-print.pdf'),
+    ('American Heart Association – Monitoring your blood pressure at home (khuyên dùng máy đo bắp tay tự động đã kiểm định)', 'https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home'),
+    ('Bull FC và cs. (2020), British Journal of Sports Medicine – Hướng dẫn hoạt động thể lực của WHO 2020 (vận động, thăng bằng cho người cao tuổi)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/'),
+    ('WHO (2021) – 1 trên 4 người dự báo gặp vấn đề thính lực vào năm 2050 (World report on hearing)', 'https://www.who.int/news/item/02-03-2021-who-1-in-4-people-projected-to-have-hearing-problems-by-2050'),
+    ('WHO (2025) – Ủy ban Kết nối xã hội: kết nối xã hội gắn với sức khỏe tốt hơn', 'https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+]
+# kwcount: bai nay = 26 | bai khac cao nhat = 6 (top-qua-tet-suc-khoe) -> nguong 16
+NEW_RULES26.append(('n26_qua_bo_me', ['chị hà', 'ông lợi', 'tam kỳ', 'đèn cảm ứng', 'thảm chống trượt', 'máy massage chân', 'tay vịn', 'quà tặng sức khỏe cho bố mẹ'], 16))
+# --- top-tra-cho-nguoi-moi-lung ---
+SRC['n26_top5molung'] = [
+    ('WHO (2023) – Low back pain fact sheet (Đau thắt lưng: khoảng 619 triệu người năm 2020, dự kiến 843 triệu năm 2050; phần lớn là đau không đặc hiệu)', 'https://www.who.int/news-room/fact-sheets/detail/low-back-pain'),
+    ('NHS (Hệ thống Y tế Quốc gia Anh) – Back pain (giữ vận động, dấu hiệu cần đi khám và cấp cứu)', 'https://www.nhs.uk/conditions/back-pain/'),
+    ('Morinda officinalis How. – A comprehensive review of traditional uses, phytochemistry and pharmacology (Tổng quan về ba kích: công dụng truyền thống, hóa thực vật, dược lý)', 'https://pubmed.ncbi.nlm.nih.gov/29126988/'),
+    ('Frontiers in Pharmacology (2025) – Eucommia ulmoides Oliv. and its bioactive compounds: therapeutic potential in bone diseases (Tổng quan đỗ trọng và các bệnh về xương)', 'https://www.frontiersin.org/articles/10.3389/fphar.2025.1601537/full'),
+    ('Greenway F. và cs. – A clinical trial testing the safety and efficacy of a standardized Eucommia ulmoides Oliver bark extract to treat hypertension (Thử nghiệm lâm sàng nhỏ chiết xuất vỏ đỗ trọng trên người tăng huyết áp)', 'https://read.qxmd.com/read/22214253/a-clinical-trial-testing-the-safety-and-efficacy-of-a-standardized-eucommia-ulmoides-oliver-bark-extract-to-treat-hypertension'),
+    ('Molecules (2023) – Dipsacus and Scabiosa Species: The Source of Specialized Metabolites with High Biological Relevance: A Review (Tổng quan chi Dipsacus – tục đoạn)', 'https://www.mdpi.com/1420-3049/28/9/3754'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 24 (7-vi-thuoc-bo-than-trong-dong-y) -> nguong 32
+NEW_RULES26.append(('n26_top5molung', ['đỗ trọng', 'tục đoạn', 'anh hoàng', 'eucommia', 'asperosaponin', 'túi thảo mộc', 'dipsacus', 'năm vị'], 32))
+# --- tra-duong-tam-an-va-tra-xau-ho-tim ---
+SRC['n26_dta_xht_chon'] = [
+    ('NCCIH – Passionflower (tác dụng phụ buồn ngủ, chóng mặt, lú lẫn; có thể không an toàn khi mang thai)', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+    ('Memorial Sloan Kettering Cancer Center – Passionflower (chuyên khảo thảo dược, lưu ý tương tác với thuốc an thần)', 'https://mskcc.org/cancer-care/integrative-medicine/herbs/passionflower'),
+    ('Tổng quan Plumula Nelumbinis (tâm sen): công dụng truyền thống, hóa thực vật, dược lý, an toàn – alkaloid neferine, liensinine', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Nutrients (2020) – Nguy cơ higenamine trong sản phẩm chiết xuất tâm sen đối với vận động viên (chất cấm WADA)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7070534'),
+    ('Tổng quan về chi Mimosa (2021) – Thành phần (mimosine), công dụng dân gian và dược lý của Mimosa pudica', 'https://mdpi.com/1422-0067/22/14/7463'),
+    ('NCCIH – Chamomile (dị ứng ở người nhạy cảm với cây họ Cúc)', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+]
+# kwcount: bai nay = 18 | bai khac cao nhat = 9 (tra-gung-cho-phu-nu) -> nguong 14
+NEW_RULES26.append(('n26_dta_xht_chon', ['tình huống chọn', 'chọn loại nào', '4 vị và 6 vị', 'em dâu', 'phần chung', 'chị trang', 'chọn hộp'], 14))
+# --- tra-la-oi-la-sen-co-giam-can-khong ---
+SRC['n26_xuongcan'] = [
+    ("FDA – Questions and Answers about FDA's Initiative Against Contaminated Weight Loss Products (sản phẩm hỗ trợ xuống cân chứa thành phần thuốc ẩn như sibutramine, phenolphthalein)", 'https://www.fda.gov/drugs/questions-answers/questions-and-answers-about-fdas-initiative-against-contaminated-weight-loss-products'),
+    ('FDA (2010) – Drug Safety Communication: FDA recommends against the continued use of Meridia (sibutramine) (rút sibutramine vì nguy cơ tim mạch)', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-drug-safety-communication-fda-recommends-against-continued-use-meridia-sibutramine'),
+    ('Cục An toàn thực phẩm (Bộ Y tế) – cảnh báo về sản phẩm có chứa chất cấm Sibutramin (Báo Giáo dục Việt Nam đưa tin)', 'https://giaoduc.net.vn/suc-khoe-hoc-duong/cuc-an-toan-thuc-pham-canh-bao-ve-san-pham-co-chua-chat-cam-sibutramin-post211461.gd'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (đường tự do dưới 10%, tốt hơn dưới 5% tổng năng lượng)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('Bull FC và cộng sự (2020), British Journal of Sports Medicine – World Health Organization 2020 guidelines on physical activity and sedentary behaviour (150–300 phút vận động vừa mỗi tuần)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/'),
+    ('Malik VS và cộng sự (2013), American Journal of Clinical Nutrition – Sugar-sweetened beverages and weight gain in children and adults: a systematic review and meta-analysis', 'https://pubmed.ncbi.nlm.nih.gov/23966427/'),
+]
+# kwcount: bai nay = 23 | bai khac cao nhat = 14 (giam-can-an-toan-bao-nhieu-kg-moi-thang) -> nguong 19
+NEW_RULES26.append(('n26_xuongcan', ['xuống cân', 'xuống ký', 'sụt ký', 'làm thon dáng', 'sibutramine', 'phenolphthalein', 'thuốc ẩn', 'cân bằng năng lượng'], 19))
+# --- tra-la-oi-mix-la-sen-cho-nguoi-huyet ---
+SRC['n26_huyetapthap'] = [
+    ('Mayo Clinic – Low blood pressure (hypotension): Symptoms and causes (ngưỡng dưới 90/60 mmHg, triệu chứng, nguyên nhân, dấu hiệu sốc)', 'https://www.mayoclinic.org/diseases-conditions/low-blood-pressure/symptoms-causes/syc-20355465'),
+    ('NHS – Low blood pressure (hypotension) (huyết áp thấp không triệu chứng thường không cần can thiệp, lời khuyên đứng dậy từ từ, uống đủ nước)', 'https://www.nhs.uk/conditions/low-blood-pressure-hypotension/'),
+    ('StatPearls, NCBI Bookshelf – Orthostatic Hypotension (định nghĩa hạ huyết áp tư thế: giảm ≥20 mmHg tâm thu hoặc ≥10 mmHg tâm trương trong 3 phút sau khi đứng)', 'https://www.ncbi.nlm.nih.gov/books/NBK448192/'),
+    ('MSD Manual – Postprandial Hypotension (hạ huyết áp sau ăn ở người cao tuổi, bữa nhỏ, ít tinh bột)', 'https://www.msdmanuals.com/home/heart-and-blood-vessel-disorders/symptoms-of-heart-and-blood-vessel-disorders/postprandial-hypotension'),
+    ('Harvard Health Publishing – Eating can cause low blood pressure (hạ huyết áp sau bữa ăn)', 'https://health.harvard.edu/heart-health/eating-can-cause-low-blood-pressure'),
+    ('Drugs.com – Jiaogulan (chuyên khảo thảo dược về giảo cổ lam: nghiên cứu liên quan huyết áp, đường huyết, tương tác)', 'https://drugs.com/npp/jiaogulan.html'),
+]
+# kwcount: bai nay = 20 | bai khac cao nhat = 2 (tra-nam-vuong-va-ruou-ba-kich-chon-gi) -> nguong 11
+NEW_RULES26.append(('n26_huyetapthap', ['hạ huyết áp tư thế', 'tối sầm', 'hạ huyết áp sau ăn', '90/60', 'huyết áp nền', 'đứng dậy từ từ'], 11))
+# --- tra-la-oi-mix-la-sen-uong-lanh-duoc ---
+SRC['n26_oi_lanh'] = [
+    ('BfR (2005) – Boiling water a must for herbal teas (pha trà thảo mộc bằng nước sôi sau các mẫu nhiễm Salmonella)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('BfR – Food made from leaves and grasses may contain pathogens (lá, cỏ khô có thể chứa vi khuẩn gây bệnh)', 'https://www.bfr.bund.de/en/press-release/food-made-from-leaves-and-grasses-may-contain-pathogens/'),
+    ('WHO – Five keys to safer food (không để đồ đã chế biến ở nhiệt độ phòng quá 2 giờ, giữ lạnh dưới 5 °C)', 'https://www.who.int/publications/i/item/five-keys-to-safer-food---poster'),
+    ('SDSU Extension – How to make cold-brewed teas safely (ủ lạnh trong tủ lạnh, nước và dụng cụ sạch)', 'https://extension.sdstate.edu/how-make-cold-brewed-teas-safely'),
+    ('University of Illinois Extension (2018) – The dangers of sun tea (trà phơi nắng không đủ nóng để diệt vi khuẩn)', 'https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2018-07-05-dangers-sun-tea'),
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10%, lý tưởng dưới 5% tổng năng lượng', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 20 (tra-duong-nhan-uong-lanh-duoc-khong) -> nguong 35
+NEW_RULES26.append(('n26_oi_lanh', ['anh nhựt', 'chị thảo', 'ủ lạnh', 'cold brew', 'đá cây', 'đánh thức', 'tiệm sửa xe', 'uống mát chứ không uống buốt'], 35))
+# --- tra-la-oi-mix-la-sen-uong-luc-nao ---
+SRC['n26_oi_luc_nao'] = [
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Health Professionals (polyphenol trong trà làm giảm hấp thu sắt không heme; vitamin C, thịt cá tăng hấp thu)', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+    ('Hurrell RF và cs. (1999), British Journal of Nutrition – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (trà, cà phê, ca cao, trà thảo mộc uống kèm bữa làm giảm hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Ahmad Fuzi SF và cs. (2017) – A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (khoảng cách 1 giờ giữa bữa ăn và trà)', 'https://pubmed.ncbi.nlm.nih.gov/29046302/'),
+    ('NHS – How and when to take ferrous sulfate (lưu ý trà, cà phê khi uống viên sắt)', 'https://www.nhs.uk/medicines/ferrous-sulfate/how-and-when-to-take-ferrous-sulfate/'),
+    ('NCCIH – Herb-Drug Interactions (thảo mộc có thể tương tác với thuốc, cần báo nhân viên y tế)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 27 (sat-va-ky-kinh-bo-sung-the-nao-cho) -> nguong 29
+NEW_RULES26.append(('n26_oi_luc_nao', ['chị trang', 'bà hoa', 'tý ngọ lưu chú', 'anh hưng', 'viên sắt', 'sắt không heme', 'giờ ngủ khoảng 2 giờ', 'lịch gợi ý theo từng nhịp sống'], 29))
+
+RULES[:0] = NEW_RULES26

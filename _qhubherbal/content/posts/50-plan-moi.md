@@ -3140,3 +3140,111 @@ products: nam-vuong
 Trà Nam Vương và rượu ba kích.
 
 [[buy:nam-vuong]]
+
++++
+slug: qua-tet-cho-bo-vo-goi-y-theo-ngan
+title: Quà Tết cho bố vợ: gợi ý theo ngân sách
+desc: Quà Tết cho bố vợ theo ngân sách dưới 300 nghìn, 300–700 nghìn, trên 1 triệu: gợi ý thiết thực, cách chọn hợp tuổi, hợp sức khỏe và lời chúc khi biếu.
+cat: cam-nang
+date: 2026-12-07
+products: nam-vuong
++++
+Gợi ý quà Tết cho bố vợ theo ngân sách.
+
+[[buy:nam-vuong]]
+
++++
+slug: qua-sinh-nhat-cho-chong-y-nghia-va-tot
+title: Quà sinh nhật cho chồng ý nghĩa và tốt cho sức khỏe
+desc: Quà sinh nhật cho chồng ý nghĩa và tốt cho sức khỏe: gợi ý theo sở thích và ngân sách, từ đồ thể thao, gói khám định kỳ đến hộp trà thảo mộc, kèm cách tặng tinh tế.
+cat: cam-nang
+date: 2026-12-07
+products: nam-vuong
++++
+Gợi ý quà sinh nhật cho chồng.
+
+[[buy:nam-vuong]]
+
++++
+slug: qua-ngay-cua-cha-nhung-mon-y-nghia
+title: Quà Ngày của Cha: những món ý nghĩa
+desc: Quà Ngày của Cha nên tặng gì: gợi ý món ý nghĩa theo tuổi của bố và ngân sách, quà trải nghiệm, quà chăm sóc sức khỏe, cách viết thiệp và trao quà ấm áp.
+cat: cam-nang
+date: 2026-12-07
+products: nam-vuong
++++
+Gợi ý quà Ngày của Cha.
+
+[[buy:nam-vuong]]
+
++++
+slug: tra-duong-tam-an-va-tra-xau-ho-tim
+title: Trà Dưỡng Tâm An và Trà Xấu Hổ Tím – Tâm Sen: chọn loại nào
+desc: So sánh Trà Dưỡng Tâm An và Trà Xấu Hổ Tím – Tâm Sen: thành phần, hương vị, thời điểm uống, đối tượng cần lưu ý và cách chọn hộp hợp khẩu vị, hợp thói quen của bạn.
+cat: san-pham
+date: 2026-12-07
+products: duong-tam-an
++++
+So sánh hai dòng trà buổi tối của QHUB HERBAL.
+
+[[buy:duong-tam-an]]
+
++++
+slug: ca-phe-sua-da-va-duong
+title: Cà phê sữa đá và đường: uống thế nào cho hợp lý
+desc: Một ly cà phê sữa đá có bao nhiêu đường và caffeine? Đối chiếu khuyến nghị WHO, cách gọi ít ngọt, giờ uống hợp lý và thức uống không đường thay thế buổi chiều.
+cat: cam-nang
+date: 2026-12-07
+products: duong-nhan
++++
+Cà phê sữa đá, đường và caffeine.
+
+[[buy:duong-nhan]]
+
++++
+slug: phu-nu-tuoi-30
+title: Phụ nữ tuổi 30: những thay đổi của làn da và cơ thể
+desc: Phụ nữ tuổi 30 thay đổi gì ở làn da, cơ, xương, nội tiết và giấc ngủ? Giải thích theo khoa học, kèm thói quen chống nắng, vận động, ăn uống và khám định kỳ.
+cat: cam-nang
+date: 2026-12-07
+products: duong-nhan
++++
+Những thay đổi của cơ thể phụ nữ tuổi 30.
+
+[[buy:duong-nhan]]
+
++++
+slug: lao-hoa-da-do-anh-nang-photoaging-la-gi
+title: Lão hóa da do ánh nắng (photoaging) là gì
+desc: Lão hóa da do ánh nắng (photoaging) là gì, khác lão hóa tự nhiên ra sao, tia UVA và UVB tác động thế nào, cách chống nắng đúng và khi nào cần gặp bác sĩ da liễu.
+cat: cam-nang
+date: 2026-12-07
+products: duong-nhan
++++
+Lão hóa da do ánh nắng.
+
+[[buy:duong-nhan]]
+
++++
+slug: tra-la-oi-mix-la-sen-cho-nguoi-huyet
+title: Trà Lá Ổi Mix Lá Sen cho người huyết áp thấp
+desc: Người huyết áp thấp uống Trà Lá Ổi Mix Lá Sen được không? Hiểu đúng huyết áp thấp, lưu ý khi uống trà thảo mộc, cách pha, giờ uống và dấu hiệu cần đi khám.
+cat: san-pham
+date: 2026-12-07
+products: la-oi-mix-la-sen
++++
+Trà Lá Ổi Mix Lá Sen và người huyết áp thấp.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-la-oi-mix-la-sen-uong-lanh-duoc
+title: Trà Lá Ổi Mix Lá Sen uống lạnh được không
+desc: Trà Lá Ổi Mix Lá Sen uống lạnh được không? Cách pha trà lạnh, ủ lạnh qua đêm, bảo quản trong tủ lạnh bao lâu, vệ sinh an toàn và lưu ý cho người dạ dày nhạy cảm.
+cat: san-pham
+date: 2026-12-07
+products: la-oi-mix-la-sen
++++
+Cách uống lạnh Trà Lá Ổi Mix Lá Sen.
+
+[[buy:la-oi-mix-la-sen]]

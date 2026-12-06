@@ -17,7 +17,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Dịch vụ livestream bán hàng TikTok, Shopee, Facebook](https://qhub.com.vn/dich-vu/livestream-ban-hang/): Dịch vụ livestream bán hàng của QHUB: kịch bản, host, điều phối, ưu đãi và quy trình chốt đơn cho TikTok Shop, Shopee Live và Facebook.
 - [Dịch vụ booking KOC và affiliate TikTok Shop](https://qhub.com.vn/dich-vu/koc-affiliate/): QHUB kết nối và quản lý KOC affiliate cho TikTok Shop, Shopee: chọn đúng tệp, gửi mẫu, brief, theo dõi video, hoa hồng và hiệu quả đơn hàng.
 - [Dịch vụ chạy quảng cáo GMV Max, Shopee Ads, Meta Ads](https://qhub.com.vn/dich-vu/quang-cao-tiktok-shopee/): QHUB vận hành quảng cáo TikTok GMV Max, Shopee Ads và Meta Ads cho doanh nghiệp, tối ưu theo lợi nhuận, phí 7–15% ngân sách thực chạy.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 520 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 530 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -584,3 +584,37 @@ Ngày sale đôi, sale giữa tháng, ngày lương, ngày thường: chuẩn b�
 - [Kịch bản livestream 12 tiếng cho ngày mega sale](https://qhub.com.vn/kien-thuc/kich-ban-livestream-12-tieng-cho-ngay-mega-sale/): Kịch bản livestream ngày sale 12 tiếng: chia 4 ca, xoay host, mốc ưu đãi theo giờ, câu chuyển ca, chia tồn kho. Kèm bảng lịch mẫu cho thứ Bảy 12/12/2026.
 - [Chuẩn bị kho và đóng gói trước ngày sale: tránh trễ đơn, phạt giao chậm](https://qhub.com.vn/kien-thuc/chuan-bi-kho-va-dong-goi-truoc-ngay-sale-tranh-tre-don-phat-giao-cham/): Chuẩn bị kho ngày sale từ D-14 đến D+3: dự báo đơn, kiểm kho, đóng sẵn combo, chia ca, in phiếu – đóng – bàn giao để không giao trễ trên TikTok Shop, Shopee.
 - [Cách tính ngân sách quảng cáo cho ngày sale đôi để không đốt tiền](https://qhub.com.vn/kien-thuc/cach-tinh-ngan-sach-quang-cao-cho-ngay-sale-doi-de-khong-dot-tien/): Tính ngân sách quảng cáo ngày sale đôi từ biên lãi sau phí sàn, ROAS hòa vốn và doanh thu mục tiêu; chia theo giai đoạn, khung giờ, có điểm dừng lỗ cho 12.12.
+
+## Hợp tác & thuê ngoài vận hành
+Thuê ngoài vận hành gian hàng, mô hình chia doanh thu, cách chọn đối tác, hợp đồng, đối soát và phối hợp hằng tuần.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/hop-tac-van-hanh/
+- [Shop nào hợp với mô hình chia doanh thu, shop nào không](https://qhub.com.vn/kien-thuc/shop-nao-hop-mo-hinh-chia-doanh-thu/): Mô hình chia doanh thu phù hợp với ai: bảng shop hợp và không hợp, 6 tiêu chí, bài tự chấm 10 câu có thang điểm và phép tính khi nào phí cố định lợi hơn.
+- [Không phí cố định, chỉ thu %: chủ shop vẫn phải chi những gì](https://qhub.com.vn/kien-thuc/khong-phi-co-dinh-chi-thu-phan-tram-chu-shop-chi-gi/): Hợp tác không phí cố định chỉ thu phần trăm doanh thu, chủ shop vẫn chi giá vốn, phí sàn, quảng cáo, mẫu KOC, voucher, đóng gói. Bảng phân định và dòng tiền mẫu.
+- [Hợp tác vận hành chia doanh thu là gì, hoạt động ra sao](https://qhub.com.vn/kien-thuc/hop-tac-van-hanh-chia-doanh-thu-la-gi/): Hợp tác vận hành chia doanh thu là gì: luồng 5 bước, bảng phân vai chủ shop và đối tác, doanh thu nào được tính, khác phí cố định ở đâu và ai nên chọn.
+- [Cách tính phí vận hành theo % doanh thu: doanh thu nào được tính](https://qhub.com.vn/kien-thuc/cach-tinh-phi-van-hanh-theo-phan-tram-doanh-thu/): Tính phí vận hành theo phần trăm doanh thu: nên nhân trên GMV, doanh thu sau hoàn hủy hay tiền về ví; cách tách nguồn đơn, đặt doanh thu nền và đối soát tháng.
+
+## Bắt đầu bán hàng online
+Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ A đến Z và những sai lầm người mới hay gặp.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/khoi-nghiep-online/
+- [Bán hàng Tết online kiếm thêm: chọn món, lấy hàng, chốt lịch](https://qhub.com.vn/kien-thuc/ban-hang-tet-online-kiem-them/): Bán hàng Tết online kiếm thêm cho người mới: chọn món vốn nhỏ, lấy hàng ở đâu, lịch ngược từ ngày nghỉ vận chuyển Tết 2027, đặt cọc và xử lý hàng tồn.
+
+## Hiểu đúng & chọn mua trà thảo mộc
+Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-thao-moc/
+- [Trà thảo mộc là gì? Vì sao gọi là trà dù không có lá chè](https://qhub.com.vn/kien-thuc/tra-thao-moc-la-gi-vi-sao-goi-la-tra/): Trà thảo mộc là gì: thức uống hãm từ hoa, lá, rễ, hạt, không dùng lá chè. Vì sao vẫn gọi là trà, khác trà xanh ra sao, cách đọc nhãn và ai cần thận trọng.
+- [Đặt trà online trước Tết 2027: lưu ý lịch nghỉ vận chuyển](https://qhub.com.vn/kien-thuc/dat-tra-online-truoc-tet-2027-lich-van-chuyen/): Đặt hàng online trước Tết 2027 nên chốt sớm 10–15 ngày: mốc đặt an toàn theo khu vực, gửi quà tận tay người nhận, kiểm tra trà khi nhận và lịch giao sau Tết.
+
+## Thảo mộc Việt: chọn, dùng, bảo quản
+Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy và bảo quản tại nhà, ai cần thận trọng với từng vị.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/nguyen-lieu-thao-moc/
+- [Các loại hoa cúc làm trà: cúc vàng, cúc chi, cúc trắng, La Mã](https://qhub.com.vn/kien-thuc/cac-loai-hoa-cuc-lam-tra/): Các loại hoa cúc làm trà phổ biến: kim cúc, cúc chi, bạch cúc, cúc La Mã. So sánh hương, vị, giá, cách chọn cúc khô đạt, cách pha, bảo quản và ai cần thận trọng.
+
+## Quà tặng trà & quà Tết
+Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo người nhận và ngân sách, cách gói và lời chúc.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/qua-tang/
+- [Hộp quà Tết 2027: cách chọn hộp có sẵn để không mua phải hộp rỗng](https://qhub.com.vn/kien-thuc/hop-qua-tet-2027-cach-chon/): Hộp quà Tết 2027: cách tính tỷ lệ ruột so với vỏ, đọc nhãn từng món, chọn hộp có rượu hay không, thử độ bền khi gửi xa và bảng 3 mức giá tham khảo.
+
+## Trà cho từng người, từng khoảnh khắc
+Chọn vị trà theo nhóm người, thời điểm trong ngày và khẩu vị: dân văn phòng, nam giới bận rộn, người lớn tuổi, ngày Tết, buổi tối.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-theo-nhu-cau/
+- [Uống 2 ly cà phê một ngày có sao không? Khi nào nên đổi sang trà](https://qhub.com.vn/kien-thuc/uong-2-ly-ca-phe-mot-ngay-co-sao-khong/): Uống 2 ly cà phê một ngày có sao không? Bảng mg caffeine từng loại, ngưỡng 400 mg của FDA, EFSA, giờ nên dừng, đường trong ly sữa đá, khi nào đổi sang trà.

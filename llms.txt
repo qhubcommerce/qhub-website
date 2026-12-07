@@ -17,7 +17,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Dịch vụ livestream bán hàng TikTok, Shopee, Facebook](https://qhub.com.vn/dich-vu/livestream-ban-hang/): Dịch vụ livestream bán hàng của QHUB: kịch bản, host, điều phối, ưu đãi và quy trình chốt đơn cho TikTok Shop, Shopee Live và Facebook.
 - [Dịch vụ booking KOC và affiliate TikTok Shop](https://qhub.com.vn/dich-vu/koc-affiliate/): QHUB kết nối và quản lý KOC affiliate cho TikTok Shop, Shopee: chọn đúng tệp, gửi mẫu, brief, theo dõi video, hoa hồng và hiệu quả đơn hàng.
 - [Dịch vụ chạy quảng cáo GMV Max, Shopee Ads, Meta Ads](https://qhub.com.vn/dich-vu/quang-cao-tiktok-shopee/): QHUB vận hành quảng cáo TikTok GMV Max, Shopee Ads và Meta Ads cho doanh nghiệp, tối ưu theo lợi nhuận, phí 7–15% ngân sách thực chạy.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 530 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 540 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -588,6 +588,10 @@ Ngày sale đôi, sale giữa tháng, ngày lương, ngày thường: chuẩn b�
 ## Hợp tác & thuê ngoài vận hành
 Thuê ngoài vận hành gian hàng, mô hình chia doanh thu, cách chọn đối tác, hợp đồng, đối soát và phối hợp hằng tuần.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/hop-tac-van-hanh/
+- [Phí cố định hay % doanh thu: mô phỏng chi phí ở 3 mức doanh số](https://qhub.com.vn/kien-thuc/phi-co-dinh-hay-phan-tram-doanh-thu-mo-phong/): Phí cố định hay phần trăm doanh thu rẻ hơn: bảng mô phỏng 3 mức doanh số bằng số giả định, công thức điểm hòa, động lực và rủi ro của từng bên.
+- [Đàm phán % với đơn vị vận hành: điều gì quyết định mức phí](https://qhub.com.vn/kien-thuc/dam-phan-ty-le-phan-tram-voi-don-vi-van-hanh/): Đàm phán tỷ lệ phần trăm vận hành: 6 yếu tố đẩy mức % lên hoặc xuống, cách thiết kế bậc thang theo doanh số, đổi % lấy cam kết gì và câu hỏi chủ shop nên đặt.
+- [Ai trả tiền quảng cáo khi hợp tác chia doanh thu: 3 cách chia](https://qhub.com.vn/kien-thuc/ai-tra-tien-quang-cao-khi-chia-doanh-thu/): Chi phí quảng cáo khi chia doanh thu ai trả: 3 cách chia tiền GMV Max, Shopee Ads kèm ví dụ số, ai giữ tài khoản, trần ngân sách và mốc ROAS phải dừng.
+- [Ai sở hữu gian hàng, kênh TikTok, tài khoản quảng cáo khi thuê agency](https://qhub.com.vn/kien-thuc/ai-so-huu-gian-hang-tai-khoan-khi-thue-agency/): Quyền sở hữu gian hàng khi thuê agency: bảng tài sản số chủ shop phải giữ, cách xử lý khi agency lỡ mở hộ, điều khoản nội dung và quy định định danh người bán.
 - [Shop nào hợp với mô hình chia doanh thu, shop nào không](https://qhub.com.vn/kien-thuc/shop-nao-hop-mo-hinh-chia-doanh-thu/): Mô hình chia doanh thu phù hợp với ai: bảng shop hợp và không hợp, 6 tiêu chí, bài tự chấm 10 câu có thang điểm và phép tính khi nào phí cố định lợi hơn.
 - [Không phí cố định, chỉ thu %: chủ shop vẫn phải chi những gì](https://qhub.com.vn/kien-thuc/khong-phi-co-dinh-chi-thu-phan-tram-chu-shop-chi-gi/): Hợp tác không phí cố định chỉ thu phần trăm doanh thu, chủ shop vẫn chi giá vốn, phí sàn, quảng cáo, mẫu KOC, voucher, đóng gói. Bảng phân định và dòng tiền mẫu.
 - [Hợp tác vận hành chia doanh thu là gì, hoạt động ra sao](https://qhub.com.vn/kien-thuc/hop-tac-van-hanh-chia-doanh-thu-la-gi/): Hợp tác vận hành chia doanh thu là gì: luồng 5 bước, bảng phân vai chủ shop và đối tác, doanh thu nào được tính, khác phí cố định ở đâu và ai nên chọn.
@@ -598,20 +602,34 @@ Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/khoi-nghiep-online/
 - [Bán hàng Tết online kiếm thêm: chọn món, lấy hàng, chốt lịch](https://qhub.com.vn/kien-thuc/ban-hang-tet-online-kiem-them/): Bán hàng Tết online kiếm thêm cho người mới: chọn món vốn nhỏ, lấy hàng ở đâu, lịch ngược từ ngày nghỉ vận chuyển Tết 2027, đặt cọc và xử lý hàng tồn.
 
+## Xây thương hiệu & sản phẩm riêng
+Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra mắt sản phẩm và bảo vệ thương hiệu trên sàn.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/thuong-hieu/
+- [Làm quà Tết doanh nghiệp từ sản phẩm riêng: quy trình 6 tuần](https://qhub.com.vn/kien-thuc/qua-tet-doanh-nghiep-tu-san-pham-rieng/): Làm quà Tết doanh nghiệp từ sản phẩm riêng cho Tết 2027: lịch 6 tuần chọn combo, thiết kế hộp, báo giá, mẫu chào hàng, nhận đơn và giao trước 30/1/2027.
+
 ## Hiểu đúng & chọn mua trà thảo mộc
 Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-thao-moc/
+- [Trà thảo mộc có caffeine không? Cách nhận biết qua thành phần](https://qhub.com.vn/kien-thuc/tra-thao-moc-co-caffeine-khong/): Trà thảo mộc có caffeine không? Phần lớn là không, trừ khi phối lá chè, matcha, yerba mate hay là trà ướp hoa. Danh sách vị, bẫy tên gọi, bảng mg caffeine.
 - [Trà thảo mộc là gì? Vì sao gọi là trà dù không có lá chè](https://qhub.com.vn/kien-thuc/tra-thao-moc-la-gi-vi-sao-goi-la-tra/): Trà thảo mộc là gì: thức uống hãm từ hoa, lá, rễ, hạt, không dùng lá chè. Vì sao vẫn gọi là trà, khác trà xanh ra sao, cách đọc nhãn và ai cần thận trọng.
 - [Đặt trà online trước Tết 2027: lưu ý lịch nghỉ vận chuyển](https://qhub.com.vn/kien-thuc/dat-tra-online-truoc-tet-2027-lich-van-chuyen/): Đặt hàng online trước Tết 2027 nên chốt sớm 10–15 ngày: mốc đặt an toàn theo khu vực, gửi quà tận tay người nhận, kiểm tra trà khi nhận và lịch giao sau Tết.
 
 ## Thảo mộc Việt: chọn, dùng, bảo quản
 Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy và bảo quản tại nhà, ai cần thận trọng với từng vị.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/nguyen-lieu-thao-moc/
+- [Cách chọn hoa cúc khô pha trà: 6 tiêu chí nhìn, ngửi, sờ](https://qhub.com.vn/kien-thuc/cach-chon-hoa-cuc-kho-pha-tra/): Cách chọn hoa cúc khô pha trà qua 6 tiêu chí nhìn, ngửi, sờ; nhận biết mùi hắc lưu huỳnh, sấy lạnh hay sấy nóng, nụ hay hoa nở, bột vụn đáy túi, giá tham khảo.
 - [Các loại hoa cúc làm trà: cúc vàng, cúc chi, cúc trắng, La Mã](https://qhub.com.vn/kien-thuc/cac-loai-hoa-cuc-lam-tra/): Các loại hoa cúc làm trà phổ biến: kim cúc, cúc chi, bạch cúc, cúc La Mã. So sánh hương, vị, giá, cách chọn cúc khô đạt, cách pha, bảo quản và ai cần thận trọng.
+
+## Cách pha & công thức đồ uống
+Pha trà túi lọc đúng cách, trà lạnh, trà hoa quả, mocktail, trà sữa ít đường và món ăn dùng trà, làm được ngay ở nhà.
+- Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/cong-thuc-tra/
+- [Cách pha trà túi lọc đúng cách: 6 bước từ đun nước đến rót](https://qhub.com.vn/kien-thuc/cach-pha-tra-tui-loc/): Cách pha trà túi lọc đúng cách trong 6 bước có thông số: nhiệt độ, lượng nước, thời gian ngâm cho trà xanh, trà đen, trà thảo mộc, kèm lỗi hay gặp.
 
 ## Quà tặng trà & quà Tết
 Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo người nhận và ngân sách, cách gói và lời chúc.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/qua-tang/
+- [Tặng quà Tết Nguyên Đán 2027: checklist 4 tuần từ chọn đến trao quà](https://qhub.com.vn/kien-thuc/tang-qua-tet-nguyen-dan-checklist/): Tặng quà Tết Nguyên Đán 2027 nên bắt đầu 4 tuần trước ngày trao. Checklist từng tuần, mốc chốt đơn trước khi hãng vận chuyển nghỉ, bảng theo dõi, lời chúc mẫu.
+- [Đối tượng nhận quà Tết: lập danh sách biếu không sót ai](https://qhub.com.vn/kien-thuc/doi-tuong-nhan-qua-tet/): Đối tượng nhận quà Tết của gia đình và công ty gồm những ai, cách chia 3 mức ưu tiên, phân bổ ngân sách và mẫu bảng tính danh sách để biếu không sót người.
 - [Hộp quà Tết 2027: cách chọn hộp có sẵn để không mua phải hộp rỗng](https://qhub.com.vn/kien-thuc/hop-qua-tet-2027-cach-chon/): Hộp quà Tết 2027: cách tính tỷ lệ ruột so với vỏ, đọc nhãn từng món, chọn hộp có rượu hay không, thử độ bền khi gửi xa và bảng 3 mức giá tham khảo.
 
 ## Trà cho từng người, từng khoảnh khắc

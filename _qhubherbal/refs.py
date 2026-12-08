@@ -4959,3 +4959,205 @@ SRC['n27_duoc_lieu_tay_bac'] = [
 NEW_RULES27.append(('n27_duoc_lieu_tay_bac', ['thầy bảo', 'tây bắc', 'người dao', 'tắm lá', 'thảo quả', 'sâm lai châu', 'hoàng liên sơn'], 57))
 
 RULES[:0] = NEW_RULES27
+
+# Đêm 28 (09/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES28 = []
+# --- dan-ong-va-tach-tra-buoi-sang-thay-dieu ---
+SRC['n28_dan_ong_va_tach_tra_buoi_sang_'] = [
+    ('WHO – Health benefits of smoking cessation (các mốc lợi ích sau khi bỏ thuốc: 20 phút, 12 giờ, 1 năm, 10 năm, 15 năm)', 'https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation'),
+    ('CDC – Benefits of Quitting Smoking (lợi ích bỏ thuốc theo thời gian)', 'https://www.cdc.gov/tobacco/about/benefits-of-quitting.html'),
+    ('WHO – Tobacco fact sheet (thuốc lá làm hơn 8 triệu người tử vong mỗi năm, khoảng 1,3 triệu do hút thụ động)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Tobacco'),
+    ('Smokefree.gov (NCI) – Build your quit plan & Managing nicotine withdrawal (kế hoạch START, triệu chứng cai)', 'https://smokefree.gov/build-your-quit-plan'),
+    ('UCSF Smoking Cessation Leadership Center – Drug Interactions with Tobacco Smoke (khói thuốc cảm ứng CYP1A2, ảnh hưởng chuyển hóa caffeine khi bỏ thuốc)', 'https://smokingcessationleadership.ucsf.edu/sites/smokingcessationleadership.ucsf.edu/files/Documents/FactSheets/376701_CABHWI_Drug%20Interactions_2022_PRINT.pdf'),
+    ('WHO Việt Nam (2024) – Quốc hội cấm thuốc lá điện tử, thuốc lá nung nóng từ 01/01/2025 (Nghị quyết 173/2024/QH15)', 'https://www.who.int/vietnam/vi/news/detail/30-11-2024-national-assembly-support-ministry-of-health-s-fight-to-protect-vietnamese-youth'),
+]
+# kwcount: bai nay = 14 | bai khac cao nhat = 5 (tra-nam-vuong-co-nong-khong-nguoi-nong-trong) -> nguong 10
+NEW_RULES28.append(('n28_dan_ong_va_tach_tra_buoi_sang_', ['anh hưng', 'điếu thuốc buổi sáng', 'xưởng mộc', 'kế hoạch start', 'cơn thèm nicotine', 'quy tắc 4 đ', '1800 6606', 'ly cà phê và điếu thuốc'], 10))
+# --- bo-toi-bo-thuoc-la-o-tuoi-55 ---
+SRC['n28_bo_toi_bo_thuoc_la_o_tuoi_55'] = [
+    ("Doll R, Peto R và cộng sự (2004), BMJ – Mortality in relation to smoking: 50 years' observations on male British doctors (bỏ thuốc ở tuổi 50, 60 vẫn lấy lại khoảng 6 và 3 năm tuổi thọ)", 'https://pubmed.ncbi.nlm.nih.gov/15213107/'),
+    ('USPSTF (2021) – Screening for Lung Cancer (chụp CT liều thấp hằng năm cho người 50–80 tuổi, từ 20 bao-năm, đang hút hoặc bỏ trong 15 năm)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/lung-cancer-screening'),
+    ('WHO – Health benefits of smoking cessation (cơ thể hồi phục theo mốc thời gian sau khi bỏ thuốc)', 'https://www.who.int/news-room/q-a-detail/health-benefits-of-smoking-cessation'),
+    ('Smokefree.gov (NCI) – Managing Nicotine Withdrawal (triệu chứng cai rõ nhất tuần đầu, cơn thèm kéo dài vài phút)', 'https://smokefree.gov/challenges-when-quitting/managing-withdrawal'),
+    ('An ninh Thủ đô – Bạn nghiện thuốc lá, hãy gọi 18006606 (tổng đài tư vấn cai thuốc lá)', 'https://anninhthudo.vn/ban-nghien-thuoc-la-hay-goi-18006606-post251758.antd'),
+]
+# kwcount: bai nay = 17 | bai khac cao nhat = 7 (tra-duong-nhan-uong-luc-nao-tot-nhat-trong) -> nguong 12
+NEW_RULES28.append(('n28_bo_toi_bo_thuoc_la_o_tuoi_55', ['bố bình', 'thu hà', 'tuổi 55', 'bao-năm', 'ct liều thấp', 'đo chức năng hô hấp', 'triệu chứng cai', 'quà cho bố bỏ thuốc'], 12))
+# --- nguoi-linh-ve-huu-va-bai-the-duc-moi ---
+SRC['n28_nguoi_linh_ve_huu_va_bai_the_d'] = [
+    ('WHO (2020) – WHO guidelines on physical activity and sedentary behaviour (người từ 65 tuổi: 150–300 phút/tuần, sức mạnh 2 ngày, thăng bằng – sức mạnh 3 ngày)', 'https://www.who.int/europe/publications/i/item/9789240014886'),
+    ('WHO – Falls fact sheet (té ngã là nguyên nhân thứ hai gây tử vong do chấn thương không chủ ý; người trên 60 chịu nhiều ca tử vong nhất)', 'https://who.int/news-room/fact-sheets/detail/falls'),
+    ('Sherrington C và cộng sự (2019), Cochrane – Exercise for preventing falls in older people living in the community (tập luyện giảm khoảng 23% số lần té ngã)', 'https://pubmed.ncbi.nlm.nih.gov/30703272/'),
+    ('CDC – Older Adult Falls Data (khoảng 1/4 người từ 65 tuổi ở Mỹ báo cáo bị ngã mỗi năm)', 'https://www.cdc.gov/falls/data-research/index.html'),
+    ('CDC – Older Adult Activity: An Overview (khuyến nghị vận động sức bền, sức mạnh, thăng bằng cho người cao tuổi)', 'https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html'),
+    ('ACSM (2018) – Exercise Preparticipation Screening (khi nào cần bác sĩ đánh giá trước khi tập)', 'https://www.acsm.org/blog-detail/acsm-certified-blog/2018/02/01/exercise-preparticipation-screening-removing-barriers-initiating-exercise'),
+]
+# kwcount: bai nay = 24 | bai khac cao nhat = 3 (top-tra-am-nguoi-mua-dong) -> nguong 14
+NEW_RULES28.append(('n28_nguoi_linh_ve_huu_va_bai_the_d', ['ông lực', 'người lính về hưu', 'đứng gót nối mũi', 'đứng lên ngồi xuống ghế', 'tập thăng bằng', 'té ngã ở người cao tuổi', 'lịch tập tuần', 'chống đẩy tường'], 14))
+# --- anh-tho-dien-va-doi-chan-lanh-mua-dong ---
+SRC['n28_anh_tho_dien_va_doi_chan_lanh_'] = [
+    ("Mayo Clinic – Raynaud's disease: Symptoms and causes (cơ chế co thắt động mạch nhỏ ở ngón, ba pha màu, nguyên phát và thứ phát)", 'https://www.mayoclinic.org/diseases-conditions/raynaud-disease/symptoms-causes/syc-20363578'),
+    ("NHS – Raynaud's (khi nào nên đi khám: nặng dần, một bên, khởi phát sau 30 tuổi, kèm đau khớp, loét)", 'https://www.nhs.uk/conditions/raynauds/'),
+    ('HSE (Anh) – Hand-arm vibration: Worried about your hands? (hội chứng rung bàn tay – cánh tay, ngón trắng do rung, giữ ấm tay)', 'https://www.hse.gov.uk/vibration/hav/yourhands.htm'),
+    ('NHLBI – Peripheral Artery Disease: Symptoms (đau chân khi đi bộ, chân lạnh một bên, yếu tố nguy cơ, chỉ số ABI)', 'https://www.nhlbi.nih.gov/health/peripheral-artery-disease/symptoms'),
+    ('CDC – Diabetes and Your Feet (tê, mất cảm giác bàn chân; kiểm tra bàn chân mỗi ngày)', 'https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html'),
+    ('NIOSH/CDC – Cold Stress (hạ thân nhiệt, bệnh chân hào, cước; không dùng rượu chống rét)', 'https://www.cdc.gov/niosh/cold-stress/'),
+]
+# kwcount: bai nay = 24 | bai khac cao nhat = 6 (tuyen-tien-liet-kien-thuc-co-ban-cho-dan) -> nguong 15
+NEW_RULES28.append(('n28_anh_tho_dien_va_doi_chan_lanh_', ['anh thắng', 'thợ điện', 'hiện tượng raynaud', 'ngón tay trắng do rung', 'bệnh động mạch ngoại biên', 'bệnh chân hào', 'căng thẳng do lạnh', 'găng cách điện'], 15))
+# --- ong-chu-nha-hang-va-nhung-dem-ve-muon ---
+SRC['n28_ong_chu_nha_hang_va_nhung_dem_'] = [
+    ('AASM và SRS (2015) – Đồng thuận về thời lượng ngủ của người trưởng thành (nên ngủ từ 7 tiếng trở lên mỗi đêm)', 'https://www.aasm.org/resources/pdf/adultsleepdurationconsensus.pdf'),
+    ('IARC/WHO (2019) – Hỏi đáp Monographs tập 124: làm việc ca đêm được xếp nhóm 2A, có thể gây ung thư ở người', 'https://www.iarc.who.int/wp-content/uploads/2019/07/QA_Monographs_Volume124.pdf'),
+    ('Timing Is Everything, Right? Meal Impact on Circadian Related Health – tổng quan trên PubMed Central (ăn đêm làm đường huyết, mỡ máu sau ăn tăng cao hơn ban ngày)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7823244/'),
+    ('WHO châu Âu (01/2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (khoảng 400 mg caffeine/ngày với người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Mayo Clinic – Obstructive sleep apnea: Symptoms and causes (ngáy to, ngưng thở, buồn ngủ ban ngày, liên quan tăng huyết áp)', 'https://www.mayoclinic.org/diseases-conditions/obstructive-sleep-apnea/symptoms-causes/syc-20352090'),
+]
+# kwcount: bai nay = 35 | bai khac cao nhat = 24 (lam-ca-dem-ngu-the-nao) -> nguong 30
+NEW_RULES28.append(('n28_ong_chu_nha_hang_va_nhung_dem_', ['anh bảo', 'chủ nhà hàng', 'ăn khuya', 'tiếp khách', 'đồng hồ sinh học', 'giờ tý', 'ca đêm', 'đồng hồ ngoại vi'], 30))
+# --- hai-anh-em-va-loi-hua-di-kham-suc ---
+SRC['n28_hai_anh_em_va_loi_hua_di_kham_'] = [
+    ('Cleveland Clinic (2019) – Khảo sát MENtion It: nam giới làm gần như mọi thứ để tránh đi khám bác sĩ', 'https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor/'),
+    ('USPSTF (2021) – Screening for Hypertension in Adults (sàng lọc tăng huyết áp từ 18 tuổi, hằng năm từ 40 tuổi, xác nhận bằng đo ngoài phòng khám)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hypertension-in-adults-screening'),
+    ('USPSTF (2021) – Screening for Prediabetes and Type 2 Diabetes (sàng lọc người 35–70 tuổi thừa cân, béo phì)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes'),
+    ('USPSTF (2021) – Colorectal Cancer: Screening (tầm soát ung thư đại trực tràng 45–75 tuổi)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/colorectal-cancer-screening'),
+    ('USPSTF (2020) – Hepatitis B Virus Infection in Adolescents and Adults: Screening (sàng lọc người sinh ra ở nước có tỷ lệ nhiễm từ 2%)', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/hepatitis-b-virus-infection-screening'),
+    ('Báo Lao Động – Phụ nữ Việt Nam trung bình sống lâu hơn nam giới 5 năm (khoảng cách tuổi thọ nam – nữ)', 'https://news.laodong.vn/gia-dinh-hon-nhan/phu-nu-viet-nam-trung-binh-song-lau-hon-nam-gioi-5-nam-1447803.ldo'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 7 (chong-toi-khong-chiu-di-kham) -> nguong 20
+NEW_RULES28.append(('n28_hai_anh_em_va_loi_hua_di_kham_', ['hai anh em', 'anh hùng', 'uspstf', 'lời hứa', 'tầm soát ung thư đại trực tràng', 'khám định kỳ'], 20))
+# --- tra-duong-tam-an-dung-lau-dai-co-sao ---
+SRC['n28_tra_duong_tam_an_dung_lau_dai_'] = [
+    ('NCCIH (NIH) – Passionflower: Usefulness and Safety (Lạc tiên/passionflower: thường được xem là an toàn khi dùng ngắn hạn, có thể gây buồn ngủ, chóng mặt, lú lẫn; không dùng khi mang thai)', 'https://www.nccih.nih.gov/health/passionflower'),
+    ('Memorial Sloan Kettering Cancer Center – Passionflower (Chuyên khảo thảo dược: tác dụng phụ và khả năng cộng hưởng với thuốc ngủ, thuốc an thần)', 'https://mskcc.org/cancer-care/integrative-medicine/herbs/passionflower'),
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety (Dị ứng ở người nhạy cảm với cây họ Cúc; báo cáo tương tác với thuốc chống đông)', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+    ('Qaseem A và cộng sự (2016) – Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians (CBT-I là lựa chọn đầu tay cho mất ngủ mạn tính), Annals of Internal Medicine', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('Vinmec – Những ai không nên uống tâm sen? (Lưu ý người huyết áp thấp, hay lạnh bụng, tiêu chảy khi dùng tâm sen)', 'https://www.vinmec.com/vie/bai-viet/nhung-ai-khong-nen-uong-tam-sen-vi'),
+    ('Nhà thuốc Long Châu – Những người không nên uống lá đinh lăng (Hiện tượng "say đinh lăng" khi dùng lượng lớn: mệt, chóng mặt, buồn nôn)', 'https://nhathuoclongchau.com.vn/bai-viet/nhung-nguoi-khong-nen-uong-la-dinh-lang-ban-da-biet-hay-chua.html'),
+]
+# kwcount: bai nay = 23 | bai khac cao nhat = 4 (dinh-lang-co-tac-dung-gi) -> nguong 14
+NEW_RULES28.append(('n28_tra_duong_tam_an_dung_lau_dai_', ['mai phương', 'nhật ký trà', 'nghỉ xen kẽ', 'say đinh lăng', 'dữ liệu dài hạn', 'dùng lâu dài'], 14))
+# --- tra-thu-gian-loai-nao-tot ---
+SRC['n28_tra_thu_gian_loai_nao_tot'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Lượng caffeine ước tính trong cà phê, trà đen, trà xanh, trà khử caffeine)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety (Bằng chứng còn hạn chế, chủ yếu từ viên chiết xuất; dị ứng họ Cúc, tương tác thuốc chống đông)', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+    ('Ngan A, Conduit R (2011) – A double-blind, placebo-controlled investigation of the effects of Passiflora incarnata (passionflower) herbal tea on subjective sleep quality (Thử nghiệm nhỏ một tuần với trà passionflower), Phytotherapy Research', 'https://pubmed.ncbi.nlm.nih.gov/21294203/'),
+    ('NCCIH (NIH) – Lavender: Usefulness and Safety (Nghiên cứu chủ yếu dùng viên tinh dầu chuẩn hóa hoặc hương liệu pháp; lưu ý an toàn)', 'https://www.nccih.nih.gov/health/lavender?nav=govd'),
+    ('Mount Sinai Health Library – Lemon balm (Tía tô đất/Melissa: dùng làm trà truyền thống, nghiên cứu nhỏ, tương tác với thuốc an thần và thuốc tuyến giáp)', 'https://mountsinai.org/health-library/herb/lemon-balm'),
+    ('Joubert E và cộng sự (2008) – South African herbal teas: Aspalathus linearis, Cyclopia spp. and Athrixia phylicoides – a review (Rooibos: không caffeine, ít tannin, giàu polyphenol như aspalathin), Journal of Ethnopharmacology', 'https://pubmed.ncbi.nlm.nih.gov/18621121/'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 21 (thao-moc-giup-thu-gian) -> nguong 32
+NEW_RULES28.append(('n28_tra_thu_gian_loai_nao_tot', ['rooibos', 'tía tô đất', 'lemon balm', 'trà thư giãn', 'oải hương', 'năm tiêu chí', 'minh khải'], 32))
+# --- tra-duong-tam-an-co-vi-gi-cach-pha ---
+SRC['n28_tra_duong_tam_an_co_vi_gi_cach'] = [
+    ('Frontiers in Microbiology (2022) – Survival of Salmonella in Tea Under Different Storage Conditions and Brewing Methods (Vi khuẩn có thể tồn tại lâu trong trà khô; hãm nước nóng làm giảm vi khuẩn hiệu quả hơn ngâm lạnh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8971837/'),
+    ('Antioxidants (2019) – Impact of Cold versus Hot Brewing on the Phenolic Profile and Antioxidant Capacity of Rooibos (Aspalathus linearis) Herbal Tea (So sánh pha lạnh và pha nóng: pha nóng chiết hợp chất phenolic nhanh hơn)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6826389/'),
+    ('Effect of different brewing times on antioxidant activity and polyphenol content of loosely packed and bagged black teas (Camellia sinensis L.) (Polyphenol tăng theo thời gian hãm; trà túi lọc nhả chất nhanh hơn trà lá rời)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4930538/'),
+    ('Molecules (2019) – Phytochemical Composition and Antioxidant Activities of Two Different Color Chrysanthemum Flower Teas (Nước hãm hoa cúc chứa acid phenolic như acid chlorogenic và flavonoid như luteolin, apigenin)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6359479/'),
+    ('SDSU Extension (Đại học Bang South Dakota) – How to Make Cold Brewed Teas Safely (Pha trà lạnh trong tủ lạnh, dùng bình sạch, nước an toàn)', 'https://extension.sdstate.edu/how-make-cold-brewed-teas-safely'),
+    ('University of Florida IFAS Extension – Infant Botulism and Honey (Không cho trẻ dưới 12 tháng tuổi dùng mật ong)', 'https://ask.ifas.ufl.edu/publication/AA142'),
+]
+# kwcount: bai nay = 21 | bai khac cao nhat = 7 (co-chu-quan-ca-phe-mat-ngu) -> nguong 14
+NEW_RULES28.append(('n28_tra_duong_tam_an_co_vi_gi_cach', ['bảo hân', 'khởi nóng', 'hương ướt', 'thân vị', 'pha lạnh', 'cold brew', 'salmonella'], 14))
+# --- tiec-cuoi-nam-lich-cham-soc-co-the-30 ---
+SRC['n28_tiec_cuoi_nam_lich_cham_soc_co'] = [
+    ('WHO châu Âu (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu bia nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('WHO (2024) – Over 3 million annual deaths due to alcohol and drug use (khoảng 2,6 triệu ca tử vong mỗi năm do rượu bia)', 'https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men'),
+    ('Báo Pháp luật TP.HCM – Cuối năm tiệc nhiều, người dân cần biết các mức phạt về nồng độ cồn (mức phạt theo Nghị định 168/2024/NĐ-CP)', 'https://plo.vn/cuoi-nam-tiec-nhieu-nguoi-dan-can-biet-cac-muc-phat-ve-nong-do-con-doi-voi-o-to-xe-may-xe-dap-post828300.html'),
+    ('LuatVietnam – Mức phạt nồng độ cồn đối với người lái ô tô, xe máy (bảng 3 mức nồng độ cồn)', 'https://luatvietnam.vn/giao-thong/muc-phat-nong-do-con-2025-doi-voi-nguoi-lai-o-to-xe-may-moi-nhat-863-100533-article.html'),
+    ('PubMed (1976) – Food effects on absorption and metabolism of alcohol (thức ăn trong dạ dày làm cồn hấp thu chậm hơn)', 'https://pubmed.ncbi.nlm.nih.gov/979272/'),
+    ('Bull và cộng sự (2020), British Journal of Sports Medicine – WHO 2020 guidelines on physical activity and sedentary behaviour (150–300 phút/tuần)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 23 (mua-tiec-tung-an-uong-the-nao) -> nguong 31
+NEW_RULES28.append(('n28_tiec_cuoi_nam_lich_cham_soc_co', ['anh thịnh', 'lịch 30 ngày', 'mùa tiệc', 'đơn vị cồn', 'nghị định 168', 'ngày không rượu', 'tất niên', 'chị thu'], 31))
+# --- me-chong-va-am-nuoc-la ---
+SRC['n28_me_chong_va_am_nuoc_la'] = [
+    ('NIH – LiverTox: Clinical and Research Information on Drug-Induced Liver Injury, mục thảo dược và thực phẩm bổ sung (tổn thương gan do thảo dược)', 'https://www.ncbi.nlm.nih.gov/books/NBK548441/'),
+    ("VnExpress – 'Thuốc nam' tàn phá gan người phụ nữ (tổn thương gan do thuốc nam không rõ nguồn gốc)", 'https://vnexpress.net/thuoc-nam-tan-pha-gan-nguoi-phu-nu-4247405.html'),
+    ('VOV – Uống thuốc bắc không rõ nguồn gốc, người đàn ông 61 tuổi tổn thương gan nặng', 'https://vov.vn/suc-khoe/uong-thuoc-bac-khong-ro-nguon-goc-nguoi-dan-ong-61-tuoi-ton-thuong-gan-nang-post1329897.vov'),
+    ('Báo Nhân Dân – Tổn thương não nghiêm trọng vì ngộ độc thuốc nam có củ hạt mã tiền (nguy cơ nhầm vị độc)', 'https://nhandan.vn/ton-thuong-nao-nghiem-trong-vi-ngo-doc-thuoc-nam-co-cu-hat-ma-tien-post854518.html'),
+    ('Tổng quan (2022) – Aflatoxin tests in herbal products and its quantification: Latest updates (độc tố nấm mốc ở thảo dược bảo quản sai cách)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9493432/'),
+    ('EFSA – Episode 9: Thirsty work (khuyến nghị tổng lượng nước 2,0 lít với nữ, 2,5 lít với nam)', 'https://www.efsa.europa.eu/en/podcast/episode-9-thirsty-work'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 14 (me-chong-nang-dau-va-am-tra-chieu-cuoi) -> nguong 23
+NEW_RULES28.append(('n28_me_chong_va_am_nuoc_la', ['mẹ chồng', 'nàng dâu', 'ấm nước lá', 'minh hạnh', 'lựu', 'nước vối', 'lá tự hái', 'bố chồng'], 23))
+# --- nguoi-hay-tiep-khach-nen-kham-suc-khoe-dinh ---
+SRC['n28_nguoi_hay_tiep_khach_nen_kham_'] = [
+    ('WHO (2001) – AUDIT: The Alcohol Use Disorders Identification Test, guidelines for use in primary health care (10 câu hỏi, các vùng điểm)', 'https://www.who.int/publications/i/item/audit-the-alcohol-use-disorders-identification-test-guidelines-for-use-in-primary-health-care'),
+    ('PubMed Central – Tổng quan về chỉ dấu sinh học của uống rượu (AST/ALT, GGT, MCV không đặc hiệu)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4515204'),
+    ('MSKCC – Understanding Your Liver Elastography (FibroScan) Results (độ cứng gan kPa, CAP dB/m)', 'https://www.mskcc.org/cancer-care/patient-education/understanding-your-fibroscan-results'),
+    ('American Diabetes Association (2021) – Classification and Diagnosis of Diabetes (HbA1c ≥6,5%; tiền tiểu đường 5,7–6,4%)', 'https://pubmed.ncbi.nlm.nih.gov/33651569/'),
+    ('Báo Thanh tra – Gần 8 triệu người Việt Nam mắc viêm gan B mạn tính', 'https://thanhtra.com.vn/y-te-8CCF74D5E/gan-8-trieu-nguoi-viet-nam-mac-viem-gan-b-man-tinh-93B5499B.html'),
+    ('WHO (2024) – Over 3 million annual deaths due to alcohol and drug use (2,6 triệu ca tử vong mỗi năm do rượu bia)', 'https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 35 (men-gan-alt-ast-ggt-doc-chi-so-xet) -> nguong 38
+NEW_RULES28.append(('n28_nguoi_hay_tiep_khach_nen_kham_', ['anh bảo', 'tiếp khách', 'audit', 'fibroscan', 'ggt', 'mcv', 'hba1c', 'khám định kỳ'], 38))
+# --- nguoi-me-lo-cho-con-du-hoc ---
+SRC['n28_nguoi_me_lo_cho_con_du_hoc'] = [
+    ('Cleveland Clinic – Empty Nest Syndrome (tổ trống là giai đoạn chuyển tiếp tâm lý, không phải chẩn đoán y khoa)', 'https://health.clevelandclinic.org/empty-nest-syndrome'),
+    ("Marquette University (2025) – Parental separation anxiety: it's not just students who feel the loss (lo âu chia ly ở cha mẹ khi con rời nhà)", 'https://today.marquette.edu/2025/09/on-topic-parental-separation-anxiety-its-not-just-students-who-feel-the-loss/'),
+    ('Qaseem A. và cộng sự, American College of Physicians (2016) – Management of Chronic Insomnia Disorder in Adults (CBT-I là lựa chọn ban đầu cho mất ngủ mạn tính)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('Exelmans L., Van den Bulck J. (2016) – Bedtime mobile phone use and sleep in adults (dùng điện thoại lúc đi ngủ liên quan chất lượng giấc ngủ kém hơn)', 'https://pubmed.ncbi.nlm.nih.gov/26688552/'),
+    ('NIMH – Generalized Anxiety Disorder (dấu hiệu rối loạn lo âu lan tỏa)', 'https://www.nimh.nih.gov/health/publications/generalized-anxiety-disorder-gad'),
+    ('WHO – Depression fact sheet (giai đoạn trầm cảm: buồn bã, mất hứng thú ít nhất hai tuần)', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+]
+# kwcount: bai nay = 30 | bai khac cao nhat = 6 (tra-an-than-co-gay-phu-thuoc-khong) -> nguong 18
+NEW_RULES28.append(('n28_nguoi_me_lo_cho_con_du_hoc', ['cô hạnh', 'minh khang', 'tổ trống', 'toronto', 'lệch múi giờ', 'lo âu chia ly', 'con đi du học', 'giờ dành cho lo lắng'], 18))
+# --- cay-xau-ho-trinh-nu-trong-dan-gian-va ---
+SRC['n28_cay_xau_ho_trinh_nu_trong_dan_'] = [
+    ('Gagliano M. và cộng sự (2014), Oecologia – Experience teaches plants to learn faster and forget slower in environments where it matters (thí nghiệm thả rơi chậu xấu hổ, hiện tượng quen dần)', 'https://link.springer.com/content/pdf/10.1007%2Fs00442-013-2873-7.pdf'),
+    ('Volkov A.G. và cộng sự (2010), Plant, Cell & Environment – Signal transduction in Mimosa pudica: biologically closed electrical circuits (tín hiệu điện khi lá cụp)', 'https://www.uni-weimar.de/kunst-und-gestaltung/wiki/images/Plant_Cell_Environment_-_2010_-_VOLKOV_-_Signal_transduction_in_Mimosa_pudica_biologically_closed_electrical_circuits.pdf'),
+    ('Ahmad H. và cộng sự (2012) – Mimosa pudica L. (Laajvanti): An overview (cách dùng dân gian ở Ấn Độ, hoạt tính dịch chiết chủ yếu trên động vật)', 'https://pubmed.ncbi.nlm.nih.gov/23055637/'),
+    ('Biomolecules (2022) – Phytochemistry and Diverse Pharmacology of Genus Mimosa: A Review (thành phần hóa học, nghiên cứu tiền lâm sàng chi Mimosa)', 'https://dx.doi.org/10.3390/biom12010083'),
+    ('Cornell University – Mimosine, Poisonous Plants (độc tính mimosine: rụng lông, ảnh hưởng tuyến giáp ở gia súc)', 'https://poisonousplants.ansci.cornell.edu/toxicagents/aminoacid/mimosine.html'),
+    ('IUCN Global Invasive Species Database – Mimosa pigra (mai dương, loài ngoại lai xâm hại)', 'https://www.iucngisd.org/gisd/pdf.php?sc=1002'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 22 (cay-xau-ho-tim-la-gi) -> nguong 31
+NEW_RULES28.append(('n28_cay_xau_ho_trinh_nu_trong_dan_', ['chị duyên', 'trinh nữ', 'mimosa pudica', 'thể gối', 'gagliano', 'mimosine', 'mai dương', 'ứng động'], 31))
+# --- ngay-dau-ve-ket-hop-duong-tam-an ---
+SRC['n28_ngay_dau_ve_ket_hop_duong_tam_'] = [
+    ('StatPearls – Physiology, Menstrual Cycle (NCBI Bookshelf) (các pha của chu kỳ, độ dài bình thường 24–38 ngày)', 'https://www.ncbi.nlm.nih.gov/books/NBK500020/'),
+    ('Hofmeister S, Bodden S (2016) – Premenstrual Syndrome and Premenstrual Dysphoric Disorder, American Family Physician (tỷ lệ PMS 20–32%, PMDD 3–8%)', 'https://www.aafp.org/pubs/afp/issues/2016/0801/p236.html'),
+    ('NIH Office of Dietary Supplements – Iron Fact Sheet (nhu cầu sắt 18 mg/ngày ở phụ nữ 19–50 tuổi)', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+    ('WHO – Endometriosis fact sheet (lạc nội mạc tử cung ảnh hưởng khoảng 10% phụ nữ tuổi sinh sản)', 'https://www.who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('NHS – Heavy periods (dấu hiệu kinh nhiều: thay băng mỗi 1–2 giờ, cục máu đông > 2,5 cm)', 'https://www.nhs.uk/conditions/heavy-periods/'),
+    ('NCCIH – Licorice Root (cam thảo lượng lớn có thể tăng huyết áp, giảm kali máu)', 'https://www.nccih.nih.gov/health/licoriceroot'),
+]
+# kwcount: bai nay = 15 | bai khac cao nhat = 5 (them-do-ngot-truoc-ky-kinh-ly-do-khoa) -> nguong 10
+NEW_RULES28.append(('n28_ngay_dau_ve_ket_hop_duong_tam_', ['ngọc hân', 'ngày dâu về và trà dưỡng tâm an', 'lịch uống', 'xen kẽ', 'hai loại trà', 'hai loại', 'pmdd', '4 pha'], 10))
+# --- thien-nien-kien-va-mam-xoi-trong-dan-gian ---
+SRC['n28_thien_nien_kien_va_mam_xoi_tro'] = [
+    ("Simpson M và cs. (2001) – Raspberry leaf in pregnancy: its safety and efficacy in labor, Journal of Midwifery & Women's Health (thử nghiệm trên 192 thai phụ, không ghi nhận tác hại, không rút ngắn chuyển dạ có ý nghĩa)", 'https://pubmed.ncbi.nlm.nih.gov/11370690/'),
+    ('Bowman R và cs. (2021) – Biophysical effects, safety and efficacy of raspberry leaf use in pregnancy: a systematic integrative review, BMC Complementary Medicine and Therapies (bằng chứng yếu, cần nghiên cứu thêm)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7871383/'),
+    ('USDA FoodData Central – Raspberries, raw (năng lượng, chất xơ, đường, vitamin C của quả mâm xôi)', 'https://getfoodfacts.com/food/raspberries-raw-167755'),
+    ('Mendeley Data – Chemical composition of essential oils from Homalomena occulta rhizomes collected in Gia Lai/Vietnam (thành phần tinh dầu thân rễ thiên niên kiện)', 'https://data.mendeley.com/datasets/5htngkm4hc/1'),
+    ('Egyptian Journal of Chemistry – nghiên cứu tinh dầu thiên niên kiện (Homalomena occulta) Việt Nam (thành phần tinh dầu)', 'https://ejchem.journals.ekb.eg/article_208827.html'),
+    ('PolyU Herbal TCM Database – Obscured Homalomena Rhizome (thiên niên kiện trong thảo mộc truyền thống)', 'https://herbaltcm.sn.polyu.edu.hk/herbal/obscured-homalomena-rhizome'),
+]
+# kwcount: bai nay = 54 | bai khac cao nhat = 36 (thien-nien-kien-la-gi) -> nguong 45
+NEW_RULES28.append(('n28_thien_nien_kien_va_mam_xoi_tro', ['chị thanh mai', 'thiên niên kiện', 'lá mâm xôi', 'raspberry leaf', 'rượu ngâm xoa bóp', 'phúc bồn tử', 'homalomena occulta', 'mộc châu'], 45))
+# --- ai-khong-nen-uong-tra-la-oi-mix-la-sen ---
+SRC['n28_ai_khong_nen_uong_tra_la_oi_mi'] = [
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Consumers (Sắt heme và không heme; vitamin C tăng, polyphenol/tanin giảm hấp thu sắt không heme)', 'https://ods.od.nih.gov/factsheets/Iron-Consumer/'),
+    ('Hurrell RF và cộng sự (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Trà đen, cà phê, ca cao và trà thảo mộc giàu polyphenol làm giảm hấp thu sắt không heme), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('RxList – Jiaogulan: Health Benefits, Side Effects, Uses, Dose & Precautions (Giảo cổ lam: thận trọng với thuốc chống đông, thuốc ức chế miễn dịch, thuốc tiểu đường)', 'https://www.rxlist.com/supplements/jiaogulan.htm'),
+    ('Drugs.com – Guava (Psidium guajava): chuyên khảo thảo dược (Lá ổi: ảnh hưởng đường huyết, thiếu dữ liệu an toàn khi mang thai, cho con bú)', 'https://Drugs.com/npp/guava.html'),
+    ('Quỹ Thận Quốc gia Hoa Kỳ (NKF) – Herbal Supplements and Kidney Disease (Người bệnh thận không tự dùng thảo dược khi chưa hỏi bác sĩ)', 'https://www.kidney.org/kidney-topics/herbal-supplements-and-kidney-disease'),
+    ('CDC – Treatment of Low Blood Sugar (Hypoglycemia) (Hạ đường huyết dưới 70 mg/dL và quy tắc 15–15)', 'https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 28 (sat-va-ky-kinh-bo-sung-the-nao-cho) -> nguong 33
+NEW_RULES28.append(('n28_ai_khong_nen_uong_tra_la_oi_mi', ['chị lâm thu trang', 'chị trang', 'sắt không heme', 'viên sắt', 'thuốc chống đông', 'ức chế miễn dịch', 'ai không nên uống', 'chạy thận'], 33))
+# --- tra-la-oi-mix-la-sen-va-che-do ---
+SRC['n28_tra_la_oi_mix_la_sen_va_che_do'] = [
+    ('Feinman RD và cộng sự (2015) – Dietary carbohydrate restriction as the first approach in diabetes management: critical review and evidence base (Phân loại keto 20–50 g/ngày, low-carb dưới 130 g/ngày), Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/25287761/'),
+    ('StatPearls (NCBI Bookshelf) – Ketogenic Diet (Chế độ ăn keto: cơ chế ketosis, ứng dụng trong động kinh, chống chỉ định)', 'https://www.ncbi.nlm.nih.gov/books/NBK499830/'),
+    ('Bostock ECS và cộng sự (2020) – Consumer Reports of "Keto Flu" Associated With the Ketogenic Diet (Triệu chứng keto flu trong vài tuần đầu), Frontiers in Nutrition', 'https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2020.00020/full'),
+    ('FDA – FDA revises labels of SGLT2 inhibitors for diabetes to include warnings about too much acid in the blood (Cảnh báo nhiễm toan ceton khi dùng thuốc ức chế SGLT2)', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-revises-labels-sglt2-inhibitors-diabetes-include-warnings-about-too-much-acid-blood-and-serious'),
+    ('The ketogenic diet is not for everyone: contraindications, side effects, and drug interactions (Tổng quan chống chỉ định, tác dụng phụ và tương tác thuốc của keto)', 'https://pubmed.ncbi.nlm.nih.gov/41486865/'),
+    ('JECFA (FAO/WHO) – Steviol glycosides (ADI 0–4 mg/kg cân nặng tính theo steviol)', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/267'),
+]
+# kwcount: bai nay = 103 | bai khac cao nhat = 8 (ong-chu-nha-hang-va-nhung-dem-ve-muon) -> nguong 56
+NEW_RULES28.append(('n28_tra_la_oi_mix_la_sen_va_che_do', ['anh đỗ quốc bảo', 'anh bảo', 'keto', 'low-carb', 'keto flu', 'ketosis', 'sglt2', 'nhiễm toan ceton'], 56))
+
+RULES[:0] = NEW_RULES28

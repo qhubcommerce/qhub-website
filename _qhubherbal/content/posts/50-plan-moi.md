@@ -3368,3 +3368,159 @@ products: nam-vuong
 Bảo quản trà túi lọc.
 
 [[buy:nam-vuong]]
+
++++
+slug: tra-duong-tam-an-dung-lau-dai-co-sao
+title: Trà Dưỡng Tâm An dùng lâu dài có sao không?
+desc: Trà Dưỡng Tâm An dùng lâu dài có sao không? Phân tích từng vị lạc tiên, tâm sen, đinh lăng, hoa cúc, lượng uống hợp lý, nhóm cần hỏi bác sĩ và cách nghỉ xen kẽ.
+cat: san-pham
+date: 2026-12-09
+products: duong-tam-an
++++
+Dùng Trà Dưỡng Tâm An lâu dài.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tra-duong-tam-an-co-vi-gi-cach-pha
+title: Trà Dưỡng Tâm An có vị gì, cách pha ngon
+desc: Trà Dưỡng Tâm An có vị gì? Mô tả hương hoa cúc, vị đắng nhẹ tâm sen, hậu ngọt đinh lăng; cách pha nóng, pha lạnh, nhiệt độ nước, thời gian hãm và các lỗi hay gặp.
+cat: san-pham
+date: 2026-12-09
+products: duong-tam-an
++++
+Vị và cách pha Trà Dưỡng Tâm An.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tiec-cuoi-nam-lich-cham-soc-co-the-30
+title: Tiệc cuối năm: lịch chăm sóc cơ thể 30 ngày
+desc: Tiệc cuối năm dồn dập: lịch chăm sóc cơ thể 30 ngày gồm giới hạn rượu bia, ăn trước tiệc, ngủ bù, vận động, đồ uống không đường và dấu hiệu cần đi khám gan.
+cat: cam-nang
+date: 2026-12-09
+products: ca-gai-diep-ha-chau
++++
+Lịch 30 ngày mùa tiệc cuối năm.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nguoi-hay-tiep-khach-nen-kham-suc-khoe-dinh
+title: Người hay tiếp khách nên khám sức khỏe định kỳ những gì
+desc: Người hay tiếp khách, uống rượu bia nên khám sức khỏe định kỳ những gì: men gan, GGT, mỡ máu, đường huyết, axit uric, siêu âm gan, huyết áp và tần suất hợp lý.
+cat: cau-chuyen
+date: 2026-12-09
+products: ca-gai-diep-ha-chau
++++
+Khám định kỳ cho người hay tiếp khách.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: cay-xau-ho-trinh-nu-trong-dan-gian-va
+title: Cây xấu hổ (trinh nữ) trong dân gian và nghiên cứu
+desc: Cây xấu hổ (trinh nữ, Mimosa pudica) trong dân gian và nghiên cứu: vì sao lá cụp lại, cách người xưa dùng, bằng chứng hiện có, độc tính mimosine và lưu ý an toàn.
+cat: cam-nang
+date: 2026-12-09
+products: xau-ho-tim-tam-sen
++++
+Cây xấu hổ trong dân gian.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: thien-nien-kien-va-mam-xoi-trong-dan-gian
+title: Thiên niên kiện và mâm xôi trong dân gian
+desc: Thiên niên kiện và mâm xôi (lá mâm xôi) trong dân gian: nhận biết, tính vị theo quan niệm phương Đông, nghiên cứu hiện có về lá mâm xôi và lưu ý khi mang thai.
+cat: cam-nang
+date: 2026-12-09
+products: ngay-dau-ve
++++
+Thiên niên kiện và mâm xôi.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-la-oi-mix-la-sen-va-che-do
+title: Trà Lá Ổi Mix Lá Sen và chế độ ăn keto, low-carb
+desc: Trà Lá Ổi Mix Lá Sen và chế độ ăn keto, low-carb: lượng carb trong trà không đường, gạo lứt rang, cỏ ngọt, cách uống đủ nước, điện giải và ai cần hỏi bác sĩ.
+cat: san-pham
+date: 2026-12-09
+products: la-oi-mix-la-sen
++++
+Trà lá ổi và chế độ low-carb.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: dan-ong-va-tach-tra-buoi-sang-thay-dieu
+title: Đàn ông và tách trà buổi sáng thay điếu thuốc
+desc: Đàn ông bỏ thuốc lá: thay điếu thuốc buổi sáng bằng tách trà và thói quen mới, hiểu cơn thèm nicotine, kế hoạch 4 tuần, đường dây hỗ trợ và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-09
+products: nam-vuong
++++
+Thay điếu thuốc buổi sáng.
+
+[[buy:nam-vuong]]
+
++++
+slug: bo-toi-bo-thuoc-la-o-tuoi-55
+title: Bố tôi bỏ thuốc lá ở tuổi 55
+desc: Bố tôi bỏ thuốc lá ở tuổi 55: câu chuyện gia đình, lợi ích bỏ thuốc theo thời gian, cách người thân đồng hành, triệu chứng cai, đi khám phổi và quà tặng hợp lý cho bố.
+cat: cau-chuyen
+date: 2026-12-09
+products: nam-vuong
++++
+Bố bỏ thuốc lá tuổi 55.
+
+[[buy:nam-vuong]]
+
++++
+slug: nguoi-linh-ve-huu-va-bai-the-duc-moi
+title: Người lính về hưu và bài thể dục mỗi sáng
+desc: Người lính về hưu và bài thể dục mỗi sáng: khuyến nghị vận động cho người trên 60, bài tập thăng bằng, sức mạnh, đi bộ, phòng té ngã và khi nào cần khám trước khi tập.
+cat: cau-chuyen
+date: 2026-12-09
+products: nam-vuong
++++
+Bài thể dục buổi sáng tuổi hưu.
+
+[[buy:nam-vuong]]
+
++++
+slug: anh-tho-dien-va-doi-chan-lanh-mua-dong
+title: Anh thợ điện và đôi chân lạnh mùa đông
+desc: Anh thợ điện và đôi chân lạnh mùa đông: vì sao tay chân lạnh, khi nào là dấu hiệu bệnh mạch máu, cách giữ ấm khi làm ngoài trời và góc nhìn phương Đông về chứng lạnh.
+cat: cau-chuyen
+date: 2026-12-09
+products: nam-vuong
++++
+Chân lạnh mùa đông.
+
+[[buy:nam-vuong]]
+
++++
+slug: ong-chu-nha-hang-va-nhung-dem-ve-muon
+title: Ông chủ nhà hàng và những đêm về muộn
+desc: Ông chủ nhà hàng và những đêm về muộn: làm việc ca đêm ảnh hưởng giấc ngủ, ăn khuya, rượu bia tiếp khách ra sao, cách sắp lại nhịp sinh hoạt và khi nào cần đi khám.
+cat: cau-chuyen
+date: 2026-12-09
+products: nam-vuong
++++
+Làm việc về khuya.
+
+[[buy:nam-vuong]]
+
++++
+slug: hai-anh-em-va-loi-hua-di-kham-suc
+title: Hai anh em và lời hứa đi khám sức khỏe
+desc: Hai anh em và lời hứa đi khám sức khỏe: nam giới thường ngại đi khám, danh mục khám định kỳ theo tuổi, tầm soát huyết áp, đường huyết, mỡ máu và cách rủ người thân đi khám.
+cat: cau-chuyen
+date: 2026-12-09
+products: nam-vuong
++++
+Lời hứa đi khám sức khỏe.
+
+[[buy:nam-vuong]]

@@ -3248,3 +3248,123 @@ products: la-oi-mix-la-sen
 Cách uống lạnh Trà Lá Ổi Mix Lá Sen.
 
 [[buy:la-oi-mix-la-sen]]
+
++++
+slug: nuoc-mat-dan-gian-viet-nam-rau-ngo-rau
+title: Nước mát dân gian Việt Nam: râu ngô, rau má, mã đề, cà gai leo
+desc: Nước mát dân gian Việt Nam gồm râu ngô, rau má, mã đề, cà gai leo: tính vị theo quan niệm phương Đông, nghiên cứu hiện có, cách nấu sạch và ai cần thận trọng.
+cat: cam-nang
+date: 2026-12-08
+products: ca-gai-diep-ha-chau
++++
+Các loại nước mát dân gian quen thuộc của người Việt.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tam-sen-hat-sen-ngo-sen-khac-nhau-the
+title: Tâm sen, hạt sen, ngó sen: khác nhau thế nào
+desc: Tâm sen, hạt sen, ngó sen khác nhau thế nào? Phân biệt bộ phận cây sen, vị, cách dùng trong bữa ăn, công năng truyền thống theo quan niệm phương Đông và lưu ý an toàn.
+cat: cam-nang
+date: 2026-12-08
+products: xau-ho-tim-tam-sen
++++
+Phân biệt các bộ phận của cây sen trong ẩm thực và thảo mộc.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: co-mau-la-cay-gi
+title: Cỏ máu là cây gì? Nhận biết, cách dùng dân gian và lưu ý
+desc: Cỏ máu là cây gì? Đặc điểm nhận biết, tên gọi khác, cách dùng trong dân gian, những gì nghiên cứu còn chưa rõ và ai cần thận trọng khi dùng thảo mộc này.
+cat: cam-nang
+date: 2026-12-08
+products: ngay-dau-ve
++++
+Tìm hiểu cây cỏ máu trong thảo mộc dân gian.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-duong-tam-an-cho-hoc-sinh-sinh-vien
+title: Trà Dưỡng Tâm An cho học sinh, sinh viên mùa thi: nên uống thế nào
+desc: Trà Dưỡng Tâm An cho học sinh, sinh viên mùa thi: giấc ngủ, caffeine và nước tăng lực, cách uống hợp lý, lưu ý cho người dưới 18 tuổi và khi nào cần đi khám.
+cat: san-pham
+date: 2026-12-08
+products: duong-tam-an
++++
+Thức uống thảo mộc buổi tối cho mùa ôn thi.
+
+[[buy:duong-tam-an]]
+
++++
+slug: khoi-thuoc-la-ke-ca-hut-thu-dong-anh
+title: Khói thuốc lá, kể cả hút thụ động, ảnh hưởng da thế nào
+desc: Khói thuốc lá, kể cả hút thụ động, ảnh hưởng da thế nào? Cơ chế nếp nhăn, da xỉn, chậm lành vết thương theo nghiên cứu, cách bỏ thuốc và bảo vệ người thân.
+cat: cam-nang
+date: 2026-12-08
+products: duong-nhan
++++
+Thuốc lá và làn da: điều nghiên cứu ghi nhận.
+
+[[buy:duong-nhan]]
+
++++
+slug: van-dong-deu-dan-co-tot-cho-lan-da
+title: Vận động đều đặn có tốt cho làn da không
+desc: Vận động đều đặn có tốt cho làn da không? Nghiên cứu nói gì về tuần hoàn, giấc ngủ, mồ hôi và mụn; gợi ý lịch tập theo WHO và cách chăm da trước, sau khi tập.
+cat: cam-nang
+date: 2026-12-08
+products: duong-nhan
++++
+Vận động và làn da.
+
+[[buy:duong-nhan]]
+
++++
+slug: massage-mat-yoga-mat
+title: Massage mặt, yoga mặt: bằng chứng khoa học đến đâu
+desc: Massage mặt, yoga mặt có tác dụng thật không? Tổng hợp nghiên cứu hiện có, giới hạn của bằng chứng, cách tập an toàn, dụng cụ gua sha, con lăn và khi nào nên gặp bác sĩ da liễu.
+cat: cam-nang
+date: 2026-12-08
+products: duong-nhan
++++
+Massage mặt và yoga mặt dưới góc nhìn khoa học.
+
+[[buy:duong-nhan]]
+
++++
+slug: qua-cho-doi-tac-nam-lich-su-va-tinh
+title: Quà cho đối tác nam: lịch sự và tinh tế
+desc: Quà cho đối tác nam nên chọn gì để lịch sự, tinh tế? Nguyên tắc tặng quà doanh nghiệp, mức giá hợp lý, quy định quà tặng, cách gói, thiệp và gợi ý theo từng dịp.
+cat: cam-nang
+date: 2026-12-08
+products: nam-vuong
++++
+Gợi ý quà tặng đối tác nam.
+
+[[buy:nam-vuong]]
+
++++
+slug: vung-nui-tay-bac-va-nhung-vi-duoc-lieu
+title: Vùng núi Tây Bắc và những vị dược liệu quý
+desc: Vùng núi Tây Bắc và những vị dược liệu nổi tiếng: tam thất, ba kích, sâm, thảo quả, mú từn; câu chuyện bản địa, bảo tồn, cách chọn nguồn gốc rõ ràng và lưu ý an toàn.
+cat: cam-nang
+date: 2026-12-08
+products: nam-vuong
++++
+Dược liệu vùng núi Tây Bắc.
+
+[[buy:nam-vuong]]
+
++++
+slug: cach-bao-quan-tra-thao-moc-tui-loc-dung
+title: Cách bảo quản trà thảo mộc túi lọc đúng cách
+desc: Cách bảo quản trà thảo mộc túi lọc đúng cách: tránh ẩm, nóng, ánh sáng, mùi lạ; đọc hạn dùng, dấu hiệu trà bị mốc, mẹo cho mùa nồm và khi mang đi du lịch.
+cat: cam-nang
+date: 2026-12-08
+products: nam-vuong
++++
+Bảo quản trà túi lọc.
+
+[[buy:nam-vuong]]

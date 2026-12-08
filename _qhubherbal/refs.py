@@ -4756,3 +4756,206 @@ SRC['n26_oi_luc_nao'] = [
 NEW_RULES26.append(('n26_oi_luc_nao', ['chị trang', 'bà hoa', 'tý ngọ lưu chú', 'anh hưng', 'viên sắt', 'sắt không heme', 'giờ ngủ khoảng 2 giờ', 'lịch gợi ý theo từng nhịp sống'], 29))
 
 RULES[:0] = NEW_RULES26
+
+# Đêm 27 (08/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES27 = []
+# --- bo-toi-va-chai-ruou-thuoc ---
+SRC['n27_ruou_thuoc_bo'] = [
+    ('WHO châu Âu (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('WHO (2024) – Over 3 million annual deaths due to alcohol and drug use, majority among men (báo cáo toàn cầu: khoảng 2,6 triệu ca tử vong do rượu năm 2019)', 'https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men'),
+    ('NIAAA – Older Adults (người cao tuổi nhạy cảm với rượu hơn, nguy cơ ngã, dùng nhiều thuốc)', 'https://niaaa.nih.gov/older-adults'),
+    ('NIAAA – Alcohol-Medication Interactions: Potentially Dangerous Mixes (tương tác rượu và thuốc)', 'https://niaaa.nih.gov/health-professionals-communities/core-resource-on-alcohol/alcohol-medication-interactions-potentially-dangerous-mixes'),
+    ('Mayo Clinic – Alcoholic hepatitis: diagnosis & treatment (viêm gan do rượu: dấu hiệu, xét nghiệm)', 'https://www.mayoclinic.org/diseases-conditions/alcoholic-hepatitis/diagnosis-treatment/drc-20351394'),
+    ('Báo Nhân Dân – Cảnh báo ngộ độc do uống rượu ngâm không rõ nguồn gốc (methanol, rượu ngâm tự làm)', 'https://nhandan.vn/ocop/canh-bao-ngo-doc-do-uong-ruou-ngam-khong-ro-nguon-goc-post736436.html'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 16 (ruou-ngam-duoc-lieu-rui-ro-methanol-va-nhung) -> nguong 24
+NEW_RULES27.append(('n27_ruou_thuoc_bo', ['ông thịnh', 'anh toàn', 'chai rượu', 'góc bếp', 'bình rượu', 'hai bố con', 'nói chuyện với bố'], 24))
+# --- cach-bao-quan-tra-thao-moc-tui-loc-dung ---
+SRC['n27_baoquan_tuiloc'] = [
+    ('WHO – Mycotoxins fact sheet (nấm mốc phát triển khi ấm ẩm; aflatoxin bền, không bị phá hủy khi nấu)', 'https://www.who.int/news-room/fact-sheets/detail/mycotoxins'),
+    ('PMC (2022) – Aflatoxin tests in herbal products and its quantification: Latest updates (thảo dược, trà thảo mộc có thể nhiễm aflatoxin)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9493432/'),
+    ('BfR (Viện Đánh giá Rủi ro Liên bang Đức) – Boiling water a must for herbal teas (pha trà thảo mộc bằng nước sôi)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('USDA FSIS – Food Product Dating (nhãn ngày chủ yếu phản ánh chất lượng khi bảo quản đúng)', 'https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating'),
+    ('Thư viện Pháp luật – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (ngày sản xuất, hạn sử dụng, hướng dẫn bảo quản)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('VnExpress – 7 mẹo chống nồm ẩm trong nhà (hiện tượng nồm, cách giảm ẩm)', 'https://vnexpress.net/7-meo-chong-nom-am-trong-nha-4721996.html'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 15 (tra-tui-loc-hay-ca-gai-leo-kho) -> nguong 24
+NEW_RULES27.append(('n27_baoquan_tuiloc', ['chị mai', 'trà túi lọc', 'vỏ hộp', 'túi zip', 'mùa nồm', 'thùng carton', 'nhập trước, xuất trước'], 24))
+# --- chang-trai-startup-thuc-khuya ---
+SRC['n27_startup_thuc_khuya'] = [
+    ("CDC (2016) – 1 in 3 adults don't get enough sleep (người trưởng thành nên ngủ từ 7 giờ mỗi đêm)", 'https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html'),
+    ('Scientific Reports (2016) – Sleep Duration and the Risk of Fatty Liver Disease: A Systematic Review and Meta-analysis (ngủ ngắn và nguy cơ gan nhiễm mỡ)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4994071/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (khoảng 400 mg caffeine/ngày với đa số người trưởng thành khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('AASM (2013) – Late afternoon and early evening caffeine can disrupt sleep at night (caffeine 6 giờ trước khi ngủ vẫn làm giấc ngủ ngắn lại)', 'https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep-at-night/'),
+    ('NCCIH – Energy Drinks (lo ngại an toàn của nước tăng lực: caffeine cao, đường, pha với rượu)', 'https://nccih.nih.gov/health/energy-drinks'),
+    ('Harvard Medical School (2022) – Late isocaloric eating increases hunger, decreases energy expenditure (nghiên cứu Cell Metabolism về ăn muộn)', 'https://hms.harvard.edu/news/late-night-eating-impact'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 29 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 36
+NEW_RULES27.append(('n27_startup_thuc_khuya', ['startup', 'nước tăng lực', 'giờ giới nghiêm', '3 giờ sáng', 'gọi vốn', 'đồng sáng lập', 'mì gói'], 36))
+# --- co-mau-la-cay-gi ---
+SRC['n27_comaulacaygi'] = [
+    ('Zhang F, Ganesan K, Liu Q, Chen J (2022) – A Review of the Pharmacological Potential of Spatholobus suberectus Dunn on Cancer (Dạng sống dây leo nhựa đỏ, phân bố, Sách Đỏ Trung Quốc, bằng chứng chủ yếu tiền lâm sàng), Cells', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9497142/'),
+    ('Royal Botanic Gardens, Kew – Plants of the World Online: Spatholobus suberectus Dunn (Danh pháp và vùng phân bố tự nhiên)', 'https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:519185-1'),
+    ('Government Chinese Medicines Testing Institute, Department of Health Hong Kong – Caulis Spatholobi vs Caulis Sargentodoxae (Phân biệt lát cắt kê huyết đằng và hồng đằng)', 'https://cmro.gov.hk/files/gcmti/research/mmi/ech_search/056_CS_vs_CS_en.pdf'),
+    ('Flora of China, Vol. 10 (2010) – Callerya dielsiana (Harms ex Diels) P.K. Loc ex Z.Wei & Pedley (Millettia dielsiana nay xếp vào chi Callerya), Plazi', 'https://treatment.plazi.org/GgServer/html/F85E8B3CE5216DE66B609F3EF1285A08'),
+    ('Antiplatelet effects of Spatholobus suberectus via inhibition of the glycoprotein IIb/IIIa receptor (Nghiên cứu phòng thí nghiệm: chiết xuất kê huyết đằng tác động lên tiểu cầu)', 'https://scholarworks.bwise.kr/erica/handle/2021.sw.erica/38199?mode=full'),
+    ("The Royal Women's Hospital (Úc) – Complementary medicines and breastfeeding (Thuốc bổ sung, thảo dược khi cho con bú)", 'https://thewomens.org.au/health-information/breastfeeding/medicines-drugs-and-breastfeeding/complementary-medicines-and-breastfeeding'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 46 (co-mau-ke-huyet-dang-la-gi) -> nguong 60
+NEW_RULES27.append(('n27_comaulacaygi', ['anh thắng', 'chị mai', 'cỏ máu', 'dây leo', 'huyết dụ', 'máu chó', 'cỏ mực', 'callerya'], 60))
+# --- khoi-thuoc-la-ke-ca-hut-thu-dong-anh ---
+SRC['n27_khoithuocda'] = [
+    ('WHO – Tobacco: Fact sheet (thuốc lá gây hơn 8 triệu ca tử vong/năm, khoảng 1,3 triệu người không hút do khói thuốc thụ động)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Tobacco'),
+    ('Knuutinen A. và cộng sự (2002) – Smoking affects collagen synthesis and extracellular matrix turnover in human skin, Br J Dermatol (hút thuốc giảm tổng hợp collagen ở da)', 'https://pubmed.ncbi.nlm.nih.gov/11966688/'),
+    ('American Society of Plastic Surgeons (2013) – Face it: Twins who smoke look older, says study in Plastic and Reconstructive Surgery (nghiên cứu cặp song sinh)', 'https://plasticsurgery.org/news/press-releases/face-it-twins-who-smoke-look-older-says-study-in-plastic-and-reconstructive-surgery'),
+    ('CDC – Health Problems Caused by Secondhand Smoke (không có mức khói thuốc thụ động nào là không rủi ro)', 'https://cdc.gov/tobacco/secondhand-smoke/health.html'),
+    ('UC Riverside IIGB (2022) – Prue Talbot investigates effects of thirdhand smoking on skin (khói thuốc bám qua da làm tăng dấu ấn sinh học liên quan bệnh da)', 'https://iigb.ucr.edu/news/2022/10/13/prue-talbot-investigates-effects-thirdhand-smoking-skin'),
+    ('WHO Việt Nam (30/11/2024) – Quốc hội ủng hộ Bộ Y tế trong cuộc chiến bảo vệ thanh thiếu niên khỏi các sản phẩm thuốc lá mới (cấm thuốc lá điện tử, nung nóng từ 2025)', 'https://www.who.int/vietnam/vi/news/detail/30-11-2024-national-assembly-support-ministry-of-health-s-fight-to-protect-vietnamese-youth'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 10 (hut-thuoc-la-anh-huong-suc-khoe-nam-gioi) -> nguong 27
+NEW_RULES27.append(('n27_khoithuocda', ['chị minh thư', 'anh khoa', 'khói thuốc bám', 'thuốc lá nung nóng', 'thirdhand', 'smoker', '1800 6606', 'song sinh'], 27))
+# --- massage-mat-yoga-mat ---
+SRC['n27_yogamat'] = [
+    ('Alam M. và cộng sự (2018) – Association of Facial Exercise With the Appearance of Aging, JAMA Dermatology (16/27 phụ nữ hoàn thành, má đầy đặn hơn, tuổi ước tính giảm)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5885810/'),
+    ('Northwestern University (2018) – Facial exercises help middle-aged women appear more youthful (thông cáo về nghiên cứu yoga mặt)', 'https://news.northwestern.edu/stories/2018/january/facial-exercises-help-middle-aged-women-appear-more-youthful'),
+    ('Van Borsel J. và cộng sự (2014) – The Effectiveness of Facial Exercises for Facial Rejuvenation: A Systematic Review, Aesthetic Surgery Journal (chưa đủ bằng chứng)', 'https://www.epistemonikos.org/en/documents/d72d94edb0d2c1fe37d809c654ea120e2a2e0036'),
+    ('Miyaji A. và cộng sự (2018) – Short- and long-term effects of using a facial massage roller on facial skin blood flow and vascular reactivity, Skin Research and Technology (con lăn mặt)', 'https://pubmed.ncbi.nlm.nih.gov/30477852/'),
+    ('Nielsen A. và cộng sự (2007) – The effect of Gua Sha treatment on the microcirculation of surface tissue: a pilot study in healthy subjects (gua sha và vi tuần hoàn)', 'https://www.pubmed.gov/17905355/'),
+    ('Cleveland Clinic – Can Doing Facial Exercises Help You Look Younger? (yoga mặt: bằng chứng còn hạn chế)', 'https://health.clevelandclinic.org/can-doing-facial-exercises-help-you-look-younger'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 0 (yoga-nhe-truoc-khi-ngu) -> nguong 33
+NEW_RULES27.append(('n27_yogamat', ['chị thanh hằng', 'thanh hằng', 'yoga mặt', 'gua sha', 'con lăn', 'massage mặt', 'cạo gió'], 33))
+# --- nuoc-mat-dan-gian-viet-nam-rau-ngo-rau ---
+SRC['n27_nuoc_mat_dan_gian'] = [
+    ('NIH LiverTox – Gotu Kola (rau má: các báo cáo tổn thương gan liên quan chế phẩm rau má)', 'https://www.ncbi.nlm.nih.gov/books/NBK603561/'),
+    ('Memorial Sloan Kettering Cancer Center – Gotu Kola (rau má: thông tin thảo dược, tương tác, đối tượng thận trọng)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/gotu-kola'),
+    ('EMA – Assessment report on Centella asiatica (L.) Urban, herba (báo cáo đánh giá rau má của Cơ quan Dược phẩm châu Âu)', 'https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-centella-asiatica-l-urb-herba-revision-1_en.pdf'),
+    ('WebMD – Corn Silk (râu ngô: lợi tiểu, tương tác với thuốc lợi tiểu, lithium, thuốc huyết áp, tiểu đường)', 'https://www.webmd.com/vitamins/ai/ingredientmono-140/corn-silk'),
+    ('EMA – Assessment report on Plantago lanceolata L., folium (báo cáo đánh giá lá mã đề lá hẹp)', 'https://www.ema.europa.eu/en/documents/herbal-report/assessment-report-plantaginis-lanceolatae-folium-revision-1_en.pdf'),
+    ('Vietnam Journal of Science and Technology – Studies on hepatoprotective effects of Vietnamese medicinal plants (nghiên cứu thực nghiệm cây thuốc Việt Nam, có cà gai leo)', 'https://vjs.ac.vn/index.php/jst/article/view/17426'),
+]
+# kwcount: bai nay = 121 | bai khac cao nhat = 19 (uong-gi-mat-gan) -> nguong 70
+NEW_RULES27.append(('n27_nuoc_mat_dan_gian', ['nước mát', 'râu ngô', 'mã đề', 'rau má', 'bà sáu', 'chị trang', 'nồi nước'], 70))
+# --- qua-cho-doi-tac-nam-lich-su-va-tinh ---
+SRC['n27_qua_doitac_nam'] = [
+    ('Báo Pháp luật Việt Nam – Không thể từ chối, cán bộ nộp lại quà sau 5 ngày được biếu tặng (Nghị định 59/2019/NĐ-CP về tặng, nhận quà)', 'https://baophapluat.vn/khong-the-tu-choi-can-bo-nop-lai-qua-sau-5-ngay-duoc-bieu-tang-post311517.html'),
+    ('Tuổi Trẻ (25/12/2025) – Ban Bí thư yêu cầu không tổ chức thăm, chúc Tết cấp trên và lãnh đạo các cấp', 'https://tuoitre.vn/ban-bi-thu-yeu-cau-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-20251225185806967.htm'),
+    ('Nikkei Asia – Etiquette guide: The art of business gift giving (phép tặng quà doanh nghiệp ở Nhật: gói quà, trao hai tay, tránh số 4)', 'https://ps.asia.nikkei.com/unlock/202309/etiquetteguide5.html'),
+    ('Asia Society – Kim Young-ran Act: Impacting Corruption but Also Culture (luật Hàn Quốc giới hạn quà cho công chức, nhà báo, giáo viên)', 'https://asiasociety.org/korea/kim-young-ran-act-impacting-corruption-also-culture'),
+    ('Cultural Atlas (SBS) – South Korean Culture: Business Culture (phép trao nhận quà, kiêng số 4, mực đỏ)', 'https://culturalatlas.sbs.com.au/south-korean-culture/south-korean-culture-business-culture'),
+    ('IRS – Publication 463, Gifts (khấu trừ tối đa 25 USD quà tặng kinh doanh mỗi người nhận mỗi năm)', 'https://webarchive.library.unt.edu/web/20121016212131/http:/www.irs.gov/publications/p463/ch03.html'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 7 (tien-tieu-duong-dau-hieu-va-cach-dao-nguoc) -> nguong 23
+NEW_RULES27.append(('n27_qua_doitac_nam', ['anh bảo', 'ông tanaka', 'anh park', 'ông david', 'đối tác nam', 'kim young-ran', 'quà cho 4 anh'], 23))
+# --- tam-sen-hat-sen-ngo-sen-khac-nhau-the ---
+SRC['n27_bophancaysen'] = [
+    ('Plumula Nelumbinis: A review of traditional uses, phytochemistry, pharmacology, pharmacokinetics and safety (tổng quan về tâm sen: công dụng truyền thống, thành phần, dược lý, độ an toàn)', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Biomolecules (2025) – Pharmacological Potential and Mechanisms of Bisbenzylisoquinoline Alkaloids from Lotus Seed Embryos (neferine, liensinine, isoliensinine của mầm hạt sen)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12562030/'),
+    ('Yen và cs. (2020), Nutrients – Potential Risk of Higenamine Misuse in Sports: Evaluation of Lotus Plumule Extract Products and a Human Study (higenamine từ tâm sen và nguy cơ doping)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070534/'),
+    ('Research Advances in Lotus Leaf as Chinese Dietary Herbal Medicine (tổng quan về lá sen, nuciferine)', 'https://pubmed.ncbi.nlm.nih.gov/35770727/'),
+    ('CDC – About Fasciolopsis (sán lá ruột lớn lây qua thực vật thủy sinh ăn sống/chưa nấu chín)', 'https://www.cdc.gov/fasciolopsis/about/index.html'),
+    ('FatSecret (dữ liệu USDA) – Lotus Root: thành phần dinh dưỡng củ sen tươi (năng lượng, chất xơ, vitamin C, kali)', 'https://www.fatsecret.com/calories-nutrition/usda/lotus-root'),
+]
+# kwcount: bai nay = 113 | bai khac cao nhat = 19 (top-8-vi-thao-moc-trong-che-duong-nhan) -> nguong 66
+NEW_RULES27.append(('n27_bophancaysen', ['ngó sen', 'củ sen', 'gương sen', 'liên tu', 'bà lài', 'chị sương', 'hạt sen', 'ngẫu tiết'], 66))
+# --- top-do-uong-cho-tai-xe-duong-dai ---
+SRC['n27_taixe_duongdai'] = [
+    ('GHSA qua Colorado DOT (2026) – Drowsy driving kills 6,000 Americans each year (ước tính khoảng 6.000 ca tử vong/năm liên quan buồn ngủ khi lái)', 'https://www.codot.gov/safety/shift-into-safe-news/2026/march/drowsy-driving-kills-6-000-americans-each-year-new-analysis-shows-ghsa'),
+    ('AAA Newsroom (2018) – Drowsy driving: don’t be asleep at the wheel (nghiên cứu camera hành trình: va chạm do buồn ngủ cao hơn thống kê liên bang)', 'https://newsroom.aaa.com/2018/02/drowsy-driving-dont-asleep-wheel/'),
+    ('CDC – Drowsy Driving: Asleep at the Wheel (dấu hiệu cảnh báo buồn ngủ khi lái; 1/24 người trưởng thành từng ngủ gật khi lái)', 'https://www.cdc.gov/sleep/features/drowsy-driving.html'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (400 mg/ngày với người lớn khỏe mạnh; lượng caffeine trong đồ uống)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Horne JA, Reyner LA (1996), Psychophysiology – Suppression of sleepiness in drivers: combination of caffeine with a short nap (caffeine kèm ngủ ngắn)', 'https://pubmed.ncbi.nlm.nih.gov/9401427/'),
+    ('Loughborough University (2015) – Dehydrated drivers (thiếu nước nhẹ làm tăng lỗi khi lái xe đơn điệu)', 'https://www.lboro.ac.uk/media-centre/press-releases/2015/april/54-dehydrated-drivers-1.html'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 25 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 31
+NEW_RULES27.append(('n27_taixe_duongdai', ['anh lực', 'tài xế đường dài', 'chị thu', 'cabin', 'vạch rung', 'giấc ngủ ngắn', 'nước tăng lực'], 31))
+# --- top-duoc-lieu-nui-rung-viet-nam ---
+SRC['n27_top_duoc_lieu_nui_rung'] = [
+    ('NIH LiverTox – He Shou Wu (Polygonum multiflorum) (các ca tổn thương gan liên quan hà thủ ô)', 'https://www.ncbi.nlm.nih.gov/books/NBK548795/'),
+    ('Frontiers in Pharmacology (2019) – Polygonum multiflorum-Induced Liver Injury: Clinical Characteristics, Risk Factors, Material Basis, Action Mechanism and Current Challenges', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6923272/'),
+    ('Page RL, Lawrence JD (1999), Pharmacotherapy – Potentiation of warfarin by dong quai (đương quy làm tăng tác dụng warfarin)', 'https://pubmed.ncbi.nlm.nih.gov/10417036'),
+    ('MedlinePlus – Dong quai (mức bằng chứng các công dụng, an toàn của đương quy)', 'https://medlineplus.gov/druginfo/natural/936.html'),
+    ('Bioactive saponins in Vietnamese ginseng, Panax vietnamensis (2013, tổng quan saponin, majonoside R2)', 'https://pubmed.ncbi.nlm.nih.gov/23531134/'),
+    ('Yuan CS và cs. – Global deregulation of ginseng products may be a safety hazard to warfarin takers (PMC, tương tác sâm – warfarin)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5517508/'),
+]
+# kwcount: bai nay = 67 | bai khac cao nhat = 14 (vung-nui-tay-bac-va-nhung-vi-duoc-lieu) -> nguong 41
+NEW_RULES27.append(('n27_top_duoc_lieu_nui_rung', ['anh toàn', 'sâm ngọc linh', 'hà thủ ô', 'đương quy', 'mức bằng chứng', 'dược liệu núi rừng', 'bằng chứng hiện có'], 41))
+# --- top-tra-cho-nguoi-tap-gym ---
+SRC['n27_tra_tap_gym'] = [
+    ('American College of Sports Medicine (2007) – Position stand: Exercise and fluid replacement (uống 5–7 ml/kg ít nhất 4 giờ trước tập, không mất quá ~2% cân nặng, bù sau tập)', 'https://pubmed.ncbi.nlm.nih.gov/17277604/'),
+    ('Guest NS và cs. (2021), J Int Soc Sports Nutr – ISSN position stand: caffeine and exercise performance (caffeine 3–6 mg/kg khoảng 60 phút trước tập)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7777221/'),
+    ('Drake C và cs. (2013), J Clin Sleep Med – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (400 mg caffeine 6 giờ trước ngủ vẫn giảm hơn 1 giờ ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (khoảng 400 mg/ngày ở người trưởng thành khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (cà phê ~96 mg, trà đen ~47 mg, trà xanh ~28 mg/240 ml)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Almond CSD và cs. (2005), N Engl J Med – Hyponatremia among runners in the Boston Marathon (khoảng 13% người chạy hạ natri máu)', 'https://pubmed.ncbi.nlm.nih.gov/15829535/'),
+]
+# kwcount: bai nay = 53 | bai khac cao nhat = 36 (tap-the-duc-buoi-toi-co-lam-kho-ngu) -> nguong 45
+NEW_RULES27.append(('n27_tra_tap_gym', ['anh đức', 'pre-workout', 'người tập', 'trước tập', 'sau tập', 'buổi tập'], 45))
+# --- tra-duong-tam-an-cho-hoc-sinh-sinh-vien ---
+SRC['n27_tam_an_mua_thi'] = [
+    ('AASM – Teen Sleep Duration Health Advisory (thanh thiếu niên 13–18 tuổi nên ngủ 8–10 giờ mỗi 24 giờ)', 'https://aasm.org/advocacy/position-statements/teen-sleep-duration-health-advisory/'),
+    ('CDC – FastStats: Sleep in High School Students (dữ liệu YRBS: phần lớn học sinh THPT Mỹ ngủ không đủ vào đêm có tiết học)', 'https://www.cdc.gov/sleep/data-research/facts-stats/high-school-students-sleep-facts-and-stats.html'),
+    ('Walker MP, Stickgold R (2004), Neuron – Sleep-dependent learning and memory consolidation (giấc ngủ sau khi học tham gia củng cố trí nhớ)', 'https://pubmed.ncbi.nlm.nih.gov/15450165/'),
+    ('Dunlosky J và cs. (2013), Psychological Science in the Public Interest – Improving Students’ Learning With Effective Learning Techniques (tự kiểm tra, ôn cách quãng hiệu quả cao; tô đậm, đọc lại hiệu quả thấp)', 'https://www.psychologicalscience.org/journals/pspi/1529100612453266/'),
+    ('Health Canada – Caffeine in Foods (trẻ em, thanh thiếu niên tối đa 2,5 mg/kg cân nặng/ngày; người lớn 400 mg/ngày)', 'https://www.canada.ca/en/health-canada/services/food-nutrition/food-safety/food-additives/caffeine-foods.html'),
+    ('HealthyChildren.org (AAP) – The Effects of Caffeine on Kids: A Parent’s Guide (nước tăng lực không phù hợp với trẻ em, thanh thiếu niên)', 'https://www.healthychildren.org/English/healthy-living/nutrition/Pages/the-effects-of-caffeine-on-kids-a-parents-guide.aspx?form=XCXCUUZZ'),
+]
+# kwcount: bai nay = 55 | bai khac cao nhat = 35 (co-sinh-vien-nam-ba-va-mua-thi-thuc) -> nguong 45
+NEW_RULES27.append(('n27_tam_an_mua_thi', ['gia hân', 'tùng', 'mùa thi', 'tự kiểm tra', 'ôn cách quãng', 'dưới 18 tuổi', 'nước tăng lực', 'phòng thi'], 45))
+# --- tra-ngay-dau-ve-va-tra-gung-thuong ---
+SRC['n27_ndvtragung'] = [
+    ('Daily J.W. và cộng sự (2015) – Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis (Tổng quan, phân tích gộp về bột gừng và đau bụng kinh nguyên phát), Pain Medicine', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Tổng quan hệ thống và phân tích gộp (2021) – Efficacy of Ginger in the Treatment of Primary Dysmenorrhea (Hiệu quả của gừng với đau bụng kinh nguyên phát, bằng chứng còn hạn chế)', 'https://pubmed.ncbi.nlm.nih.gov/33842121/'),
+    ('Tổng quan hệ thống và phân tích gộp (2024) – Ginger for Pain Management in Primary Dysmenorrhea (Gừng trong kiểm soát đau bụng kinh nguyên phát), Journal of Integrative and Complementary Medicine', 'https://pubmed.ncbi.nlm.nih.gov/38770631/'),
+    ('NCCIH (NIH Hoa Kỳ) – Ginger: Usefulness and Safety (Gừng: độ an toàn, tác dụng phụ thường gặp)', 'https://www.nccih.nih.gov/health/ginger'),
+    ('Memorial Sloan Kettering Cancer Center – Licorice (Cam thảo: glycyrrhizin, tăng huyết áp, hạ kali máu khi dùng lượng lớn, kéo dài)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/licorice'),
+    ('European Medicines Agency – Leonuri cardiacae herba (Chuyên khảo ích mẫu châu Âu: lưu ý thai kỳ)', 'https://www.ema.europa.eu/en/medicines/herbal/leonuri-cardiacae-herba'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 17 (tra-gung-cho-phu-nu) -> nguong 29
+NEW_RULES27.append(('n27_ndvtragung', ['chị diệp', 'dì ba', 'trà gừng thông thường', 'trà gừng tươi', 'trà phối vị', 'tự nấu', 'gừng khô'], 29))
+# --- tra-thao-moc-cho-dan-van-phong ---
+SRC['n27_vanphong_khunggio'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (cà phê pha ~96 mg, espresso ~63 mg, trà đen ~47 mg, trà xanh ~28 mg)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (khoảng 400 mg/ngày với người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake C và cs. (2013), Journal of Clinical Sleep Medicine – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (uống trước 6 giờ vẫn giảm hơn 1 giờ ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('EFSA – Dietary reference values: water (tổng lượng nước khoảng 2,0 lít/ngày với nữ, 2,5 lít/ngày với nam)', 'https://www.efsa.europa.eu/en/press/news/nda100326'),
+    ('Bull FC và cs. (2020), Br J Sports Med – WHO 2020 guidelines on physical activity and sedentary behaviour (150–300 phút vận động vừa/tuần, hạn chế thời gian ngồi)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/'),
+    ('Dunstan DW và cs. (2012), Diabetes Care – Breaking up prolonged sitting reduces postprandial glucose and insulin responses (đi bộ nhẹ 2 phút mỗi 20 phút)', 'https://pubmed.ncbi.nlm.nih.gov/22374636/'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 19 (dan-van-phong-ngoi-dieu-hoa-bung-lanh) -> nguong 33
+NEW_RULES27.append(('n27_vanphong_khunggio', ['quốc vỹ', 'vỹ', 'khung giờ', 'văn phòng', 'pantry', '20-20-20', 'ly cà phê thứ ba', 'bình 1 lít'], 33))
+# --- van-dong-deu-dan-co-tot-cho-lan-da ---
+SRC['n27_vandongda'] = [
+    ('WHO – Physical activity: Fact sheet (người trưởng thành 150–300 phút cường độ vừa hoặc 75–150 phút cường độ mạnh/tuần)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Physical-Activity'),
+    ('Nishikori S. và cộng sự (2023) – Resistance training rejuvenates aging skin by reducing circulating inflammatory factors and enhancing dermal extracellular matrices, Scientific Reports (thử nghiệm 16 tuần ở phụ nữ Nhật)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10290068/'),
+    ('Crane J.D. và cộng sự (2015) – Exercise-stimulated interleukin-15 is controlled by AMPK and regulates skin metabolism and aging, Aging Cell (nhóm McMaster)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4531076'),
+    ('American Academy of Dermatology – Is your workout causing acne? (mồ hôi, trang điểm và mụn khi tập)', 'https://www.aad.org/public/diseases/acne/causes/workouts'),
+    ('American Academy of Dermatology – Is sports equipment causing your acne? (mụn do ma sát – acne mechanica)', 'https://www.aad.org/public/diseases/acne/causes/sports-equipment'),
+    ('Skin Cancer Foundation – Sunscreen & Your Skin (kem chống nước, thoa lại khi ra mồ hôi)', 'https://www.skincancer.org/skin-cancer-prevention/sun-protection/sunscreen'),
+]
+# kwcount: bai nay = 33 | bai khac cao nhat = 4 (tay-chan-lanh-theo-dong-y) -> nguong 19
+NEW_RULES27.append(('n27_vandongda', ['chị bảo ngọc', 'bảo ngọc', 'acne mechanica', 'tập kháng lực', 'lớp bì', 'băng đô', 'phòng gym', 'nghĩa tân'], 19))
+# --- vo-chong-va-chiec-dien-thoai-tren-giuong ---
+SRC['n27_vochongdienthoai'] = [
+    ('Chang AM và cs. (2015), PNAS – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness (đọc trên thiết bị phát sáng trước ngủ: lâu vào giấc, ức chế melatonin, kém tỉnh táo sáng hôm sau)', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+    ('Đại học Baylor (2015) – Baylor Study: Cellphones Can Damage Romantic Relationships, Lead to Depression (Roberts & David: 46,3% từng bị bạn đời "phub", 22,6% nói gây xích mích)', 'https://news.web.baylor.edu/news/story/2015/baylor-study-cellphones-can-damage-romantic-relationships-lead-depression'),
+    ('Exelmans L, Van den Bulck J (2016), Social Science & Medicine – Bedtime mobile phone use and sleep in adults (dùng điện thoại trên giường đi kèm ngủ muộn, lâu vào giấc, mệt mỏi)', 'https://pubmed.ncbi.nlm.nih.gov/26688552/'),
+    ('Kroese FM và cs. (2014), Frontiers in Psychology – Bedtime procrastination (định nghĩa trì hoãn giờ ngủ)', 'https://frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00611/text'),
+    ('Đại học California, Berkeley (2013) – Sleep fights: thiếu ngủ và xung đột ở các cặp đôi (Gordon & Chen)', 'https://news.berkeley.edu/2013/07/08/sleep-fights/'),
+    ('American College of Physicians (2016) – ACP Recommends Cognitive Behavioral Therapy as Initial Treatment for Chronic Insomnia (CBT-I là lựa chọn đầu tiên)', 'https://www.acponline.org/acp-newsroom/acp-recommends-cognitive-behavioral-therapy-as-initial-treatment-for-chronic-insomnia'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 6 (ranh-gioi-cong-viec-cuoc-song) -> nguong 23
+NEW_RULES27.append(('n27_vochongdienthoai', ['tuấn và hà', 'phubbing', 'phub', 'technoference', 'giờ của hai đứa', 'quy ước', 'bạn đời', 'thỏa thuận'], 23))
+# --- vung-nui-tay-bac-va-nhung-vi-duoc-lieu ---
+SRC['n27_duoc_lieu_tay_bac'] = [
+    ('Tạp chí Khoa học và Công nghệ Lâm nghiệp (ĐH Lâm nghiệp) – Diversity and conservation status of medicinal plant resources from Northwest region of Vietnam (đa dạng, hiện trạng bảo tồn cây thuốc Tây Bắc)', 'https://vjol.info.vn/vnufe/article/view/238931'),
+    ('Báo Lào Cai – Người Dao và kho báu dược liệu vùng núi phía Bắc (tri thức cây thuốc người Dao)', 'https://baolaocai.vn/nguoi-dao-va-kho-bau-duoc-lieu-vung-nui-phia-bac-post885340.html'),
+    ('Báo Lào Cai – Độc đáo bài thuốc tắm của người Dao đỏ ở Tả Phìn (tắm lá thuốc)', 'https://baolaocai.vn/doc-dao-bai-thuoc-tam-cua-nguoi-dao-do-o-ta-phin-post366204.html'),
+    ('Tạp chí Công Thương – Sâm Lai Châu: Cây vàng dưới tán rừng Tây Bắc (sâm Lai Châu, Mường Tè)', 'https://tapchicongthuong.vn/magazine/sam-lai-chau--cay-vang-duoi-tan-rung-tay-bac-100769.htm'),
+    ('Báo Lào Cai – V/v tăng cường quản lý, kiểm tra, kiểm soát diện tích trồng thảo quả dưới tán rừng tự nhiên (thảo quả và áp lực lên rừng)', 'https://baolaocai.vn/vv-tang-cuong-quan-ly-kiem-tra-kiem-soat-dien-tich-trong-thao-qua-duoi-tan-rung-tu-nhien-post378808.html'),
+    ('Tạp chí Dược học – Nghiên cứu hàm lượng saponin trong củ tam thất trồng tại Hà Giang và Lào Cai khi cây 2 và 3 năm tuổi', 'https://vjol.info.vn/tcdh/article/view/37227'),
+]
+# kwcount: bai nay = 81 | bai khac cao nhat = 33 (mu-tun-vi-thuoc-cua-nguoi-dao-va-cach) -> nguong 57
+NEW_RULES27.append(('n27_duoc_lieu_tay_bac', ['thầy bảo', 'tây bắc', 'người dao', 'tắm lá', 'thảo quả', 'sâm lai châu', 'hoàng liên sơn'], 57))
+
+RULES[:0] = NEW_RULES27

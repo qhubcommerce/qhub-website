@@ -74,6 +74,9 @@ def meta_desc(p):
         first+='.'
     return head+first[0].lower()+first[1:]+tail
 
+HERBAL_BTN = {
+    "dn": '      <a class="btn pd-herbal" href="https://qhubherbal.com/san-pham/duong-nhan/?utm_source=qhub.com.vn&amp;utm_medium=referral&amp;utm_campaign=trang-tra-cu" style="width:100%;margin:4px 0 12px;background:#fff;color:var(--forest);box-shadow:inset 0 0 0 2px var(--forest)">Đặt hàng trên web QHUB HERBAL →</a>\n',
+}
 def page(p):
     i=p['id']; url='https://qhub.com.vn/'+p['slug']
     gal=[(f'g-{i}-{k}.jpg',f"{p['name']} — {H['galleryLabels'][k]}",k==1) for k in range(1,6)]
@@ -162,7 +165,7 @@ def page(p):
         <button class="btn btn-forest" type="button" data-buy="{i}" data-qty="#pd-qty">Đặt mua</button>
       </div>
       <p class="pd-calc" id="pd-calc" aria-live="polite"></p>
-      <a class="pd-zalo" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113 để được tư vấn</a>
+{HERBAL_BTN.get(i,'')}      <a class="pd-zalo" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113 để được tư vấn</a>
       <dl class="pd-facts">
         <div><dt>Giao hàng</dt><dd>Miễn phí toàn quốc</dd></div>
         <div><dt>Thanh toán</dt><dd>Khi nhận hàng</dd></div>

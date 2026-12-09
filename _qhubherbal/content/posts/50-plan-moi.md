@@ -3524,3 +3524,147 @@ products: nam-vuong
 Lời hứa đi khám sức khỏe.
 
 [[buy:nam-vuong]]
+
++++
+slug: che-do-an-dia-trung-hai-va-lan-da
+title: Chế độ ăn Địa Trung Hải và làn da: điều nghiên cứu ghi nhận
+desc: Chế độ ăn Địa Trung Hải và làn da: nghiên cứu ghi nhận gì về rau quả, dầu ô liu, cá, mụn, vảy nến và cách áp dụng bữa ăn kiểu Địa Trung Hải với thực phẩm Việt.
+cat: cam-nang
+date: 2026-12-10
+products: duong-nhan
++++
+Chế độ ăn Địa Trung Hải và làn da.
+
+[[buy:duong-nhan]]
+
++++
+slug: omega-3-va-lan-da
+title: Omega-3 và làn da: ăn cá bao nhiêu là đủ
+desc: Omega-3 và làn da: EPA, DHA, ALA là gì, nghiên cứu nói gì về da khô, mụn, viêm da; ăn cá bao nhiêu mỗi tuần là đủ, cá nào ít thủy ngân và ai cần thận trọng với viên dầu cá.
+cat: cam-nang
+date: 2026-12-10
+products: duong-nhan
++++
+Omega-3 và làn da.
+
+[[buy:duong-nhan]]
+
++++
+slug: kem-va-lan-da
+title: Kẽm và làn da: vai trò, nguồn thực phẩm và lưu ý
+desc: Kẽm và làn da: vai trò của kẽm với lành vết thương và mụn, nhu cầu mỗi ngày, thực phẩm giàu kẽm, dấu hiệu thiếu kẽm và vì sao không nên tự uống kẽm liều cao kéo dài.
+cat: cam-nang
+date: 2026-12-10
+products: duong-nhan
++++
+Kẽm và làn da.
+
+[[buy:duong-nhan]]
+
++++
+slug: sieu-am-gan-do-do-dan-hoi-gan-fibroscan
+title: Siêu âm gan, đo độ đàn hồi gan (FibroScan) là gì
+desc: Siêu âm gan và đo độ đàn hồi gan (FibroScan) là gì: khác nhau thế nào, chỉ số kPa và CAP nói lên điều gì, ai nên làm, chuẩn bị ra sao và cách đọc kết quả cùng bác sĩ.
+cat: cam-nang
+date: 2026-12-10
+products: ca-gai-diep-ha-chau
++++
+Siêu âm gan, đo độ đàn hồi gan (FibroScan) là gì.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: dinh-lang-cay-nhan-sam-cua-nguoi-ngheo
+title: Đinh lăng: cây nhân sâm của người nghèo
+desc: Đinh lăng – cây nhân sâm của người nghèo: vì sao có tên gọi này, saponin trong rễ, cách dùng lá và rễ trong bữa ăn Việt, nghiên cứu hiện có và lưu ý khi dùng nhiều.
+cat: cam-nang
+date: 2026-12-10
+products: xau-ho-tim-tam-sen
++++
+Đinh lăng.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: huyet-hu-khi-tre-han-ngung-cac-the-dau
+title: Huyết hư, khí trệ, hàn ngưng: các thể đau bụng kinh theo phương Đông
+desc: Huyết hư, khí trệ, hàn ngưng: các thể đau bụng kinh theo quan niệm phương Đông, đối chiếu với đau bụng kinh nguyên phát, thứ phát của y học hiện đại và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-10
+products: ngay-dau-ve
++++
+Huyết hư, khí trệ, hàn ngưng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: sam-cau-la-gi
+title: Sâm cau là gì? Tiên mao trong thảo mộc truyền thống và lưu ý
+desc: Sâm cau là gì? Tiên mao (Curculigo orchioides) trong thảo mộc truyền thống: đặc điểm nhận biết, tính vị, nghiên cứu hiện có, độc tính khi dùng sống và ai không nên dùng.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Sâm cau là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: do-trong-la-gi
+title: Đỗ trọng là gì? Vỏ cây quen thuộc với người hay mỏi lưng
+desc: Đỗ trọng là gì? Vỏ cây Eucommia ulmoides có nhựa kéo sợi bạc: cách nhận biết, tính vị theo quan niệm phương Đông, nghiên cứu về huyết áp và lưu ý khi dùng cho người mỏi lưng.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Đỗ trọng là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: tuc-doan-la-gi
+title: Tục đoạn là gì? Vị thảo mộc gắn với gân cốt và cách dùng
+desc: Tục đoạn là gì? Rễ Dipsacus gắn với gân cốt trong thảo mộc phương Đông: đặc điểm, tên gọi, tính vị, nghiên cứu hiện có, cách dùng an toàn và khi nào đau lưng cần đi khám.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Tục đoạn là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: cau-tich-la-gi
+title: Cẩu tích là gì? Thân rễ lông vàng và kinh nghiệm dân gian
+desc: Cẩu tích là gì? Thân rễ phủ lông vàng của cây lông cu li: nhận biết, cách chế biến, kinh nghiệm dân gian về lưng gối, nghiên cứu hiện có, lưu ý an toàn và bảo tồn.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Cẩu tích là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: cot-toai-bo-la-gi
+title: Cốt toái bổ là gì? Cây tắc kè đá trong vườn thuốc nam
+desc: Cốt toái bổ là gì? Cây tắc kè đá (Drynaria) mọc trên đá và thân cây: nhận biết, tính vị theo quan niệm phương Đông, nghiên cứu về xương, cách dùng và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Cốt toái bổ là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: tho-ty-tu-la-gi
+title: Thỏ ty tử là gì? Hạt dây tơ hồng trong thảo mộc phương Đông
+desc: Thỏ ty tử là gì? Hạt dây tơ hồng (Cuscuta) – cây ký sinh không lá: cách nhận biết, tính vị trong thảo mộc phương Đông, nghiên cứu hiện có và lưu ý an toàn khi dùng.
+cat: thao-moc
+date: 2026-12-10
+products: nam-vuong
++++
+Thỏ ty tử là gì.
+
+[[buy:nam-vuong]]

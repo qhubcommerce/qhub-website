@@ -5161,3 +5161,204 @@ SRC['n28_tra_la_oi_mix_la_sen_va_che_do'] = [
 NEW_RULES28.append(('n28_tra_la_oi_mix_la_sen_va_che_do', ['anh đỗ quốc bảo', 'anh bảo', 'keto', 'low-carb', 'keto flu', 'ketosis', 'sglt2', 'nhiễm toan ceton'], 56))
 
 RULES[:0] = NEW_RULES28
+
+# Đêm 29 (10/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES29 = []
+# --- che-do-an-dia-trung-hai-va-lan-da ---
+SRC['n29_che_do_an_dia_trung_hai_va_lan'] = [
+    ('Harvard T.H. Chan School of Public Health – Diet Review: Mediterranean Diet (thành phần và tần suất ăn của chế độ ăn Địa Trung Hải)', 'https://nutritionsource.hsph.harvard.edu/mediterranean-diet'),
+    ('Purba MB và cộng sự (2001), Journal of the American College of Nutrition – Skin wrinkling: can food make a difference? (rau, đậu, dầu ô liu gắn với ít nhăn da do nắng)', 'https://pubmed.ncbi.nlm.nih.gov/11293471/'),
+    ('Latreille J và cộng sự (2012), PLoS ONE – Dietary monounsaturated fatty acids intake and risk of skin photoaging (dầu ô liu và lão hóa da do nắng, nghiên cứu SU.VI.MAX)', 'https://pubmed.ncbi.nlm.nih.gov/22970231/'),
+    ('Phan C và cộng sự (2018), JAMA Dermatology – Association Between Mediterranean Anti-inflammatory Dietary Profile and Severity of Psoriasis: NutriNet-Santé (tuân thủ kém gắn với vảy nến nặng)', 'https://pubmed.ncbi.nlm.nih.gov/30046840'),
+    ('Skroza N và cộng sự (2012), Journal of Clinical and Aesthetic Dermatology – Mediterranean diet and familial dysmetabolism as factors influencing the development of acne (người bị mụn tuân thủ chế độ ăn Địa Trung Hải kém hơn)', 'https://core.ac.uk/display/54465319'),
+    ('Fortes C và cộng sự (2008), International Journal of Cancer – A protective effect of the Mediterranean diet for cutaneous melanoma (nghiên cứu bệnh – chứng tại Ý)', 'https://pubmed.ncbi.nlm.nih.gov/18621803/'),
+]
+# kwcount: bai nay = 54 | bai khac cao nhat = 8 (massage-mat-yoga-mat) -> nguong 32
+NEW_RULES29.append(('n29_che_do_an_dia_trung_hai_va_lan', ['địa trung hải', 'ngọc diệp', 'dầu ô liu', 'nếp nhăn', 'vảy nến', 'nutrinet-santé', 'su.vi.max', 'khuôn mẫu ăn'], 32))
+# --- omega-3-va-lan-da ---
+SRC['n29_omega_3_va_lan_da'] = [
+    ('NIH Office of Dietary Supplements – Omega-3 Fatty Acids: Fact Sheet for Health Professionals (ALA, EPA, DHA; mức ăn đủ ALA 1,6 g nam, 1,1 g nữ; tương tác warfarin)', 'https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/'),
+    ('FDA – Advice about Eating Fish (2–3 khẩu phần, 8–12 ounce cá ít thủy ngân mỗi tuần; nhóm lựa chọn tốt nhất, tốt, nên tránh)', 'https://www.fda.gov/food/consumers/advice-about-eating-fish'),
+    ('American Heart Association – Fish and Omega-3 Fatty Acids (2 bữa cá mỗi tuần, khoảng 3,5 ounce cá chín)', 'https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/fats/fish-and-omega-3-fatty-acids'),
+    ('Jung JY và cộng sự (2014), Acta Dermato-Venereologica – thử nghiệm omega-3 và axit gamma-linolenic ở người bị mụn trứng cá (45 người, 10 tuần)', 'https://pubmed.ncbi.nlm.nih.gov/24553997/'),
+    ('Pilkington SM và cộng sự (2013), American Journal of Clinical Nutrition – omega-3 và suy giảm miễn dịch da do tia UV, thử nghiệm ngẫu nhiên', 'https://pubmed.ncbi.nlm.nih.gov/23364005/'),
+    ('Cochrane – Dietary supplements for established atopic eczema in adults and children (chưa có bằng chứng thuyết phục cho dầu cá)', 'https://www.cochrane.org/evidence/CD005205_dietary-supplements-established-atopic-eczema-adults-and-children'),
+]
+# kwcount: bai nay = 84 | bai khac cao nhat = 44 (dang-dung-thuoc-chong-dong-co-uong-tra-duong) -> nguong 65
+NEW_RULES29.append(('n29_omega_3_va_lan_da', ['omega-3', 'bảo ngọc', 'dầu cá', 'thủy ngân', 'epa', 'dha', 'warfarin', 'cá mòi'], 65))
+# --- kem-va-lan-da ---
+SRC['n29_kem_va_lan_da'] = [
+    ('NIH Office of Dietary Supplements – Zinc: Fact Sheet for Health Professionals (RDA 8 mg nữ, 11 mg nam; UL 40 mg; thiếu đồng khi dùng liều cao; tương tác thuốc)', 'https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/'),
+    ('Lin PH và cộng sự (2018), Nutrients – Zinc in Wound Healing Modulation (vai trò của kẽm trong da và lành vết thương)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5793244/'),
+    ('Yee BE và cộng sự (2020), Dermatologic Therapy – Serum zinc levels and efficacy of zinc treatment in acne vulgaris: A systematic review and meta-analysis', 'https://pubmed.ncbi.nlm.nih.gov/32860489/'),
+    ('Ozuguz P và cộng sự (2014) – Correlation between the Severity and Type of Acne Lesions with Serum Zinc Levels in Patients with Acne Vulgaris', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4135093/'),
+    ('DermNet – Acrodermatitis enteropathica (viêm da do thiếu kẽm di truyền và mắc phải)', 'https://dermnetnz.org/topics/acrodermatitis-enteropathica'),
+]
+# kwcount: bai nay = 117 | bai khac cao nhat = 76 (kem-vitamin-d-va-suc-khoe-nam-gioi-an) -> nguong 97
+NEW_RULES29.append(('n29_kem_va_lan_da', ['kẽm', 'khánh linh', 'thiếu đồng', 'mức tối đa', 'phytate', 'hàu', 'mụn trứng cá', 'acrodermatitis'], 97))
+# --- ban-than-30-ngay-khong-bia ---
+SRC['n29_ban_than_30_ngay_khong_bia'] = [
+    ('Mehta G, Moore K và cộng sự (2018), BMJ Open – Tác động của một tháng kiêng rượu lên đề kháng insulin, huyết áp, cân nặng và yếu tố tăng trưởng VEGF, EGF', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5942469'),
+    ('de Visser R và cộng sự (2016), Health Psychology / Đại học Sussex – Người tham gia Dry January uống ít hơn sau sáu tháng', 'https://www.sussex.ac.uk/broadcast/read/27612'),
+    ('Đại học Sussex (2018) – Khảo sát Dry January: tiết kiệm tiền, ngủ ngon hơn, nhiều năng lượng hơn', 'https://www.sussex.ac.uk/broadcast/read/47131'),
+    ('Roerecke M và cộng sự (2017), The Lancet Public Health – Giảm lượng rượu bia và mức giảm huyết áp (phân tích gộp)', 'https://pubmed.ncbi.nlm.nih.gov/29253389'),
+    ('WHO châu Âu (2023) – Không có mức tiêu thụ rượu bia nào an toàn cho sức khỏe', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ – Hội chứng cai rượu: thời điểm xuất hiện và dấu hiệu nặng', 'https://medlineplus.gov/ency/article/000764.htm'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 27 (vo-chong-va-chiec-dien-thoai-tren-giuong) -> nguong 33
+NEW_RULES29.append(('n29_ban_than_30_ngay_khong_bia', ['30 ngày không bia', 'dry january', 'hội bạn', 'khoa', 'tuấn', 'hội chứng cai rượu', 'một tháng không rượu', 'calo từ cồn'], 33))
+# --- sieu-am-gan-do-do-dan-hoi-gan-fibroscan ---
+SRC['n29_sieu_am_gan_do_do_dan_hoi_gan_'] = [
+    ('EASL (2021), Journal of Hepatology – Hướng dẫn thực hành lâm sàng về xét nghiệm không xâm lấn đánh giá bệnh gan (ngưỡng 8 và 12 kPa, FIB-4)', 'https://pubmed.ncbi.nlm.nih.gov/34166721/'),
+    ('de Franchis R và cộng sự (2022), Baveno VII – Đồng thuận về tăng áp lực tĩnh mạch cửa, "quy tắc số 5" của độ cứng gan', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9845661'),
+    ('Karlas T và cộng sự (2017), Journal of Hepatology – Phân tích gộp dữ liệu từng bệnh nhân về chỉ số CAP và ngưỡng nhiễm mỡ', 'https://www.pubmed.gov/28039099/'),
+    ('Hernaez R và cộng sự (2011), Hepatology – Độ chính xác của siêu âm trong phát hiện gan nhiễm mỡ (phân tích gộp)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4197002'),
+    ('RACGP (2013), Australian Family Physician – FibroScan và đàn hồi thoáng qua là gì', 'https://www.racgp.org.au/afp/2013/july/fibroscan'),
+]
+# kwcount: bai nay = 80 | bai khac cao nhat = 63 (gan-nhiem-mo-do-1-2-3-khac-nhau) -> nguong 72
+NEW_RULES29.append(('n29_sieu_am_gan_do_do_dan_hoi_gan_', ['fibroscan', 'độ đàn hồi gan', 'kpa', 'cap', 'chị hà', 'xơ hóa', 'fib-4', 'siêu âm gan'], 72))
+# --- bac-tai-xe-duong-dai ---
+SRC['n29_bac_tai_xe_duong_dai'] = [
+    ('Quỹ An toàn Giao thông AAA (2018) – Buồn ngủ liên quan khoảng 9,5% số vụ va chạm (nghiên cứu camera hành trình)', 'https://aasm.org/aaa-research-finds-drowsy-driving-common-danger-u-s-roads/'),
+    ('FDA Hoa Kỳ – Bao nhiêu caffeine là quá nhiều (mức khoảng 400 mg/ngày ở người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Reyner LA, Horne JA (1997), Psychophysiology – Kết hợp caffeine với giấc ngủ ngắn giảm buồn ngủ ở người lái', 'https://pubmed.ncbi.nlm.nih.gov/9401427/'),
+    ('Sieber WK và cộng sự (2014), American Journal of Industrial Medicine / NIOSH – Khảo sát sức khỏe tài xế xe tải đường dài: béo phì, hút thuốc', 'https://pubmed.ncbi.nlm.nih.gov/24390804/'),
+    ('FMCSA Hoa Kỳ – Tài xế xe thương mại và ngưng thở khi ngủ do tắc nghẽn', 'https://www.fmcsa.dot.gov/medical/driver-medical-requirements/commercial-motor-vehicle-drivers-and-obstructive-sleep-apnea'),
+    ('VOV (2025) – Quy định tài xế lái xe liên tục 4 giờ phải nghỉ theo Luật Trật tự, an toàn giao thông đường bộ 2024', 'https://vov.vn/o-to-xe-may/quy-dinh-tai-xe-lai-xe-lien-tuc-4-gio-phai-nghi-nhung-doi-tuong-nao-buoc-phai-ap-post1309525.vov'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 74 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 40
+NEW_RULES29.append(('n29_bac_tai_xe_duong_dai', ['bác thành'], 5))
+# --- ong-ngoai-va-chen-che-hat-sen ---
+SRC['n29_ong_ngoai_va_chen_che_hat_sen'] = [
+    ('Fujiwara và cộng sự (2005), American Journal of Gastroenterology – Mối liên quan giữa khoảng cách bữa tối đến giờ ngủ và bệnh trào ngược dạ dày – thực quản', 'https://pubmed.ncbi.nlm.nih.gov/16393212/'),
+    ('Tổ chức Y tế Thế giới (2015) – Hướng dẫn về lượng đường tự do cho người lớn và trẻ em (dưới 10%, lý tưởng dưới 5% tổng năng lượng)', 'https://www.ncbi.nlm.nih.gov/books/NBK285538/'),
+    ('USDA Standard Reference – Thành phần dinh dưỡng hạt sen khô (năng lượng, đạm, carbohydrate trên 100 g)', 'https://getfoodfacts.com/food/seeds-lotus-seeds-dried-170149'),
+    ('Plumula Nelumbinis: tổng quan về công dụng truyền thống, hóa thực vật, dược lý và an toàn của tâm sen (2020), Journal of Ethnopharmacology', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Braley và cộng sự (2018), Journal of the American Geriatrics Society – Ngưng thở khi ngủ ở người cao tuổi: nguy cơ cao nhưng hiếm khi được đánh giá (Michigan Medicine)', 'https://www.michiganmedicine.org/health-lab/osa-older-adults-often-present-seldom-investigated'),
+    ('Johns Hopkins Bloomberg School of Public Health (2020) – Mất ngủ kéo dài và nặng dần có thể dự báo trầm cảm kéo dài ở người cao tuổi', 'https://publichealth.jhu.edu/2020/persistent-and-worsening-insomnia-may-predict-persistent-depression-in-older-adults'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 98 (tam-sen-hat-sen-ngo-sen-khac-nhau-the) -> nguong 65
+NEW_RULES29.append(('n29_ong_ngoai_va_chen_che_hat_sen', ['ông tôi', 'thứ xuống', 'bà mất'], 8))
+# --- dinh-lang-cay-nhan-sam-cua-nguoi-ngheo ---
+SRC['n29_dinh_lang_cay_nhan_sam_cua_ngu'] = [
+    ('Advancing the Potential of Polyscias fruticosa as a Source of Bioactive Compounds (2025), Molecules – Tổng quan saponin khung oleanane, nuôi cấy tế bào và dược lý đinh lăng', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12430459'),
+    ('Chemical diversity of ginseng saponins from Panax ginseng – Tổng quan ginsenosid khung dammarane của nhân sâm', 'https://pubmed.ncbi.nlm.nih.gov/26869820/'),
+    ('NCCIH (Viện Y tế Quốc gia Hoa Kỳ) – Asian Ginseng: bằng chứng và lưu ý an toàn của nhân sâm châu Á', 'https://www.nccih.nih.gov/health/asian-ginseng'),
+    ('Đỗ Tất Lợi – Những cây thuốc và vị thuốc Việt Nam: mục Đinh lăng', 'https://vnras.com/dinh-lang-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/'),
+    ('NC State Extension – Ming aralia (Polyscias fruticosa) trồng làm cây cảnh', 'https://plants.ces.ncsu.edu/plants/polyscias-fruticosa/common-name/ming-tree'),
+    ('VietNamNet – Nam Định: đinh lăng giá rẻ như cho, từ cây làm giàu thành cây chết đổ', 'https://vietnamnet.vn/nam-dinh-dinh-lang-gia-re-nhu-cho-tu-cay-lam-giau-thanh-cay-chet-do-642475.html'),
+]
+# kwcount: bai nay = 117 | bai khac cao nhat = 102 (dinh-lang-la-gi) -> nguong 110
+NEW_RULES29.append(('n29_dinh_lang_cay_nhan_sam_cua_ngu', ['đinh lăng', 'nhân sâm của người nghèo', 'polyscias fruticosa', 'saponin', 'gỏi cá', 'chị nguyệt', 'nam dương sâm', 'say đinh lăng'], 110))
+# --- anh-it-va-dem-truc-van-hanh ---
+SRC['n29_anh_it_va_dem_truc_van_hanh'] = [
+    ('Sprajcer và cộng sự, CQUniversity – Khả năng bị gọi không chắc chắn làm giảm chất lượng giấc ngủ và hiệu suất nhận thức hôm sau khi trực on-call (thí nghiệm mô phỏng)', 'https://acquire.cqu.edu.au/articles/journal_contribution/Uncertain_call_likelihood_negatively_affects_sleep_and_next_day_cognitive_performance_while_on-call_in_a_laboratory_environment/13445093/1'),
+    ('Nicol và Botterill (2004), Environmental Health – On-call work and health: a review (trực on-call và sức khỏe)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC539298'),
+    ('Pallesen và cộng sự (2021), Frontiers in Psychology – Tỷ lệ rối loạn giấc ngủ do làm ca: tổng quan hệ thống và phân tích tổng hợp (26,5%)', 'https://www.frontiersin.org/articles/10.3389/fpsyg.2021.638252/full'),
+    ('Drake và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine uống 0, 3 và 6 giờ trước giờ ngủ ảnh hưởng giấc ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Rosekind và cộng sự, NASA (1994) – Tác động của nghỉ ngắn có kế hoạch trong buồng lái lên hiệu suất và độ tỉnh táo của phi công đường dài', 'https://ntrs.nasa.gov/citations/19950006379'),
+    ('Google – Site Reliability Engineering, Chương 11: Being On-Call (giới hạn 25% thời gian trực, số sự cố mỗi ca)', 'https://sre.google/sre-book/being-on-call/'),
+]
+# kwcount: bai nay = 73 | bai khac cao nhat = 55 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 65
+NEW_RULES29.append(('n29_anh_it_va_dem_truc_van_hanh', ['anh phong', 'trực on-call', 'quán tính giấc ngủ', 'rối loạn giấc ngủ do làm ca', 'caffeine', 'sự cố', 'ngủ bù', 'runbook'], 65))
+# --- mua-tra-ngay-dau-ve-chinh-hang ---
+SRC['n29_mua_tra_ngay_dau_ve_chinh_hang'] = [
+    ('Chính phủ Việt Nam – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (nội dung bắt buộc trên nhãn: tên hàng hóa, tổ chức chịu trách nhiệm, xuất xứ; với thực phẩm: định lượng, ngày sản xuất, hạn sử dụng, thành phần, cảnh báo, hướng dẫn sử dụng, bảo quản)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('Chính phủ Việt Nam – Nghị định 111/2021/NĐ-CP sửa đổi, bổ sung một số điều của Nghị định 43/2017/NĐ-CP về nhãn hàng hóa', 'https://thuvienphapluat.vn/van-ban/thuong-mai/Nghi-dinh-111-2021-ND-CP-sua-doi-Nghi-dinh-43-2017-ND-CP-497099.aspx'),
+    ('Chính phủ Việt Nam – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (cơ chế tự công bố sản phẩm thực phẩm thông thường)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?dll=true'),
+    ('Cổng PBGDPL Cần Thơ – Tạm ngưng hiệu lực Nghị định 46/2026/NĐ-CP đến khi có Luật An toàn thực phẩm (sửa đổi) (Nghị quyết 15/2026/NQ-CP; tiếp tục áp dụng Nghị định 15/2018/NĐ-CP)', 'https://pbgdpl.cantho.gov.vn/tam-ngung-hieu-luc-nghi-dinh-so-462026nd-cp-den-khi-co-luat-an-toan-thuc-pham-sua-doi'),
+    ('Bộ Công Thương – Luật Bảo vệ quyền lợi người tiêu dùng năm 2023 chính thức có hiệu lực từ ngày 1/7/2024 (quyền được thông tin, khiếu nại, gồm giao dịch trên không gian mạng)', 'https://moit.gov.vn/tin-tuc/thong-bao/luat-bao-ve-quyen-loi-nguoi-tieu-dung-nam-2023-chinh-thuc-co-hieu-luc-tu-ngay-1-7-2024.html'),
+    ('Tuổi Trẻ (2026) – Hàng giả, hàng nhái tràn lan trên mạng: cuộc chiến không đơn giản (thực trạng hàng giả qua livestream, mạng xã hội)', 'https://tuoitre.vn/hang-gia-hang-nhai-tran-lan-tren-mang-cuoc-chien-khong-don-gian-20260122201434993.htm'),
+]
+# kwcount: bai nay = 36 | bai khac cao nhat = 11 (gia-tra-la-oi-mix-la-sen) -> nguong 24
+NEW_RULES29.append(('n29_mua_tra_ngay_dau_ve_chinh_hang', ['chính hãng', 'mã vạch', 'livestream', 'gian hàng chính thức', 'hàng giả', 'duyên', 'kiểm hàng', 'nhãn hàng hóa'], 24))
+# --- huyet-hu-khi-tre-han-ngung-cac-the-dau ---
+SRC['n29_huyet_hu_khi_tre_han_ngung_cac'] = [
+    ('ACOG Committee Opinion No. 760 (2018) – Dysmenorrhea and Endometriosis in the Adolescent (đau bụng kinh nguyên phát, thứ phát và lạc nội mạc tử cung ở trẻ vị thành niên)', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('McKenna K.A., Fogleman C.D. (2021) – Dysmenorrhea, American Family Physician (tổng quan chẩn đoán và xử trí đau bụng kinh)', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('Marjoribanks J. và cộng sự (2015) – Nonsteroidal anti-inflammatory drugs for dysmenorrhoea, Cochrane Database of Systematic Reviews (NSAID hiệu quả hơn giả dược với đau bụng kinh nguyên phát, kèm tác dụng không mong muốn)', 'https://pubmed.ncbi.nlm.nih.gov/26224322/'),
+    ('Zhu X. và cộng sự (2008) – Chinese herbal medicine for primary dysmenorrhoea, Cochrane Database of Systematic Reviews (kết quả có triển vọng nhưng thử nghiệm chất lượng thấp)', 'https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD005288.pub2'),
+    ('International standard of Traditional Chinese Medicine techniques: clinical guidelines for dysmenorrhea (2022) (chuẩn hóa thuật ngữ, phân thể đau bụng kinh theo y học cổ truyền Trung Hoa)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11589548/'),
+    ('WHO – Endometriosis fact sheet (lạc nội mạc tử cung ảnh hưởng khoảng 10% phụ nữ trong độ tuổi sinh sản, thường chẩn đoán muộn)', 'https://who.int/news-room/fact-sheets/detail/endometriosis'),
+]
+# kwcount: bai nay = 60 | bai khac cao nhat = 23 (co-nang-sang-tao-noi-dung-va-12-tieng) -> nguong 42
+NEW_RULES29.append(('n29_huyet_hu_khi_tre_han_ngung_cac', ['huyết hư', 'khí trệ', 'hàn ngưng', 'can thận hư', 'thấp nhiệt', 'huyết ứ', 'bà hoa', 'vy'], 42))
+# --- pha-binh-tra-la-oi-cho-ca-nha ---
+SRC['n29_pha_binh_tra_la_oi_cho_ca_nha'] = [
+    ('BfR (2005) – Boiling water a must for herbal teas (pha trà thảo mộc bằng nước sôi sau các mẫu nhiễm Salmonella)', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('WHO – Five keys to safer food (không để đồ đã chế biến ở nhiệt độ phòng quá 2 giờ, giữ lạnh dưới 5 °C)', 'https://www.who.int/publications/i/item/five-keys-to-safer-food---poster'),
+    ('National Academies (2004) – Report sets dietary intake levels for water, salt and potassium (lượng nước đầy đủ khoảng 3,7 lít/ngày với nam, 2,7 lít/ngày với nữ, tính cả nước từ thức ăn)', 'https://www.nationalacademies.org/news/report-sets-dietary-intake-levels-for-water-salt-and-potassium-to-maintain-health-and-reduce-chronic-disease-risk'),
+    ('NHS – Heat exhaustion and heatstroke (dấu hiệu kiệt sức do nóng, sốc nhiệt và sơ cứu)', 'https://www.nhs.uk/conditions/heat-exhaustion-heatstroke/'),
+    ('Hurrell R.F. và cộng sự (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages, British Journal of Nutrition (trà, cà phê và trà thảo mộc uống kèm bữa làm giảm hấp thu sắt không heme)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Kumar M. và cộng sự (2021) – Guava (Psidium guajava L.) Leaves: Nutritional Composition, Phytochemical Profile, and Health-Promoting Bioactivities, Foods (lá ổi giàu tanin, polyphenol)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066327/'),
+]
+# kwcount: bai nay = 35 | bai khac cao nhat = 12 (tra-la-oi-mix-la-sen-uong-lanh-duoc) -> nguong 24
+NEW_RULES29.append(('n29_pha_binh_tra_la_oi_cho_ca_nha', ['bình trà', 'pha bình', 'chị hân', 'ông bảy', 'anh tài', 'bé tí', 'số túi', 'ngăn mát'], 24))
+# --- sam-cau-la-gi ---
+SRC['n29_sam_cau_la_gi'] = [
+    ('Nie Y. và cộng sự (2013), Journal of Ethnopharmacology – Tổng quan công dụng truyền thống, hóa học và dược lý chi Curculigo (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/23562803/'),
+    ('Phytochemistry and Pharmacological Activity of Plants of Genus Curculigo: An Updated Review Since 2013 (2021), Molecules – tổng quan cập nhật hóa học, dược lý chi Curculigo', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8199960/'),
+    ('A new hepatotoxic triterpenoid ketone from Curculigo orchioides (PubMed) – hợp chất triterpenoid gây độc gan phân lập từ tiên mao', 'https://pubmed.ncbi.nlm.nih.gov/23127566/'),
+    ('Toxicity Assessment of Curculigo orchioides Leaf Extract Using Drosophila melanogaster: A Preliminary Study (2022), International Journal of Environmental Research and Public Health – đánh giá sơ bộ độc tính chiết xuất lá', 'https://dx.doi.org/10.3390/ijerph192215218'),
+    ('The effect of Curculigo orchioides (Xianmao) on kidney energy metabolism and the related mechanism in rats based on metabolomics (PMC) – nghiên cứu "tính nóng" trên chuột', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8565213/'),
+    ('Hong Kong Chinese Materia Medica Standards, tập 4 – chuyên luận Curculiginis Rhizoma (tiêu chuẩn nhận diện dược liệu)', 'https://cmro.gov.hk/hkcmms/vol4/pdf_e/Curculiginis_Rhizoma_v4_e.pdf'),
+]
+# kwcount: bai nay = 80 | bai khac cao nhat = 23 (ruou-ngam-duoc-lieu-rui-ro-methanol-va-nhung) -> nguong 52
+NEW_RULES29.append(('n29_sam_cau_la_gi', ['sâm cau', 'tiên mao', 'curculigo orchioides', 'anh hưng', 'độc tính', 'rượu ngâm', 'hypoxidaceae', 'sơ chế'], 52))
+# --- do-trong-la-gi ---
+SRC['n29_do_trong_la_gi'] = [
+    ('Traditional application and modern pharmacological research of Eucommia ulmoides Oliv. (2021), Chinese Medicine – tổng quan công dụng truyền thống, thành phần và dược lý đỗ trọng', 'https://link.springer.com/article/10.1186/s13020-021-00482-7'),
+    ('Greenway F. và cộng sự (2011), Alternative Medicine Review – thử nghiệm lâm sàng chiết xuất vỏ đỗ trọng chuẩn hóa ở người tăng huyết áp', 'https://read.qxmd.com/read/22214253/a-clinical-trial-testing-the-safety-and-efficacy-of-a-standardized-eucommia-ulmoides-oliver-bark-extract-to-treat-hypertension'),
+    ('ClinicalTrials.gov NCT00626132 – Standardized Eucommia Extract in the Treatment of Hypertension (đăng ký thử nghiệm)', 'https://clinicaltrials.gov/study/NCT00626132'),
+    ('Effect of Eucommia ulmoides on systolic blood pressure in the spontaneous hypertensive rat (PubMed) – nghiên cứu trên chuột tăng huyết áp tự phát', 'https://pubmed.ncbi.nlm.nih.gov/15974481/'),
+    ('Eucommia ulmoides bark extract reduces blood pressure and inflammation by regulating the gut microbiota and enriching the Parabacteroides strain (PMC) – nghiên cứu trên chuột ăn nhiều muối + L-NAME', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9434109/'),
+    ('NHS – Back pain (đau lưng thường cải thiện sau vài tuần, giữ vận động, dấu hiệu cần đi khám/cấp cứu)', 'https://www.nhs.uk/conditions/back-pain/'),
+]
+# kwcount: bai nay = 104 | bai khac cao nhat = 82 (tra-la-oi-mix-la-sen-cho-nguoi-huyet) -> nguong 94
+NEW_RULES29.append(('n29_do_trong_la_gi', ['đỗ trọng', 'eucommia ulmoides', 'ông thanh', 'huyết áp', 'sợi nhựa', 'gutta-percha', 'đỗ trọng nam', 'thuốc huyết áp'], 94))
+# --- tuc-doan-la-gi ---
+SRC['n29_tuc_doan_la_gi'] = [
+    ('Dipsacus and Scabiosa Species – The Source of Specialized Metabolites with High Biological Relevance: A Review (2023), Molecules – tổng quan hợp chất và hoạt tính chi Dipsacus', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10180103/'),
+    ('Hong Kong Chinese Materia Medica Standards, tập 5 – chuyên luận Dipsaci Radix (tiêu chuẩn nhận diện dược liệu tục đoạn)', 'https://www.cmro.gov.hk/hkcmms/vol5/pdf_e/Dipsaci_Radix_v5_e.pdf'),
+    ('Two-weeks Oral Dose Toxicity Study of Dipsacus asperoides Extracts in C57BL/6 Mice (KoreaScience) – độc tính đường uống 2 tuần trên chuột', 'https://koreascience.or.kr/article/JAKO202128054463763.page'),
+    ('Simultaneous detection of multiple mycotoxins in Radix Dipsaci and estimation of exposure risk for consumers (10/2024), Scientific Reports – độc tố nấm mốc trong tục đoạn', 'https://doaj.org/article/9815de7a1a6443a3815897f4dc3e4140'),
+    ('Evaluation of mycotoxins, mycobiota and toxigenic fungi in the traditional medicine Radix Dipsaci (2024, PMC) – hệ nấm và chủng nấm sinh độc tố trong tục đoạn', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11452847/'),
+    ('NHS – Sprains and strains (nghỉ ngơi, chườm lạnh, băng ép, kê cao; tránh nhiệt, rượu, xoa bóp mấy ngày đầu)', 'https://www.nhs.uk/conditions/sprains-and-strains/'),
+]
+# kwcount: bai nay = 66 | bai khac cao nhat = 17 (top-tra-cho-nguoi-moi-lung) -> nguong 42
+NEW_RULES29.append(('n29_tuc_doan_la_gi', ['tục đoạn', 'dipsacus', 'anh tín', 'asperosaponin vi', 'bong gân', 'độc tố nấm', 'gân cốt', 'dipsaci radix'], 42))
+# --- cau-tich-la-gi ---
+SRC['n29_cau_tich_la_gi'] = [
+    ('Anti-osteoporosis activity of Cibotium barometz extract on ovariectomy-induced bone loss in rats – Đại học Giao thông Tây An (2013), BMC Complementary and Alternative Medicine (chiết xuất cẩu tích hạn chế mất xương trên chuột cắt buồng trứng)', 'https://doi.org/10.1186/1472-6882-13-141'),
+    ('Biological activities and phytochemical content of the rhizome hairs of Cibotium barometz (2020), Industrial Crops and Products (nghiên cứu riêng về lông thân rễ cẩu tích)', 'https://www.sciencedirect.com/science/article/abs/pii/S0926669020305288'),
+    ('Botany, traditional uses, phytochemistry, pharmacology, processing, and applications of Cibotium barometz: A review (2025), Fitoterapia (tổng quan về cẩu tích)', 'https://www.sciencedirect.com/science/article/abs/pii/S0367326X25004691'),
+    ('Non-detriment finding for Cibotium barometz in Viet Nam – Ban Thư ký CITES (đánh giá khai thác không gây hại, loài thuộc Phụ lục II)', 'https://cites.org/sites/default/files/ndf_material/Non-detriment%20finding%20for%20Cibotium%20barometz%20in%20Viet%20Nam.pdf'),
+    ('Cibotium barometz – PROSEA, Pl@ntUse (phân bố, kinh nghiệm dùng lông cầm máu ở Đông Nam Á)', 'https://uses.plantnet-project.org/en/Cibotium_barometz_(PROSEA)'),
+    ('Animal or Vegetable? Legend of the Vegetable Lamb of Tartary – Scientific American (truyền thuyết con cừu thực vật)', 'https://www.scientificamerican.com/blog/running-ponies/animal-or-vegetable-legend-of-the-vegetable-lamb-of-tartary/'),
+]
+# kwcount: bai nay = 79 | bai khac cao nhat = 7 (tra-ca-gai-diep-ha-chau-vi-the-nao) -> nguong 44
+NEW_RULES29.append(('n29_cau_tich_la_gi', ['cẩu tích', 'lông cu li', 'cibotium barometz', 'anh lộc', 'ông khang', 'lông vàng', 'cites', 'kim mao cẩu tích'], 44))
+# --- cot-toai-bo-la-gi ---
+SRC['n29_cot_toai_bo_la_gi'] = [
+    ('Effects of total flavonoids of Rhizoma Drynariae on biochemical indicators of bone metabolism: a systematic review and meta-analysis (2024), PubMed (tổng quan về chỉ dấu chuyển hóa xương)', 'https://pubmed.ncbi.nlm.nih.gov/39359242/'),
+    ('Total flavonoids from Rhizoma Drynariae (Gusuibu) for osteoporosis: systematic review and meta-analysis (2017), Drug Design, Development and Therapy (tổng quan trên người loãng xương)', 'https://www.dovepress.com/total-flavonoids-from-rhizoma-drynariae-gusuibu-for-treating-osteoporo-peer-reviewed-fulltext-article-DDDT'),
+    ('Qianggu capsule for primary osteoporosis: evidence from a Chinese patent medicine (2017), BMC Complementary and Alternative Medicine (chế phẩm chuẩn hóa từ tổng flavonoid cốt toái bổ)', 'https://bmccomplementalternmed.biomedcentral.com/articles/10.1186/s12906-017-1617-3'),
+    ('Drynaria fortunei-derived total flavonoid fraction and isolated compounds exert oestrogen-like protective effects in bone – British Journal of Nutrition (tác dụng giống estrogen trên thực nghiệm)', 'https://www.cambridge.org/core/product/E8F0E7F808EB4CB82A2C5AC975E7EA17'),
+    ('Effects of total flavonoids from Drynariae Rhizoma prevent bone loss in vivo and in vitro – PubMed Central (nghiên cứu trên động vật và tế bào)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5440975'),
+    ('Drynariae Rhizoma – Hong Kong Chinese Materia Medica Standards, tập 7 (tiêu chuẩn nhận dạng dược liệu)', 'https://cmro.gov.hk/hkcmms/vol7/pdf_e/Drynariae_Rhizoma_v7_e.pdf'),
+]
+# kwcount: bai nay = 68 | bai khac cao nhat = 12 (huong-thom-va-cam-xuc) -> nguong 41
+NEW_RULES29.append(('n29_cot_toai_bo_la_gi', ['cốt toái bổ', 'tắc kè đá', 'drynaria', 'chị hạnh', 'anh quý', 'lá hứng mùn', 'gãy xương', 'tổng flavonoid'], 41))
+# --- tho-ty-tu-la-gi ---
+SRC['n29_tho_ty_tu_la_gi'] = [
+    ('Cuscuta chinensis Lam.: A systematic review on ethnopharmacology, phytochemistry and pharmacology – PubMed (tổng quan thành phần, dược lý thỏ ty tử)', 'https://pubmed.ncbi.nlm.nih.gov/25281912/'),
+    ('The genus Cuscuta (Convolvulaceae): An updated review on indigenous uses, phytochemistry, and pharmacology (2019), Iranian Journal of Basic Medical Sciences (tổng quan chi Cuscuta)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7038433/'),
+    ('Volatile chemical cues guide host location and host selection by parasitic plants – Runyon và cộng sự (2006), Science (cây con tơ hồng tìm cây chủ bằng hợp chất bay hơi)', 'https://pubmed.ncbi.nlm.nih.gov/17008532/'),
+    ('Methods of Control of Parasitic Weeds of the Genus Cuscuta – Current Status and Future Perspectives (2025), Plants (tơ hồng là cỏ dại ký sinh gây hại cây trồng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12348958/'),
+    ('Effects of flavonoids from Semen Cuscutae on the reproductive system in male rats – PubMed (nghiên cứu trên chuột đực, không phải người)', 'https://pubmed.ncbi.nlm.nih.gov/11232800/'),
+    ('1 in 6 people globally affected by infertility – Tổ chức Y tế Thế giới (2023) (tỷ lệ vô sinh, khuyến nghị đi khám)', 'https://www.who.int/en/news/item/04-04-2023-1-in-6-people-globally-affected-by-infertility'),
+]
+# kwcount: bai nay = 77 | bai khac cao nhat = 12 (7-vi-thuoc-bo-than-trong-dong-y) -> nguong 45
+NEW_RULES29.append(('n29_tho_ty_tu_la_gi', ['thỏ ty tử', 'tơ hồng', 'cuscuta', 'anh thành', 'dây tơ hồng', 'giác mút', 'hiếm muộn', 'cây ký sinh'], 45))
+
+RULES[:0] = NEW_RULES29

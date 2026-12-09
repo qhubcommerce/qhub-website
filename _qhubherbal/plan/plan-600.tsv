@@ -461,21 +461,21 @@ night	product	kind	cat	slug	title	status
 26	ngay-dau-ve	moi	cam-nang	thien-nien-kien-va-mam-xoi-trong-dan-gian	Thiên niên kiện và mâm xôi trong dân gian	done 2026-12-09
 26	la-oi-mix-la-sen	viet-lai	san-pham	ai-khong-nen-uong-tra-la-oi-mix-la-sen	Ai không nên uống Trà Lá Ổi Mix Lá Sen?	done 2026-12-09
 26	la-oi-mix-la-sen	moi	san-pham	tra-la-oi-mix-la-sen-va-che-do	Trà Lá Ổi Mix Lá Sen và chế độ ăn keto, low-carb	done 2026-12-09
-27	duong-nhan	moi	cam-nang	che-do-an-dia-trung-hai-va-lan-da	Chế độ ăn Địa Trung Hải và làn da: điều nghiên cứu ghi nhận	todo
-27	duong-nhan	moi	cam-nang	omega-3-va-lan-da	Omega-3 và làn da: ăn cá bao nhiêu là đủ	todo
-27	duong-nhan	moi	cam-nang	kem-va-lan-da	Kẽm và làn da: vai trò, nguồn thực phẩm và lưu ý	todo
-27	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	ban-than-30-ngay-khong-bia	Thử thách 30 ngày không bia của hội bạn thân	todo
-27	ca-gai-diep-ha-chau	moi	cam-nang	sieu-am-gan-do-do-dan-hoi-gan-fibroscan	Siêu âm gan, đo độ đàn hồi gan (FibroScan) là gì	todo
-27	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	bac-tai-xe-duong-dai	Bác tài đường dài và bình trà trên cabin	todo
+27	duong-nhan	moi	cam-nang	che-do-an-dia-trung-hai-va-lan-da	Chế độ ăn Địa Trung Hải và làn da: điều nghiên cứu ghi nhận	done 2026-12-10
+27	duong-nhan	moi	cam-nang	omega-3-va-lan-da	Omega-3 và làn da: ăn cá bao nhiêu là đủ	done 2026-12-10
+27	duong-nhan	moi	cam-nang	kem-va-lan-da	Kẽm và làn da: vai trò, nguồn thực phẩm và lưu ý	done 2026-12-10
+27	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	ban-than-30-ngay-khong-bia	Thử thách 30 ngày không bia của hội bạn thân	done 2026-12-10
+27	ca-gai-diep-ha-chau	moi	cam-nang	sieu-am-gan-do-do-dan-hoi-gan-fibroscan	Siêu âm gan, đo độ đàn hồi gan (FibroScan) là gì	done 2026-12-10
+27	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	bac-tai-xe-duong-dai	Bác tài đường dài và bình trà trên cabin	done 2026-12-10
 27	nam-vuong	viet-lai	cau-chuyen	nguoi-cha-lam-xay-dung	Người cha làm thợ xây và đôi vai không bao giờ kêu mỏi	done 2026-12-04
 27	nam-vuong	moi	cam-nang	ngu-ngay-va-ngung-tho-khi-ngu-o-nam	Ngủ ngáy và ngưng thở khi ngủ ở nam giới	done 2026-12-04
 27	nam-vuong	viet-lai	cau-chuyen	anh-tai-xe-cong-nghe-moi-lung	Anh tài xế công nghệ và 12 tiếng trên yên xe mỗi ngày	done 2026-12-04
-27	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	ong-ngoai-va-chen-che-hat-sen	Ông ngoại và chén chè hạt sen mỗi tối	todo
-27	xau-ho-tim-tam-sen	moi	cam-nang	dinh-lang-cay-nhan-sam-cua-nguoi-ngheo	Đinh lăng: cây nhân sâm của người nghèo	todo
-27	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	anh-it-va-dem-truc-van-hanh	Anh kỹ sư IT và những đêm trực hệ thống	todo
-27	ngay-dau-ve	viet-lai	san-pham	mua-tra-ngay-dau-ve-chinh-hang	Mua Trà Ngày Dâu Về chính hãng ở đâu?	todo
-27	ngay-dau-ve	moi	cam-nang	huyet-hu-khi-tre-han-ngung-cac-the-dau	Huyết hư, khí trệ, hàn ngưng: các thể đau bụng kinh theo phương Đông	todo
-27	la-oi-mix-la-sen	viet-lai	san-pham	pha-binh-tra-la-oi-cho-ca-nha	Pha bình trà lá ổi lá sen mát lành cho cả nhà mùa hè	todo
+27	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	ong-ngoai-va-chen-che-hat-sen	Ông ngoại và chén chè hạt sen mỗi tối	done 2026-12-10
+27	xau-ho-tim-tam-sen	moi	cam-nang	dinh-lang-cay-nhan-sam-cua-nguoi-ngheo	Đinh lăng: cây nhân sâm của người nghèo	done 2026-12-10
+27	xau-ho-tim-tam-sen	viet-lai	cau-chuyen	anh-it-va-dem-truc-van-hanh	Anh kỹ sư IT và những đêm trực hệ thống	done 2026-12-10
+27	ngay-dau-ve	viet-lai	san-pham	mua-tra-ngay-dau-ve-chinh-hang	Mua Trà Ngày Dâu Về chính hãng ở đâu?	done 2026-12-10
+27	ngay-dau-ve	moi	cam-nang	huyet-hu-khi-tre-han-ngung-cac-the-dau	Huyết hư, khí trệ, hàn ngưng: các thể đau bụng kinh theo phương Đông	done 2026-12-10
+27	la-oi-mix-la-sen	viet-lai	san-pham	pha-binh-tra-la-oi-cho-ca-nha	Pha bình trà lá ổi lá sen mát lành cho cả nhà mùa hè	done 2026-12-10
 27	la-oi-mix-la-sen	moi	cau-chuyen	me-bim-sua-va-thuc-don-sau-sinh-lanh	Mẹ bỉm sữa và thực đơn sau sinh lành mạnh	todo
 27	duong-tam-an	viet-lai	san-pham	gia-tra-duong-tam-an	Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?	todo
 27	duong-tam-an	moi	cam-nang	qua-tang-thay-co-20-11-tinh-te	Quà tặng thầy cô 20/11 tinh tế	todo
@@ -667,7 +667,7 @@ night	product	kind	cat	slug	title	status
 38	ca-gai-diep-ha-chau	moi	thao-moc	bo-cong-anh-la-gi	Bồ công anh là gì? Cây hoa dại vị đắng và cách dùng an toàn	todo
 38	nam-vuong	moi	cau-chuyen	ong-chu-nha-hang-va-nhung-dem-ve-muon	Ông chủ nhà hàng và những đêm về muộn	done 2026-12-09
 38	nam-vuong	moi	cau-chuyen	hai-anh-em-va-loi-hua-di-kham-suc	Hai anh em và lời hứa đi khám sức khỏe	done 2026-12-09
-38	nam-vuong	moi	thao-moc	sam-cau-la-gi	Sâm cau là gì? Tiên mao trong thảo mộc truyền thống và lưu ý	todo
+38	nam-vuong	moi	thao-moc	sam-cau-la-gi	Sâm cau là gì? Tiên mao trong thảo mộc truyền thống và lưu ý	done 2026-12-10
 38	xau-ho-tim-tam-sen	moi	cau-chuyen	anh-bao-ve-ca-dem-va-giac-ngu-ban	Anh bảo vệ ca đêm và giấc ngủ ban ngày	todo
 38	xau-ho-tim-tam-sen	moi	cau-chuyen	hai-ban-cung-phong-ky-tuc-xa	Hai bạn cùng phòng ký túc xá	todo
 38	ngay-dau-ve	viet-lai	cam-nang	theo-doi-chu-ky-kinh-nguyet	Theo dõi chu kỳ kinh nguyệt: vì sao nên làm và cách làm đơn giản	todo
@@ -680,9 +680,9 @@ night	product	kind	cat	slug	title	status
 39	ca-gai-diep-ha-chau	moi	thao-moc	rau-ma-la-gi	Rau má là gì? Món rau mát quen thuộc và những lưu ý khi uống	todo
 39	ca-gai-diep-ha-chau	moi	thao-moc	nhan-tran-la-gi	Nhân trần là gì? Vị thảo mộc mát gan trong nước uống mùa hè	todo
 39	ca-gai-diep-ha-chau	moi	thao-moc	ke-sua-la-gi	Kế sữa là gì? Silymarin và những điều khoa học đã biết	todo
-39	nam-vuong	moi	thao-moc	do-trong-la-gi	Đỗ trọng là gì? Vỏ cây quen thuộc với người hay mỏi lưng	todo
-39	nam-vuong	moi	thao-moc	tuc-doan-la-gi	Tục đoạn là gì? Vị thảo mộc gắn với gân cốt và cách dùng	todo
-39	nam-vuong	moi	thao-moc	cau-tich-la-gi	Cẩu tích là gì? Thân rễ lông vàng và kinh nghiệm dân gian	todo
+39	nam-vuong	moi	thao-moc	do-trong-la-gi	Đỗ trọng là gì? Vỏ cây quen thuộc với người hay mỏi lưng	done 2026-12-10
+39	nam-vuong	moi	thao-moc	tuc-doan-la-gi	Tục đoạn là gì? Vị thảo mộc gắn với gân cốt và cách dùng	done 2026-12-10
+39	nam-vuong	moi	thao-moc	cau-tich-la-gi	Cẩu tích là gì? Thân rễ lông vàng và kinh nghiệm dân gian	done 2026-12-10
 39	xau-ho-tim-tam-sen	moi	cau-chuyen	co-dau-moi-va-nhung-dem-lo-lang-truoc	Cô dâu mới và những đêm lo lắng trước ngày cưới	todo
 39	xau-ho-tim-tam-sen	moi	thao-moc	nu-hoa-tam-that-la-gi	Nụ hoa tam thất là gì? Trà nụ hoa và lưu ý huyết áp thấp	todo
 39	xau-ho-tim-tam-sen	moi	thao-moc	la-vong-nem-la-gi	Lá vông nem là gì? Lá cây trước ngõ trong món ăn dễ ngủ	todo
@@ -695,8 +695,8 @@ night	product	kind	cat	slug	title	status
 39	la-oi-mix-la-sen	moi	thao-moc	son-tra-la-gi	Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo	todo
 39	xau-ho-tim-tam-sen	moi	thao-moc	cu-binh-voi-la-gi	Củ bình vôi là gì? Rotundin và vì sao không nên tự dùng lâu dài	todo
 39	ngay-dau-ve	moi	cau-chuyen	nguoi-chong-hoc-nau-nuoc-gung-tao-do	Người chồng học nấu nước gừng táo đỏ	todo
-40	nam-vuong	moi	thao-moc	cot-toai-bo-la-gi	Cốt toái bổ là gì? Cây tắc kè đá trong vườn thuốc nam	todo
-40	nam-vuong	moi	thao-moc	tho-ty-tu-la-gi	Thỏ ty tử là gì? Hạt dây tơ hồng trong thảo mộc phương Đông	todo
+40	nam-vuong	moi	thao-moc	cot-toai-bo-la-gi	Cốt toái bổ là gì? Cây tắc kè đá trong vườn thuốc nam	done 2026-12-10
+40	nam-vuong	moi	thao-moc	tho-ty-tu-la-gi	Thỏ ty tử là gì? Hạt dây tơ hồng trong thảo mộc phương Đông	done 2026-12-10
 40	nam-vuong	moi	thao-moc	ky-tu-den-la-gi	Kỷ tử đen là gì? Hắc kỷ tử khác kỷ tử đỏ thế nào	todo
 40	xau-ho-tim-tam-sen	moi	thao-moc	tao-nhan-la-gi	Táo nhân là gì? Hạt táo chua trong thảo mộc an thần	todo
 40	xau-ho-tim-tam-sen	moi	thao-moc	vien-chi-la-gi	Viễn chí là gì? Vị thảo mộc an thần và lưu ý khi dùng	todo

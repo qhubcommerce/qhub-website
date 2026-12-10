@@ -3668,3 +3668,171 @@ products: nam-vuong
 Thỏ ty tử là gì.
 
 [[buy:nam-vuong]]
+
++++
+slug: me-bim-sua-va-thuc-don-sau-sinh-lanh
+title: Mẹ bỉm sữa và thực đơn sau sinh lành mạnh, dễ theo
+desc: Thực đơn sau sinh lành mạnh cho mẹ bỉm sữa: nhu cầu năng lượng, sắt, canxi, nước khi cho con bú, gợi ý bữa ăn 7 ngày và những kiêng khem dân gian nên hiểu lại.
+cat: cau-chuyen
+date: 2026-12-11
+products: la-oi-mix-la-sen
++++
+Mẹ bỉm sữa và thực đơn sau sinh lành mạnh, dễ theo.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: qua-tang-thay-co-20-11-tinh-te
+title: Quà tặng thầy cô 20/11 tinh tế: gợi ý theo ngân sách
+desc: Quà tặng thầy cô 20/11 tinh tế: cách chọn theo ngân sách, theo cấp học, quà thiết thực cho người đứng lớp, cách viết thiệp và những điều nên tránh khi tặng.
+cat: cam-nang
+date: 2026-12-11
+products: duong-tam-an
++++
+Quà tặng thầy cô 20/11 tinh tế.
+
+[[buy:duong-tam-an]]
+
++++
+slug: sua-va-mun-trung-ca
+title: Sữa và mụn trứng cá: bằng chứng khoa học hiện có
+desc: Sữa và mụn trứng cá có liên quan không? Tổng hợp các nghiên cứu về sữa tách béo, whey, IGF-1, mức độ bằng chứng, cách thử điều chỉnh và khi nào cần gặp bác sĩ da liễu.
+cat: cam-nang
+date: 2026-12-11
+products: duong-nhan
++++
+Sữa và mụn trứng cá.
+
+[[buy:duong-nhan]]
+
++++
+slug: detox-co-that-khong
+title: Detox có thật không? Hiểu đúng cơ chế thải độc của cơ thể
+desc: Detox có thật không? Gan, thận, phổi, ruột và da tự thải độc thế nào, các chế độ nước ép, nhịn ăn detox nói gì theo khoa học và thói quen thực sự hỗ trợ cơ thể.
+cat: cam-nang
+date: 2026-12-11
+products: duong-nhan
++++
+Detox có thật không.
+
+[[buy:duong-nhan]]
+
++++
+slug: nhin-an-de-dep-da
+title: Nhịn ăn để đẹp da: vì sao lợi bất cập hại
+desc: Nhịn ăn để đẹp da có hiệu quả không? Da cần đạm, chất béo, vitamin và giấc ngủ thế nào, rủi ro của ăn kiêng khắt khe và cách ăn uống cân bằng cho làn da khỏe.
+cat: cam-nang
+date: 2026-12-11
+products: duong-nhan
++++
+Nhịn ăn để đẹp da.
+
+[[buy:duong-nhan]]
+
++++
+slug: hoa-cuc-vang-va-hoa-cuc-la-ma-khac
+title: Hoa cúc vàng và hoa cúc La Mã: khác nhau thế nào khi pha trà
+desc: Hoa cúc vàng và hoa cúc La Mã khác nhau ra sao: tên khoa học, mùi vị, cách pha trà, nghiên cứu hiện có và lưu ý dị ứng họ Cúc, tương tác thuốc khi uống thường xuyên.
+cat: cam-nang
+date: 2026-12-11
+products: xau-ho-tim-tam-sen
++++
+Hoa cúc vàng và hoa cúc La Mã.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-an-than-co-dung-duoc-cho-tre-em
+title: Trẻ em có nên uống trà thảo mộc buổi tối không?
+desc: Trẻ em có nên uống trà thảo mộc buổi tối? Khuyến nghị về đồ uống cho trẻ, rủi ro caffeine, đường, dị ứng, tương tác và nếp ngủ lành mạnh cho trẻ theo từng độ tuổi.
+cat: san-pham
+date: 2026-12-11
+products: xau-ho-tim-tam-sen
++++
+Trẻ em có nên uống trà thảo mộc buổi tối không.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-ngay-dau-ve-uong-truoc-ky-kinh-may
+title: Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày là hợp lý?
+desc: Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày? Gợi ý lịch uống theo chu kỳ, lượng mỗi ngày, ai không nên dùng và cách theo dõi chu kỳ để biết khi nào cần đi khám.
+cat: san-pham
+date: 2026-12-11
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày là hợp lý.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: ky-tu-den-la-gi
+title: Kỷ tử đen là gì? Hắc kỷ tử khác kỷ tử đỏ thế nào
+desc: Kỷ tử đen là gì? Hắc kỷ tử (Lycium ruthenicum) khác kỷ tử đỏ ra sao về nguồn gốc, anthocyanin, cách pha, cách nhận biết hàng giả nhuộm màu và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Kỷ tử đen là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: nam-linh-chi-la-gi
+title: Nấm linh chi là gì? Bằng chứng khoa học và cách dùng an toàn
+desc: Nấm linh chi là gì? Ganoderma lucidum: thành phần, bằng chứng khoa học trên người, rủi ro tổn thương gan, tương tác thuốc chống đông và cách dùng linh chi an toàn.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Nấm linh chi là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: sam-ngoc-linh-la-gi
+title: Sâm Ngọc Linh là gì? Sâm Việt quý và cách tránh mua nhầm
+desc: Sâm Ngọc Linh là gì? Panax vietnamensis: vùng trồng, saponin MR2, chỉ dẫn địa lý, giá trị, cách tránh mua nhầm tam thất hoang, sâm Trung Quốc và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Sâm Ngọc Linh là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: nhan-sam-la-gi
+title: Nhân sâm là gì? Ginsenoside, lợi ích và ai không nên dùng
+desc: Nhân sâm là gì? Panax ginseng và ginsenoside, bằng chứng về mệt mỏi, tác dụng phụ, tương tác thuốc chống đông, thuốc tiểu đường và những ai không nên dùng nhân sâm.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Nhân sâm là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: sam-bo-chinh-la-gi
+title: Sâm Bố Chính là gì? Củ sâm Quảng Bình và cách dùng
+desc: Sâm Bố Chính là gì? Abelmoschus sagittifolius – củ sâm của vùng Quảng Bình: nhận biết, cách nấu chè, tính vị theo quan niệm phương Đông, nghiên cứu hiện có và lưu ý.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Sâm Bố Chính là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: dang-sam-la-gi
+title: Đẳng sâm là gì? Vị bổ khí hiền hòa trong bữa ăn
+desc: Đẳng sâm là gì? Codonopsis – vị thảo mộc hiền trong món hầm, cháo: phân biệt với nhân sâm, tính vị theo quan niệm phương Đông, nghiên cứu hiện có và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-11
+products: nam-vuong
++++
+Đẳng sâm là gì.
+
+[[buy:nam-vuong]]

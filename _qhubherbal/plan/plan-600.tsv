@@ -476,21 +476,21 @@ night	product	kind	cat	slug	title	status
 27	ngay-dau-ve	viet-lai	san-pham	mua-tra-ngay-dau-ve-chinh-hang	Mua Trà Ngày Dâu Về chính hãng ở đâu?	done 2026-12-10
 27	ngay-dau-ve	moi	cam-nang	huyet-hu-khi-tre-han-ngung-cac-the-dau	Huyết hư, khí trệ, hàn ngưng: các thể đau bụng kinh theo phương Đông	done 2026-12-10
 27	la-oi-mix-la-sen	viet-lai	san-pham	pha-binh-tra-la-oi-cho-ca-nha	Pha bình trà lá ổi lá sen mát lành cho cả nhà mùa hè	done 2026-12-10
-27	la-oi-mix-la-sen	moi	cau-chuyen	me-bim-sua-va-thuc-don-sau-sinh-lanh	Mẹ bỉm sữa và thực đơn sau sinh lành mạnh	todo
-27	duong-tam-an	viet-lai	san-pham	gia-tra-duong-tam-an	Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?	todo
-27	duong-tam-an	moi	cam-nang	qua-tang-thay-co-20-11-tinh-te	Quà tặng thầy cô 20/11 tinh tế	todo
-28	duong-nhan	moi	cam-nang	sua-va-mun-trung-ca	Sữa và mụn trứng cá: bằng chứng hiện có	todo
-28	duong-nhan	moi	cam-nang	detox-co-that-khong	Detox có thật không? Hiểu đúng về cơ chế thải độc của cơ thể	todo
-28	duong-nhan	moi	cam-nang	nhin-an-de-dep-da	Nhịn ăn để đẹp da: vì sao lợi bất cập hại	todo
+27	la-oi-mix-la-sen	moi	cau-chuyen	me-bim-sua-va-thuc-don-sau-sinh-lanh	Mẹ bỉm sữa và thực đơn sau sinh lành mạnh	done 2026-12-11
+27	duong-tam-an	viet-lai	san-pham	gia-tra-duong-tam-an	Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?	done 2026-12-11
+27	duong-tam-an	moi	cam-nang	qua-tang-thay-co-20-11-tinh-te	Quà tặng thầy cô 20/11 tinh tế	done 2026-12-11
+28	duong-nhan	moi	cam-nang	sua-va-mun-trung-ca	Sữa và mụn trứng cá: bằng chứng hiện có	done 2026-12-11
+28	duong-nhan	moi	cam-nang	detox-co-that-khong	Detox có thật không? Hiểu đúng về cơ chế thải độc của cơ thể	done 2026-12-11
+28	duong-nhan	moi	cam-nang	nhin-an-de-dep-da	Nhịn ăn để đẹp da: vì sao lợi bất cập hại	done 2026-12-11
 28	nam-vuong	moi	cam-nang	tam-soat-ung-thu-tuyen-tien-liet-psa-la	Tầm soát ung thư tuyến tiền liệt: PSA là gì	done 2026-12-05
 28	nam-vuong	viet-lai	cau-chuyen	bo-vo-ve-huu	Bố vợ về hưu và những buổi sáng không biết làm gì	done 2026-12-04
 28	nam-vuong	moi	cam-nang	benh-gut-o-nam-gioi-an-uong-va-ruou	Bệnh gút ở nam giới: ăn uống và rượu bia	done 2026-12-04
-28	xau-ho-tim-tam-sen	moi	cam-nang	hoa-cuc-vang-va-hoa-cuc-la-ma-khac	Hoa cúc vàng và hoa cúc La Mã: khác biệt khi pha trà	todo
-28	xau-ho-tim-tam-sen	viet-lai	top	top-tra-khong-caffeine	Top 10 loại trà không caffeine uống được cả buổi tối	todo
-28	xau-ho-tim-tam-sen	moi	san-pham	tra-an-than-co-dung-duoc-cho-tre-em	Trẻ em có nên uống trà thảo mộc buổi tối không	todo
-28	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-cho-sinh-vien	Trà Ngày Dâu Về cho nữ sinh viên xa nhà: tiện, ấm, dễ mang theo	todo
-28	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-uong-truoc-ky-kinh-may	Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày	todo
-28	ngay-dau-ve	viet-lai	cau-chuyen	chuyen-cua-ha-va-chiec-tui-chuom	Chuyện của Hà và chiếc túi chườm hình gấu	todo
+28	xau-ho-tim-tam-sen	moi	cam-nang	hoa-cuc-vang-va-hoa-cuc-la-ma-khac	Hoa cúc vàng và hoa cúc La Mã: khác biệt khi pha trà	done 2026-12-11
+28	xau-ho-tim-tam-sen	viet-lai	top	top-tra-khong-caffeine	Top 10 loại trà không caffeine uống được cả buổi tối	done 2026-12-11
+28	xau-ho-tim-tam-sen	moi	san-pham	tra-an-than-co-dung-duoc-cho-tre-em	Trẻ em có nên uống trà thảo mộc buổi tối không	done 2026-12-11
+28	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-cho-sinh-vien	Trà Ngày Dâu Về cho nữ sinh viên xa nhà: tiện, ấm, dễ mang theo	done 2026-12-11
+28	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-uong-truoc-ky-kinh-may	Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày	done 2026-12-11
+28	ngay-dau-ve	viet-lai	cau-chuyen	chuyen-cua-ha-va-chiec-tui-chuom	Chuyện của Hà và chiếc túi chườm hình gấu	done 2026-12-11
 28	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-mix-la-sen-vi-the-nao	Trà Lá Ổi Mix Lá Sen vị thế nào? Có chát không?	todo
 28	la-oi-mix-la-sen	moi	cau-chuyen	anh-shipper-va-bua-trua-voi-vang	Anh shipper và bữa trưa vội vàng	todo
 28	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-uong-luc-nao	Trà Dưỡng Tâm An uống lúc nào là hợp lý?	todo
@@ -697,7 +697,7 @@ night	product	kind	cat	slug	title	status
 39	ngay-dau-ve	moi	cau-chuyen	nguoi-chong-hoc-nau-nuoc-gung-tao-do	Người chồng học nấu nước gừng táo đỏ	todo
 40	nam-vuong	moi	thao-moc	cot-toai-bo-la-gi	Cốt toái bổ là gì? Cây tắc kè đá trong vườn thuốc nam	done 2026-12-10
 40	nam-vuong	moi	thao-moc	tho-ty-tu-la-gi	Thỏ ty tử là gì? Hạt dây tơ hồng trong thảo mộc phương Đông	done 2026-12-10
-40	nam-vuong	moi	thao-moc	ky-tu-den-la-gi	Kỷ tử đen là gì? Hắc kỷ tử khác kỷ tử đỏ thế nào	todo
+40	nam-vuong	moi	thao-moc	ky-tu-den-la-gi	Kỷ tử đen là gì? Hắc kỷ tử khác kỷ tử đỏ thế nào	done 2026-12-11
 40	xau-ho-tim-tam-sen	moi	thao-moc	tao-nhan-la-gi	Táo nhân là gì? Hạt táo chua trong thảo mộc an thần	todo
 40	xau-ho-tim-tam-sen	moi	thao-moc	vien-chi-la-gi	Viễn chí là gì? Vị thảo mộc an thần và lưu ý khi dùng	todo
 40	xau-ho-tim-tam-sen	moi	thao-moc	ba-tu-nhan-la-gi	Bá tử nhân là gì? Hạt trắc bách diệp trong trà dưỡng tâm	todo
@@ -726,11 +726,11 @@ night	product	kind	cat	slug	title	status
 41	duong-tam-an	moi	thao-moc	hoa-dau-biec-la-gi	Hoa đậu biếc là gì? Trà màu xanh tím và những điều cần biết	todo
 41	ca-gai-diep-ha-chau	moi	thao-moc	kim-ngan-hoa-la-gi	Kim ngân hoa là gì? Hoa thanh nhiệt trong trà mát mùa nóng	todo
 41	ca-gai-diep-ha-chau	moi	thao-moc	lien-kieu-la-gi	Liên kiều là gì? Vị thảo mộc thanh nhiệt và lưu ý khi dùng	todo
-41	nam-vuong	moi	thao-moc	nam-linh-chi-la-gi	Nấm linh chi là gì? Bằng chứng khoa học và cách dùng an toàn	todo
-41	nam-vuong	moi	thao-moc	sam-ngoc-linh-la-gi	Sâm Ngọc Linh là gì? Sâm Việt quý và cách tránh mua nhầm	todo
+41	nam-vuong	moi	thao-moc	nam-linh-chi-la-gi	Nấm linh chi là gì? Bằng chứng khoa học và cách dùng an toàn	done 2026-12-11
+41	nam-vuong	moi	thao-moc	sam-ngoc-linh-la-gi	Sâm Ngọc Linh là gì? Sâm Việt quý và cách tránh mua nhầm	done 2026-12-11
 41	duong-tam-an	moi	thao-moc	hoa-cuc-bach-nhat-la-gi	Hoa cúc bách nhật là gì? Trà thiên nhật hồng và cách pha	todo
 41	ca-gai-diep-ha-chau	moi	thao-moc	diep-ca-la-gi	"Diếp cá là gì? Rau thơm ""mát"" và những điều cần biết"	todo
-41	nam-vuong	moi	thao-moc	nhan-sam-la-gi	Nhân sâm là gì? Ginsenoside, lợi ích và ai không nên dùng	todo
+41	nam-vuong	moi	thao-moc	nhan-sam-la-gi	Nhân sâm là gì? Ginsenoside, lợi ích và ai không nên dùng	done 2026-12-11
 42	ngay-dau-ve	moi	thao-moc	huong-phu-la-gi	Hương phụ là gì? Củ gấu và những ngày khó chịu của phụ nữ	todo
 42	ngay-dau-ve	moi	thao-moc	sam-to-nu-la-gi	Sâm tố nữ là gì? Phytoestrogen và vì sao cần thận trọng	todo
 42	ngay-dau-ve	moi	thao-moc	hoa-anh-thao-la-gi	Hoa anh thảo là gì? Dầu hoa anh thảo và bằng chứng khoa học	todo
@@ -742,8 +742,8 @@ night	product	kind	cat	slug	title	status
 42	duong-tam-an	moi	thao-moc	kinh-gioi-la-gi	Kinh giới là gì? Rau thơm ấm và kinh nghiệm xông giải cảm	todo
 42	ca-gai-diep-ha-chau	moi	thao-moc	sam-dai-hanh-la-gi	Sâm đại hành là gì? Củ đỏ của núi rừng và cách dùng	todo
 42	ca-gai-diep-ha-chau	moi	thao-moc	cay-hoan-ngoc-la-gi	Cây hoàn ngọc là gì? Lá xanh trong vườn thuốc nam và lưu ý	todo
-42	nam-vuong	moi	thao-moc	sam-bo-chinh-la-gi	Sâm Bố Chính là gì? Củ sâm Quảng Bình và cách dùng	todo
-42	nam-vuong	moi	thao-moc	dang-sam-la-gi	Đẳng sâm là gì? Vị bổ khí hiền hòa trong bữa ăn	todo
+42	nam-vuong	moi	thao-moc	sam-bo-chinh-la-gi	Sâm Bố Chính là gì? Củ sâm Quảng Bình và cách dùng	done 2026-12-11
+42	nam-vuong	moi	thao-moc	dang-sam-la-gi	Đẳng sâm là gì? Vị bổ khí hiền hòa trong bữa ăn	done 2026-12-11
 42	xau-ho-tim-tam-sen	moi	thao-moc	hat-sen-la-gi	Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào	todo
 42	xau-ho-tim-tam-sen	moi	thao-moc	thao-quyet-minh-la-gi	Thảo quyết minh là gì? Hạt muồng rang và những lưu ý khi uống	todo
 42	ca-gai-diep-ha-chau	moi	thao-moc	ha-kho-thao-la-gi	Hạ khô thảo là gì? Vị thanh can trong trà thảo mộc	todo

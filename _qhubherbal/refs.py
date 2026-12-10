@@ -5362,3 +5362,207 @@ SRC['n29_tho_ty_tu_la_gi'] = [
 NEW_RULES29.append(('n29_tho_ty_tu_la_gi', ['thỏ ty tử', 'tơ hồng', 'cuscuta', 'anh thành', 'dây tơ hồng', 'giác mút', 'hiếm muộn', 'cây ký sinh'], 45))
 
 RULES[:0] = NEW_RULES29
+
+
+# Đêm 30 (11/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES30 = []
+# --- me-bim-sua-va-thuc-don-sau-sinh-lanh ---
+SRC['n30_me_bim_sua_va_thuc_don_sau_sinh_lanh'] = [
+    ('Maternal Diet and Breastfeeding – CDC (năng lượng tăng thêm, caffeine, ăn chay khi cho con bú)', 'https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html'),
+    ('Iodine – Fact Sheet for Health Professionals – NIH Office of Dietary Supplements (nhu cầu i-ốt khi cho con bú)', 'https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/'),
+    ('Advice about Eating Fish – FDA/EPA (khuyến nghị ăn cá ít thủy ngân cho phụ nữ mang thai, cho con bú)', 'https://www.fda.gov/food/consumers/advice-about-eating-fish'),
+    ('Alcohol and Breastfeeding – CDC (rượu và thời gian chờ khi cho con bú)', 'https://www.cdc.gov/breastfeeding-special-circumstances/hcp/vaccine-medication-drugs/alcohol.html'),
+    ('Guideline: Iron supplementation in postpartum women – WHO (bổ sung sắt cho phụ nữ sau sinh)', 'https://www.who.int/publications/i/item/9789241549585'),
+    ('Perinatal Depression – National Institute of Mental Health (trầm cảm chu sinh)', 'https://www.nimh.nih.gov/health/publications/perinatal-depression'),
+    ("Lundberg PC, Thu TT (2011). Vietnamese women's cultural beliefs and practices related to the postpartum period – Midwifery (kiêng cữ sau sinh của phụ nữ Việt)", 'https://pubmed.ncbi.nlm.nih.gov/20400214/'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 8 (nguoi-me-tre-di-lam-lai-sau-sinh) -> nguong 18
+NEW_RULES30.append(('n30_me_bim_sua_va_thuc_don_sau_sinh_lanh', ['thực đơn sau sinh', 'mẹ cho con bú', 'ở cữ', 'kiêng khem', 'cháo móng giò', 'muối i-ốt', 'chị diệp', 'anh khôi'], 18))
+# --- gia-tra-duong-tam-an ---
+SRC['n30_gia_tra_duong_tam_an'] = [
+    ('Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – Chính phủ (nội dung bắt buộc trên nhãn)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('Nghị định 111/2021/NĐ-CP sửa đổi Nghị định 43/2017/NĐ-CP – Chính phủ (sửa đổi quy định nhãn hàng hóa)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/Nghi-dinh-111-2021-ND-CP-sua-doi-Nghi-dinh-43-2017-ND-CP-497099.aspx'),
+    ('Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – Chính phủ (tự công bố sản phẩm thực phẩm)', 'https://thuvienphapluat.vn/van-ban/the-thao-y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Resolution 15/2026/NQ-CP on suspension of effect of Decree 46/2026/ND-CP – Chính phủ (tạm ngưng hiệu lực Nghị định 46/2026)', 'https://thuvienphapluat.vn/van-ban/Bo-may-hanh-chinh/Resolution-15-2026-NQ-CP-suspension-of-effect-of-Decree-46-2026-ND-CP-700751.aspx'),
+    ('TCVN 6939:2019 Mã số vật phẩm – Mã số thương phẩm toàn cầu 13 chữ số (chuẩn mã vạch GS1)', 'https://thuvienphapluat.vn/TCVN/Linh-vuc-khac/TCVN-6939-2019-Ma-so-vat-pham-Ma-so-thuong-pham-toan-cau-13-chu-so-918518.aspx'),
+    ('Passionflower – National Center for Complementary and Integrative Health, NIH (an toàn của lạc tiên)', 'https://www.nccih.nih.gov/health/passionflower'),
+]
+# kwcount: bai nay = 21 | bai khac cao nhat = 10 (top-qua-tang-doi-tac-sep) -> nguong 16
+NEW_RULES30.append(('n30_gia_tra_duong_tam_an', ['chị oanh', '36/anh khoi', '8936244311577', 'giá trà dưỡng tâm an', 'oanh', '3.500đ'], 16))
+# --- qua-tang-thay-co-20-11-tinh-te ---
+SRC['n30_qua_tang_thay_co_20_11_tinh_te'] = [
+    ('Quyết định 167/HĐBT năm 1982 về Ngày Nhà giáo Việt Nam – Hội đồng Bộ trưởng (lấy 20/11 làm ngày Nhà giáo Việt Nam)', 'https://caselaw.vn/van-ban-phap-luat/245372-quyet-dinh-167-hdbt-nam-1982-ve-ngay-nha-giao-viet-nam-do-hoi-dong-bo-truong-ban-hanh'),
+    ('Thông tư 06/2019/TT-BGDĐT quy định quy tắc ứng xử trong cơ sở giáo dục mầm non, phổ thông, giáo dục thường xuyên – Bộ GD&ĐT', 'https://thuvienphapluat.vn/van-ban/EN/Giao-duc/Circular-06-2019-TT-BGDDT-code-of-conduct-in-preschool-education-institutions/518983/tieng-anh.aspx'),
+    ('Nghị định 59/2019/NĐ-CP hướng dẫn Luật Phòng, chống tham nhũng – Chính phủ (quy định tặng, nhận quà tặng)', 'https://hoatieu.vn/phap-luat/nghi-dinh-59-2019-nd-cp-175724'),
+    ('Roy N và cộng sự (2004). Prevalence of voice disorders in teachers and the general population – Journal of Speech, Language, and Hearing Research (rối loạn giọng nói ở giáo viên)', 'https://pubs.asha.org/doi/10.1044/1092-4388(2004/023)'),
+    ('Lifetime prevalence of voice problems or disorders by occupation: teachers vs non-teachers – NIDCD, NIH (thống kê vấn đề giọng nói ở giáo viên)', 'https://www.nidcd.nih.gov/health/statistics/lifetime-prevalence-voice-problems-or-disorders-occupation-teachers-versus-non-teachers'),
+    ('Voice care advice for teachers – Cambridge University Hospitals NHS (chăm sóc giọng nói cho giáo viên)', 'https://www.cuh.nhs.uk/patient-information/voice-care-advice-for-teachers/'),
+]
+# kwcount: bai nay = 24 | bai khac cao nhat = 10 (nguoi-me-lo-cho-con-du-hoc) -> nguong 17
+NEW_RULES30.append(('n30_qua_tang_thay_co_20_11_tinh_te', ['quà tặng thầy cô', 'ngày nhà giáo việt nam', 'giọng nói', 'micro trợ giảng', 'viết thiệp', 'tôn sư trọng đạo', 'anh khoa', 'cô hạnh'], 17))
+# --- sua-va-mun-trung-ca ---
+SRC['n30_sua_va_mun_trung_ca'] = [
+    ('Dairy Intake and Acne Vulgaris: A Systematic Review and Meta-Analysis of 78,529 Children, Adolescents, and Young Adults – Nutrients (2018) (phân tích gộp sữa và mụn trứng cá)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6115795'),
+    ('Dairy intake and acne development: A meta-analysis of observational studies – Clinical Nutrition (2018) (phân tích gộp nghiên cứu quan sát)', 'https://pubmed.ncbi.nlm.nih.gov/29778512/'),
+    ("High school dietary dairy intake and teenage acne – Adebamowo và cộng sự, J Am Acad Dermatol (2005) (nghiên cứu từ Nurses' Health Study II)", 'https://pubmed.ncbi.nlm.nih.gov/15692464/'),
+    ('Acne and whey protein supplementation among bodybuilders – Dermatology (2012) (báo cáo ca về whey và mụn)', 'https://pubmed.ncbi.nlm.nih.gov/23257731/'),
+    ('A low-glycemic-load diet improves symptoms in acne vulgaris patients: a randomized controlled trial – Smith và cộng sự, Am J Clin Nutr (2007) (thử nghiệm chế độ ăn đường huyết thấp)', 'https://pubmed.ncbi.nlm.nih.gov/17616769/'),
+    ('Can the right diet get rid of acne? – American Academy of Dermatology (chế độ ăn và mụn, dành cho công chúng)', 'https://www.aad.org/public/diseases/acne/causes/diet'),
+]
+# kwcount: bai nay = 34 | bai khac cao nhat = 9 (mun-noi-tiet-mun-do-nong-trong-phan-biet) -> nguong 22
+NEW_RULES30.append(('n30_sua_va_mun_trung_ca', ['sữa tách béo', 'whey', 'igf-1', 'sữa và mụn', 'mụn trứng cá', 'thảo vy', 'nhật ký da'], 22))
+# --- detox-co-that-khong ---
+SRC['n30_detox_co_that_khong'] = [
+    ('Detox diets for toxin elimination and weight management: a critical review of the evidence – Klein & Kiat, J Hum Nutr Diet (2015) (tổng quan về chế độ ăn detox)', 'https://pubmed.ncbi.nlm.nih.gov/25522674/'),
+    ('"Detoxes" and "Cleanses": What You Need To Know – NCCIH, NIH (thông tin về các chương trình detox, thanh lọc)', 'https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know'),
+    ('Your Kidneys & How They Work – NIDDK, NIH (cách thận lọc máu)', 'https://niddk.nih.gov/health-information/kidney-disease/kidneys-how-they-work'),
+    ('"Green Smoothie Cleanse" Causing Acute Oxalate Nephropathy – báo cáo ca (2017) (bệnh thận do oxalat liên quan sinh tố xanh)', 'https://pubmed.ncbi.nlm.nih.gov/29203127/'),
+    ('Colon cleansing: Is it helpful or harmful? – Mayo Clinic (rủi ro của thụt tháo đại tràng)', 'https://www.mayoclinic.org/healthy-lifestyle/consumer-health/expert-answers/colon-cleansing/faq-20058435'),
+    ('No level of alcohol consumption is safe for our health – WHO châu Âu (2023) (không có mức uống rượu an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 13 (digital-detox-ngat-ket-noi) -> nguong 32
+NEW_RULES30.append(('n30_detox_co_that_khong', ['detox', 'nước ép xanh', 'oxalat', 'nhuận tràng', 'thụt tháo', 'hồng nhung', 'klein', 'cytochrome p450'], 32))
+# --- nhin-an-de-dep-da ---
+SRC['n30_nhin_an_de_dep_da'] = [
+    ('The Nutrient–Skin Connection: Diagnosing Eating Disorders Through Dermatologic Signs – Nutrients (2024) (dấu hiệu ngoài da của thiếu dinh dưỡng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11676061/'),
+    ('Fasting and Its Impact on Skin Anatomy, Physiology, and Physiopathology – Nutrients (2019) (tổng quan nhịn ăn và làn da)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6413166/'),
+    ('Calorie Restriction with or without Time-Restricted Eating in Weight Loss – N Engl J Med (2022) (thử nghiệm ăn trong khung giờ giới hạn)', 'https://pubmed.ncbi.nlm.nih.gov/35443107/'),
+    ('Functional Hypothalamic Amenorrhea: An Endocrine Society Clinical Practice Guideline (2017) (vô kinh do thiếu năng lượng, căng thẳng)', 'https://academic.oup.com/jcem/article/102/5/1413/3090207'),
+    ('Essential Fatty Acid Deficiency – MSD Manual Professional (thiếu acid béo thiết yếu và biểu hiện ở da)', 'https://www.msdmanuals.com/professional/nutritional-disorders/undernutrition/essential-fatty-acid-deficiency'),
+    ('Healthy Eating Plate – Harvard T.H. Chan School of Public Health (mô hình đĩa ăn cân bằng)', 'https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 24 (nhin-an-gian-doan-va-gan-nhiem-mo) -> nguong 28
+NEW_RULES30.append(('n30_nhin_an_de_dep_da', ['nhịn ăn', 'đẹp da', 'bỏ bữa', 'ăn kiêng', 'ăn quá ít', 'bảo ngọc', 'telogen effluvium'], 28))
+# --- hoa-cuc-vang-va-hoa-cuc-la-ma-khac ---
+SRC['n30_hoa_cuc_vang_va_hoa_cuc_la_ma_khac'] = [
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety (Cúc La Mã: bằng chứng còn hạn chế, dị ứng họ Cúc, tương tác warfarin, cyclosporine)', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('Srivastava và cộng sự (2010) – Chamomile: A herbal medicine of the past with bright future (Thành phần apigenin, α-bisabolol, chamazulene), Molecular Medicine Reports', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2995283'),
+    ('Chen L, Kotani A và cộng sự (2015) – Quantitative Comparison of Caffeoylquinic Acids and Flavonoids in Chrysanthemum morifolium Flowers and Their Sulfur-Fumigated Products (Ảnh hưởng của xông lưu huỳnh đến hoa cúc), Chemical and Pharmaceutical Bulletin', 'https://www.jstage.jst.go.jp/article/cpb/63/1/63_c14-00515/_html/-char/en'),
+    ('Frontiers in Pharmacology (2025) – Sulfur fumigation of botanical drugs: impact on chemical composition and pharmacological properties, and advances in detection technologies (Tổng quan về xông lưu huỳnh dược liệu và kỹ thuật phát hiện)', 'https://www.frontiersin.org/articles/10.3389/fphar.2025.1635850/full'),
+    ('Subiza J. và cộng sự (1989) – Anaphylactic reaction after the ingestion of chamomile tea: a study of cross-reactivity with other composite pollens (Phản vệ sau khi uống trà chamomile, phản ứng chéo với phấn hoa họ Cúc), J Allergy Clin Immunol', 'https://pubmed.ncbi.nlm.nih.gov/2674263/'),
+    ('Shao Y và cộng sự (2020) – Chrysanthemum indicum L.: A Comprehensive Review of its Botany, Phytochemistry and Pharmacology (Tổng quan về cúc hoa vàng), The American Journal of Chinese Medicine', 'https://pubmed.ncbi.nlm.nih.gov/32431180/'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 36 (cuc-vang-va-cuc-la-ma-khac-nhau) -> nguong 46
+NEW_RULES30.append(('n30_hoa_cuc_vang_va_hoa_cuc_la_ma_khac', ['nhiệt độ nước', 'cúc vàng bông nhỏ', 'xông lưu huỳnh', 'cúc hàng châu', 'ủ lạnh', 'anh khang', 'chamomile', 'bảo quản hoa'], 46))
+# --- top-tra-khong-caffeine ---
+SRC['n30_top_tra_khong_caffeine'] = [
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (400 mg caffeine/ngày ở người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Hàm lượng caffeine: trà đen khoảng 47 mg, trà xanh khoảng 28 mg mỗi 237 ml)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Caffeine trong trà pha 14–61 mg/phần; trà thảo mộc không phát hiện caffeine), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Drake C. và cộng sự (2013) – Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed (Caffeine 6 giờ trước khi ngủ vẫn làm giảm thời gian ngủ), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/'),
+    ('Institute of Medicine (2001) – Caffeine for the Sustainment of Mental Task Performance: Pharmacology of Caffeine (Dược lý caffeine: hấp thu, chuyển hóa, thời gian bán thải), National Academies Press', 'https://www.ncbi.nlm.nih.gov/books/NBK223808/'),
+    ('Ellis LR và cộng sự (2021) – A systematic review and meta-analysis of the effects of Hibiscus sabdariffa on blood pressure and cardiometabolic markers (Atiso đỏ và huyết áp), Nutrition Reviews', 'https://eprints.whiterose.ac.uk/181700/7/nuab104.pdf'),
+]
+# kwcount: bai nay = 34 | bai khac cao nhat = 25 (top-5-tra-thao-moc-cho-phu-nu-hay) -> nguong 30
+NEW_RULES30.append(('n30_top_tra_khong_caffeine', ['không caffeine', 'rooibos', 'mugicha', 'yerba mate', 'atiso đỏ', 'bạc hà', 'decaf', 'trà xanh đá'], 30))
+# --- tra-an-than-co-dung-duoc-cho-tre-em ---
+SRC['n30_tra_an_than_co_dung_duoc_cho_tre_em'] = [
+    ('HealthyChildren.org (AAP) – Recommended Drinks for Young Children Ages 0–5 (Khuyến nghị Healthy Drinks, Healthy Kids 2019 về đồ uống cho trẻ 0–5 tuổi)', 'https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx'),
+    ('CDC – Foods and Drinks to Avoid or Limit (Thực phẩm, đồ uống trẻ nhỏ nên tránh hoặc hạn chế)', 'https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/foods-and-drinks-to-avoid-or-limit.html'),
+    ('Paruthi S. và cộng sự (2016) – Recommended Amount of Sleep for Pediatric Populations: A Consensus Statement of the American Academy of Sleep Medicine (Thời lượng ngủ khuyến nghị cho trẻ em, thanh thiếu niên), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4877308'),
+    ('Ize-Ludlow D. và cộng sự (2004) – Neurotoxicities in infants seen with the consumption of star anise tea (Biểu hiện thần kinh ở trẻ nhũ nhi sau khi uống trà hoa hồi), Pediatrics', 'https://pubmed.ncbi.nlm.nih.gov/15492355/'),
+    ('Koch J. và cộng sự (2005) – Salmonella Agona Outbreak from Contaminated Aniseed, Germany (Đợt nhiễm Salmonella liên quan trà thảo mộc có hạt hồi, chủ yếu ở trẻ nhỏ), Emerging Infectious Diseases – CDC', 'https://wwwnc.cdc.gov/eid/article/11/7/04-1022_article'),
+    ("Poison Control (Hoa Kỳ) – Don't Give Herbal Supplements to Infants (Không cho trẻ nhũ nhi dùng sản phẩm thảo dược)", 'https://poison.org/articles/dont-give-herbal-supplements-to-infants'),
+]
+# kwcount: bai nay = 19 | bai khac cao nhat = 5 (ngu-trua-bao-lau-la-tot) -> nguong 12
+NEW_RULES30.append(('n30_tra_an_than_co_dung_duoc_cho_tre_em', ['đồ uống cho trẻ', 'bác sĩ nhi', 'bé bin', 'chị diệp', 'hoa hồi', 'healthy drinks', 'nếp ngủ', 'trẻ nhũ nhi'], 12))
+# --- tra-ngay-dau-ve-cho-sinh-vien ---
+SRC['n30_tra_ngay_dau_ve_cho_sinh_vien'] = [
+    ('Dysmenorrhea – McKenna KA, Fogleman CD (2021), American Family Physician (tổng quan về đau bụng kinh nguyên phát và thứ phát)', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('The Prevalence and Academic Impact of Dysmenorrhea in 21,573 Young Women – Armour M và cộng sự (2019) (phân tích tổng hợp về đau bụng kinh và việc học của người trẻ)', 'https://pubmed.ncbi.nlm.nih.gov/31170024/'),
+    ('ACOG Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent – ACOG (2018) (đau bụng kinh và lạc nội mạc tử cung ở tuổi vị thành niên)', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('Exercise for dysmenorrhoea – Armour M và cộng sự (2019), Cochrane (tập thể dục cho đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('Nonsteroidal anti-inflammatory drugs for dysmenorrhoea – Marjoribanks J và cộng sự (2015), Cochrane (thuốc NSAID cho đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/26224322/'),
+    ('Iron – Fact Sheet for Consumers – NIH Office of Dietary Supplements (nhu cầu sắt và thực phẩm giàu sắt)', 'https://ods.od.nih.gov/factsheets/IRON-Consumer/'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 16 (tra-duong-tam-an-cho-hoc-sinh-sinh-vien) -> nguong 30
+NEW_RULES30.append(('n30_tra_ngay_dau_ve_cho_sinh_vien', ['sinh viên', 'ký túc xá', 'phòng trọ', 'bạn cùng phòng', 'túi dự phòng', 'khánh linh', 'bảo hiểm y tế sinh viên', 'giảng đường'], 30))
+# --- tra-ngay-dau-ve-uong-truoc-ky-kinh-may ---
+SRC['n30_tra_ngay_dau_ve_uong_truoc_ky_kinh_may'] = [
+    ("Premenstrual syndrome – Office on Women's Health, womenshealth.gov (hội chứng tiền kinh nguyệt: triệu chứng và thay đổi lối sống)", 'https://www.womenshealth.gov/menstrual-cycle/premenstrual-syndrome'),
+    ('Premenstrual Syndrome and Premenstrual Dysphoric Disorder – Hofmeister S và cộng sự (2016), American Family Physician (PMS và PMDD)', 'https://www.aafp.org/afp/2016/0801/p236.html'),
+    ("Menstrual cycle: What's normal, what's not – Mayo Clinic (chu kỳ kinh nguyệt bình thường và cách theo dõi)", 'https://mayoclinic.org/healthy-lifestyle/womens-health/in-depth/menstrual-cycle/art-20047186'),
+    ('Home pregnancy tests: Can you trust the results? – Mayo Clinic (thử thai tại nhà: thời điểm và độ tin cậy)', 'https://www.mayoclinic.org/healthy-lifestyle/getting-pregnant/in-depth/home-pregnancy-tests/art-20047940'),
+    ('Leonuri cardiacae herba – herbal medicinal product – European Medicines Agency (chuyên luận thảo dược về ích mẫu Leonurus cardiaca)', 'https://www.ema.europa.eu/en/medicines/herbal/leonuri-cardiacae-herba'),
+    ('About Heavy Menstrual Bleeding – CDC (dấu hiệu kinh ra nhiều)', 'https://cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 17 (cham-kinh-nhung-khong-co-thai-nguyen-nhan-thuong) -> nguong 23
+NEW_RULES30.append(('n30_tra_ngay_dau_ve_uong_truoc_ky_kinh_may', ['trước kỳ kinh mấy ngày', 'ngày dự kiến có kinh', 'thử thai', 'có thể đang mang thai', 'giai đoạn hoàng thể', 'chu kỳ ngắn nhất', 'minh thư', 'pmdd'], 23))
+# --- chuyen-cua-ha-va-chiec-tui-chuom ---
+SRC['n30_chuyen_cua_ha_va_chiec_tui_chuom'] = [
+    ('Heat therapy for primary dysmenorrhea: A systematic review and meta-analysis – Jo J, Lee SH (2018), Scientific Reports (chườm nhiệt cho đau bụng kinh nguyên phát)', 'https://www.nature.com/articles/s41598-018-34303-z'),
+    ('Burns Sustained From Body Heating Devices: An Integrative Review – PubMed (bỏng do túi chườm, đệm sưởi, miếng dán nhiệt)', 'https://pubmed.ncbi.nlm.nih.gov/32804667/'),
+    ('Period pain – NHS (tự chăm sóc khi đau bụng kinh và khi nào cần gặp bác sĩ)', 'https://www.nhs.uk/conditions/period-pain/'),
+    ('Dysmenorrhea – McKenna KA, Fogleman CD (2021), American Family Physician (đau bụng kinh nguyên phát và thứ phát)', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('Endometriosis – Fact sheet – World Health Organization (lạc nội mạc tử cung)', 'https://who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('ACOG Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent – ACOG (2018) (đau bụng kinh và lạc nội mạc tử cung ở tuổi vị thành niên)', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 12 (qua-tang-ban-gai-nhung-ngay-dau) -> nguong 22
+NEW_RULES30.append(('n30_chuyen_cua_ha_va_chiec_tui_chuom', ['túi chườm', 'hình gấu', 'bỏng nhiệt độ thấp', 'erythema ab igne', 'miếng dán giữ nhiệt', 'đệm sưởi', 'túi chườm cao su', 'túi chườm nước nóng'], 22))
+# --- ky-tu-den-la-gi ---
+SRC['n30_ky_tu_den_la_gi'] = [
+    ('Black Goji Berry (Lycium ruthenicum Murray): A Review of Its Pharmacological Activity – Nutrients (2023) (tổng quan hoạt tính dược lý của kỷ tử đen)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10574788/'),
+    ('Improved Stability of Blue Colour of Anthocyanins from Lycium ruthenicum Murr. Based on Copigmentation – Molecules (2022) (độ bền màu xanh của anthocyanin kỷ tử đen)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9502443/'),
+    ('Variation of anthocyanin content in fruits of wild and cultivated Lycium ruthenicum – AGRIS, FAO (hàm lượng anthocyanin ở kỷ tử đen hoang dại và trồng trọt)', 'https://agris.fao.org/search/ru/records/65de1f4d0f3e94b9e5caccf3'),
+    ('Lycium – Memorial Sloan Kettering Cancer Center, About Herbs (thông tin kỷ tử, tương tác warfarin)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+    ('Goji – MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ (an toàn, tương tác với thuốc tiểu đường, huyết áp, chống đông)', 'https://medlineplus.gov/druginfo/natural/1025.html'),
+    ('Immunomodulatory effects of a standardized Lycium barbarum fruit juice in Chinese older healthy human subjects – PubMed (thử nghiệm nước ép kỷ tử đỏ ở người cao tuổi)', 'https://pubmed.ncbi.nlm.nih.gov/19857084/'),
+]
+# kwcount: bai nay = 77 | bai khac cao nhat = 21 (ky-tu-ninh-ha-la-gi) -> nguong 49
+NEW_RULES30.append(('n30_ky_tu_den_la_gi', ['kỷ tử đen', 'hắc kỷ tử', 'lycium ruthenicum', 'anthocyanin', 'petunidin', 'nhuộm màu', 'anh khoa', 'muối nở'], 49))
+# --- nam-linh-chi-la-gi ---
+SRC['n30_nam_linh_chi_la_gi'] = [
+    ('Jin X. và cộng sự (2016) – Ganoderma lucidum (Reishi mushroom) for cancer treatment, Cochrane Database of Systematic Reviews (linh chi trong bệnh ung thư)', 'https://pubmed.ncbi.nlm.nih.gov/27045603/'),
+    ('Klupp N.L. và cộng sự (2015) – Ganoderma lucidum mushroom for the treatment of cardiovascular risk factors, Cochrane Database of Systematic Reviews (linh chi và yếu tố nguy cơ tim mạch)', 'https://pubmed.ncbi.nlm.nih.gov/25686270/'),
+    ('Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder – PubMed (2007) (ca viêm gan tối cấp liên quan bột linh chi)', 'https://pubmed.ncbi.nlm.nih.gov/17621752/'),
+    ('Ganoderma lingzhi (Reishi Mushroom)-Induced Acute Liver Injury in the Setting of Alcohol Use: A Case Report and Review of the Literature – PMC (2023) (tổn thương gan cấp do linh chi)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10599861/'),
+    ('Reishi Mushroom – Memorial Sloan Kettering Cancer Center, About Herbs (tương tác thuốc chống đông, huyết áp, đường huyết)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom'),
+    ('Reishi mushroom – MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ (tác dụng không mong muốn, lưu ý trước phẫu thuật)', 'https://medlineplus.gov/druginfo/natural/905.html'),
+]
+# kwcount: bai nay = 96 | bai khac cao nhat = 3 (tam-sen-hat-sen-ngo-sen-khac-nhau-the) -> nguong 50
+NEW_RULES30.append(('n30_nam_linh_chi_la_gi', ['nấm linh chi', 'linh chi', 'ganoderma lucidum', 'ganoderma lingzhi', 'reishi', 'nấm lim xanh', 'ông tâm', 'acid ganoderic'], 50))
+# --- sam-ngoc-linh-la-gi ---
+SRC['n30_sam_ngoc_linh_la_gi'] = [
+    ('Bioactive saponins in Vietnamese ginseng, Panax vietnamensis – PubMed (2013) (các saponin có hoạt tính trong sâm Ngọc Linh, majonoside-R2)', 'https://pubmed.ncbi.nlm.nih.gov/23531134/'),
+    ('Vietnamese Ginseng (Panax vietnamensis Ha and Grushv.): Phylogenetic, Phytochemical, and Pharmacological Profiles – Pharmacognosy Reviews (tổng quan sâm Việt Nam)', 'https://phcogrev.com/node/427'),
+    ('Quyết định 3235/QĐ-SHTT ngày 16/8/2016 cấp chỉ dẫn địa lý số 00049 "Ngọc Linh" cho sâm củ – Cục Sở hữu trí tuệ (bảo hộ chỉ dẫn địa lý)', 'https://bavutex.baria-vungtau.gov.vn/public/tin-tuc/ngay-16-thang-8-nam-2016-cuc-so-huu-tri-tue-da-ban-hanh-quyet-dinh-so-3235qd-shtt-ve-viec-cap-giay-chung-nhan-dang-ky-chi-dan-dia-ly-so-00049-cho-san-pham-sam-ngoc-linh-so-khoa-hoc-va-cong-nghe-tinh-kon-tum-so-khoa-hoc-va-cong-nghe-tinh-quang-nam.html'),
+    ('Đà Nẵng ban hành quy chế quản lý, sử dụng chỉ dẫn địa lý "Ngọc Linh" cho sâm củ – Báo Văn hóa (quy chế quản lý sau sắp xếp hành chính)', 'https://baovanhoa.vn/da-nang-ban-hanh-quy-che-quan-ly-su-dung-chi-dan-dia-ly-ngoc-linh-cho-sam-cu-thu-hoai.html'),
+    ('Loạn sâm Ngọc Linh và cách phân biệt sâm thật, giả – VOV (cảnh báo hàng giả, hàng nhầm)', 'https://vov.vn/kinh-te/loan-sam-ngoc-linh-va-cach-phan-biet-sam-that-gia-553987.vov'),
+    ('Asian Ginseng: Usefulness and Safety – NCCIH, NIH (tác dụng phụ, tương tác của nhân sâm cùng chi Panax)', 'https://www.nccih.nih.gov/health/asian-ginseng'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 23 (vung-nui-tay-bac-va-nhung-vi-duoc-lieu) -> nguong 43
+NEW_RULES30.append(('n30_sam_ngoc_linh_la_gi', ['sâm ngọc linh', 'panax vietnamensis', 'majonoside', 'mr2', 'chỉ dẫn địa lý', 'sâm k5', 'anh đạt', 'tam thất'], 43))
+# --- nhan-sam-la-gi ---
+SRC['n30_nhan_sam_la_gi'] = [
+    ('Asian Ginseng: Usefulness and Safety – NCCIH, NIH (nhân sâm châu Á: công dụng và an toàn)', 'https://www.nccih.nih.gov/health/asian-ginseng'),
+    ('Panax ginseng – MedlinePlus, Thư viện Y khoa Quốc gia Hoa Kỳ (tác dụng phụ, tương tác, đối tượng thận trọng)', 'https://medlineplus.gov/druginfo/natural/1000.html'),
+    ('Geng J. và cộng sự (2010) – Ginseng for cognition, Cochrane Database of Systematic Reviews (nhân sâm và nhận thức)', 'https://www.cochrane.org/evidence/CD007769_no-convincing-evidence-cognitive-enhancing-effect-panax-ginseng'),
+    ("Yuan C.S. và cộng sự (2004) – American ginseng reduces warfarin's effect in healthy patients, Annals of Internal Medicine (sâm Mỹ làm giảm tác dụng warfarin)", 'https://pubmed.ncbi.nlm.nih.gov/15238367/'),
+    ('Shishtar E. và cộng sự (2014) – Effect of ginseng on glycemic control, PLoS One (phân tích gộp về đường huyết)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4180277'),
+    ('Saponins of ginseng products: a review of their transformation in processing – Frontiers in Pharmacology (2023) (biến đổi ginsenoside khi chế biến hồng sâm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10175582/'),
+]
+# kwcount: bai nay = 86 | bai khac cao nhat = 43 (dang-dung-thuoc-chong-dong-co-uong-tra-duong) -> nguong 65
+NEW_RULES30.append(('n30_nhan_sam_la_gi', ['nhân sâm', 'panax ginseng', 'ginsenoside', 'hồng sâm', 'bạch sâm', 'warfarin', 'sâm mỹ', 'chị hà'], 65))
+# --- sam-bo-chinh-la-gi ---
+SRC['n30_sam_bo_chinh_la_gi'] = [
+    ('The Vietnamese medicinal and food plant Abelmoschus sagittifolius (Kurz.) Merr., an underestimated resource – Industrial Crops and Products (2024) (tổng quan về sâm Bố Chính)', 'https://discovery.ucl.ac.uk/10193141/1/1-s2.0-S0926669024006678-main.pdf'),
+    ('Sâm Bố Chính: Báu vật của vùng đất nắng gió – Tạp chí Công Thương (nguồn gốc tên gọi, vùng trồng)', 'https://tapchicongthuong.vn/magazine/sam-bo-chinh-bau-vat-cua-vung-dat-nang-gio-100729.htm'),
+    ('Sâm Bố Chính – Những cây thuốc và vị thuốc Việt Nam, GS. Đỗ Tất Lợi (mô tả cây, tính vị truyền thống)', 'https://vnras.com/sam-bo-chinh-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/'),
+    ('Isolated compounds from aerial parts of Abelmoschus sagittifolius – Tạp chí Khoa học Đại học Hồng Đức (phân lập hợp chất)', 'https://vjol.vista.gov.vn/HDU/en/article/view/94364'),
+    ('Bài 1: Sâm tiến vua và vùng đất địa linh – Báo Văn Hóa (câu chuyện sâm tiến vua)', 'https://baovanhoa.vn/doanh-nghiep/tim-sam-tren-dinh-chop-chai-dat-lanh-cho-sam-tien-vua-81889.html'),
+]
+# kwcount: bai nay = 93 | bai khac cao nhat = 5 (an-cham-nhai-ky-giup-no-lau-the-nao) -> nguong 49
+NEW_RULES30.append(('n30_sam_bo_chinh_la_gi', ['sâm bố chính', 'abelmoschus sagittifolius', 'bố chính', 'sâm tiến vua', 'sâm bổ lượng', 'họ bông', 'anh khánh', 'chị linh'], 49))
+# --- dang-sam-la-gi ---
+SRC['n30_dang_sam_la_gi'] = [
+    ('Codonopsis pilosula polysaccharides in intestinal flora and intestinal homeostasis: A review – PubMed (polysaccharide đẳng sâm và hệ vi sinh đường ruột)', 'https://pubmed.ncbi.nlm.nih.gov/41500286/'),
+    ('Tổng quan về Codonopsis pilosula – Frontiers in Pharmacology (2024) (thành phần hóa học, hoạt tính sinh học)', 'https://www.frontiersin.org/articles/10.3389/fphar.2024.1415147/full'),
+    ('Codonopsis javanica (Blume) Hook.f. & Thomson – Plants of the World Online, Kew (danh pháp đẳng sâm Việt Nam)', 'https://powo.science.kew.org/taxon/141805-1'),
+    ('Nghiên cứu đặc tính sinh hóa rễ củ và chiết xuất từ rễ củ đẳng sâm Codonopsis javanica khai thác từ núi Ngọc Linh, Kon Tum – Tạp chí Công Thương', 'https://tapchicongthuong.vn/nghien-cuu-dac-tinh-sinh-hoa-re-cu-va-chiet-xuat-tu-re-cu-dang-sam--codonopsis-javanica--blume--hook--f--thomson--khai-thac-tu-nui-ngoc-linh--kon-tum-87524.htm'),
+    ('In vitro bioactivities of Codonopsis javanica root extract from Kon Tum province, Vietnam (hoạt tính trong ống nghiệm của đẳng sâm Kon Tum)', 'https://core.ac.uk/works/129393150'),
+    ('Đẳng sâm – Những cây thuốc và vị thuốc Việt Nam, GS. Đỗ Tất Lợi (tính vị truyền thống)', 'https://vnras.com/duoc-lieu/dang-sam'),
+]
+# kwcount: bai nay = 92 | bai khac cao nhat = 7 (la-tia-to-pha-nuoc-uong) -> nguong 50
+NEW_RULES30.append(('n30_dang_sam_la_gi', ['đẳng sâm', 'codonopsis', 'codonopsis pilosula', 'codonopsis javanica', 'gà tần', 'lobetyolin', 'chị thảo', 'anh bình'], 50))
+
+RULES[:0] = NEW_RULES30

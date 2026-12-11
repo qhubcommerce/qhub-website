@@ -3836,3 +3836,159 @@ products: nam-vuong
 Đẳng sâm là gì.
 
 [[buy:nam-vuong]]
+
++++
+slug: hoang-ky-la-gi
+title: Hoàng kỳ là gì? Vị bổ khí quen thuộc và lưu ý khi dùng
+desc: Hoàng kỳ là gì? Rễ Astragalus quen thuộc trong món hầm: nhận biết, tính vị theo quan niệm phương Đông, nghiên cứu hiện có và ai cần thận trọng khi dùng.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Hoàng kỳ là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: tun-khun-la-gi
+title: Tứn khửn là gì? Cây thuốc của người Thái và những điều cần biết
+desc: Tứn khửn là gì? Cây thuốc dân gian của đồng bào Thái vùng Tây Bắc: nhận biết, kinh nghiệm dùng, bằng chứng khoa học còn hạn chế và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Tứn khửn là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: rau-meo-la-gi
+title: Râu mèo là gì? Trà lợi tiểu dân gian và giới hạn của bằng chứng
+desc: Râu mèo là gì? Orthosiphon – loại trà dân gian quen thuộc ở Đông Nam Á: nhận biết, cách dùng, nghiên cứu hiện có, giới hạn bằng chứng và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Râu mèo là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: chuoi-hot-rung-la-gi
+title: Chuối hột rừng là gì? Hạt chuối trong nước uống dân gian
+desc: Chuối hột rừng là gì? Loại chuối nhiều hạt trong kinh nghiệm dân gian: nhận biết, cách người xưa dùng, nghiên cứu hiện có và lưu ý an toàn cần biết.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Chuối hột rừng là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: co-xuoc-la-gi
+title: Cỏ xước là gì? Ngưu tất nam và kinh nghiệm dùng cho gối mỏi
+desc: Cỏ xước (ngưu tất nam) là gì? Nhận biết, phân biệt với ngưu tất bắc, kinh nghiệm dân gian khi gối mỏi, nghiên cứu hiện có và ai không nên dùng.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Cỏ xước là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: day-dau-xuong-la-gi
+title: Dây đau xương là gì? Kinh nghiệm dân gian và lưu ý an toàn
+desc: Dây đau xương là gì? Tinospora sinensis – dây leo trong kinh nghiệm dân gian về gân cốt: nhận biết, nghiên cứu hiện có, giới hạn bằng chứng và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-12
+products: nam-vuong
++++
+Dây đau xương là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: anh-shipper-va-bua-trua-voi-vang
+title: Anh shipper và bữa trưa vội vàng
+desc: Câu chuyện anh shipper ăn trưa vội trên yên xe: vì sao ăn nhanh, uống ít nước dễ mệt và những thay đổi nhỏ giúp bữa trưa ngoài đường đủ chất hơn.
+cat: cau-chuyen
+date: 2026-12-12
+products: la-oi-mix-la-sen
++++
+Anh shipper và bữa trưa vội vàng.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: qua-tang-nguoi-dang-ap-luc-cong-viec
+title: Quà tặng người đang áp lực công việc: chọn sao cho tinh tế
+desc: Quà tặng người đang áp lực công việc nên chọn gì? Gợi ý quà tinh tế theo ngân sách, lời nhắn phù hợp và những món quà nên tránh để người nhận thấy được quan tâm.
+cat: cam-nang
+date: 2026-12-12
+products: duong-tam-an
++++
+Quà tặng người đang áp lực công việc.
+
+[[buy:duong-tam-an]]
+
++++
+slug: sau-tet-co-the-met-moi-phuc-hoi-trong
+title: Sau Tết cơ thể mệt mỏi: phục hồi trong 7 ngày
+desc: Sau Tết cơ thể mệt mỏi vì thức khuya, ăn nhiều, uống rượu bia? Lịch 7 ngày lấy lại nhịp ngủ, ăn uống, vận động và dấu hiệu nào cần đi khám.
+cat: cam-nang
+date: 2026-12-12
+products: ca-gai-diep-ha-chau
++++
+Sau Tết cơ thể mệt mỏi.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: khi-huyet-hu-theo-quan-niem-phuong-dong
+title: Khí huyết hư theo quan niệm phương Đông: những dấu hiệu thường kể
+desc: Khí huyết hư theo quan niệm phương Đông là gì, những dấu hiệu thường được kể, cách đối chiếu với y học hiện đại như thiếu máu và khi nào nên đi xét nghiệm.
+cat: cam-nang
+date: 2026-12-12
+products: duong-nhan
++++
+Khí huyết hư theo quan niệm phương Đông.
+
+[[buy:duong-nhan]]
+
++++
+slug: phu-nu-lay-huyet-lam-goc-nghia-la-gi
+title: “Phụ nữ lấy huyết làm gốc” nghĩa là gì
+desc: “Phụ nữ lấy huyết làm gốc” nghĩa là gì? Giải thích câu nói theo quan niệm phương Đông, đối chiếu với nhu cầu sắt của phụ nữ hiện đại và cách chăm sóc phù hợp.
+cat: cam-nang
+date: 2026-12-12
+products: duong-nhan
++++
+“Phụ nữ lấy huyết làm gốc” nghĩa là gì.
+
+[[buy:duong-nhan]]
+
++++
+slug: can-khi-uat-ket-la-gi
+title: Can khí uất kết là gì? Cảm xúc và cơ thể theo phương Đông
+desc: Can khí uất kết là gì? Khái niệm phương Đông về cảm xúc dồn nén và cơ thể, đối chiếu với stress theo khoa học hiện đại và cách chăm sóc tinh thần mỗi ngày.
+cat: cam-nang
+date: 2026-12-12
+products: duong-nhan
++++
+Can khí uất kết là gì.
+
+[[buy:duong-nhan]]
+
++++
+slug: tra-thao-moc-giup-ngu-co-gay-nghien-khong
+title: Trà thảo mộc buổi tối có gây nghiện không?
+desc: Trà thảo mộc buổi tối có gây nghiện không? Phân biệt thói quen với lệ thuộc, so sánh với thuốc ngủ, điều khoa học biết về các vị thảo mộc và cách uống hợp lý.
+cat: san-pham
+date: 2026-12-12
+products: xau-ho-tim-tam-sen
++++
+Trà thảo mộc buổi tối có gây nghiện không.
+
+[[buy:xau-ho-tim-tam-sen]]

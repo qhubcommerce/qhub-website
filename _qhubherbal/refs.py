@@ -5566,3 +5566,203 @@ SRC['n30_dang_sam_la_gi'] = [
 NEW_RULES30.append(('n30_dang_sam_la_gi', ['đẳng sâm', 'codonopsis', 'codonopsis pilosula', 'codonopsis javanica', 'gà tần', 'lobetyolin', 'chị thảo', 'anh bình'], 50))
 
 RULES[:0] = NEW_RULES30
+
+# Đêm 31 (12/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES31 = []
+# --- hoang-ky-la-gi ---
+SRC['n31_hoang_ky_la_gi'] = [
+    ('Astragalus – NCCIH, Viện Y tế Quốc gia Hoa Kỳ (tổng quan an toàn, bằng chứng và tương tác của hoàng kỳ)', 'https://www.nccih.nih.gov/health/astragalus'),
+    ('Astragalus – Memorial Sloan Kettering Cancer Center (thông tin thảo dược, tương tác với cyclophosphamide, lithium, thuốc ức chế miễn dịch)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/astragalus'),
+    ('Hoàng kỳ – Cẩm nang MSD bản tiếng Việt (thông tin thực phẩm bổ sung cho chuyên gia y tế)', 'https://www.msdmanuals.com/vi/professional/đối-tượng-đặc-biệt/dinh-dưỡng-bổ-sung/hoàng-kỳ'),
+    ('Astragalus for treating chronic kidney disease – Cochrane (CD008369) (tổng quan hệ thống về hoàng kỳ cho bệnh thận mạn)', 'https://www.cochrane.org/evidence/CD008369_astragalus-traditional-chinese-medicine-treating-chronic-kidney-disease'),
+    ('Oral Astragalus (Huang qi) for preventing frequent episodes of acute respiratory tract infection in children – Cochrane (2016) (tổng quan về phòng nhiễm khuẩn hô hấp tái diễn ở trẻ)', 'https://pubmed.ncbi.nlm.nih.gov/27905672/'),
+    ('Tổng quan thành phần và dược lý Astragalus membranaceus – Frontiers in Pharmacology (2023)', 'https://frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2023.1242318/full'),
+]
+# kwcount: bai nay = 85 | bai khac cao nhat = 12 (ai-khong-nen-uong-tra-duong-nhan) -> nguong 49
+NEW_RULES31.append(('n31_hoang_ky_la_gi', ['hoàng kỳ', 'astragalus', 'astragaloside', 'chị thư', 'anh khoa', 'gà hầm hoàng kỳ', 'ức chế miễn dịch', 'bệnh tự miễn'], 49))
+# --- tun-khun-la-gi ---
+SRC['n31_tun_khun_la_gi'] = [
+    ('Củ tứn khửn có tác dụng gì đối với cơ thể – Nhà thuốc Long Châu (bài tổng hợp về tứn khửn)', 'https://nhathuoclongchau.com.vn/bai-viet/cu-tun-khun-co-tac-dung-gi-doi-voi-co-the.html'),
+    ('Kadsura coccinea: A rich source of structurally diverse and biologically important compounds – Chinese Herbal Medicines (tổng quan thành phần lignan, triterpenoid của na rừng)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9476688'),
+    ('Kadsura coccinea – Wikipedia (mô tả thực vật, phân bố cây na rừng)', 'https://en.wikipedia.org/wiki/Kadsura_coccinea'),
+    ('Traditional medicine – Tổ chức Y tế Thế giới WHO (hỏi đáp về y học cổ truyền và an toàn)', 'https://www.who.int/news-room/q-a-detail/traditional-medicine'),
+    ('WHO ban hành hướng dẫn về an toàn và tính bền vững của thuốc thảo dược – UN News (2004)', 'https://news.un.org/en/story/2004/02/93542'),
+    ('The Safety of Herbal Medicine: From Prejudice to Evidence – PubMed Central (tổng quan về an toàn thuốc thảo dược)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4370194/'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 22 (ruou-ngam-duoc-lieu-rui-ro-methanol-va-nhung) -> nguong 42
+NEW_RULES31.append(('n31_tun_khun_la_gi', ['tứn khửn', 'na rừng', 'kadsura coccinea', 'anh bảo', 'ông bình', 'người thái', 'rượu ngâm', 'nhầm cây'], 42))
+# --- rau-meo-la-gi ---
+SRC['n31_rau_meo_la_gi'] = [
+    ('European Union herbal monograph on Orthosiphon aristatus var. aristatus, folium – Cơ quan Dược phẩm châu Âu EMA (chuyên luận sử dụng truyền thống, chống chỉ định)', 'https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-orthosiphon-aristatus-blume-miq-var-aristatus-folium-revision-1_en.pdf'),
+    ('Assessment report on Orthosiphon stamineus Benth., folium – EMA/HMPC (báo cáo đánh giá bằng chứng)', 'https://ema.europa.eu/en/documents/herbal-report/superseded-assessment-report-orthosiphon-stamineus-benth-folium_en.pdf'),
+    ('Adam và cộng sự (2009), Journal of Ethnopharmacology – Diuretic properties of Orthosiphon stamineus Benth (tác dụng lợi tiểu trên chuột)', 'https://pubmed.ncbi.nlm.nih.gov/19375494/'),
+    ('Arafat và cộng sự (2008), Journal of Ethnopharmacology – tác dụng lợi tiểu và hạ acid uric của chiết xuất râu mèo trên chuột', 'https://pubmed.ncbi.nlm.nih.gov/18602231/'),
+    ('Định lượng một số hợp chất trong dược liệu râu mèo thu hái tại Thái Nguyên – Tạp chí Khoa học và Công nghệ Đại học Thái Nguyên', 'https://vjol.info.vn/tnu/article/view/39675'),
+    ('Cây râu mèo (cây bông bạc) – Những cây thuốc và vị thuốc Việt Nam, GS. Đỗ Tất Lợi', 'https://vnras.com/?p=21557'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 11 (chuoi-hot-rung-la-gi) -> nguong 37
+NEW_RULES31.append(('n31_rau_meo_la_gi', ['râu mèo', 'orthosiphon', 'java tea', 'sinensetin', 'chị nhung', 'anh tâm', 'sỏi thận', 'trà lợi tiểu'], 37))
+# --- chuoi-hot-rung-la-gi ---
+SRC['n31_chuoi_hot_rung_la_gi'] = [
+    ('Investigation of potential anti-urolithiatic activity from different types of Musa pseudo-stem extracts in inhibition of calcium oxalate crystallization – BMC Complementary Medicine and Therapies (2020) (thí nghiệm ống nghiệm về chiết xuất thân giả chuối và kết tinh calci oxalat)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7574319/'),
+    ('Diuretic efficacy and prophylactic effects of hydroethanolic extract from Musa balbisiana fruits against urolithiasis (nghiên cứu tiền lâm sàng về chiết xuất quả chuối hột)', 'https://vufind-test.katalog.k.utb.cz/SummonRecord/FETCH-LOGICAL-c172t-6f2a326ec79850cc2a6f301f4ccef2b2e9354c70926afb7bd27ae2daf8369c463'),
+    ('Musa balbisiana – Wikipedia (đặc điểm loài chuối hột rừng, bộ gen B)', 'https://en.wikipedia.org/wiki/Musa_balbisiana'),
+    ('Symptoms & Causes of Kidney Stones – NIDDK, NIH (triệu chứng sỏi thận, khi nào đi khám)', 'https://niddk.nih.gov/health-information/urologic-diseases/kidney-stones/symptoms-causes'),
+    ('Aflatoxin tests in herbal products and its quantification: Latest updates – Frontiers in Nutrition (2022) (nguy cơ nhiễm aflatoxin trong dược liệu)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9493432/'),
+    ('Ngộ độc rượu chuối hột và những điều có thể bạn chưa biết – Nhà thuốc Long Châu (cảnh báo rượu ngâm chuối hột)', 'https://nhathuoclongchau.com.vn/bai-viet/ngo-doc-ruou-chuoi-hot-va-nhung-dieu-co-the-ban-chua-biet-56070.html'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 6 (rau-meo-la-gi) -> nguong 49
+NEW_RULES31.append(('n31_chuoi_hot_rung_la_gi', ['chuối hột rừng', 'chuối hột', 'musa balbisiana', 'hạt chuối', 'sỏi thận', 'rượu chuối hột', 'anh phát', 'chuối chát'], 49))
+# --- co-xuoc-la-gi ---
+SRC['n31_co_xuoc_la_gi'] = [
+    ('The genus Achyranthes: A review on traditional uses, phytochemistry, and pharmacological activities – Journal of Ethnopharmacology (2017) (tổng quan chi Achyranthes)', 'https://pubmed.ncbi.nlm.nih.gov/28347832/'),
+    ('Evaluation of the hypoglycaemic effect of Achyranthes aspera in normal and alloxan-diabetic rabbits (nghiên cứu hạ đường huyết trên thỏ)', 'https://indianmedicine.eldoc.ub.rug.nl/41445/'),
+    ('Estrogenic and Pregnancy Interceptory Effects of Achyranthes Aspera Linn. Root (tác động lên thai kỳ trên động vật)', 'https://search.bvsalud.org/gim/resource/fr/biblio-1256181'),
+    ('Achyranthes (PROSEA) – Pl@ntUse (tài nguyên thực vật Đông Nam Á về chi Achyranthes)', 'https://uses.plantnet-project.org/en/Achyranthes_(PROSEA)'),
+    ('Cây Ngưu Tất (Cỏ Xước) – Những cây thuốc và vị thuốc Việt Nam – Đỗ Tất Lợi (phân biệt ngưu tất và cỏ xước)', 'https://vnras.com/nguu-tat'),
+    ('Living With Arthritis: Health Information Basics – NIAMS, NIH (sống chung với viêm khớp)', 'https://www.niams.nih.gov/health-topics/living-with-arthritis'),
+]
+# kwcount: bai nay = 69 | bai khac cao nhat = 12 (lanh-lung-moi-goi-theo-quan-niem-phuong-dong) -> nguong 41
+NEW_RULES31.append(('n31_co_xuoc_la_gi', ['cỏ xước', 'ngưu tất nam', 'ngưu tất bắc', 'achyranthes aspera', 'achyranthes bidentata', 'khớp gối', 'chị hà', 'ông mạnh'], 41))
+# --- day-dau-xuong-la-gi ---
+SRC['n31_day_dau_xuong_la_gi'] = [
+    ('Genus Tinospora: Ethnopharmacology, Phytochemistry, and Pharmacology – Frontiers in Pharmacology (2016) (tổng quan chi Tinospora)', 'https://www.frontiersin.org/articles/10.3389/fphar.2016.00059/full'),
+    ('Tinospora Cordifolia (Giloy)-Induced Liver Injury During the COVID-19 Pandemic – Multicenter Nationwide Study From India – Hepatology Communications (2022) (tổn thương gan liên quan giloy)', 'https://pubmed.ncbi.nlm.nih.gov/35037744/'),
+    ('Herbal Immune Booster-Induced Liver Injury in the COVID-19 Pandemic (loạt ca tổn thương gan do thảo dược tăng đề kháng)', 'https://www.pubmed.gov/34376959/'),
+    ('Tinospora cordifolia (Guduchi/Giloy)-Induced Liver Injury: A Case Review (tổng hợp ca bệnh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10238282/'),
+    ('Clerodane furanoditerpenoids as the probable cause of toxic hepatitis induced by Tinospora crispa – Scientific Reports (2018) (độc gan của dây ký ninh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6131512/'),
+    ('A Review on Traditional Uses, Phytochemistry, Pharmacology and Clinical Application of Tinospora sinensis (Lour.) Merr (tổng quan dây đau xương)', 'https://bvbvf1.bib-bvb.de/vufind/PrimoRecord/cdi_proquest_miscellaneous_3014010197'),
+]
+# kwcount: bai nay = 85 | bai khac cao nhat = 17 (uong-nhieu-tra-thao-moc-co-hai-gan-khong) -> nguong 51
+NEW_RULES31.append(('n31_day_dau_xuong_la_gi', ['dây đau xương', 'tinospora sinensis', 'giloy', 'dây ký ninh', 'tinospora', 'tổn thương gan', 'anh khải', 'khoan cân đằng'], 51))
+# --- tra-la-oi-mix-la-sen-vi-the-nao ---
+SRC['n31_tra_la_oi_mix_la_sen_vi_the_nao'] = [
+    ('Díaz-de-Cerio E. và cộng sự (2017), International Journal of Molecular Sciences (tổng quan hợp chất phenolic, tanin, flavonoid trong lá ổi)', 'https://doi.org/10.3390/ijms18040897'),
+    ('Hurrell RF, Reddy M, Cook JD (1999), British Journal of Nutrition (đồ uống chứa polyphenol, gồm trà thảo mộc, ức chế hấp thu sắt không heme)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Disler PB và cộng sự (1975), Gut (ảnh hưởng của trà lên hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/1168162/'),
+    ('Hallberg L, Rossander L (1982) (ảnh hưởng của các loại đồ uống lên hấp thu sắt không heme từ bữa ăn)', 'https://pubmed.ncbi.nlm.nih.gov/6896705/'),
+    ('EFSA (2010) – đánh giá an toàn steviol glycoside, ADI 4 mg/kg cân nặng/ngày', 'https://www.efsa.europa.eu/en/press/news/ans100414'),
+    ('Monobe M. (2018), JARQ (trà xanh pha nước lạnh và thành phần chiết xuất)', 'https://www.jstage.jst.go.jp/article/jarq/52/1/52_1/_article'),
+]
+# kwcount: bai nay = 67 | bai khac cao nhat = 36 (gao-lut-rang-la-gi) -> nguong 52
+NEW_RULES31.append(('n31_tra_la_oi_mix_la_sen_vi_the_nao', ['chị mai', 'vị chát', 'tanin', 'hãm', 'pha loãng', 'gạo lứt rang', 'hậu ngọt', 'hấp thu sắt'], 52))
+# --- anh-shipper-va-bua-trua-voi-vang ---
+SRC['n31_anh_shipper_va_bua_trua_voi_vang'] = [
+    ('NIOSH/CDC – Khuyến nghị nơi làm việc nóng (uống 1 cốc nước mỗi 15–20 phút)', 'https://www.cdc.gov/niosh/heat-stress/recommendations/index.html'),
+    ('NIOSH/CDC – Các bệnh do nóng: dấu hiệu và sơ cứu', 'https://www.cdc.gov/niosh/heat-stress/about/illnesses.html'),
+    ('OSHA – Nước, nghỉ, bóng mát khi làm việc nơi nóng', 'https://www.osha.gov/heat-exposure/water-rest-shade'),
+    ('Mayo Clinic – Kiệt sức do nóng: triệu chứng, khi nào đi khám', 'https://www.mayoclinic.org/diseases-conditions/heat-exhaustion/symptoms-causes/syc-20373250'),
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10% tổng năng lượng', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('Robinson E. và cộng sự (2014), American Journal of Clinical Nutrition (tốc độ ăn và năng lượng nạp vào – phân tích gộp)', 'https://www.pubmed.gov/24847856/'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 8 (dan-ong-lam-viec-nang-bu-nuoc-va-dien) -> nguong 23
+NEW_RULES31.append(('n31_anh_shipper_va_bua_trua_voi_vang', ['anh lộc', 'shipper', 'giờ cao điểm', 'kiệt sức do nóng', 'sốc nhiệt', 'yên xe', 'ăn bù', 'giao đồ ăn'], 23))
+# --- tra-duong-tam-an-uong-luc-nao ---
+SRC['n31_tra_duong_tam_an_uong_luc_nao'] = [
+    ('Sleep Foundation – Caffeine and Sleep (thời gian bán thải caffeine khoảng 5 giờ và ảnh hưởng lên giấc ngủ)', 'https://sleepfoundation.org/nutrition/caffeine-and-sleep'),
+    ('Drake C. và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine 0, 3 hoặc 6 giờ trước giờ ngủ làm xáo trộn giấc ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Harvard Health Publishing – Blue light has a dark side (ánh sáng xanh ức chế melatonin, lệch nhịp sinh học)', 'https://www.health.harvard.edu/staying-healthy/blue-light-has-a-dark-side'),
+    ('NIGMS (NIH) – Circadian Rhythms (nhịp sinh học phản ứng chủ yếu với ánh sáng và bóng tối)', 'https://nigms.nih.gov/education/fact-sheets/Pages/Circadian-Rhythms.aspx'),
+    ('Cleveland Clinic – Cách hạn chế thức dậy đi tiểu ban đêm (giảm nước uống trước giờ ngủ)', 'https://health.clevelandclinic.org/stop-full-bladder-killing-sleep/'),
+    ('NCCIH (NIH) – Passionflower: lưu ý an toàn của lạc tiên châu Âu (buồn ngủ, chóng mặt, không dùng khi mang thai)', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 21 (anh-sang-xanh-tu-man-hinh-co-hai-da) -> nguong 26
+NEW_RULES31.append(('n31_tra_duong_tam_an_uong_luc_nao', ['chị hương', 'hiệu sách', 'ly nâu đá', 'mốc ngừng caffeine', 'thời gian bán thải', '60–90 phút', 'lịch mẫu một ngày', 'ánh sáng xanh'], 26))
+# --- qua-tang-nguoi-dang-ap-luc-cong-viec ---
+SRC['n31_qua_tang_nguoi_dang_ap_luc_cong_vi'] = [
+    ('WHO (2019) – Burn-out là "hiện tượng nghề nghiệp" trong ICD-11, ba chiều cạnh', 'https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases'),
+    ('WHO – Mental health at work (khoảng 12 tỷ ngày làm việc mất mỗi năm vì trầm cảm và lo âu)', 'https://who.int/news-room/fact-sheets/detail/mental-health-at-work'),
+    ('Mayo Clinic – Job burnout: How to spot it and take action (dấu hiệu kiệt sức công việc)', 'https://www.mayoclinic.org/healthy-lifestyle/adult-health/in-depth/burnout/art-20046642'),
+    ('Chan C. & Mogilner C. (2017), Journal of Consumer Research – Quà trải nghiệm tăng gắn kết hơn quà vật chất (bản tin Đại học Toronto)', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+    ('American Psychological Association – Hỗ trợ xã hội trong quản lý căng thẳng', 'https://www.apa.org/topics/manage-stress-social-support'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 10 (nguoi-gay-co-bi-gan-nhiem-mo-khong) -> nguong 21
+NEW_RULES31.append(('n31_qua_tang_nguoi_dang_ap_luc_cong_vi', ['đang áp lực', 'người đang áp', 'căng thẳng tạm thời', '500.000đ', 'vé xem phim', 'đèn bàn', 'anh khoa', 'người thân'], 21))
+# --- sau-tet-co-the-met-moi-phuc-hoi-trong ---
+SRC['n31_sau_tet_co_the_met_moi_phuc_hoi_tr'] = [
+    ('WHO châu Âu (2023) – Không có mức tiêu thụ rượu nào an toàn cho sức khỏe', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('AASM & SRS (2015) – Đồng thuận: người trưởng thành nên ngủ từ 7 giờ trở lên mỗi đêm', 'https://aasm.org/seven-or-more-hours-of-sleep-per-night-a-health-necessity/'),
+    ('Klein & Kiat (2015), Journal of Human Nutrition and Dietetics – Tổng quan phê bình về chế độ ăn detox', 'https://pubmed.ncbi.nlm.nih.gov/25522674/'),
+    ('WHO (2007) – Kết quả nghiên cứu về du lịch đường dài và cục máu đông', 'https://www.who.int/news/item/29-06-2007-study-results-released-on-travel-and-blood-clots'),
+    ('MedlinePlus, NIH – Xét nghiệm GGT (gamma-glutamyl transferase)', 'https://medlineplus.gov/lab-tests/gamma-glutamyl-transferase-ggt-test'),
+    ('Mayo Clinic – Khi nào mệt mỏi cần đi khám', 'https://www.mayoclinic.org/connected-care/when-is-it-time-to-get-fatigue-checked-out/cpt-20537513'),
+]
+# kwcount: bai nay = 26 | bai khac cao nhat = 7 (an-xoa-la-cay-gi-moc-o-dau-dung) -> nguong 17
+NEW_RULES31.append(('n31_sau_tet_co_the_met_moi_phuc_hoi_tr', ['sau tết', 'mệt mỏi sau tết', 'phút ngoài trời', 'gói thải độc', 'trái tim ngày lễ', 'lịch phục hồi', 'anh tâm', 'alt, ast'], 17))
+# --- co-giao-thuc-khuya-cham-bai ---
+SRC['n31_co_giao_thuc_khuya_cham_bai'] = [
+    ('CDC (2016) – Một phần ba người trưởng thành Mỹ không ngủ đủ giấc', 'https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html'),
+    ('Drake và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine uống 0, 3, 6 giờ trước khi ngủ vẫn làm rối giấc ngủ (AASM)', 'https://aasm.org/caffeine-in-late-afternoon-early-evening-can-disrupt-sleep/'),
+    ('Viện Hàn lâm Nhãn khoa Hoa Kỳ (AAO) – Mẹo giảm mỏi mắt, quy tắc 20-20-20', 'https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time'),
+    ('NIDCD, NIH – Tỷ lệ từng có vấn đề giọng nói: giáo viên so với người không làm giáo viên (Roy và cộng sự, 2004)', 'https://www.nidcd.nih.gov/health/statistics/lifetime-prevalence-voice-problems-or-disorders-occupation-teachers-versus-non-teachers'),
+    ('NIDCD, NIH – Chăm sóc giọng nói', 'https://www.nidcd.nih.gov/health/taking-care-your-voice'),
+    ('Dunstan và cộng sự (2012), Diabetes Care – Ngắt quãng thời gian ngồi giúp giảm đường huyết, insulin sau ăn', 'https://pubmed.ncbi.nlm.nih.gov/22374636/'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 18 (qua-tang-thay-co-20-11-tinh-te) -> nguong 29
+NEW_RULES31.append(('n31_co_giao_thuc_khuya_cham_bai', ['cô hạnh', 'thức khuya chấm bài', 'mùa chấm bài', 'giáo viên', 'quy tắc 20-20-20', 'khàn tiếng', 'cà phê thứ hai', 'lịch chấm bài'], 29))
+# --- khi-huyet-hu-theo-quan-niem-phuong-dong ---
+SRC['n31_khi_huyet_hu_theo_quan_niem_phuong'] = [
+    ('WHO – Anaemia, fact sheet (Thiếu máu: tỷ lệ ở phụ nữ 15–49 tuổi và nguyên nhân thường gặp)', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+    ('WHO (2024) – Guideline on haemoglobin cutoffs to define anaemia in individuals and populations, NCBI Bookshelf (Ngưỡng hemoglobin xác định thiếu máu)', 'https://www.ncbi.nlm.nih.gov/books/NBK602200/'),
+    ('Mayo Clinic – Fatigue: causes (Các nguyên nhân gây mệt mỏi kéo dài)', 'https://www.mayoclinic.org/symptoms/fatigue/basics/causes/SYM-20050894'),
+    ('NIDDK – Hypothyroidism (Underactive Thyroid) (Suy giáp: triệu chứng và chẩn đoán)', 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism'),
+    ('NIH Office of Dietary Supplements – Vitamin B12: Fact Sheet for Consumers (Thiếu vitamin B12: dấu hiệu và nhóm dễ thiếu)', 'https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/'),
+    ('WHO – Depression, fact sheet (Trầm cảm: biểu hiện kéo dài ít nhất hai tuần)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Depression'),
+]
+# kwcount: bai nay = 52 | bai khac cao nhat = 17 (tay-chan-lanh-theo-dong-y) -> nguong 35
+NEW_RULES31.append(('n31_khi_huyet_hu_theo_quan_niem_phuong', ['khí huyết hư', 'tẩm bổ', 'suy giáp', 'vitamin b12', 'hoa mắt', 'công thức máu', 'minh thư', 'lưỡng hư'], 35))
+# --- phu-nu-lay-huyet-lam-goc-nghia-la-gi ---
+SRC['n31_phu_nu_lay_huyet_lam_goc_nghia_la_'] = [
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Consumers (Nhu cầu sắt theo tuổi, mang thai, cho con bú)', 'https://ods.od.nih.gov/factsheets/Iron-Consumer/'),
+    ('Hurrell và cộng sự (1999), British Journal of Nutrition – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Đồ uống chứa polyphenol ức chế hấp thu sắt không heme)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('WHO – Anaemia, fact sheet (Thiếu máu ở phụ nữ 15–49 tuổi)', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+    ('NHS – Heavy periods (Kinh nguyệt ra nhiều: dấu hiệu và khi nào cần đi khám)', 'https://www.nhs.uk/conditions/heavy-periods/'),
+    ('NIH Office of Dietary Supplements – Dietary Supplements and Life Stages: Pregnancy (Dinh dưỡng và vi chất khi mang thai)', 'https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional/'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 29 (sat-va-ky-kinh-bo-sung-the-nao-cho) -> nguong 34
+NEW_RULES31.append(('n31_phu_nu_lay_huyet_lam_goc_nghia_la_', ['huyết làm gốc', 'lấy huyết', 'câu nói', 'trà, cà phê', 'bé ngân', 'oanh', 'viên sắt', '27 mg'], 34))
+# --- can-khi-uat-ket-la-gi ---
+SRC['n31_can_khi_uat_ket_la_gi'] = [
+    ('StatPearls, NCBI Bookshelf – Physiology, Stress Reaction (Sinh lý phản ứng căng thẳng, trục HPA và cortisol)', 'https://www.ncbi.nlm.nih.gov/books/NBK541120/'),
+    ('American Psychological Association – Stress effects on the body (Tác động của căng thẳng lên các hệ cơ quan)', 'https://www.apa.org/topics/stress/body'),
+    ('Hyperarousal and sleep reactivity in insomnia: current insights (Tăng kích thích và phản ứng giấc ngủ trong mất ngủ)', 'https://pubmed.ncbi.nlm.nih.gov/30046255/'),
+    ('Zaccaro và cộng sự (2018), Frontiers in Human Neuroscience – How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing (Tổng quan về thở chậm)', 'https://pubmed.ncbi.nlm.nih.gov/30245619/'),
+    ('WHO (2025) – Social connection linked to improved health and reduced risk of early death (Báo cáo Ủy ban WHO về Kết nối xã hội)', 'https://who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO – Physical activity, fact sheet (Khuyến nghị vận động 150–300 phút mỗi tuần)', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Physical-Activity'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 10 (hit-tho-hop-box-breathing-huong-dan-chi-tiet) -> nguong 26
+NEW_RULES31.append(('n31_can_khi_uat_ket_la_gi', ['can khí uất', 'uất kết', 'trục hpa', 'duyên', 'tăng kích thích', 'can mộc khắc tỳ thổ', 'thở chậm', 'tạng can'], 26))
+# --- tra-thao-moc-va-tra-xanh-khac-nhau ---
+SRC['n31_tra_thao_moc_va_tra_xanh_khac_nhau'] = [
+    ('Mayo Clinic – Hàm lượng caffeine trong cà phê, trà, nước ngọt (bảng tra theo khẩu phần)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('EFSA (2018) – Đánh giá an toàn catechin trà xanh, liều EGCG ≥800 mg/ngày dạng bổ sung liên quan tăng men gan', 'https://www.efsa.europa.eu/en/press/news/180418'),
+    ('Hurrell và cộng sự (1999), British Journal of Nutrition – Đồ uống chứa polyphenol ức chế hấp thu sắt non-heme ở người', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Nobre và cộng sự (2008), Asia Pacific Journal of Clinical Nutrition – L-theanine trong trà và trạng thái tinh thần', 'https://pubmed.ncbi.nlm.nih.gov/18296328/'),
+    ('FDA Hoa Kỳ – Caffeine bao nhiêu là quá nhiều (khoảng 400 mg/ngày ở người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 28 (polyphenol-flavonoid-la-gi-va-co-trong-dau) -> nguong 51
+NEW_RULES31.append(('n31_tra_thao_moc_va_tra_xanh_khac_nhau', ['trà xanh', 'tisane', 'camellia sinensis', 'catechin', 'egcg', 'tanin', 'sắt non-heme', 'chị phương'], 51))
+# --- tra-thao-moc-giup-ngu-co-gay-nghien-khong ---
+SRC['n31_tra_thao_moc_giup_ngu_co_gay_nghie'] = [
+    ('FDA Hoa Kỳ (2020) – Cảnh báo đóng khung nhóm benzodiazepine: lạm dụng, nghiện, lệ thuộc thể chất, phản ứng cai', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-requiring-boxed-warning-updated-improve-safe-use-benzodiazepine-drug-class'),
+    ('FDA Hoa Kỳ (2019) – Cảnh báo đóng khung zolpidem, zaleplon, eszopiclone về hành vi phức tạp khi ngủ', 'https://www.fda.gov/drugs/drug-safety-and-availability/fda-adds-boxed-warning-risk-serious-injuries-caused-sleepwalking-certain-prescription-insomnia'),
+    ('Hasin và cộng sự (2013), American Journal of Psychiatry – Tiêu chí DSM-5 cho rối loạn sử dụng chất', 'https://ajp.psychiatryonline.org/doi/10.1176/appi.ajp.2013.12060782'),
+    ('Qaseem và cộng sự (2016), Annals of Internal Medicine – Hướng dẫn ACP: CBT-I là lựa chọn ban đầu cho mất ngủ mạn tính', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('NCCIH – Lạc tiên (passionflower): bằng chứng và an toàn', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+    ('UCL – Nghiên cứu của Lally và cộng sự: mất bao lâu để hình thành một thói quen', 'https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 32 (tra-an-than-co-gay-phu-thuoc-khong) -> nguong 38
+NEW_RULES31.append(('n31_tra_thao_moc_giup_ngu_co_gay_nghie', ['gây nghiện', 'thói quen', 'nghi thức', 'dung nạp', 'hội chứng cai', 'benzodiazepine', 'anh thịnh', 'bà lựu'], 38))
+# --- top-tra-cho-sinh-vien-mua-thi ---
+SRC['n31_top_tra_cho_sinh_vien_mua_thi'] = [
+    ('FDA Hoa Kỳ – Caffeine bao nhiêu là quá nhiều: khoảng 400 mg/ngày ở người lớn khỏe mạnh', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('NCCIH – Nước tăng lực: caffeine, đường và các lưu ý an toàn', 'https://www.nccih.nih.gov/health/energy-drinks'),
+    ('Drake và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine uống 0, 3 hoặc 6 giờ trước khi ngủ làm rối loạn giấc ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Ganio và cộng sự (2011), British Journal of Nutrition – Mất nước nhẹ làm giảm hiệu suất nhận thức và tâm trạng ở nam giới', 'https://pubmed.ncbi.nlm.nih.gov/21736786/'),
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10% tổng năng lượng ở người lớn và trẻ em', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('Đại học Pennsylvania – Ảnh hưởng của giấc ngủ đến học tập và trí nhớ', 'https://www.med.upenn.edu/csi/the-impact-of-sleep-on-learning-and-memory.html'),
+]
+# kwcount: bai nay = 46 | bai khac cao nhat = 27 (co-sinh-vien-nam-ba-va-mua-thi-thuc) -> nguong 37
+NEW_RULES31.append(('n31_top_tra_cho_sinh_vien_mua_thi', ['sinh viên mùa thi', 'nước tăng lực', 'ôn thi', 'thức trắng', 'gia huy', 'sinh tố', 'sữa chua', 'lịch uống'], 37))
+
+RULES[:0] = NEW_RULES31

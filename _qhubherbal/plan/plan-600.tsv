@@ -491,18 +491,18 @@ night	product	kind	cat	slug	title	status
 28	ngay-dau-ve	viet-lai	san-pham	tra-ngay-dau-ve-cho-sinh-vien	Trà Ngày Dâu Về cho nữ sinh viên xa nhà: tiện, ấm, dễ mang theo	done 2026-12-11
 28	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-uong-truoc-ky-kinh-may	Trà Ngày Dâu Về uống trước kỳ kinh mấy ngày	done 2026-12-11
 28	ngay-dau-ve	viet-lai	cau-chuyen	chuyen-cua-ha-va-chiec-tui-chuom	Chuyện của Hà và chiếc túi chườm hình gấu	done 2026-12-11
-28	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-mix-la-sen-vi-the-nao	Trà Lá Ổi Mix Lá Sen vị thế nào? Có chát không?	todo
-28	la-oi-mix-la-sen	moi	cau-chuyen	anh-shipper-va-bua-trua-voi-vang	Anh shipper và bữa trưa vội vàng	todo
-28	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-uong-luc-nao	Trà Dưỡng Tâm An uống lúc nào là hợp lý?	todo
-28	duong-tam-an	moi	cam-nang	qua-tang-nguoi-dang-ap-luc-cong-viec	Quà tặng người đang áp lực công việc	todo
-28	ca-gai-diep-ha-chau	moi	cam-nang	sau-tet-co-the-met-moi-phuc-hoi-trong	Sau Tết cơ thể mệt mỏi: phục hồi trong 7 ngày	todo
-28	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	co-giao-thuc-khuya-cham-bai	Cô giáo Hạnh và mùa chấm bài cuối kỳ	todo
-29	duong-nhan	moi	cam-nang	khi-huyet-hu-theo-quan-niem-phuong-dong	Khí huyết hư theo quan niệm phương Đông: những dấu hiệu thường kể	todo
-29	duong-nhan	moi	cam-nang	phu-nu-lay-huyet-lam-goc-nghia-la-gi	"""Phụ nữ lấy huyết làm gốc"" nghĩa là gì"	todo
-29	duong-nhan	moi	cam-nang	can-khi-uat-ket-la-gi	Can khí uất kết là gì? Cảm xúc và cơ thể theo phương Đông	todo
-29	xau-ho-tim-tam-sen	viet-lai	top	tra-thao-moc-va-tra-xanh-khac-nhau	Trà thảo mộc và trà xanh khác nhau thế nào?	todo
-29	xau-ho-tim-tam-sen	moi	san-pham	tra-thao-moc-giup-ngu-co-gay-nghien-khong	Trà thảo mộc giúp ngủ có gây nghiện không	todo
-29	xau-ho-tim-tam-sen	viet-lai	top	top-tra-cho-sinh-vien-mua-thi	Top 5 thức uống cho sinh viên mùa thi (thay nước tăng lực)	todo
+28	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-mix-la-sen-vi-the-nao	Trà Lá Ổi Mix Lá Sen vị thế nào? Có chát không?	done 2026-12-12
+28	la-oi-mix-la-sen	moi	cau-chuyen	anh-shipper-va-bua-trua-voi-vang	Anh shipper và bữa trưa vội vàng	done 2026-12-12
+28	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-uong-luc-nao	Trà Dưỡng Tâm An uống lúc nào là hợp lý?	done 2026-12-12
+28	duong-tam-an	moi	cam-nang	qua-tang-nguoi-dang-ap-luc-cong-viec	Quà tặng người đang áp lực công việc: chọn sao cho tinh tế	done 2026-12-12
+28	ca-gai-diep-ha-chau	moi	cam-nang	sau-tet-co-the-met-moi-phuc-hoi-trong	Sau Tết cơ thể mệt mỏi: phục hồi trong 7 ngày	done 2026-12-12
+28	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	co-giao-thuc-khuya-cham-bai	Cô giáo Hạnh và mùa chấm bài cuối kỳ	done 2026-12-12
+29	duong-nhan	moi	cam-nang	khi-huyet-hu-theo-quan-niem-phuong-dong	Khí huyết hư theo quan niệm phương Đông: những dấu hiệu thường kể	done 2026-12-12
+29	duong-nhan	moi	cam-nang	phu-nu-lay-huyet-lam-goc-nghia-la-gi	"""Phụ nữ lấy huyết làm gốc"" nghĩa là gì"	done 2026-12-12
+29	duong-nhan	moi	cam-nang	can-khi-uat-ket-la-gi	Can khí uất kết là gì? Cảm xúc và cơ thể theo phương Đông	done 2026-12-12
+29	xau-ho-tim-tam-sen	viet-lai	top	tra-thao-moc-va-tra-xanh-khac-nhau	Trà thảo mộc và trà xanh khác nhau thế nào?	done 2026-12-12
+29	xau-ho-tim-tam-sen	moi	san-pham	tra-thao-moc-giup-ngu-co-gay-nghien-khong	Trà thảo mộc buổi tối có gây nghiện không?	done 2026-12-12
+29	xau-ho-tim-tam-sen	viet-lai	top	top-tra-cho-sinh-vien-mua-thi	Top 5 thức uống cho sinh viên mùa thi (thay nước tăng lực)	done 2026-12-12
 29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-co-lam-ra-kinh-nhieu	Trà Ngày Dâu Về có làm ra kinh nhiều hơn không	todo
 29	ngay-dau-ve	viet-lai	cau-chuyen	me-va-noi-nuoc-gung-ngay-xua	Mẹ và nồi nước gừng ngày xưa	todo
 29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-khi-dang-cho-con-bu	Trà Ngày Dâu Về khi đang cho con bú được không	todo
@@ -747,7 +747,7 @@ night	product	kind	cat	slug	title	status
 42	xau-ho-tim-tam-sen	moi	thao-moc	hat-sen-la-gi	Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào	todo
 42	xau-ho-tim-tam-sen	moi	thao-moc	thao-quyet-minh-la-gi	Thảo quyết minh là gì? Hạt muồng rang và những lưu ý khi uống	todo
 42	ca-gai-diep-ha-chau	moi	thao-moc	ha-kho-thao-la-gi	Hạ khô thảo là gì? Vị thanh can trong trà thảo mộc	todo
-42	nam-vuong	moi	thao-moc	hoang-ky-la-gi	Hoàng kỳ là gì? Vị bổ khí quen thuộc và lưu ý khi dùng	todo
+42	nam-vuong	moi	thao-moc	hoang-ky-la-gi	Hoàng kỳ là gì? Vị bổ khí quen thuộc và lưu ý khi dùng	done 2026-12-12
 42	xau-ho-tim-tam-sen	moi	thao-moc	thien-ma-la-gi	Thiên ma là gì? Vị thảo mộc gắn với chứng đau đầu chóng mặt	todo
 43	la-oi-mix-la-sen	moi	thao-moc	thao-qua-la-gi	Thảo quả là gì? Gia vị phở và tác dụng ấm bụng	todo
 43	la-oi-mix-la-sen	moi	thao-moc	bi-dao-la-gi	Bí đao là gì? Nước bí đao, sự thật và lời đồn	todo
@@ -758,13 +758,13 @@ night	product	kind	cat	slug	title	status
 43	ca-gai-diep-ha-chau	moi	thao-moc	bup-giam-actiso-do-la-gi	Bụp giấm (actiso đỏ) là gì? Trà đỏ chua dịu và lưu ý huyết áp	todo
 43	ca-gai-diep-ha-chau	moi	thao-moc	hoa-hoe-la-gi	Hoa hòe là gì? Nụ hoa vàng, rutin và cách pha trà	todo
 43	ca-gai-diep-ha-chau	moi	thao-moc	re-tranh-la-gi	Rễ tranh là gì? Bạch mao căn trong nước mát ngày hè	todo
-43	nam-vuong	moi	thao-moc	tun-khun-la-gi	Tứn khửn là gì? Cây thuốc của người Thái và những điều cần biết	todo
-43	nam-vuong	moi	thao-moc	rau-meo-la-gi	Râu mèo là gì? Trà lợi tiểu dân gian và giới hạn của bằng chứng	todo
+43	nam-vuong	moi	thao-moc	tun-khun-la-gi	Tứn khửn là gì? Cây thuốc của người Thái và những điều cần biết	done 2026-12-12
+43	nam-vuong	moi	thao-moc	rau-meo-la-gi	Râu mèo là gì? Trà lợi tiểu dân gian và giới hạn của bằng chứng	done 2026-12-12
 43	xau-ho-tim-tam-sen	moi	thao-moc	cau-dang-la-gi	Câu đằng là gì? Móc câu trong thảo mộc bình can, an thần	todo
 43	xau-ho-tim-tam-sen	moi	thao-moc	da-giao-dang-la-gi	Dạ giao đằng là gì? Dây hà thủ ô và giấc ngủ theo quan niệm xưa	todo
 43	ngay-dau-ve	moi	thao-moc	hong-hoa-la-gi	Hồng hoa là gì? Vị hoạt huyết mạnh và ai tuyệt đối không dùng	todo
 43	ngay-dau-ve	moi	thao-moc	dao-nhan-la-gi	Đào nhân là gì? Nhân hạt đào trong thảo mộc và cảnh báo an toàn	todo
-43	nam-vuong	moi	thao-moc	chuoi-hot-rung-la-gi	Chuối hột rừng là gì? Hạt chuối trong nước uống dân gian	todo
+43	nam-vuong	moi	thao-moc	chuoi-hot-rung-la-gi	Chuối hột rừng là gì? Hạt chuối trong nước uống dân gian	done 2026-12-12
 43	xau-ho-tim-tam-sen	moi	thao-moc	bach-hop-la-gi	Bách hợp là gì? Củ hoa loa kèn trong món ăn dưỡng tâm	todo
 43	ngay-dau-ve	moi	thao-moc	que-la-gi	Quế là gì? Quế chi, nhục quế và lượng dùng an toàn	todo
 44	duong-tam-an	moi	thao-moc	kha-tu-la-gi	Kha tử là gì? Quả chát trong kinh nghiệm giữ giọng	todo
@@ -773,8 +773,8 @@ night	product	kind	cat	slug	title	status
 44	ca-gai-diep-ha-chau	moi	thao-moc	xuyen-tam-lien-la-gi	Xuyên tâm liên là gì? Vị đắng nổi tiếng và ai không nên dùng	todo
 44	ca-gai-diep-ha-chau	moi	thao-moc	nghe-vang-la-gi	Nghệ vàng là gì? Curcumin, gan và những lời đồn cần kiểm chứng	todo
 44	ca-gai-diep-ha-chau	moi	thao-moc	tra-xanh-la-gi	Trà xanh là gì? Catechin, caffeine và cách uống không hại gan	todo
-44	nam-vuong	moi	thao-moc	co-xuoc-la-gi	Cỏ xước là gì? Ngưu tất nam và kinh nghiệm dùng cho gối mỏi	todo
-44	nam-vuong	moi	thao-moc	day-dau-xuong-la-gi	Dây đau xương là gì? Kinh nghiệm dân gian và lưu ý an toàn	todo
+44	nam-vuong	moi	thao-moc	co-xuoc-la-gi	Cỏ xước là gì? Ngưu tất nam và kinh nghiệm dùng cho gối mỏi	done 2026-12-12
+44	nam-vuong	moi	thao-moc	day-dau-xuong-la-gi	Dây đau xương là gì? Kinh nghiệm dân gian và lưu ý an toàn	done 2026-12-12
 44	nam-vuong	moi	thao-moc	tho-phuc-linh-la-gi	Thổ phục linh là gì? Củ khúc khắc trong nước uống thảo mộc	todo
 44	xau-ho-tim-tam-sen	moi	thao-moc	co-roi-ngua-la-gi	Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối	todo
 44	xau-ho-tim-tam-sen	moi	thao-moc	mach-mon-la-gi	Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm	todo

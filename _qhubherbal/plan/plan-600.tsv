@@ -503,20 +503,20 @@ night	product	kind	cat	slug	title	status
 29	xau-ho-tim-tam-sen	viet-lai	top	tra-thao-moc-va-tra-xanh-khac-nhau	Trà thảo mộc và trà xanh khác nhau thế nào?	done 2026-12-12
 29	xau-ho-tim-tam-sen	moi	san-pham	tra-thao-moc-giup-ngu-co-gay-nghien-khong	Trà thảo mộc buổi tối có gây nghiện không?	done 2026-12-12
 29	xau-ho-tim-tam-sen	viet-lai	top	top-tra-cho-sinh-vien-mua-thi	Top 5 thức uống cho sinh viên mùa thi (thay nước tăng lực)	done 2026-12-12
-29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-co-lam-ra-kinh-nhieu	Trà Ngày Dâu Về có làm ra kinh nhiều hơn không	todo
-29	ngay-dau-ve	viet-lai	cau-chuyen	me-va-noi-nuoc-gung-ngay-xua	Mẹ và nồi nước gừng ngày xưa	todo
-29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-khi-dang-cho-con-bu	Trà Ngày Dâu Về khi đang cho con bú được không	todo
-29	la-oi-mix-la-sen	viet-lai	san-pham	thay-nuoc-ngot-bang-tra-thao-moc	Thay nước ngọt, trà sữa bằng trà thảo mộc: 21 ngày thay đổi thói quen	todo
-29	la-oi-mix-la-sen	moi	cau-chuyen	gia-dinh-ba-the-he-va-bua-com-chung	Gia đình ba thế hệ và bữa cơm chung	todo
-29	la-oi-mix-la-sen	viet-lai	san-pham	qua-tet-tra-thao-moc-cho-ca-gia-dinh	Quà Tết trà thảo mộc cho cả gia đình: chọn thế nào cho ý nghĩa	todo
-29	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-co-gay-buon-ngu-khong	Uống Trà Dưỡng Tâm An ban ngày có gây buồn ngủ không?	todo
-29	duong-tam-an	moi	cam-nang	goc-thu-gian-tai-ban-lam-viec	Góc thư giãn tại bàn làm việc	todo
-29	ca-gai-diep-ha-chau	moi	cam-nang	uong-tra-ca-gai-leo-khi-dang-uong-thuoc	Uống trà cà gai leo khi đang uống thuốc tây được không	todo
-29	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	vo-chong-tre-thoi-quen-buoi-sang	Vợ chồng trẻ và thói quen 10 phút buổi sáng	todo
+29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-co-lam-ra-kinh-nhieu	Trà Ngày Dâu Về có làm ra kinh nhiều hơn không	done 2026-12-13
+29	ngay-dau-ve	viet-lai	cau-chuyen	me-va-noi-nuoc-gung-ngay-xua	Mẹ và nồi nước gừng ngày xưa	done 2026-12-13
+29	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-khi-dang-cho-con-bu	Trà Ngày Dâu Về khi đang cho con bú được không	done 2026-12-13
+29	la-oi-mix-la-sen	viet-lai	san-pham	thay-nuoc-ngot-bang-tra-thao-moc	Thay nước ngọt, trà sữa bằng trà thảo mộc: 21 ngày thay đổi thói quen	done 2026-12-13
+29	la-oi-mix-la-sen	moi	cau-chuyen	gia-dinh-ba-the-he-va-bua-com-chung	Gia đình ba thế hệ và bữa cơm chung	done 2026-12-13
+29	la-oi-mix-la-sen	viet-lai	san-pham	qua-tet-tra-thao-moc-cho-ca-gia-dinh	Quà Tết trà thảo mộc cho cả gia đình: chọn thế nào cho ý nghĩa	done 2026-12-13
+29	duong-tam-an	viet-lai	san-pham	tra-duong-tam-an-co-gay-buon-ngu-khong	Uống Trà Dưỡng Tâm An ban ngày có gây buồn ngủ không?	done 2026-12-13
+29	duong-tam-an	moi	cam-nang	goc-thu-gian-tai-ban-lam-viec	Góc thư giãn tại bàn làm việc	done 2026-12-13
+29	ca-gai-diep-ha-chau	moi	cam-nang	uong-tra-ca-gai-leo-khi-dang-uong-thuoc	Uống trà cà gai leo khi đang uống thuốc tây được không	done 2026-12-13
+29	ca-gai-diep-ha-chau	viet-lai	cau-chuyen	vo-chong-tre-thoi-quen-buoi-sang	Vợ chồng trẻ và thói quen 10 phút buổi sáng	done 2026-12-13
 29	nam-vuong	viet-lai	cau-chuyen	chang-re-va-qua-bieu-bo-vo	Chàng rể và món quà biếu bố vợ lần đầu ra mắt	done 2026-12-04
 29	nam-vuong	moi	san-pham	tra-nam-vuong-co-nong-khong-nguoi-nong-trong	Trà Nam Vương có nóng không, người nóng trong uống được không	done 2026-12-05
-30	duong-nhan	moi	cam-nang	duong-nhan-theo-quan-niem-phuong-dong	Dưỡng nhan theo quan niệm phương Đông: ăn, ngủ và giữ tâm	todo
-30	duong-nhan	moi	cam-nang	che-duong-nhan-la-gi	Chè dưỡng nhan là gì? Thành phần, cách nấu và lưu ý đường	todo
+30	duong-nhan	moi	cam-nang	duong-nhan-theo-quan-niem-phuong-dong	Dưỡng nhan theo quan niệm phương Đông: ăn, ngủ và giữ tâm	done 2026-12-13
+30	duong-nhan	moi	cam-nang	che-duong-nhan-la-gi	Chè dưỡng nhan là gì? Thành phần, cách nấu và lưu ý đường	done 2026-12-13
 30	ngay-dau-ve	viet-lai	cau-chuyen	co-giao-tre-va-tiet-hoc-ngay-dau	Cô giáo trẻ và tiết học vào ngày đầu tiên của kỳ	todo
 30	ngay-dau-ve	moi	san-pham	tra-ngay-dau-ve-cho-nguoi-dat-vong-tranh	Trà Ngày Dâu Về cho người đặt vòng tránh thai	todo
 30	ngay-dau-ve	viet-lai	cau-chuyen	chi-gai-va-em-gai-tuoi-day-thi	Chị gái và cô em tuổi mới lớn: những điều chị muốn nói	todo
@@ -775,7 +775,7 @@ night	product	kind	cat	slug	title	status
 44	ca-gai-diep-ha-chau	moi	thao-moc	tra-xanh-la-gi	Trà xanh là gì? Catechin, caffeine và cách uống không hại gan	todo
 44	nam-vuong	moi	thao-moc	co-xuoc-la-gi	Cỏ xước là gì? Ngưu tất nam và kinh nghiệm dùng cho gối mỏi	done 2026-12-12
 44	nam-vuong	moi	thao-moc	day-dau-xuong-la-gi	Dây đau xương là gì? Kinh nghiệm dân gian và lưu ý an toàn	done 2026-12-12
-44	nam-vuong	moi	thao-moc	tho-phuc-linh-la-gi	Thổ phục linh là gì? Củ khúc khắc trong nước uống thảo mộc	todo
+44	nam-vuong	moi	thao-moc	tho-phuc-linh-la-gi	Thổ phục linh là gì? Củ khúc khắc trong nước uống thảo mộc	done 2026-12-13
 44	xau-ho-tim-tam-sen	moi	thao-moc	co-roi-ngua-la-gi	Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối	todo
 44	xau-ho-tim-tam-sen	moi	thao-moc	mach-mon-la-gi	Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm	todo
 44	ngay-dau-ve	moi	thao-moc	duong-nau-co-tot-hon-duong-trang	Đường nâu có tốt hơn đường trắng? Sự thật cho ngày ấy	todo
@@ -788,9 +788,9 @@ night	product	kind	cat	slug	title	status
 45	ca-gai-diep-ha-chau	moi	thao-moc	tra-shan-tuyet-la-gi	Trà Shan tuyết là gì? Chè cổ thụ vùng cao và hương vị riêng	todo
 45	ca-gai-diep-ha-chau	moi	thao-moc	bach-tra-la-gi	Bạch trà là gì? Trà trắng ít chế biến và điều cần biết	todo
 45	ca-gai-diep-ha-chau	moi	thao-moc	matcha-la-gi	Matcha là gì? Bột trà xanh, caffeine và ai nên hạn chế	todo
-45	nam-vuong	moi	thao-moc	hy-thiem-la-gi	Hy thiêm là gì? Cây cỏ dại trong bài thuốc gân cốt dân gian	todo
-45	nam-vuong	moi	thao-moc	la-lot-la-gi	Lá lốt là gì? Rau thơm ấm và kinh nghiệm cho người hay nhức mỏi	todo
-45	nam-vuong	moi	thao-moc	tang-ky-sinh-la-gi	Tang ký sinh là gì? Tầm gửi cây dâu và cách nhận biết	todo
+45	nam-vuong	moi	thao-moc	hy-thiem-la-gi	Hy thiêm là gì? Cây cỏ dại trong bài thuốc gân cốt dân gian	done 2026-12-13
+45	nam-vuong	moi	thao-moc	la-lot-la-gi	Lá lốt là gì? Rau thơm ấm và kinh nghiệm cho người hay nhức mỏi	done 2026-12-13
+45	nam-vuong	moi	thao-moc	tang-ky-sinh-la-gi	Tang ký sinh là gì? Tầm gửi cây dâu và cách nhận biết	done 2026-12-13
 45	xau-ho-tim-tam-sen	moi	thao-moc	tra-uop-sen-tay-ho-la-gi	Trà ướp sen Tây Hồ là gì? Thú chơi trà và chuyện uống buổi tối	todo
 45	xau-ho-tim-tam-sen	moi	thao-moc	tra-o-long-co-gay-mat-ngu-khong	Trà ô long có gây mất ngủ không? Caffeine và cách uống hợp lý	todo
 45	xau-ho-tim-tam-sen	moi	thao-moc	hong-tra-la-gi	Hồng trà là gì? Trà đen, caffeine và giờ uống phù hợp	todo
@@ -803,8 +803,8 @@ night	product	kind	cat	slug	title	status
 45	la-oi-mix-la-sen	moi	thao-moc	nu-voi-la-gi	Nụ vối là gì? Nước vối của người Hà Nội và chuyện tiêu hóa	todo
 45	duong-tam-an	moi	thao-moc	quat-tac-la-gi	Quất (tắc) là gì? Nước tắc mật ong ngày se lạnh	todo
 45	ngay-dau-ve	moi	thao-moc	qua-dau-tam-la-gi	Quả dâu tằm là gì? Tang thầm, sắt và màu tím của mùa hè	todo
-46	nam-vuong	moi	thao-moc	doc-hoat-la-gi	Độc hoạt là gì? Vị thảo mộc gân cốt và ai cần thận trọng	todo
-46	nam-vuong	moi	thao-moc	vung-den-la-gi	Vừng đen là gì? Mè đen trong bữa ăn bồi bổ của người Việt	todo
+46	nam-vuong	moi	thao-moc	doc-hoat-la-gi	Độc hoạt là gì? Vị thảo mộc gân cốt và ai cần thận trọng	done 2026-12-13
+46	nam-vuong	moi	thao-moc	vung-den-la-gi	Vừng đen là gì? Mè đen trong bữa ăn bồi bổ của người Việt	done 2026-12-13
 46	xau-ho-tim-tam-sen	moi	thao-moc	tra-pho-nhi-la-gi	Trà Phổ Nhĩ là gì? Trà lên men lâu năm và những điều cần biết	todo
 46	xau-ho-tim-tam-sen	moi	thao-moc	tra-rooibos-la-gi	Trà rooibos là gì? Hồng trà Nam Phi không caffeine	todo
 46	ngay-dau-ve	moi	thao-moc	nhua-dao-la-gi	Nhựa đào là gì? Đào giao trong chè dưỡng nhan và lưu ý	todo

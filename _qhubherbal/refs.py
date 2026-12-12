@@ -5766,3 +5766,231 @@ SRC['n31_top_tra_cho_sinh_vien_mua_thi'] = [
 NEW_RULES31.append(('n31_top_tra_cho_sinh_vien_mua_thi', ['sinh viên mùa thi', 'nước tăng lực', 'ôn thi', 'thức trắng', 'gia huy', 'sinh tố', 'sữa chua', 'lịch uống'], 37))
 
 RULES[:0] = NEW_RULES31
+
+
+# Đêm 32 (13/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES32 = []
+# --- tho-phuc-linh-la-gi ---
+SRC['n32_tho_phuc_linh_la_gi'] = [
+    ('Heliyon (2024) – Advances in the chemical constituents, pharmacological activity, and clinical application of Smilacis Glabrae Rhizoma (tổng quan thành phần, dược lý, Q-marker của thổ phục linh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11031832/'),
+    ('Hong Kong Chinese Materia Medica Standards, tập 4 – Smilacis Glabrae Rhizoma (chuyên luận tiêu chuẩn dược liệu thổ phục linh)', 'https://cmro.gov.hk/hkcmms/vol4/pdf_e/Smilacis_Glabrae_Rhizoma_v4_e.pdf'),
+    ('Memorial Sloan Kettering Cancer Center – About Herbs: Smilax glabra (tổng hợp công dụng truyền miệng và bằng chứng)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/smilax-glabra'),
+    ('The anti-hyperuricemic effect of four astilbin stereoisomers in Smilax glabra on hyperuricemic mice (nghiên cứu astilbin trên chuột)', 'https://agris.fao.org/search/zh/records/65de44e96eef00c2cea023a4'),
+    ('Anti-hyperuricemic and nephroprotective effects of Smilax china L. (nghiên cứu trên động vật ở loài khác cùng chi)', 'https://pubmed.ncbi.nlm.nih.gov/21420478/'),
+    ('Chinese Pharmaceutical Journal – High-Performance Liquid Chromatography Fingerprint Analysis of Smilacis Glabrae Rhizoma and Its Adulterants (phân biệt hàng trộn lẫn)', 'https://search.bvsalud.org/gim/resource/en/wpr-858669'),
+    ('NCCIH (NIH) – Herb-Drug Interactions: What the Science Says (tương tác thảo mộc – thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+]
+# kwcount: bai nay = 83 | bai khac cao nhat = 12 (huong-thom-va-cam-xuc) -> nguong 48
+NEW_RULES32.append(('n32_tho_phuc_linh_la_gi', ['thổ phục linh', 'khúc khắc', 'smilax', 'astilbin', 'anh thịnh', 'chị hạnh', 'phục linh'], 48))
+
+# --- hy-thiem-la-gi ---
+SRC['n32_hy_thiem_la_gi'] = [
+    ('BMC Complementary Medicine and Therapies (2020) – Twenty-four-week oral dosing toxicities of Herba Siegesbeckiae in rats (độc tính dài ngày trên chuột)', 'https://link.springer.com/article/10.1186/s12906-020-03137-6'),
+    ('Kirenol: A promising bioactive metabolite from Siegesbeckia species: A detailed review (tổng quan về kirenol)', 'https://bohrium.dp.tech/paper/arxiv/22701289'),
+    ('Cosmetic Ingredient Review – Sigesbeckia Orientalis Extract (hồ sơ đánh giá an toàn khi dùng trong mỹ phẩm)', 'https://www.cir-safety.org/sites/default/files/Sigesbeckia Orientalis Extract.pdf'),
+    ('PROSEA (Pl@ntUse) – Sigesbeckia orientalis (mô tả thực vật và cách dùng ở Đông Nam Á)', 'https://uses.plantnet-project.org/en/Sigesbeckia_orientalis_(PROSEA)'),
+    ('USDA – Phytochemical and Ethnobotanical Databases: Siegesbeckia orientalis (cơ sở dữ liệu thực vật)', 'https://phytochem.nal.usda.gov/plant-siegesbeckia-orientalis?page=0%2C0'),
+    ('NCCIH (NIH) – Herb-Drug Interactions: What the Science Says (tương tác thảo mộc – thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 6 (hoa-cuc-vang-va-hoa-cuc-la-ma-khac) -> nguong 29
+NEW_RULES32.append(('n32_hy_thiem_la_gi', ['hy thiêm', 'siegesbeckia', 'sigesbeckia', 'kirenol', 'ông tư', 'anh khang', 'cỏ dính'], 29))
+
+# --- la-lot-la-gi ---
+SRC['n32_la_lot_la_gi'] = [
+    ('In vivo anti-nociceptive and anti-inflammatory activities of the aqueous extract of the leaves of Piper sarmentosum (nghiên cứu dịch chiết lá trên động vật)', 'https://pubmed.ncbi.nlm.nih.gov/20035852/'),
+    ('Piper sarmentosum Roxb.: A review on its botany, traditional uses, phytochemistry, and pharmacological activities (tổng quan về cây lá lốt)', 'https://link.springer.com/10.1007/s11101-024-09930-2'),
+    ('NSW Department of Primary Industries – La lot (Piper sarmentosum) (hướng dẫn trồng rau châu Á)', 'https://www.dpi.nsw.gov.au/agriculture/horticulture/vegetables/commodity-growing-guides/asian-vegetables/g-l/la-lot-empiper-sarmentosumem'),
+    ('National Kidney Foundation – Kidney Stone Diet Plan and Prevention (chế độ ăn phòng sỏi thận)', 'https://www.kidney.org/kidney-topics/kidney-stone-diet-plan-and-prevention'),
+    ('A*STAR – Assessment of oxalates and phytic acid contents in Asian green leafy vegetables: Dietary recommendations (oxalat trong rau lá châu Á)', 'https://oar.a-star.edu.sg/communities-collections/articles/19334'),
+    ('Field Museum – Piperaceae: Piper lolot C. DC. (mẫu thực vật lá lốt)', 'https://mpol.fieldmuseum.org/piperaceae-piper-lolot-c-dc'),
+]
+# kwcount: bai nay = 104 | bai khac cao nhat = 33 (ngam-chan-thao-duoc-cho-nam-gioi-cach-lam) -> nguong 69
+NEW_RULES32.append(('n32_la_lot_la_gi', ['lá lốt', 'piper', 'sarmentosum', 'chị hà', 'anh tuấn', 'oxalat', 'ngâm chân'], 69))
+
+# --- tang-ky-sinh-la-gi ---
+SRC['n32_tang_ky_sinh_la_gi'] = [
+    ('Chinese Medicine (2022) – Taxillus chinensis (DC.) Danser: a comprehensive review on botany, traditional uses, phytochemistry, pharmacology, and toxicology (tổng quan về tang ký sinh)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9730624'),
+    ('NCCIH/NIH – European Mistletoe (thông tin về tầm gửi châu Âu Viscum album và độc tính)', 'https://www.nccih.nih.gov/health/european-mistletoe?nav=govd'),
+    ('National Cancer Institute – Mistletoe Extracts (PDQ®), Health Professional Version (chiết xuất tầm gửi châu Âu)', 'https://www.cancer.gov/about-cancer/treatment/cam/hp/mistletoe-pdq'),
+    ('BMJ Open (2016) – Tổng quan hệ thống về bài thuốc Độc hoạt tang ký sinh thang trong thoái hóa khớp gối', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4716222'),
+    ('WHO (2004) – Hướng dẫn an toàn thuốc thảo dược (UN News: safety and sustainability guidelines for herbal medicines)', 'https://news.un.org/en/story/2004/02/93542'),
+]
+# kwcount: bai nay = 108 | bai khac cao nhat = 18 (ba-noi-va-noi-che-tao-do-ky-tu) -> nguong 63
+NEW_RULES32.append(('n32_tang_ky_sinh_la_gi', ['tang ký sinh', 'tầm gửi', 'cây chủ', 'taxillus', 'khang', 'ông tấn', 'viscum'], 63))
+
+# --- doc-hoat-la-gi ---
+SRC['n32_doc_hoat_la_gi'] = [
+    ('Frontiers in Pharmacology (2020) – Traditional Chinese Medicine of Angelicae Pubescentis Radix: A Review of Phytochemistry, Pharmacology and Pharmacokinetics (tổng quan về độc hoạt)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7094754/'),
+    ('Tổng quan (2020) – A Review of the Botany, Traditional Use, Phytochemistry, Analytical Methods, Pharmacological Effects, and Toxicity of Angelicae Pubescentis Radix (thực vật, thành phần, độc tính)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7422009/'),
+    ('BMJ Open (2016) – Tổng quan hệ thống về bài thuốc Độc hoạt tang ký sinh thang trong thoái hóa khớp gối', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4716222'),
+    ('PubMed – Furanocoumarins in celery and parsnips: method and multiyear Canadian survey (furanocoumarin trong cây họ Hoa tán)', 'https://pubmed.ncbi.nlm.nih.gov/11501915/'),
+    ('MedlinePlus – Dong quai (vị cùng chi Angelica: lưu ý tương tác thuốc chống đông)', 'https://medlineplus.gov/druginfo/natural/936.html'),
+]
+# kwcount: bai nay = 77 | bai khac cao nhat = 8 (bo-toi-va-chai-ruou-thuoc) -> nguong 43
+NEW_RULES32.append(('n32_doc_hoat_la_gi', ['độc hoạt', 'furanocoumarin', 'angelica', 'nhạy cảm ánh sáng', 'thịnh', 'osthole', 'columbianadin'], 43))
+
+# --- vung-den-la-gi ---
+SRC['n32_vung_den_la_gi'] = [
+    ('USDA FoodData Central – Seeds, sesame seeds, whole, dried (bảng thành phần dinh dưỡng hạt vừng nguyên vỏ; bản in MyFoodData từ dữ liệu USDA)', 'https://tools.myfooddata.com/print/170150/oz'),
+    ('FDA – FASTER Act: Sesame Is the Ninth Major Food Allergen (vừng là chất gây dị ứng chính thứ 9)', 'https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen'),
+    ('FDA – For People Allergic to Sesame: Food Labels Now Must List Sesame as an Allergen (ghi nhãn vừng từ 01/01/2023)', 'https://www.fda.gov/consumers/consumer-updates/allergic-sesame-food-labels-now-must-list-sesame-allergen'),
+    ('FARE – Sesame Allergy (dị ứng vừng: triệu chứng, cách tránh)', 'https://www.foodallergy.org/common-allergens/sesame'),
+    ('Tổng quan (2021) – Lignans of Sesame (Sesamum indicum L.): A Comprehensive Review (sesamin, sesamolin)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7914952/'),
+    ('Nutrition Journal (2011) – Antihypertensive and antioxidant effects of dietary black sesame meal in pre-hypertensive humans (thử nghiệm bột vừng đen)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3173298/'),
+]
+# kwcount: bai nay = 160 | bai khac cao nhat = 5 (thuc-pham-giau-chat-chong-oxy-hoa-trong-bua) -> nguong 83
+NEW_RULES32.append(('n32_vung_den_la_gi', ['vừng đen', 'mè đen', 'vừng', 'sesamin', 'anh sơn', 'dị ứng vừng', 'muối vừng'], 83))
+
+# --- uong-tra-ca-gai-leo-khi-dang-uong-thuoc ---
+SRC['n32_uong_tra_ca_gai_leo_khi_dang_uong_thuoc'] = [
+    ('NCCIH – Herb-Drug Interactions: What the Science Says (tương tác thảo dược – thuốc, NIH)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('Cho HJ, Yoon IS (2015), Evid Based Complement Alternat Med – Pharmacokinetic Interactions of Herbs with Cytochrome P450 and P-Glycoprotein (tổng quan tương tác qua CYP450, P-gp)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4302358'),
+    ('Dürr D và cs. (2000), PubMed – St John\'s Wort induces intestinal P-glycoprotein/MDR1 and intestinal and hepatic CYP3A4 (cỏ St. John kích hoạt P-gp, CYP3A4)', 'https://pubmed.ncbi.nlm.nih.gov/11180019/'),
+    ('Taesotikul T và cs. (2011), Drug Metabolism and Pharmacokinetics – Inhibitory effects of Phyllanthus amarus and its major lignans on human microsomal cytochrome P450 activities (diệp hạ châu và men CYP450, in vitro)', 'https://www.jstage.jst.go.jp/article/dmpk/26/2/26_DMPK-10-RG-107/_article/-char/en'),
+    ('Journal of Ethnopharmacology, PubMed – Interaction of Phyllanthus amarus extract and its lignans with human xenobiotic receptors, drug metabolizing enzymes and drug transporters (diệp hạ châu với men và chất vận chuyển thuốc)', 'https://pubmed.ncbi.nlm.nih.gov/39571700/'),
+    ('StatPearls, NCBI Bookshelf – Warfarin Drug Interactions (tương tác của warfarin)', 'https://www.ncbi.nlm.nih.gov/books/NBK441964/'),
+    ('FDA – Mixing Medications and Dietary Supplements Can Endanger Your Health (kết hợp thuốc và sản phẩm bổ sung)', 'https://www.fda.gov/consumers/consumer-updates/mixing-medications-and-dietary-supplements-can-endanger-your-health'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 28 (diep-ha-chau-trong-nghien-cuu-hien-dai-bang) -> nguong 35
+NEW_RULES32.append(('n32_uong_tra_ca_gai_leo_khi_dang_uong_thuoc', ['cyp450', 'p-gp', 'chú phúc', 'danh sách thuốc', 'phyllanthus', 'hộp trà', 'dược sĩ'], 35))
+
+# --- vo-chong-tre-thoi-quen-buoi-sang ---
+SRC['n32_vo_chong_tre_thoi_quen_buoi_sang'] = [
+    ('Watson NF và cs. (2015), Journal of Clinical Sleep Medicine – Recommended Amount of Sleep for a Healthy Adult: AASM/SRS joint consensus (người trưởng thành nên ngủ từ 7 giờ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('NIGMS (NIH) – Circadian Rhythms fact sheet (nhịp sinh học và đồng hồ trung tâm)', 'https://nigms.nih.gov/education/fact-sheets/Pages/Circadian-Rhythms.aspx'),
+    ('EFSA (2010) – EFSA sets European dietary reference values for nutrient intakes (khuyến nghị lượng nước 2,0 L nữ, 2,5 L nam)', 'https://www.efsa.europa.eu/en/press/news/nda100326'),
+    ('Ganio MS và cs. (2011), British Journal of Nutrition – Mild dehydration impairs cognitive performance and mood of men (mất nước nhẹ và nhận thức, tâm trạng)', 'https://pubmed.ncbi.nlm.nih.gov/21736786/'),
+    ('Bi H và cs. (2015), Public Health Nutrition – Breakfast skipping and the risk of type 2 diabetes: a meta-analysis of observational studies (bỏ bữa sáng và đái tháo đường type 2)', 'https://pubmed.ncbi.nlm.nih.gov/25686619/'),
+    ('WHO (2020) – Every move counts towards better health: hướng dẫn hoạt động thể lực 150–300 phút/tuần', 'https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who'),
+    ('WHO (2023) – No level of alcohol consumption is safe for our health (không có mức uống rượu nào an toàn)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+]
+# kwcount: bai nay = 61 | bai khac cao nhat = 29 (bua-sang-du-chat-cho-phu-nu-van-phong) -> nguong 45
+NEW_RULES32.append(('n32_vo_chong_tre_thoi_quen_buoi_sang', ['10 phút', 'ban công', 'nam và thảo', 'bữa sáng', 'cốc nước', 'thói quen buổi sáng', 'tiếp khách'], 45))
+
+# --- goc-thu-gian-tai-ban-lam-viec ---
+SRC['n32_goc_thu_gian_tai_ban_lam_viec'] = [
+    ('OSHA – Computer Workstations eTool: Monitors (hướng dẫn vị trí, khoảng cách màn hình và chói lóa)', 'https://www.osha.gov/etools/computer-workstations/components/monitors'),
+    ('American Academy of Ophthalmology – Tips to avoid dry, strained eyes from screen time (quy tắc 20-20-20, chớp mắt ít khi nhìn màn hình)', 'https://aao.org/newsroom/news-releases/detail/protect-your-eyes-from-too-much-screen-time'),
+    ('Talens-Estarelles C. và cs. (2023), Contact Lens and Anterior Eye – Testing the 20-20-20 rule (thử nghiệm quy tắc 20-20-20 với mỏi mắt kỹ thuật số, khô mắt)', 'https://pubmed.ncbi.nlm.nih.gov/35963776/'),
+    ('Bull F.C. và cs. (2020), British Journal of Sports Medicine – WHO 2020 guidelines on physical activity and sedentary behaviour (hướng dẫn hoạt động thể lực và hành vi tĩnh tại của WHO)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/'),
+    ('Diaz K.M. và cs. (2017), Annals of Internal Medicine – Patterns of sedentary behavior and mortality (quãng ngồi liền mạch và nguy cơ tử vong)', 'https://pubmed.ncbi.nlm.nih.gov/28892811/'),
+    ('Albulescu P. và cs. (2022), PLOS ONE – "Give me a break!" Meta-analysis on micro-breaks (phân tích gộp về nghỉ giải lao vi mô)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/'),
+    ('Zaccaro A. và cs. (2018), Frontiers in Human Neuroscience – Systematic review on slow breathing (tổng quan về thở chậm)', 'https://pubmed.ncbi.nlm.nih.gov/30245619/'),
+]
+# kwcount: bai nay = 68 | bai khac cao nhat = 40 (cung-vai-gay-dan-van-phong) -> nguong 54
+NEW_RULES32.append(('n32_goc_thu_gian_tai_ban_lam_viec', ['chị diệp', '20-20-20', 'nghỉ vi mô', 'màn hình', 'osha', 'cây xanh', 'thở chậm', 'tư thế'], 54))
+
+# --- tra-duong-tam-an-co-gay-buon-ngu-khong ---
+SRC['n32_tra_duong_tam_an_co_gay_buon_ngu_khong'] = [
+    ('NCCIH (NIH) – Passionflower: Usefulness and Safety (lạc tiên châu Âu: bằng chứng và an toàn, có thể gây buồn ngủ, chóng mặt)', 'https://www.nccih.nih.gov/health/passionflower'),
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety (hoa cúc chamomile: bằng chứng và nguy cơ dị ứng)', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('Monk T.H. (2005), Chronobiology International – The post-lunch dip in performance (vùng trũng tỉnh táo đầu giờ chiều)', 'https://pubmed.ncbi.nlm.nih.gov/15892914/'),
+    ('CDC (2016) – 1 in 3 adults don\'t get enough sleep (khuyến nghị ngủ từ 7 giờ trở lên)', 'https://archive.cdc.gov/www_cdc_gov/media/releases/2016/p0215-enough-sleep.html'),
+    ('CDC (2013), MMWR – Drowsy driving among adults (1/24 người trưởng thành từng ngủ gật khi lái xe trong 30 ngày)', 'https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6151a1.htm'),
+    ('NIDDK (NIH) – Hypothyroidism (Underactive Thyroid) (triệu chứng suy giáp, có mệt mỏi)', 'https://www.niddk.nih.gov/health-information/endocrine-diseases/hypothyroidism'),
+    ('NHS – Excessive daytime sleepiness (hypersomnia) (buồn ngủ quá mức ban ngày: nguyên nhân, khi nào đi khám)', 'https://www.nhs.uk/conditions/excessive-daytime-sleepiness-hypersomnia/'),
+]
+# kwcount: bai nay = 33 | bai khac cao nhat = 23 (khi-huyet-hu-theo-quan-niem-phuong-dong) -> nguong 28
+NEW_RULES32.append(('n32_tra_duong_tam_an_co_gay_buon_ngu_khong', ['anh nam', 'post-lunch dip', 'vùng trũng', 'suy giáp', 'thiếu sắt', 'ngủ gật', 'ban ngày', 'nhân viên kinh doanh'], 28))
+
+# --- gia-dinh-ba-the-he-va-bua-com-chung ---
+SRC['n32_gia_dinh_ba_the_he_va_bua_com_chung'] = [
+    ('Hammons AJ, Fiese BH (2011), Pediatrics – Is frequency of shared family meals related to the nutritional health of children and adolescents? (phân tích tổng hợp về bữa ăn gia đình và dinh dưỡng của trẻ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3387875'),
+    ('Tổ chức Y tế Thế giới (WHO) – Salt reduction (khuyến nghị dưới 5 g muối/ngày cho người trưởng thành)', 'https://www.who.int/news-room/fact-sheets/detail/salt-reduction'),
+    ('Tổ chức Y tế Thế giới (WHO) – Healthy diet (ít nhất 400 g rau quả mỗi ngày, hạn chế muối, đường)', 'https://www.who.int/news-room/fact-sheets/detail/healthy-diet'),
+    ('Bộ Y tế, Cục Y tế dự phòng (2015) – Báo cáo điều tra quốc gia yếu tố nguy cơ bệnh không lây nhiễm STEPS Việt Nam 2015 (lượng muối tiêu thụ của người trưởng thành)', 'https://cdn.who.int/media/docs/default-source/ncds/ncd-surveillance/data-reporting/viet-nam/steps/vietnam-2015-steps-report.pdf?sfvrsn=547961b6_2&download=true'),
+    ('Bauer J và cộng sự (2013), J Am Med Dir Assoc – Khuyến nghị lượng đạm tối ưu cho người cao tuổi của nhóm PROT-AGE', 'https://www.pubmed.gov/23867520/'),
+    ('BMC Psychiatry (2024) – Ăn một mình, sự thay đổi thói quen ăn một mình và triệu chứng trầm cảm ở người trung niên, cao tuổi Trung Quốc (hai bộ dữ liệu quốc gia)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11186271/'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 18 (chat-xo-hoa-tan-va-khong-hoa-tan) -> nguong 31
+NEW_RULES32.append(('n32_gia_dinh_ba_the_he_va_bua_com_chung', ['bà tư', 'ông hòa', 'bữa cơm chung', 'ba thế hệ', 'nêm sau', 'hammons', 'mâm cơm'], 31))
+
+# --- qua-tet-tra-thao-moc-cho-ca-gia-dinh ---
+SRC['n32_qua_tet_tra_thao_moc_cho_ca_gia_dinh'] = [
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (tự công bố sản phẩm thực phẩm)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Chính phủ (2021) – Nghị định 111/2021/NĐ-CP sửa đổi Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (nội dung bắt buộc trên nhãn)', 'https://thuvienphapluat.vn/van-ban/thuong-mai/Nghi-dinh-111-2021-ND-CP-sua-doi-Nghi-dinh-43-2017-ND-CP-497099.aspx'),
+    ('NCCIH, Viện Y tế Quốc gia Hoa Kỳ (NIH) – Herb-Drug Interactions (tương tác giữa thảo mộc và thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions/'),
+    ('EFSA (2010) – EFSA evaluates the safety of steviol glycosides (mức ăn vào chấp nhận được 4 mg/kg/ngày)', 'https://www.efsa.europa.eu/en/press/news/ans100414'),
+    ('Báo Nghệ An – Âm Dương lịch ngày 06 tháng 02 năm 2027 (mùng 1 Tết Đinh Mùi)', 'https://baonghean.vn/am-duong-lich-ngay-6-thang-2-nam-2027.html'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 38 (top-qua-tet-suc-khoe) -> nguong 43
+NEW_RULES32.append(('n32_qua_tet_tra_thao_moc_cho_ca_gia_dinh', ['chị trang', 'quà tết', 'tự công bố', 'người nhận', 'nhãn hàng hóa', 'lời chúc', 'đinh mùi'], 43))
+
+# --- thay-nuoc-ngot-bang-tra-thao-moc ---
+SRC['n32_thay_nuoc_ngot_bang_tra_thao_moc'] = [
+    ('Tổ chức Y tế Thế giới (WHO, 2015) – Guideline: Sugars intake for adults and children (đường tự do dưới 10%, khuyến khích dưới 5% năng lượng)', 'https://www.who.int/publications/i/item/9789241549028'),
+    ('Lally P và cộng sự (2009), European Journal of Social Psychology – How are habits formed (UCL: trung bình 66 ngày, dao động 18–254 ngày)', 'https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit'),
+    ('Gardner B, Lally P, Wardle J (2012), British Journal of General Practice – Making health habitual: the psychology of habit-formation', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3505409/'),
+    ('Malik VS và cộng sự (2010), Diabetes Care – Đồ uống có đường và nguy cơ hội chứng chuyển hóa, đái tháo đường típ 2: phân tích gộp', 'https://pubmed.ncbi.nlm.nih.gov/20693348/'),
+    ('Harvard T.H. Chan School of Public Health, The Nutrition Source – How Sweet Is It? (lượng đường trong đồ uống)', 'https://nutritionsource.hsph.harvard.edu/healthy-drinks/sugary-drinks/how-sweet-is-it/'),
+    ('CDC – Rethink Your Drink (chọn đồ uống ít đường)', 'https://cdc.gov/healthy-weight-growth/rethink-your-drink/'),
+    ('Bangkok Post (2019) – Study finds unsafe levels of sugar in bubble tea (khảo sát của Quỹ Người tiêu dùng Thái Lan)', 'https://www.bangkokpost.com/thailand/general/1710823/study-finds-unsafe-levels-of-sugar-in-bubble-tea'),
+]
+# kwcount: bai nay = 102 | bai khac cao nhat = 73 (cai-tra-sua-the-nao) -> nguong 88
+NEW_RULES32.append(('n32_thay_nuoc_ngot_bang_tra_thao_moc', ['khoa', 'lally', '21 ngày', 'nước ngọt', 'đường tự do', 'ly đồ', 'trà sữa', 'thói quen'], 88))
+
+# --- tra-ngay-dau-ve-co-lam-ra-kinh-nhieu ---
+SRC['n32_tra_ngay_dau_ve_co_lam_ra_kinh_nhieu'] = [
+    ('CDC (Hoa Kỳ) – About Heavy Menstrual Bleeding (Ra kinh nhiều: dấu hiệu nhận biết và khi nào cần đi khám)', 'https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+    ('NHS (Hệ thống Y tế Quốc gia Anh) – Heavy periods (Kinh nguyệt ra nhiều: triệu chứng, nguyên nhân, khi nào gặp bác sĩ)', 'https://www.nhs.uk/conditions/heavy-periods/'),
+    ('Mayo Clinic – Heavy menstrual bleeding: Symptoms and causes (Ra kinh nhiều: triệu chứng và nguyên nhân)', 'https://www.mayoclinic.org/diseases-conditions/menorrhagia/symptoms-causes/syc-20352829'),
+    ('CDC (Hoa Kỳ) – About von Willebrand Disease (Bệnh von Willebrand – rối loạn chảy máu di truyền thường gặp)', 'https://www.cdc.gov/von-willebrand/about/index.html'),
+    ('NHS – IUD (copper coil): side effects (Vòng tránh thai bằng đồng có thể làm kinh ra nhiều hơn)', 'https://www.nhs.uk/contraception/methods-of-contraception/iud-coil/side-effects/'),
+    ('Frontiers in Pharmacology (2022) – Motherwort Injection for Preventing Uterine Hemorrhage in Women With Induced Abortion: A Systematic Review and Meta-Analysis (Thuốc tiêm ích mẫu và chảy máu tử cung: tổng quan hệ thống)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9349354/'),
+    ('Memorial Sloan Kettering Cancer Center – Ginger (Gừng: tác dụng phụ và tương tác với thuốc chống đông)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger'),
+]
+# kwcount: bai nay = 52 | bai khac cao nhat = 35 (uong-tra-khi-den-thang-loai-nao-nen-loai) -> nguong 44
+NEW_RULES32.append(('n32_tra_ngay_dau_ve_co_lam_ra_kinh_nhieu', ['hoạt huyết', 'von willebrand', 'cục máu đông', 'ferritin', 'thay băng', 'ra kinh nhiều', 'chống đông'], 44))
+
+# --- tra-ngay-dau-ve-khi-dang-cho-con-bu ---
+SRC['n32_tra_ngay_dau_ve_khi_dang_cho_con_bu'] = [
+    ('LactMed, Thư viện Y khoa Quốc gia Hoa Kỳ (NIH) – Licorice (Cam thảo và sữa mẹ)', 'https://www.ncbi.nlm.nih.gov/books/NBK501840/'),
+    ('CDC (Hoa Kỳ) – Maternal Diet and Breastfeeding (Chế độ ăn của mẹ cho con bú: uống nước, caffeine)', 'https://www.cdc.gov/breastfeeding-special-circumstances/hcp/diet-micronutrients/maternal-diet.html'),
+    ('NHS – Sex and contraception after birth (Quan hệ và tránh thai sau sinh: kinh nguyệt trở lại, khả năng có thai)', 'https://www.nhs.uk/baby/support-and-services/sex-and-contraception-after-birth/'),
+    ('WHO và cộng sự – Family Planning: A Global Handbook for Providers, chương 19: Lactational Amenorrhea Method (Phương pháp cho con bú vô kinh – LAM)', 'https://fphandbook.org/sites/default/files/chap_19_eng.pdf'),
+    ('NCCIH (NIH, Hoa Kỳ) – Licorice Root (Rễ cam thảo: an toàn, tăng huyết áp, hạ kali)', 'https://www.nccih.nih.gov/health/licoriceroot'),
+    ('Biomedicine & Pharmacotherapy (2019) – Leonurus japonicus (Chinese motherwort), an excellent traditional medicine for obstetrical and gynecological diseases (Ích mẫu trong sản phụ khoa truyền thống)', 'https://pubmed.ncbi.nlm.nih.gov/31195353/'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 41 (me-sau-sinh-dang-cho-con-bu-co-uong) -> nguong 58
+NEW_RULES32.append(('n32_tra_ngay_dau_ve_khi_dang_cho_con_bu', ['cho con bú', 'lactmed', 'huyền', 'vô kinh', 'sữa mẹ', 'cho bú', 'kinh lại'], 58))
+
+# --- me-va-noi-nuoc-gung-ngay-xua ---
+SRC['n32_me_va_noi_nuoc_gung_ngay_xua'] = [
+    ('Daily JW và cộng sự (2015), Pain Medicine – Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis (Gừng và đau bụng kinh nguyên phát)', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Tổng quan hệ thống và phân tích gộp (2021) – Efficacy of Ginger in the Treatment of Primary Dysmenorrhea (Hiệu quả của gừng trên đau bụng kinh nguyên phát)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8021506/'),
+    ('Akin MD và cộng sự (2001), Obstetrics & Gynecology – Continuous low-level topical heat in the treatment of dysmenorrhea (Miếng dán nhiệt liên tục và đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/11239634/'),
+    ('Jo J, Lee SH (2018), Scientific Reports – Heat therapy for primary dysmenorrhea: systematic review and meta-analysis (Liệu pháp nhiệt cho đau bụng kinh nguyên phát)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6214933/'),
+    ('Armour M và cộng sự (2019), Cochrane – Exercise for dysmenorrhoea (Tập luyện cho đau bụng kinh)', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('WHO – Endometriosis fact sheet (Lạc nội mạc tử cung: khoảng 10% phụ nữ độ tuổi sinh sản)', 'https://www.who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('NCCIH (NIH, Hoa Kỳ) – Ginger (Gừng: hiệu quả và an toàn)', 'https://www.nccih.nih.gov/health/ginger'),
+]
+# kwcount: bai nay = 29 | bai khac cao nhat = 20 (top-8-vi-thao-moc-trong-che-duong-nhan) -> nguong 25
+NEW_RULES32.append(('n32_me_va_noi_nuoc_gung_ngay_xua', ['nước gừng', 'lời dặn', 'bà ngoại', 'đường đỏ', 'akin', 'mẹ dặn', 'bát', 'vân'], 25))
+
+# --- che-duong-nhan-la-gi ---
+SRC['n32_che_duong_nhan_la_gi'] = [
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10%, lý tưởng dưới 5% năng lượng (khoảng 25 g/ngày) cho người lớn và trẻ em', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('FAO/WHO JECFA – Hồ sơ đánh giá phụ gia gôm karaya (nhựa cây chi Sterculia, nguồn của "tuyết yến")', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1'),
+    ('Structural and thermal characterization of galactomannans from genus Gleditsia seeds as potential food gum substitutes (galactomannan trong nội nhũ hạt bồ kết – bồ mễ)', 'https://lup.lub.lu.se/record/1869117'),
+    ('Molecules (2024) – Functional Nutrients and Jujube-Based Processed Products in Ziziphus jujuba (thành phần dinh dưỡng, đường trong táo đỏ)', 'https://mdpi.com/1420-3049/29/14/3437'),
+    ('Memorial Sloan Kettering Cancer Center – Lycium (kỷ tử): thông tin thảo mộc và tương tác với warfarin', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+    ('USDA FSIS – Tránh "vùng nhiệt độ nguy hiểm", không để thức ăn đã nấu ở nhiệt độ phòng quá 2 giờ', 'https://www.fsis.usda.gov/news-events/news-press-releases/usda-urges-consumers-keep-clear-danger-zone-summer'),
+]
+# kwcount: bai nay = 103 | bai khac cao nhat = 68 (top-8-vi-thao-moc-trong-che-duong-nhan) -> nguong 86
+NEW_RULES32.append(('n32_che_duong_nhan_la_gi', ['chè dưỡng nhan', 'nhựa đào', 'tuyết yến', 'bồ mễ', 'hạt é', 'đường phèn', 'vy', 'collagen thực vật'], 86))
+
+# --- duong-nhan-theo-quan-niem-phuong-dong ---
+SRC['n32_duong_nhan_theo_quan_niem_phuong_dong'] = [
+    ('Watson và cộng sự (2015), AASM & SRS – Khuyến nghị người trưởng thành ngủ từ 7 giờ trở lên mỗi đêm (tuyên bố đồng thuận)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('Axelsson và cộng sự (2010), BMJ – Beauty sleep: người thiếu ngủ bị đánh giá trông kém khỏe mạnh, kém thu hút hơn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3001961'),
+    ('Sundelin và cộng sự (2013), Sleep – Cues of fatigue: ảnh hưởng của thiếu ngủ lên vẻ ngoài gương mặt', 'https://pubmed.ncbi.nlm.nih.gov/23997369/'),
+    ('Oyetakin-White và cộng sự (2015), Clinical and Experimental Dermatology – Chất lượng giấc ngủ kém có ảnh hưởng lão hóa da không?', 'https://pubmed.ncbi.nlm.nih.gov/25266053/'),
+    ('WHO – Bức xạ tử ngoại (UV): tác hại lên da, mắt và biện pháp bảo vệ', 'https://who.int/news-room/fact-sheets/detail/ultraviolet-radiation'),
+    ('American Academy of Dermatology – Cách chọn kem chống nắng (phổ rộng, SPF 30 trở lên, kháng nước)', 'https://aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen'),
+    ('Whitehead và cộng sự (2012), PLoS One – Ăn nhiều rau quả hơn làm màu da thay đổi theo hướng trông khỏe mạnh hơn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3296758'),
+]
+# kwcount: bai nay = 45 | bai khac cao nhat = 31 (che-duong-nhan-la-gi) -> nguong 38
+NEW_RULES32.append(('n32_duong_nhan_theo_quan_niem_phuong_dong', ['dưỡng nhan', 'livestream', 'giữ tâm', 'sắc mặt', 'vọng', 'song sinh', 'mẹ chồng', 'tạng phủ'], 38))
+
+
+RULES[:0] = NEW_RULES32

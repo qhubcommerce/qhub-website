@@ -3992,3 +3992,159 @@ products: xau-ho-tim-tam-sen
 Trà thảo mộc buổi tối có gây nghiện không.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tho-phuc-linh-la-gi
+title: Thổ phục linh là gì? Củ khúc khắc trong nước uống thảo mộc
+desc: Thổ phục linh là gì? Tìm hiểu củ khúc khắc (Smilax glabra): cách nhận biết, kinh nghiệm dân gian, điều khoa học biết và lưu ý an toàn khi nấu nước uống.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Thổ phục linh là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: hy-thiem-la-gi
+title: Hy thiêm là gì? Cây cỏ dại trong bài thuốc gân cốt dân gian
+desc: Hy thiêm là gì? Cây cỏ dính ven đường (Sigesbeckia) trong kinh nghiệm gân cốt dân gian: nhận biết, bằng chứng khoa học còn hạn chế và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Hy thiêm là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: la-lot-la-gi
+title: Lá lốt là gì? Rau thơm ấm và kinh nghiệm cho người hay nhức mỏi
+desc: Lá lốt là gì? Rau thơm quen thuộc trong bếp Việt: hương vị, món ăn, kinh nghiệm dân gian cho người hay nhức mỏi, điều khoa học biết và lưu ý oxalat.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Lá lốt là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: tang-ky-sinh-la-gi
+title: Tang ký sinh là gì? Tầm gửi cây dâu và cách nhận biết
+desc: Tang ký sinh là gì? Tầm gửi sống trên cây dâu tằm: cách nhận biết, vì sao vật chủ quan trọng, kinh nghiệm truyền thống, bằng chứng khoa học và lưu ý.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Tang ký sinh là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: doc-hoat-la-gi
+title: Độc hoạt là gì? Vị thảo mộc gân cốt và ai cần thận trọng
+desc: Độc hoạt là gì? Rễ Angelica pubescens trong bài thuốc gân cốt cổ truyền: tính vị, nghiên cứu, nguy cơ nhạy cảm ánh sáng và những ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Độc hoạt là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: vung-den-la-gi
+title: Vừng đen là gì? Mè đen trong bữa ăn bồi bổ của người Việt
+desc: Vừng đen là gì? Giá trị dinh dưỡng của mè đen theo số liệu, món ăn quen thuộc của người Việt, quan niệm phương Đông, cách dùng hợp lý và lưu ý dị ứng.
+cat: thao-moc
+date: 2026-12-13
+products: nam-vuong
++++
+Vừng đen là gì.
+
+[[buy:nam-vuong]]
+
++++
+slug: uong-tra-ca-gai-leo-khi-dang-uong-thuoc
+title: Uống trà cà gai leo khi đang uống thuốc tây được không
+desc: Uống trà cà gai leo khi đang uống thuốc tây được không? Tương tác thảo mộc – thuốc là gì, nhóm thuốc cần thận trọng và cách hỏi bác sĩ, dược sĩ đúng.
+cat: cam-nang
+date: 2026-12-13
+products: ca-gai-diep-ha-chau
++++
+Uống trà cà gai leo khi đang uống thuốc tây được không.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: goc-thu-gian-tai-ban-lam-viec
+title: Góc thư giãn tại bàn làm việc
+desc: Góc thư giãn tại bàn làm việc: sắp xếp ánh sáng, cây xanh, tư thế, bài thở 3 phút và nghỉ giải lao đúng nhịp để làm việc bớt căng thẳng mỗi ngày.
+cat: cam-nang
+date: 2026-12-13
+products: duong-tam-an
++++
+Góc thư giãn tại bàn làm việc.
+
+[[buy:duong-tam-an]]
+
++++
+slug: gia-dinh-ba-the-he-va-bua-com-chung
+title: Gia đình ba thế hệ và bữa cơm chung
+desc: Gia đình ba thế hệ và bữa cơm chung: chuyện nhà bà Tư, cách nấu một mâm cơm hợp ông bà, bố mẹ, con cháu, giảm muối, đủ rau và giữ thói quen ăn cùng nhau.
+cat: cau-chuyen
+date: 2026-12-13
+products: la-oi-mix-la-sen
++++
+Gia đình ba thế hệ và bữa cơm chung.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-ngay-dau-ve-co-lam-ra-kinh-nhieu
+title: Trà Ngày Dâu Về có làm ra kinh nhiều hơn không
+desc: Trà Ngày Dâu Về có làm ra kinh nhiều hơn không? Thế nào là ra kinh nhiều, các vị thảo mộc trong công thức, ai không nên dùng và khi nào cần đi khám.
+cat: san-pham
+date: 2026-12-13
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về có làm ra kinh nhiều hơn không.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-ngay-dau-ve-khi-dang-cho-con-bu
+title: Trà Ngày Dâu Về khi đang cho con bú được không
+desc: Trà Ngày Dâu Về khi đang cho con bú được không? Câu trả lời là không nên: lý do, đồ uống ấm phù hợp hơn cho mẹ sau sinh và khi nào kinh nguyệt trở lại.
+cat: san-pham
+date: 2026-12-13
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về khi đang cho con bú được không.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: che-duong-nhan-la-gi
+title: Chè dưỡng nhan là gì? Thành phần, cách nấu và lưu ý đường
+desc: Chè dưỡng nhan là gì? Thành phần nhựa đào, tuyết yến, bồ mễ, táo đỏ, kỷ tử; cách nấu ít đường, lượng đường trong một chén và những ai nên lưu ý.
+cat: cam-nang
+date: 2026-12-13
+products: duong-nhan
++++
+Chè dưỡng nhan là gì.
+
+[[buy:duong-nhan]]
+
++++
+slug: duong-nhan-theo-quan-niem-phuong-dong
+title: Dưỡng nhan theo quan niệm phương Đông: ăn, ngủ và giữ tâm
+desc: Dưỡng nhan theo quan niệm phương Đông là gì? Ba trụ cột ăn uống, giấc ngủ, giữ tâm, đối chiếu với khoa học về giấc ngủ, nắng, stress và làn da.
+cat: cam-nang
+date: 2026-12-13
+products: duong-nhan
++++
+Dưỡng nhan theo quan niệm phương Đông.
+
+[[buy:duong-nhan]]

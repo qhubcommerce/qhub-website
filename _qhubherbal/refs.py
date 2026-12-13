@@ -5994,3 +5994,239 @@ NEW_RULES32.append(('n32_duong_nhan_theo_quan_niem_phuong_dong', ['dưỡng nhan
 
 
 RULES[:0] = NEW_RULES32
+
+
+# Đêm 33 (14/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES33 = []
+
+# --- ai-khong-nen-uong-tra-duong-tam-an ---
+SRC['n33_ai_khong_nen_uong_tra_duong_tam_an'] = [
+    ('NCCIH (NIH) – Passionflower: thông tin khoa học và an toàn, lưu ý thai kỳ và buồn ngủ', 'https://www.nccih.nih.gov/health/passionflower?type=virtual'),
+    ('Memorial Sloan Kettering Cancer Center – Chuyên khảo thảo dược passionflower, tương tác với thuốc ức chế thần kinh', 'https://mskcc.org/cancer-care/integrative-medicine/herbs/passionflower'),
+    ('Yen và cộng sự (2020), Nutrients – Nguy cơ higenamine từ tâm sen trong thể thao, nghiên cứu trên người', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7070534/'),
+    ('Biomolecules (2025) – Tiềm năng dược lý và cơ chế của alkaloid bisbenzylisoquinoline từ mầm sen', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12562030/'),
+    ('Thermo Fisher – Bách khoa dị nguyên: phấn hoa ngải cứu (w6) và phản ứng chéo họ Cúc', 'https://www.thermofisher.com/phadia/us/en/resources/allergen-encyclopedia/w6.html'),
+    ('CMAJ (2006) – Ca tương tác warfarin với cúc La Mã (Matricaria chamomilla)', 'https://www.cmaj.ca/content/174/9/1281'),
+    ('Hiệp hội Gây mê Hoa Kỳ (ASA) – Thảo dược, thực phẩm bổ sung và gây mê: tài liệu cho người bệnh', 'https://madeforthismoment.asahq.org/wp-content/uploads/2020/10/ASA_Supplements-Anesthesia_Updated-1.pdf'),
+]
+# kwcount: bai nay = 52 | bai khac cao nhat = 43 (ai-khong-nen-uong-tra-duong-nhan) -> nguong 48
+NEW_RULES33.append(('n33_ai_khong_nen_uong_tra_duong_tam_an', ['anh tuấn', 'chị lan', 'phấn hoa', 'higenamine', 'họ cúc', 'thuốc chống đông', 'phẫu thuật', 'passionflower'], 48))
+
+# --- chang-trai-gym-va-chuyen-an-uong-can-bang ---
+SRC['n33_chang_trai_gym_va_chuyen_an_uong_can_bang'] = [
+    ('Jäger R. và cộng sự (2017) – Tuyên bố quan điểm của Hiệp hội Dinh dưỡng Thể thao Quốc tế (ISSN) về protein và vận động (1,4–2,0 g/kg/ngày; 20–40 g mỗi bữa), Journal of the International Society of Sports Nutrition', 'https://jissn.biomedcentral.com/articles/10.1186/s12970-017-0177-8'),
+    ('Thomas D.T., Erdman K.A., Burke L.M. (2016) – Tuyên bố chung của ACSM, Viện Hàn lâm Dinh dưỡng Hoa Kỳ và Hội Chuyên gia Dinh dưỡng Canada về dinh dưỡng và thành tích thể thao (carbohydrate 3–10 g/kg, bù dịch sau tập)', 'https://pubmed.ncbi.nlm.nih.gov/26917108/'),
+    ('Jagim A.R. và cộng sự (2019) – Thành phần phổ biến của 100 sản phẩm pre-workout đa thành phần (caffeine trung bình khoảng 250 mg/khẩu phần), Nutrients', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6413194'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (400 mg caffeine/ngày ở người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('FDA – Cảnh báo về caffeine dạng bột nguyên chất và đậm đặc (1 thìa cà phê có thể bằng khoảng 28 ly cà phê)', 'https://www.fda.gov/food/information-select-dietary-supplement-ingredients-and-other-substances/fda-warns-consumers-about-pure-and-highly-concentrated-caffeine'),
+    ('FDA – Caution: Bodybuilding Products Can Be Risky (sản phẩm tập thể hình chứa steroid ẩn, nguy cơ tổn thương gan)', 'https://www.fda.gov/consumers/consumer-updates/caution-bodybuilding-products-can-be-risky'),
+    ('CDC/NIOSH – Dấu hiệu và triệu chứng tiêu cơ vân (đau cơ dữ dội, yếu cơ, nước tiểu sẫm màu)', 'https://www.cdc.gov/niosh/rhabdo/signs-symptoms'),
+]
+# kwcount: bai nay = 60 | bai khac cao nhat = 23 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 42
+NEW_RULES33.append(('n33_chang_trai_gym_va_chuyen_an_uong_can_bang', ['pre-workout', 'ức gà', 'whey', 'người tập gym', 'nước tăng lực', 'g/kg', 'tiêu cơ vân', 'carbohydrate'], 42))
+
+# --- chi-gai-va-em-gai-tuoi-day-thi ---
+SRC['n33_chi_gai_va_em_gai_tuoi_day_thi'] = [
+    ('ACOG (2015) – Ý kiến chuyên môn số 651: kinh nguyệt ở trẻ gái và vị thành niên', 'https://pubmed.ncbi.nlm.nih.gov/26595586/'),
+    ('NHS – Bắt đầu có kinh', 'https://www.nhs.uk/conditions/periods/starting-periods/'),
+    ('FDA – Sự thật về tampon và cách dùng an toàn', 'https://www.fda.gov/forconsumers/consumerupdates/ucm612029.htm'),
+    ('NIH ODS – Sắt: thông tin cho người tiêu dùng', 'https://ods.od.nih.gov/factsheets/iron-Consumer/'),
+    ('Armour và cộng sự (2019), Cochrane – vận động và đau bụng kinh', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('HealthyChildren (AAP) – An toàn khi dùng tampon và hội chứng sốc nhiễm độc', 'https://www.healthychildren.org/English/ages-stages/teen/Pages/Tampon-Safety-and-Toxic-Shock-Syndrome.aspx'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 23 (tuoi-day-thi-me-noi-gi-voi-con-gai) -> nguong 31
+NEW_RULES33.append(('n33_chi_gai_va_em_gai_tuoi_day_thi', ['bống', 'chị my', 'em gái', 'tuổi dậy thì', 'kỳ kinh đầu', 'túi bí mật', 'lớp 7'], 31))
+
+# --- chi-truong-phong-nhan-su-va-mua-tuyen-dung ---
+SRC['n33_chi_truong_phong_nhan_su_va_mua_tuyen_dung'] = [
+    ('WHO (2019) – Burn-out là "hiện tượng nghề nghiệp" trong ICD-11', 'https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases'),
+    ('WHO & ILO (2022) – Kêu gọi biện pháp mới cho sức khỏe tâm thần nơi làm việc, 12 tỷ ngày làm việc mất mỗi năm', 'https://www.who.int/news/item/28-09-2022-who-and-ilo-call-for-new-measures-to-tackle-mental-health-issues-at-work'),
+    ('Albulescu và cộng sự (2022), PLOS ONE – Phân tích tổng hợp về nghỉ ngắn (micro-break), sức sống và mệt mỏi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/'),
+    ('Zaccaro và cộng sự (2018), Frontiers in Human Neuroscience – Tổng quan hệ thống về thở chậm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6137615'),
+    ('Hülsheger và cộng sự (2011) – Phân tích tổng hợp ba thập kỷ nghiên cứu về lao động cảm xúc', 'https://pubmed.ncbi.nlm.nih.gov/21728441/'),
+    ('WHO – Tờ thông tin về hoạt động thể lực: 150–300 phút mỗi tuần cho người trưởng thành', 'https://www.who.int/europe/news-room/fact-sheets/item/physical-activity'),
+    ('CDC – Thói quen vệ sinh giấc ngủ cho người trưởng thành', 'https://www.cdc.gov/Sleep/about_sleep/Sleep_hygiene.html'),
+]
+# kwcount: bai nay = 60 | bai khac cao nhat = 43 (ranh-gioi-cong-viec-cuoc-song) -> nguong 52
+NEW_RULES33.append(('n33_chi_truong_phong_nhan_su_va_mua_tuyen_dung', ['chị thư', 'mùa tuyển dụng', 'phỏng vấn', 'kiệt sức', 'khoảng đệm', 'ranh giới', 'lao động cảm xúc', 'tin nhắn'], 52))
+
+# --- co-giao-mam-non-va-thoi-quen-an-vat ---
+SRC['n33_co_giao_mam_non_va_thoi_quen_an_vat'] = [
+    ('WHO (2015) – Hướng dẫn về lượng đường cho người lớn và trẻ em (đường tự do dưới 10%, lý tưởng dưới 5% năng lượng)', 'https://www.who.int/publications/i/item/9789241549028'),
+    ('Spiegel K. và cộng sự (2004) – Ngủ ít làm giảm leptin, tăng ghrelin, tăng cảm giác đói và thèm ăn, Annals of Internal Medicine', 'https://pubmed.ncbi.nlm.nih.gov/15583226/'),
+    ('Greer S.M., Goldstein A.N., Walker M.P. (2013) – Tác động của thiếu ngủ lên hệ thống thèm muốn thức ăn trong não người, Nature Communications', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3763921/'),
+    ('Liu C.H. và cộng sự (2023) – Thông tin ghi nhãn đường của trà pha lắc ở miền Bắc Đài Loan (1.581 ly: trà sữa trung vị khoảng 52 g đường/ly), Frontiers in Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/38035354/'),
+    ('Bộ Y tế (2023) – Thông tư 29/2023/TT-BYT hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm', 'https://vcci.com.vn/legal-document/thong-tu-292023tt-byt-huong-dan-noi-dung-cach-ghi-thanh-phan-dinh-duong-gia-tri-dinh-duong-tren-nhan-thuc-pham'),
+    ('CDC – Triệu chứng của bệnh tiểu đường (khát nhiều, tiểu nhiều, sụt cân không rõ nguyên nhân, nhìn mờ)', 'https://www.cdc.gov/diabetes/signs-symptoms/'),
+    ('University of Arizona Cooperative Extension – Làm gương ăn uống lành mạnh cho người chăm sóc trẻ và giáo viên mầm non', 'https://repository.arizona.edu/handle/10150/669920'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 30 (an-vat-lanh-manh-cho-dan-van-phong) -> nguong 39
+NEW_RULES33.append(('n33_co_giao_mam_non_va_thoi_quen_an_vat', ['cô giáo mầm non', 'đồ dùng dạy học', 'sinh nhật bé', 'ăn vặt', 'bỏ bữa', 'nhãn dinh dưỡng', 'làm gương', 'phụ huynh'], 39))
+
+# --- co-giao-tre-va-tiet-hoc-ngay-dau ---
+SRC['n33_co_giao_tre_va_tiet_hoc_ngay_dau'] = [
+    ('Schoep và cộng sự (2019), BMJ Open – mất năng suất do triệu chứng kinh nguyệt ở 32.748 phụ nữ', 'https://pubmed.ncbi.nlm.nih.gov/31248919/'),
+    ('Marjoribanks và cộng sự (2015), Cochrane – NSAID cho đau bụng kinh', 'https://pubmed.ncbi.nlm.nih.gov/26224322/'),
+    ('Armour và cộng sự (2019), Cochrane – vận động và đau bụng kinh', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('Jo & Lee (2018), Scientific Reports – chườm ấm cho đau bụng kinh nguyên phát', 'https://www.nature.com/articles/s41598-018-34303-z'),
+    ('ACOG (2018) – Ý kiến chuyên môn số 760: đau bụng kinh và lạc nội mạc tử cung ở vị thành niên', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('AAFP (2021) – Đau bụng kinh: chẩn đoán và xử trí', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('Cổng TTĐT Chính phủ – lao động nữ được nghỉ 30 phút mỗi ngày trong thời gian hành kinh', 'https://en.baochinhphu.vn/menstrual-women-shall-take-30-minute-break-at-workplace-from-next-year-11140020.htm'),
+]
+# kwcount: bai nay = 87 | bai khac cao nhat = 75 (nam-linh-chi-la-gi) -> nguong 81
+NEW_RULES33.append(('n33_co_giao_tre_va_tiet_hoc_ngay_dau', ['linh', 'đứng lớp', 'giáo viên', 'prostaglandin', 'nguyên phát', 'chườm ấm', 'nsaid', 'ngày đầu'], 81))
+
+# --- ket-hop-tra-ca-gai-va-tra-la-oi ---
+SRC['n33_ket_hop_tra_ca_gai_va_tra_la_oi'] = [
+    ('Huyen và cộng sự (2010, Hormone and Metabolic Research) – Trà giảo cổ lam ở người đái tháo đường type 2 tại Việt Nam', 'https://www.thieme-connect.com/products/all/doi/10.1055/s-0030-1248298'),
+    ('ClinicalTrials.gov – Trà giảo cổ lam dùng thêm cùng thuốc sulfonylurea ở người đái tháo đường type 2', 'https://clinicaltrials.gov/study/NCT00808860'),
+    ('Deguchi và Miyazaki (2010, Nutrition & Metabolism) – Tổng quan chiết xuất lá ổi và đường huyết, mỡ máu', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2831039/'),
+    ('Delimont và cộng sự (2017, Current Developments in Nutrition) – Tanin và hấp thu sắt: tổng quan', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5998341'),
+    ('EFSA (2010) – Đánh giá an toàn steviol glycoside (cỏ ngọt), ADI 4 mg/kg', 'https://www.efsa.europa.eu/en/press/news/ans100414'),
+    ('Hiệp hội Tiết niệu châu Âu (EAU) – Tự kiểm soát triệu chứng tiểu đêm', 'https://patients.uroweb.org/condition/nocturia/treatment-options-nocturia/self-management-of-nocturia-symptoms'),
+    ('Cleveland Clinic – Tiểu đêm và cách hạn chế nước trước giờ ngủ', 'https://health.clevelandclinic.org/stop-full-bladder-killing-sleep/'),
+]
+# kwcount: bai nay = 36 | bai khac cao nhat = 7 (tra-ca-gai-leo-uong-bao-lau) -> nguong 22
+NEW_RULES33.append(('n33_ket_hop_tra_ca_gai_va_tra_la_oi', ['anh toàn', 'chị hoa', 'ông sáu', 'uống xen kẽ', 'pha chung', 'vị trùng nhau', 'luân phiên', 'hai loại trà'], 22))
+
+# --- la-oi-va-la-sen-ket-hop-the-nao ---
+SRC['n33_la_oi_va_la_sen_ket_hop_the_nao'] = [
+    ('Kumar M và cộng sự (2021) – Guava (Psidium guajava L.) Leaves: Nutritional Composition, Phytochemical Profile, and Health-Promoting Bioactivities (Thành phần dinh dưỡng và hóa thực vật của lá ổi: tanin, quercetin, guaijaverin, avicularin), Foods', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8066327/'),
+    ('Díaz-de-Cerio E và cộng sự (2017) – Health Effects of Psidium guajava L. Leaves: An Overview of the Last Decade (Tổng quan nghiên cứu về lá ổi trong một thập kỷ), International Journal of Molecular Sciences', 'https://doi.org/10.3390/ijms18040897'),
+    ('The American Journal of Chinese Medicine (2022) – Research Advances in Lotus Leaf as Chinese Dietary Herbal Medicine (Tổng quan về lá sen: alkaloid nuciferine, flavonoid)', 'https://pubmed.ncbi.nlm.nih.gov/35770727/'),
+    ('Medicines (2018) – Flavonoids from Nelumbo nucifera Gaertn., a Medicinal Plant: Uses in Traditional Medicine, Phytochemistry and Pharmacological Activities (Flavonoid của cây sen, dạng glycoside của quercetin, kaempferol ở lá)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6313397/'),
+    ('Hurrell RF, Reddy M, Cook JD (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Trà, cà phê và trà thảo mộc giàu polyphenol làm giảm hấp thu sắt không heme), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Đỗ Tất Lợi – Cây Ổi (Cây Ủi, Phan Thạch Lựu), trích Những cây thuốc và vị thuốc Việt Nam (tính vị, công năng truyền thống của lá và búp ổi)', 'https://vnras.com/?p=23563'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 39 (bup-oi-non-theo-kinh-nghiem-dan-gian) -> nguong 43
+NEW_RULES33.append(('n33_la_oi_va_la_sen_ket_hop_the_nao', ['chị trang', 'bà năm', 'nuciferine', 'lá bánh tẻ', 'búp ổi', 'vỏ chuối xanh', 'thu liễm', 'phơi'], 43))
+
+# --- ong-noi-va-vuon-thuoc-nam ---
+SRC['n33_ong_noi_va_vuon_thuoc_nam'] = [
+    ('WHO (2025) – Chiến lược Thuốc cổ truyền toàn cầu 2025–2034', 'https://who.int/publications/i/item/9789240113176'),
+    ('WHO (2013) – Chiến lược Thuốc cổ truyền 2014–2023', 'https://www.who.int/publications/i/item/9789241506096'),
+    ('Agbabiaka và cộng sự (2018, British Journal of General Practice) – Tương tác thuốc với thảo dược, thực phẩm bổ sung ở người cao tuổi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6145997'),
+    ('Agbabiaka và cộng sự (2017, Drugs & Aging) – Người cao tuổi dùng đồng thời thuốc kê đơn và sản phẩm thảo dược: tổng quan hệ thống', 'https://link.springer.com/article/10.1007/s40266-017-0501-7'),
+    ('NIH LiverTox – Rau má (Centella asiatica) và các báo cáo tổn thương gan', 'https://www.ncbi.nlm.nih.gov/books/NBK603561/'),
+    ('Frontiers in Neurology (2017) – Ca ngộ độc lá ngón (Gelsemium elegans) và tổng quan y văn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5434100/'),
+    ('Cơ quan Quản lý Bệnh viện Hồng Kông – Cơ sở dữ liệu cây độc: lá ngón (Gelsemium elegans)', 'https://www3.ha.org.hk/toxicplant/en/gelsemium_elegans.html'),
+]
+# kwcount: bai nay = 53 | bai khac cao nhat = 26 (nuoc-mat-dan-gian-viet-nam-rau-ngo-rau) -> nguong 40
+NEW_RULES33.append(('n33_ong_noi_va_vuon_thuoc_nam', ['ông thịnh', 'vườn thuốc nam', 'lá ngón', 'chè vằng', 'chó đẻ răng cưa', 'nhận diện', 'rau má', 'sổ tay vườn'], 40))
+
+# --- top-tra-cho-nguoi-lam-ca-dem ---
+SRC['n33_top_tra_cho_nguoi_lam_ca_dem'] = [
+    ('IARC (2019) – Hỏi đáp chuyên khảo tập 124: làm việc ca đêm xếp nhóm 2A', 'https://www.iarc.who.int/wp-content/uploads/2019/07/QA_Monographs_Volume124.pdf'),
+    ('Cleveland Clinic – Rối loạn giấc ngủ do làm việc theo ca', 'https://my.clevelandclinic.org/health/diseases/12146-shift-work-sleep-disorder'),
+    ('FDA Hoa Kỳ – Bao nhiêu caffeine là quá nhiều (khoảng 400 mg/ngày)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake và cộng sự (2013) – Caffeine dùng 0, 3 hoặc 6 giờ trước khi ngủ, Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('NIH (2021) – Ăn vào ban ngày có thể giảm rủi ro sức khỏe của làm ca đêm (Chellappa và cộng sự, Science Advances)', 'https://www.nih.gov/news-events/nih-research-matters/daytime-meals-may-reduce-health-risks-night-shift-work'),
+    ('Mayo Clinic – Lượng caffeine trong cà phê, trà và đồ uống khác', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('WHO (2015) – Khuyến nghị giảm đường tự do dưới 10% năng lượng', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 38 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 56
+NEW_RULES33.append(('n33_top_tra_cho_nguoi_lam_ca_dem', ['làm ca đêm', 'người làm ca', 'cuối ca', 'nửa đầu ca', 'nửa sau ca', 'giấc ngủ ban ngày', 'nước tăng lực', 'trà thảo mộc không caffeine'], 56))
+
+# --- tra-ca-gai-leo-co-dang-khong-cach-pha ---
+SRC['n33_tra_ca_gai_leo_co_dang_khong_cach_pha'] = [
+    ('Meyerhof và cộng sự (2010), Chemical Senses – Phổ nhận biết chất đắng của các thụ thể vị đắng TAS2R ở người', 'https://www.pubmed.gov/20022913/'),
+    ('Bufe và cộng sự (2005), Current Biology – Cơ sở phân tử của khác biệt cảm nhận vị đắng PTC/PROP (gen TAS2R38)', 'https://pubmed.ncbi.nlm.nih.gov/15723792/'),
+    ('NIDCD – Khác biệt toàn cầu về độ nhạy với chất đắng PTC hoặc PROP', 'https://www.nidcd.nih.gov/health/statistics/global-variation-sensitivity-bitter-tasting-substances-ptc-or-prop'),
+    ('Talavera và cộng sự (2005), Nature – Kênh TRPM5 hoạt hóa theo nhiệt giải thích vì sao vị ngọt thay đổi theo nhiệt độ', 'https://www.nature.com/nature/journal/v438/n7070/full/nature04248.html'),
+    ('JECFA/WHO – Steviol glycoside: mức ăn vào chấp nhận được 0–4 mg/kg thể trọng (tính theo steviol)', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/267'),
+    ('Hellfritsch và cộng sự (2012) – Steviol glycoside kích hoạt thụ thể đắng hTAS2R4, hTAS2R14', 'https://portal.fis.tum.de/en/publications/human-psychometric-and-taste-receptor-responses-to-steviol-glycos/'),
+    ('Breslin & Beauchamp (1997), Nature – Muối làm giảm cảm nhận vị đắng', 'https://pubmed.ncbi.nlm.nih.gov/9177340/'),
+]
+# kwcount: bai nay = 77 | bai khac cao nhat = 59 (ca-gai-leo-co-tac-dung-gi) -> nguong 68
+NEW_RULES33.append(('n33_tra_ca_gai_leo_co_dang_khong_cach_pha', ['vị đắng', 'tas2r38', 'thụ thể', 'bà hà', 'phương linh', 'hậu ngọt', 'có đắng không', 'cà gai leo'], 68))
+
+# --- tra-ca-gai-leo-dang-tui-loc-cao-vien ---
+SRC['n33_tra_ca_gai_leo_dang_tui_loc_cao_vien'] = [
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (tự công bố, đăng ký bản công bố)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Báo Chính phủ (2026) – Tiếp tục áp dụng Nghị định 15/2018/NĐ-CP về an toàn thực phẩm cho đến khi có quy định mới', 'https://baochinhphu.vn/tiep-tuc-ap-dung-nghi-dinh-15-2018-nd-cp-ve-an-toan-thuc-pham-cho-den-khi-co-quy-dinh-moi-102260408123934123.htm'),
+    ('Quốc hội (2016) – Luật Dược số 105/2016/QH13', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Law-105-2016-QH13-on-pharmacy-312192.aspx'),
+    ('Tucker và cộng sự (2018), JAMA Network Open – 776 thực phẩm bổ sung chứa dược chất không khai báo theo cảnh báo của FDA', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6324457'),
+    ('Posadzki, Watson, Ernst (2013), Eur J Clin Pharmacol – Nhiễm bẩn và trộn tạp trong chế phẩm thảo dược: tổng quan các tổng quan hệ thống', 'https://pubmed.ncbi.nlm.nih.gov/22843016/'),
+    ('Navarro và cộng sự (2014), Hepatology – Tổn thương gan do thảo dược và thực phẩm bổ sung trong mạng lưới DILIN Hoa Kỳ', 'https://pubmed.ncbi.nlm.nih.gov/25043597/'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 23 (thuc-pham-chuc-nang-bo-gan-can-tinh-tao) -> nguong 44
+NEW_RULES33.append(('n33_tra_ca_gai_leo_dang_tui_loc_cao_vien', ['thực phẩm bảo vệ sức khỏe', 'cô đặc', 'số đăng ký', 'tự công bố', 'dược liệu khô', 'viên nang', 'cao đặc', 'ông tâm'], 44))
+
+# --- tra-duong-tam-an-vi-the-nao ---
+SRC['n33_tra_duong_tam_an_vi_the_nao'] = [
+    ('Talavera và cộng sự (2005), Nature – Kênh TRPM5 nhạy nhiệt và cảm nhận vị ngọt theo nhiệt độ', 'https://www.nature.com/nature/journal/v438/n7070/full/nature04248.html'),
+    ('Molecules (2021) – Dấu vân tay hợp chất bay hơi của bốn loại trà hoa cúc bằng HS-GC-IMS', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8658894/'),
+    ('Molecules (2021) – Ảnh hưởng của độ cứng nước đến catechin và caffeine trong nước trà xanh', 'https://mdpi.com/1420-3049/26/12/3485'),
+    ('ISO 3103 – Tiêu chuẩn pha nước trà dùng cho thử nghiệm cảm quan', 'https://www.iso.org/standard/73224.html'),
+    ('Nghiên cứu năm 2008 (PubMed) – Độ nhạy vị đắng PROP phụ thuộc nhiều yếu tố hơn gen TAS2R38', 'https://pubmed.ncbi.nlm.nih.gov/18209019/'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 54 (tra-xau-ho-tim-tam-sen-vi-the-nao) -> nguong 64
+NEW_RULES33.append(('n33_tra_duong_tam_an_vi_the_nao', ['chị dương', 'hậu vị', 'hương cúc', 'thân vị', 'cảm quan', 'thời gian hãm', 'cỏ ngọt', 'vị đắng'], 64))
+
+# --- tra-ngay-dau-ve-cho-nguoi-dat-vong-tranh ---
+SRC['n33_tra_ngay_dau_ve_cho_nguoi_dat_vong_tranh'] = [
+    ('NHS – Tác dụng phụ của vòng tránh thai chứa đồng (IUD)', 'https://www.nhs.uk/contraception/methods-of-contraception/iud-coil/side-effects/'),
+    ('NHS – Tác dụng phụ và rủi ro của vòng tránh thai nội tiết (IUS)', 'https://www.nhs.uk/contraception/methods-of-contraception/ius-hormonal-coil/side-effects-and-risks'),
+    ('NHS – Vòng tránh thai và thay đổi kỳ kinh', 'https://www.nhs.uk/contraception/choosing-contraception/effects-on-periods'),
+    ('WHO – Thông tin về dụng cụ tử cung', 'https://www.who.int/news-room/fact-sheets/detail/intrauterine-devices'),
+    ('WHO/FHI 360 – Cẩm nang kế hoạch hóa gia đình, chương vòng tránh thai chứa đồng', 'https://fphandbook.org/sites/default/files/legacy/book/fph_chapter9/fph_chapter9.pdf'),
+    ('FDA (2008) – Nhãn thuốc vòng levonorgestrel (Mirena)', 'https://www.accessdata.fda.gov/drugsatfda_docs/label/2008/021225s019lbl.pdf'),
+    ('CDC (2024) – Xử trí ra máu bất thường khi dùng biện pháp tránh thai', 'https://www.cdc.gov/contraception/hcp/usspr/bleeding-irregularities-contraception.html'),
+]
+# kwcount: bai nay = 122 | bai khac cao nhat = 62 (tra-ngay-dau-ve-co-lam-ra-kinh-nhieu) -> nguong 92
+NEW_RULES33.append(('n33_tra_ngay_dau_ve_cho_nguoi_dat_vong_tranh', ['trang', 'vòng đồng', 'vòng nội tiết', 'đặt vòng', 'kinh nhiều', 'levonorgestrel', 'hoạt huyết', 'thuốc chống đông'], 92))
+
+# --- tra-nhat-ban-sau-bua-an ---
+SRC['n33_tra_nhat_ban_sau_bua_an'] = [
+    ('Bộ Nông Lâm Ngư nghiệp Nhật Bản (MAFF) – Thông tin về caffeine trong thực phẩm, dẫn số liệu Bảng thành phần thực phẩm tiêu chuẩn Nhật Bản (sencha, hojicha, genmaicha, gyokuro)', 'https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html'),
+    ("nippon.com – Mugicha: Japan's Refreshing, Caffeine-Free Barley Tea (Mugicha – trà lúa mạch rang không caffeine của Nhật)", 'https://www.nippon.com/en/guide-to-japan/cs00089/'),
+    ('EFSA – Caffeine (Mức caffeine không gây lo ngại an toàn: 400 mg/ngày người trưởng thành, 200 mg/ngày phụ nữ có thai, cho con bú)', 'https://www.efsa.europa.eu/en/topics/topic/caffeine'),
+    ('Ahmad Fuzi SF và cộng sự (2017) – A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (Uống trà cách bữa ăn 1 giờ ít ảnh hưởng hấp thu sắt hơn), American Journal of Clinical Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/29046302/'),
+    ('Hurrell RF, Reddy M, Cook JD (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Trà đen làm giảm hấp thu sắt không heme 79–94%), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Zhu B và cộng sự (2015) – Association Between Eating Speed and Metabolic Syndrome in a Three-Year Population-Based Cohort Study (Tốc độ ăn và hội chứng chuyển hóa ở người Nhật), Journal of Epidemiology', 'https://pubmed.ncbi.nlm.nih.gov/25787239/'),
+    ('UNESCO (2013) – Washoku, traditional dietary cultures of the Japanese (Văn hóa ẩm thực truyền thống Nhật Bản được ghi danh di sản phi vật thể)', 'https://ich.unesco.org/en/RL/washoku-traditional-dietary-cultures-of-the-japanese-notably-for-the-celebration-of-new-year-00869'),
+]
+# kwcount: bai nay = 70 | bai khac cao nhat = 59 (cai-tra-sua-the-nao) -> nguong 65
+NEW_RULES33.append(('n33_tra_nhat_ban_sau_bua_an', ['agari', 'mugicha', 'genmaicha', 'hojicha', 'hara hachi bu', 'konacha', 'sencha', 'trà sữa'], 65))
+
+# --- tra-xau-ho-tim-tam-sen-cho-nguoi-cao ---
+SRC['n33_tra_xau_ho_tim_tam_sen_cho_nguoi_cao'] = [
+    ('MedlinePlus – Thay đổi giấc ngủ theo tuổi', 'https://medlineplus.gov/ency/article/004018.htm'),
+    ('Hội Lão khoa Hoa Kỳ (AGS, 2023) – Tiêu chí Beers cập nhật về thuốc không phù hợp ở người cao tuổi', 'https://pubmed.ncbi.nlm.nih.gov/37139824/'),
+    ('Johns Hopkins Medicine – Đa dược ở người từ 60 tuổi', 'https://www.hopkinsmedicine.org/health/wellness-and-prevention/polypharmacy-in-adults-60-and-older'),
+    ('MSD Manual – Tổng quan dùng thuốc ở người cao tuổi', 'https://www.msdmanuals.com/professional/geriatrics/drug-therapy-in-older-adults/overview-of-drug-therapy-in-older-adults'),
+    ('NCCIH – Lạc tiên (passionflower): khoa học và an toàn', 'https://www.nccih.nih.gov/health/passionflower'),
+    ('Mol và cộng sự (2019) – Hạ huyết áp tư thế và té ngã ở người cao tuổi: tổng quan hệ thống', 'https://pubmed.ncbi.nlm.nih.gov/30583909/'),
+    ('Pesonen và cộng sự (2020), Journal of Urology – Tiểu đêm và nguy cơ té ngã, gãy xương', 'https://researchportal.tuni.fi/en/publications/the-impact-of-nocturia-on-falls-and-fractures-a-systematic-review-2/'),
+]
+# kwcount: bai nay = 83 | bai khac cao nhat = 52 (tra-duong-tam-an-cho-nguoi-cao-tuoi) -> nguong 68
+NEW_RULES33.append(('n33_tra_xau_ho_tim_tam_sen_cho_nguoi_cao', ['ông khang', 'đa dược', 'người cao tuổi', 'ông bà', 'xấu hổ tím', 'té ngã', '5 loại thuốc'], 68))
+
+# --- tra-xau-ho-tim-tam-sen-nen-uong-truoc ---
+SRC['n33_tra_xau_ho_tim_tam_sen_nen_uong_truoc'] = [
+    ('Cleveland Clinic – Hạn chế nước buổi tối khi bàng quang đầy làm gián đoạn giấc ngủ', 'https://health.clevelandclinic.org/stop-full-bladder-killing-sleep/'),
+    ('Harvard Health Publishing – Khi bàng quang khiến bạn thức giấc ban đêm', 'https://www.health.harvard.edu/staying-healthy/when-your-bladder-keeps-you-up-at-night'),
+    ('Hiệp hội Tiết niệu châu Âu (EAU) – Tự quản lý triệu chứng tiểu đêm', 'https://patients.uroweb.org/condition/nocturia/treatment-options-nocturia/self-management-of-nocturia-symptoms'),
+    ('NIDDK – Đường tiết niệu và cách hoạt động', 'https://www.niddk.nih.gov/health-information/urologic-diseases/urinary-tract-how-it-works'),
+    ('Sleep Foundation – Thói quen trước giờ ngủ cho người lớn', 'https://www.sleepfoundation.org/sleep-hygiene/bedtime-routine-for-adults'),
+    ('Harvard Health Publishing – Ánh sáng xanh và melatonin', 'https://www.health.harvard.edu/staying-healthy/blue-light-has-a-dark-side'),
+    ('Pesonen và cộng sự (2020), Journal of Urology – Tiểu đêm và nguy cơ té ngã, gãy xương', 'https://researchportal.tuni.fi/en/publications/the-impact-of-nocturia-on-falls-and-fractures-a-systematic-review-2/'),
+]
+# kwcount: bai nay = 67 | bai khac cao nhat = 41 (uong-tra-buoi-toi-co-lam-tieu-dem-khong) -> nguong 54
+NEW_RULES33.append(('n33_tra_xau_ho_tim_tam_sen_nen_uong_truoc', ['chị vân', '60–90 phút', 'trước giờ ngủ', 'tiểu đêm', 'giờ đi ngủ', 'đi vệ sinh', 'lượng nước buổi tối', 'nghi thức'], 54))
+
+# --- uong-tra-buoi-toi-co-lam-tieu-dem-khong ---
+SRC['n33_uong_tra_buoi_toi_co_lam_tieu_dem_khong'] = [
+    ('Hiệp hội Tiết chế Quốc tế – ICS (2019) – Báo cáo thuật ngữ về tiểu đêm và chức năng đường tiểu dưới ban đêm', 'https://pubmed.ncbi.nlm.nih.gov/30070389/'),
+    ('Mayo Clinic – Lượng caffeine trong cà phê, trà, nước ngọt và các đồ uống khác', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Chin và cộng sự (2008) – Hàm lượng caffeine trong các loại trà pha, Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Ruxton và Hart (2011) – Trà đen và nước lọc trong duy trì cấp nước, British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/21450118/'),
+    ('Lohsiriwat và cộng sự (2011) – Ảnh hưởng của caffeine lên chức năng bàng quang ở người có triệu chứng bàng quang tăng hoạt', 'https://pubmed.ncbi.nlm.nih.gov/21346827'),
+    ('Viện Y học Hoa Kỳ (2001) – Dược lý của caffeine, thời gian bán thải', 'https://www.ncbi.nlm.nih.gov/books/NBK223808/'),
+    ('Cleveland Clinic – Tiểu đêm (nocturia): nguyên nhân và cách xử trí', 'https://my.clevelandclinic.org/health/diseases/14510-nocturia'),
+]
+# kwcount: bai nay = 161 | bai khac cao nhat = 92 (tra-thao-moc-va-tra-xanh-khac-nhau) -> nguong 127
+NEW_RULES33.append(('n33_uong_tra_buoi_toi_co_lam_tieu_dem_khong', ['tiểu đêm', 'uống trà buổi tối', 'caffeine', 'lượng nước', 'bàng quang', 'ấm trà', 'ô long', 'trà thảo mộc'], 127))
+
+
+RULES[:0] = NEW_RULES33

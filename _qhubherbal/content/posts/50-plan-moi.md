@@ -4148,3 +4148,111 @@ products: duong-nhan
 Dưỡng nhan theo quan niệm phương Đông.
 
 [[buy:duong-nhan]]
+
++++
+slug: tra-ngay-dau-ve-cho-nguoi-dat-vong-tranh
+title: Trà Ngày Dâu Về cho người đặt vòng tránh thai: lưu ý gì
+desc: Người đặt vòng tránh thai uống Trà Ngày Dâu Về được không? Vòng đồng, vòng nội tiết thay đổi kinh nguyệt ra sao, ai nên hỏi bác sĩ và dấu hiệu cần đi khám.
+cat: san-pham
+date: 2026-12-14
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về cho người đặt vòng tránh thai.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: chang-trai-gym-va-chuyen-an-uong-can-bang
+title: Chàng trai gym và chuyện ăn uống cân bằng
+desc: Chàng trai gym và chuyện ăn uống cân bằng: đủ đạm mà không bỏ rau, uống đủ nước, bớt nước tăng lực, dùng thực phẩm bổ sung đúng mực và một đĩa ăn hợp lý.
+cat: cau-chuyen
+date: 2026-12-14
+products: la-oi-mix-la-sen
++++
+Chàng trai gym và chuyện ăn uống cân bằng.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: co-giao-mam-non-va-thoi-quen-an-vat
+title: Cô giáo mầm non và thói quen ăn vặt
+desc: Cô giáo mầm non và thói quen ăn vặt giờ nghỉ trưa: vì sao hay thèm ngọt, cách chọn món ăn vặt ít đường, đọc nhãn dinh dưỡng và giữ bữa chính đều đặn.
+cat: cau-chuyen
+date: 2026-12-14
+products: la-oi-mix-la-sen
++++
+Cô giáo mầm non và thói quen ăn vặt.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: chi-truong-phong-nhan-su-va-mua-tuyen-dung
+title: Chị trưởng phòng nhân sự và mùa tuyển dụng
+desc: Chị trưởng phòng nhân sự và mùa tuyển dụng căng thẳng: hiểu stress công việc, kiệt sức, cách giữ giờ ngủ, nghỉ giữa ca và nghi thức thư giãn buổi tối.
+cat: cau-chuyen
+date: 2026-12-14
+products: duong-tam-an
++++
+Chị trưởng phòng nhân sự và mùa tuyển dụng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tra-ca-gai-leo-dang-tui-loc-cao-vien
+title: Trà cà gai leo dạng túi lọc, cao, viên: nên chọn loại nào
+desc: Trà cà gai leo dạng túi lọc, cao hay viên nên chọn loại nào? So sánh cách chế biến, cách dùng, nhãn mác, phân loại pháp lý và lưu ý an toàn khi mua.
+cat: san-pham
+date: 2026-12-14
+products: ca-gai-diep-ha-chau
++++
+Trà cà gai leo dạng túi lọc, cao, viên.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tra-ca-gai-leo-co-dang-khong-cach-pha
+title: Trà cà gai leo có đắng không, cách pha dễ uống
+desc: Trà cà gai leo có đắng không? Vị thật của cà gai leo, diệp hạ châu, vì sao có cỏ ngọt, nhiệt độ nước, thời gian hãm và cách pha dễ uống cho người mới.
+cat: san-pham
+date: 2026-12-14
+products: ca-gai-diep-ha-chau
++++
+Trà cà gai leo có đắng không, cách pha dễ uống.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: uong-tra-buoi-toi-co-lam-tieu-dem-khong
+title: Uống trà buổi tối có làm tiểu đêm không
+desc: Uống trà buổi tối có làm tiểu đêm không? Caffeine, lượng nước và giờ uống ảnh hưởng ra sao, nên ngưng uống trước khi ngủ bao lâu và khi nào tiểu đêm cần đi khám.
+cat: cam-nang
+date: 2026-12-14
+products: xau-ho-tim-tam-sen
++++
+Uống trà buổi tối có làm tiểu đêm không.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-nen-uong-truoc
+title: Trà Xấu Hổ Tím – Tâm Sen nên uống trước giờ ngủ bao lâu
+desc: Trà Xấu Hổ Tím – Tâm Sen nên uống trước giờ ngủ bao lâu? Khung giờ hợp lý để tránh tiểu đêm, lượng nước buổi tối, cách pha nhạt và nghi thức thư giãn.
+cat: san-pham
+date: 2026-12-14
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen nên uống trước giờ ngủ bao lâu.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-cho-nguoi-cao
+title: Trà Xấu Hổ Tím – Tâm Sen cho người cao tuổi có được không
+desc: Người cao tuổi uống Trà Xấu Hổ Tím – Tâm Sen được không? Lưu ý huyết áp thấp, thuốc đang dùng, tiểu đêm, cách pha nhạt và khi nào cần hỏi bác sĩ trước.
+cat: san-pham
+date: 2026-12-14
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen cho người cao tuổi có được không.
+
+[[buy:xau-ho-tim-tam-sen]]

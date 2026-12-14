@@ -4256,3 +4256,136 @@ products: xau-ho-tim-tam-sen
 Trà Xấu Hổ Tím – Tâm Sen cho người cao tuổi có được không.
 
 [[buy:xau-ho-tim-tam-sen]]
+
+
++++
+slug: nguoi-huyet-ap-thap-uong-tra-ca-gai-leo
+title: Người huyết áp thấp uống trà cà gai leo được không
+desc: Người huyết áp thấp uống trà cà gai leo được không? Tính vị từng vị theo quan niệm phương Đông, dấu hiệu tụt huyết áp, cách pha nhạt, giờ uống và khi nào cần đi khám.
+cat: cau-chuyen
+date: 2026-12-15
+products: ca-gai-diep-ha-chau
++++
+Người huyết áp thấp uống trà cà gai leo được không.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tra-ca-gai-diep-ha-chau-cho-nguoi-tieu
+title: Trà cà gai – diệp hạ châu cho người tiểu đường có được không
+desc: Người tiểu đường uống Trà Cà Gai – Diệp Hạ Châu được không? Cỏ ngọt, giảo cổ lam và thuốc hạ đường huyết, cách dùng thận trọng, lúc cần hỏi bác sĩ trước.
+cat: san-pham
+date: 2026-12-15
+products: ca-gai-diep-ha-chau
++++
+Trà cà gai – diệp hạ châu cho người tiểu đường có được không.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: anh-ky-su-phan-mem-va-dem-truoc-ngay
+title: Anh kỹ sư phần mềm và đêm trước ngày ra mắt sản phẩm
+desc: Câu chuyện kỹ sư phần mềm thức trắng trước ngày ra mắt: caffeine, ánh sáng màn hình, căng thẳng deadline và cách giữ nhịp ngủ, nghỉ ngơi trong mùa cao điểm.
+cat: cau-chuyen
+date: 2026-12-15
+products: duong-tam-an
++++
+Anh kỹ sư phần mềm và đêm trước ngày ra mắt sản phẩm.
+
+[[buy:duong-tam-an]]
+
++++
+slug: co-giao-cap-ba-va-mua-thi-tot-nghiep
+title: Cô giáo cấp ba và mùa thi tốt nghiệp
+desc: Mùa thi tốt nghiệp của một cô giáo cấp ba: áp lực ôn thi, giọng nói, giấc ngủ, ăn uống và cách giữ sức bền tinh thần cho cả thầy và trò trong những tuần cuối.
+cat: cau-chuyen
+date: 2026-12-15
+products: duong-tam-an
++++
+Cô giáo cấp ba và mùa thi tốt nghiệp.
+
+[[buy:duong-tam-an]]
+
++++
+slug: bua-com-ngay-tet-cua-gia-dinh-mien-bac
+title: Bữa cơm ngày Tết của gia đình miền Bắc
+desc: Bữa cơm ngày Tết miền Bắc: bánh chưng, giò, thịt đông, dưa hành và cách cân bằng mâm cỗ, khẩu phần, rau xanh, đồ uống để cả nhà ăn Tết vui mà nhẹ nhàng hơn.
+cat: cau-chuyen
+date: 2026-12-15
+products: la-oi-mix-la-sen
++++
+Bữa cơm ngày Tết của gia đình miền Bắc.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-ngay-dau-ve-cho-tuoi-day-thi-co
+title: Trà Ngày Dâu Về cho tuổi dậy thì có được không
+desc: Trà Ngày Dâu Về cho tuổi dậy thì có được không? Vì sao trẻ dưới 18 tuổi cần hỏi bác sĩ, chăm sóc kỳ kinh đầu đúng cách và dấu hiệu cần đưa con đi khám.
+cat: san-pham
+date: 2026-12-15
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về cho tuổi dậy thì có được không.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-va-thuoc-ngu
+title: Trà Xấu Hổ Tím – Tâm Sen và thuốc ngủ: dùng cùng được không
+desc: Đang dùng thuốc ngủ có uống Trà Xấu Hổ Tím – Tâm Sen được không? Nguy cơ cộng hưởng của lạc tiên, tâm sen với thuốc an thần và vì sao cần hỏi bác sĩ trước.
+cat: san-pham
+date: 2026-12-15
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen và thuốc ngủ: dùng cùng được không.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-ngay-dau-ve-co-vi-gi-cach-pha
+title: Trà Ngày Dâu Về có vị gì, cách pha ngon
+desc: Trà Ngày Dâu Về có vị gì? Hương gừng, ngải cứu, táo đỏ, cam thảo hòa thế nào, cách pha nóng, ủ ấm, lượng nước, thời gian hãm và những lưu ý an toàn cần biết.
+cat: san-pham
+date: 2026-12-15
+products: ngay-dau-ve
++++
+Trà Ngày Dâu Về có vị gì, cách pha ngon.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-co-vi-dang
+title: Trà Xấu Hổ Tím – Tâm Sen có vị đắng không, cách pha ngon
+desc: Trà Xấu Hổ Tím – Tâm Sen có đắng không? Vị đắng tâm sen, hậu ngọt cỏ ngọt, hương cúc vàng và cách pha nhiệt độ, thời gian hãm để tách trà dịu, dễ uống hơn.
+cat: san-pham
+date: 2026-12-15
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen có vị đắng không, cách pha ngon.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-dung-lien-tuc
+title: Trà Xấu Hổ Tím – Tâm Sen dùng liên tục bao lâu
+desc: Trà Xấu Hổ Tím – Tâm Sen dùng liên tục bao lâu thì hợp lý? Lượng mỗi ngày, quãng nghỉ, người cần thận trọng và dấu hiệu nên ngưng, đi khám về giấc ngủ.
+cat: san-pham
+date: 2026-12-15
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen dùng liên tục bao lâu.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-xau-ho-tim-tam-sen-lam-qua-cho
+title: Trà Xấu Hổ Tím – Tâm Sen làm quà cho bố mẹ
+desc: Mua Trà Xấu Hổ Tím – Tâm Sen làm quà cho bố mẹ: kiểm tra thuốc đang dùng, cách giới thiệu là thức uống chứ không phải thuốc, cách gói quà và lời chúc ý nghĩa.
+cat: san-pham
+date: 2026-12-15
+products: xau-ho-tim-tam-sen
++++
+Trà Xấu Hổ Tím – Tâm Sen làm quà cho bố mẹ.
+
+[[buy:xau-ho-tim-tam-sen]]

@@ -6487,3 +6487,255 @@ NEW_RULES34.append(('n34_tra_xau_ho_tim_tam_sen_lam_qua_cho', ['đức', 'thẻ 
 
 
 RULES[:0] = NEW_RULES34
+
+
+# Đêm 35 (16/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES35 = []
+
+
+# --- qua-8-3-20-10-cho-phu-nu ---
+SRC['n35_qua_8_3_20_10_cho_phu_nu'] = [
+    ("Liên Hợp Quốc (UN WomenWatch) – History of International Women's Day – lịch sử Ngày Quốc tế Phụ nữ 8/3, Năm Quốc tế Phụ nữ 1975 và nghị quyết năm 1977", 'https://un.org/womenwatch/feature/iwd/history.html'),
+    ('Báo Văn hóa – Ngày này năm xưa: Thành lập Hội Phụ nữ phản đế Việt Nam (20/10/1930) – nguồn gốc Ngày Phụ nữ Việt Nam 20/10', 'https://baovanhoa.vn/chinh-tri/thanh-lap-hoi-phu-nu-phan-de-viet-nam-1930-277221.html'),
+    ('University of Toronto (2016) – The science of gift giving – nghiên cứu của Cindy Chan và Cassie Mogilner: quà trải nghiệm gắn kết người nhận với người tặng hơn quà vật chất', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+    ('ScienceDaily (2016) – Science of gift giving: experiences vs material items – tóm tắt nghiên cứu Chan & Mogilner, Journal of Consumer Research', 'https://sciencedaily.com/releases/2016/12/161215143300.htm'),
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety – dị ứng họ Cúc, tương tác warfarin, cyclosporine (lưu ý khi tặng trà có hoa cúc)', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+    ('NCCIH (NIH) – Passionflower: Usefulness and Safety – lạc tiên có thể gây buồn ngủ, lưu ý khi mang thai', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+]
+# kwcount: bai nay = 27 | bai khac cao nhat = 18 (tra-duong-nhan-lam-qua-8-3-20-10) -> nguong 23
+NEW_RULES35.append(('n35_qua_8_3_20_10_cho_phu_nu', ['minh khoa', 'bà liên', 'quà 8/3', 'quà trải nghiệm', 'quà thời gian', 'lời chúc', 'đồng nghiệp nữ', 'gói quà', 'ngân sách'], 23))
+
+
+# --- nguoi-me-noi-tro-va-nhung-ngay-khong-ten ---
+SRC['n35_nguoi_me_noi_tro_va_nhung_ngay_khong_ten'] = [
+    ('ILO (2018) – Care work and care jobs for the future of decent work (Báo cáo về lao động chăm sóc không được trả công), Tổ chức Lao động Quốc tế', 'https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@dcomm/@publ/documents/publication/wcms_633135.pdf'),
+    ('ILO – Women do 4 times more unpaid care work than men in Asia and the Pacific (Phụ nữ châu Á – Thái Bình Dương làm việc chăm sóc không lương gấp 4 lần nam giới)', 'https://www.ilo.org/resource/news/ilo-women-do-4-times-more-unpaid-care-work-men-asia-and-pacific'),
+    ('UN Women – FAQs: What is unpaid care work and how does it power the economy? (Lao động chăm sóc không được trả công là gì)', 'https://www.unwomen.org/en/articles/faqs/faqs-what-is-unpaid-care-work-and-how-does-it-power-the-economy'),
+    ('VnExpress International – Vietnamese women contribute 110 million hours of unpaid work each day (Phụ nữ Việt Nam đóng góp khoảng 110 triệu giờ lao động không lương mỗi ngày)', 'https://e.vnexpress.net/news/news/vietnamese-women-contribute-110-million-hours-of-unpaid-work-each-day-3488137.html'),
+    ('Daminger A (2019) – The Cognitive Dimension of Household Labor (Lao động nhận thức trong gia đình: dự liệu, xác định, quyết định, theo dõi), American Sociological Review', 'https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor'),
+    ('WHO – Depressive disorder (depression): Fact sheet (Triệu chứng trầm cảm, kéo dài từ hai tuần, phụ nữ dễ mắc hơn), Tổ chức Y tế Thế giới', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+    ('CDC – Adult Activity: An Overview (Người trưởng thành cần ít nhất 150 phút vận động vừa phải mỗi tuần)', 'https://www.cdc.gov/physical-activity-basics/guidelines/adults.html'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 7 (ai-khong-nen-uong-tra-duong-tam-an) -> nguong 24
+NEW_RULES35.append(('n35_nguoi_me_noi_tro_va_nhung_ngay_khong_ten', ['mẹ nội trợ', 'mai hương', 'anh tuấn', 'lao động chăm sóc', 'không được trả công', 'việc nhà', 'bảng phân công', 'lao động nhận thức', 'biên hòa'], 24))
+
+
+# --- tra-hoa-cuc-tui-loc-loai-nao-tot ---
+SRC['n35_tra_hoa_cuc_tui_loc_loai_nao_tot'] = [
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety – hai loại chamomile (Đức, La Mã), bằng chứng còn hạn chế, dị ứng họ Cúc, tương tác cyclosporine và warfarin', 'https://www.nccih.nih.gov/health/chamomile?form=MG0AV3'),
+    ('Shao Y, Sun Y, Li D, Chen Y (2020) – Chrysanthemum indicum L.: A Comprehensive Review of its Botany, Phytochemistry and Pharmacology – tổng quan cúc hoa vàng, flavonoid, acid caffeoylquinic, The American Journal of Chinese Medicine', 'https://pubmed.ncbi.nlm.nih.gov/32431180/'),
+    ('Liang Y và cộng sự (2025) – Exploring the antimicrobial, anti-inflammatory, antioxidant, and immunomodulatory properties of Chrysanthemum morifolium and Chrysanthemum indicum – so sánh cúc trắng và cúc vàng (chủ yếu nghiên cứu tiền lâm sàng), Frontiers in Pharmacology', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1538311/full'),
+    ('Chen L, Kotani A và cộng sự (2015) – Quantitative Comparison of Caffeoylquinic Acids and Flavonoids in Chrysanthemum morifolium Flowers and Their Sulfur-Fumigated Products – xông lưu huỳnh làm thay đổi thành phần hoa cúc, Chemical and Pharmaceutical Bulletin', 'https://www.jstage.jst.go.jp/article/cpb/63/1/63_c14-00515/_article/-char/en'),
+    ('Subiza J và cộng sự (1989) – Anaphylactic reaction after the ingestion of chamomile tea: a study of cross-reactivity with other composite pollens – phản vệ sau uống trà cúc La Mã, phản ứng chéo phấn hoa họ Cúc, J Allergy Clin Immunol', 'https://pubmed.ncbi.nlm.nih.gov/2674263/'),
+    ('Chính phủ (2017) – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – nội dung bắt buộc trên nhãn thực phẩm, thứ tự thành phần, ghi hương liệu', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – cơ chế tự công bố sản phẩm', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?tab=1'),
+]
+# kwcount: bai nay = 22 | bai khac cao nhat = 1 (tra-tui-loc-hay-ca-gai-leo-kho) -> nguong 12
+NEW_RULES35.append(('n35_tra_hoa_cuc_tui_loc_loai_nao_tot', ['hoa cúc túi lọc', 'hoa cúc đơn vị', '8 tiêu chí', 'nhóm hoa', 'cúc á', 'bao riêng', 'phối bốn'], 12))
+
+
+# --- top-thao-moc-cho-nguoi-hay-tiep-khach ---
+SRC['n35_top_thao_moc_cho_nguoi_hay_tiep_khach'] = [
+    ('WHO (2023) – No level of alcohol consumption is safe for our health (Không có mức uống rượu bia nào an toàn; rượu bia là tác nhân gây ung thư nhóm 1)', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('WHO (2024) – Over 3 million annual deaths due to alcohol and drug use, majority among men (Khoảng 2,6 triệu ca tử vong mỗi năm do rượu bia)', 'https://www.who.int/news/item/25-06-2024-over-3-million-annual-deaths-due-to-alcohol-and-drug-use-majority-among-men'),
+    ("King's College London (2022) – No convincing scientific evidence that hangover cures work (Tổng quan hệ thống trên tạp chí Addiction: chưa có bằng chứng thuyết phục cho sản phẩm giải rượu)", 'https://www.kcl.ac.uk/news/no-convincing-scientific-evidence-that-hangover-cures-work'),
+    ('Pittler MH, White AR, Stevinson C, Ernst E (2003) – Effectiveness of artichoke extract in preventing alcohol-induced hangovers: a randomized controlled trial (Chiết xuất lá atiso không giảm triệu chứng sau say so với giả dược), CMAJ', 'https://www.cmaj.ca/content/169/12/1269'),
+    ('Harvard Gazette (2005) – Kudzu cuts alcohol consumption (Nghiên cứu của Lukas và cộng sự, Bệnh viện McLean: chiết xuất sắn dây và lượng bia uống ở người uống nhiều)', 'https://news.harvard.edu/gazette/story/2005/05/kudzu-cuts-alcohol-consumption'),
+    ('Xia Y, Luo H, Liu JP, Gluud C (2011) – Phyllanthus species for chronic hepatitis B virus infection (Bằng chứng về diệp hạ châu chất lượng thấp), Cochrane Database of Systematic Reviews', 'https://www.cochrane.org/evidence/CD008960_phyllanthus-species-chronic-hepatitis-b-virus-infection'),
+    ('EMA – Assessment report on Cynara cardunculus L. (syn. Cynara scolymus L.), folium (Đánh giá lá atiso: chống chỉ định khi tắc đường mật, dị ứng họ Cúc)', 'https://ema.europa.eu/en/documents/herbal-report/final-assessment-report-cynara-cardunculus-l-syn-cynara-scolymus-l-folium_en.pdf'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 20 (thoi-quen-cho-nguoi-hay-tiep-khach) -> nguong 34
+NEW_RULES35.append(('n35_top_thao_moc_cho_nguoi_hay_tiep_khach', ['anh thịnh', 'giải rượu', 'sắn dây', 'atiso', 'kudzu', 'tiếp khách', 'acetaldehyde', 'hangover', 'tửu bất quá tam'], 34))
+
+
+# --- tre-em-uong-tra-ca-gai-leo-duoc-khong ---
+SRC['n35_tre_em_uong_tra_ca_gai_leo_duoc_khong'] = [
+    ('HealthyChildren.org (AAP) – Recommended Drinks for Young Children Ages 0–5 (Khuyến nghị đồng thuận 2019 về đồ uống cho trẻ 0–5 tuổi: sữa mẹ, sữa công thức, nước lọc, sữa; tránh đồ uống có đường, caffeine)', 'https://www.healthychildren.org/English/healthy-living/nutrition/Pages/Recommended-Drinks-for-Young-Children-Ages-0-5.aspx'),
+    ('WHO (Văn phòng khu vực Đông Địa Trung Hải) – Exclusively breastfeed for 6 months (Nuôi con hoàn toàn bằng sữa mẹ trong 6 tháng đầu)', 'https://www.emro.who.int/nutrition/breastfeeding/exclusively-breastfeed-for-6-months.html'),
+    ('HealthyChildren.org (AAP) – The Effects of Caffeine on Kids: A Parent’s Guide (Hạn chế caffeine ở trẻ, không dùng nước tăng lực)', 'https://healthychildren.org/English/healthy-living/nutrition/Pages/the-effects-of-caffeine-on-kids-a-parents-guide.aspx'),
+    ('NCCIH (NIH) – Things To Know About Dietary Supplements for Children (Sản phẩm bổ sung, thảo dược thường chưa được thử nghiệm ở trẻ em; hỏi bác sĩ của trẻ trước khi dùng)', 'https://nccih.nih.gov/health/tips/childsupplements'),
+    ("Poison Control (Hoa Kỳ) – Don't Give Herbal Supplements to Infants (Không cho trẻ nhũ nhi dùng sản phẩm thảo dược)", 'https://www.poison.org/articles/dont-give-herbal-supplements-to-infants'),
+    ('American Family Physician (2005) – Dietary Supplement Use in Children: Concerns of Efficacy and Safety (Lo ngại về hiệu quả và độ an toàn của sản phẩm bổ sung, thảo dược ở trẻ em)', 'https://www.aafp.org/pubs/afp/issues/2005/0315/p1068.html'),
+    ('Mayo Clinic – Biliary atresia: Symptoms and causes (Teo đường mật: vàng da kéo dài, phân bạc màu, nước tiểu sẫm ở trẻ sơ sinh)', 'https://www.mayoclinic.org/diseases-conditions/biliary-atresia/symptoms-causes/syc-20591855'),
+]
+# kwcount: bai nay = 33 | bai khac cao nhat = 21 (me-chong-va-am-nuoc-la) -> nguong 28
+NEW_RULES35.append(('n35_tre_em_uong_tra_ca_gai_leo_duoc_khong', ['cu bơ', 'bé na', 'chị nhung', 'trẻ em uống trà cà gai leo', 'vàng da sơ sinh', 'phân bạc màu', 'nước lá', 'rôm sảy', 'theo cân nặng'], 28))
+
+
+# --- top-thao-moc-viet-nam-noi-tieng ---
+SRC['n35_top_thao_moc_viet_nam_noi_tieng'] = [
+    ('Molecules (2020) – Significance of Artemisia vulgaris L. (Common Mugwort) in the History of Medicine and Its Possible Contemporary Applications (Tổng quan ngải cứu: tinh dầu có thujone, camphor)', 'https://pubmed.ncbi.nlm.nih.gov/32992959/'),
+    ('Leonurus japonicus (ích mẫu) – A comprehensive overview (Tổng quan ích mẫu: alkaloid leonurine, stachydrine, tác động lên tử cung), Biomedicine & Pharmacotherapy 2019', 'https://pubmed.ncbi.nlm.nih.gov/31195353/'),
+    ('Cleistocalyx operculatus (Roxb.) Merr. & Perry: Phytochemistry, biological activities, and potential applications (Tổng quan lá vối: flavonoid, nghiên cứu chống oxy hóa, đường huyết), Scientia Agropecuaria', 'https://revistas.unitru.edu.pe/index.php/scientiaagrop/article/view/7887'),
+    ('Śliwińska AA, Tomiczak K (2025) – Advancing the Potential of Polyscias fruticosa as a Source of Bioactive Compounds (Tổng quan đinh lăng: saponin, dược lý, độc tính), Molecules', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12430459/'),
+    ('TRAMIL – Mimosa pudica (Cây xấu hổ: không dùng khi mang thai, cho con bú, trẻ dưới 12 tuổi)', 'https://tramil.net/en/plant/mimosa-pudica'),
+    ('NCCIH (NIH) – Ginger: Usefulness and Safety (Gừng: bằng chứng, tác dụng phụ, lưu ý)', 'https://www.nccih.nih.gov/health/ginger'),
+    ('NCCIH (NIH) – Herb-Drug Interactions: What the Science Says (Tương tác giữa thảo mộc và thuốc)', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+]
+# kwcount: bai nay = 20 | bai khac cao nhat = 3 (me-chong-va-am-nuoc-la) -> nguong 12
+NEW_RULES35.append(('n35_top_thao_moc_viet_nam_noi_tieng', ['15 vị', 'top 15', 'mộc việt nam', 'việt nam nổi tiếng', 'đời sống hằng ngày', 'mang thai tránh', 'lá vối'], 12))
+
+
+# --- tra-ca-gai-diep-ha-chau-lam-qua-bieu ---
+SRC['n35_tra_ca_gai_diep_ha_chau_lam_qua_bieu'] = [
+    ('Emily Post Institute – Five Holiday Gift-Giving Pointers for the Office (Phép lịch sự khi tặng quà nơi làm việc: quà chung của nhóm, thiệp cho cấp trên)', 'https://emilypost.com/advice/five-holiday-gift-giving-pointers-for-the-office'),
+    ('Emily Post Institute – The Workplace and the Holidays (Quà tặng công sở mùa lễ cuối năm)', 'https://emilypost.com/advice/the-workplace-and-the-holidays'),
+    ('Tạp chí Tòa án – Chính phủ ban hành Nghị định 59/2019/NĐ-CP quy định chi tiết Luật Phòng, chống tham nhũng (tặng, nhận quà tặng)', 'https://tapchitoaan.vn/chinh-phu-ban-hanh-nghi-dinh-so-59-2019-nd-cp-quy-dinh-chi-tiet-mot-so-dieu-va-bien-phap-thi-hanh-luat-phong-chong-tham-nhung'),
+    ('Báo Pháp luật Việt Nam – Không thể từ chối, cán bộ nộp lại quà sau 5 ngày được biếu tặng (Nghị định 59/2019/NĐ-CP)', 'https://baophapluat.vn/khong-the-tu-choi-can-bo-nop-lai-qua-sau-5-ngay-duoc-bieu-tang-post311517.html'),
+    ('VOV – Người có chức quyền nhận được quà không đúng quy định thì phải từ chối', 'https://vov.vn/chinh-tri/nguoi-co-chuc-quyen-nhan-duoc-qua-khong-dung-quy-dinh-thi-phai-tu-choi-946356.vov'),
+    ('Tuổi Trẻ (25/12/2025) – Ban Bí thư yêu cầu không tổ chức thăm, chúc Tết cấp trên và lãnh đạo các cấp (chỉ thị Tết Bính Ngọ 2026)', 'https://tuoitre.vn/ban-bi-thu-yeu-cau-khong-to-chuc-tham-chuc-tet-cap-tren-va-lanh-dao-cac-cap-20251225185806967.htm'),
+    ('VTC News (25/12/2025) – Ban Bí thư nghiêm cấm dùng công quỹ biếu, tặng quà Tết cho lãnh đạo các cấp', 'https://vtcnews.vn/ban-bi-thu-nghiem-cam-dung-cong-quy-bieu-tang-qua-tet-cho-lanh-dao-cac-cap-ar995094.html'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 18 (qua-tang-thay-co-20-11-tinh-te) -> nguong 30
+NEW_RULES35.append(('n35_tra_ca_gai_diep_ha_chau_lam_qua_bieu', ['quà biếu sếp', 'chị hằng', 'tấm thiệp', 'chuyển công tác', 'quà chung', 'lời chúc', 'khổ tận cam lai', 'quà công sở', 'gói quà'], 30))
+
+
+# --- 6-loai-tra-tui-loc-nen-co-trong-nha ---
+SRC['n35_6_loai_tra_tui_loc_nen_co_trong_nha'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Trà đen khoảng 47 mg, trà xanh khoảng 28 mg caffeine/237 ml)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Khoảng 400 mg caffeine/ngày ở người lớn khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Caffeine trong 20 loại trà pha: khoảng 14–61 mg/phần; trà thảo mộc không phát hiện caffeine), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('ACOG Committee Opinion No. 462 (2010) – Moderate caffeine consumption during pregnancy (Dưới 200 mg caffeine/ngày khi mang thai)', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+    ('NCCIH (NIH) – Chamomile: Usefulness and Safety (Hoa cúc: dị ứng họ Cúc, tương tác thuốc)', 'https://www.nccih.nih.gov/health/chamomile/ataglance.htm?nav=gsa'),
+    ('NCCIH (NIH) – Peppermint Oil (Bạc hà: có thể gây ợ nóng)', 'https://www.nccih.nih.gov/health/peppermintoil'),
+    ('Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (Nội dung bắt buộc trên nhãn: thành phần, hạn sử dụng, tổ chức chịu trách nhiệm…), Thư viện Pháp luật', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx?temp=d'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 34 (hoa-nhai-la-gi) -> nguong 39
+NEW_RULES35.append(('n35_6_loai_tra_tui_loc_nen_co_trong_nha', ['tủ trà', 'chị mai', 'trà lài', 'hồng trà', 'ô long', 'nghĩa địa trà', 'túi lọc', 'ngày mở hộp', 'khi có khách'], 39))
+
+
+# --- ke-hoach-30-ngay-xay-thoi-quen-ngu-truoc ---
+SRC['n35_ke_hoach_30_ngay_xay_thoi_quen_ngu_truoc'] = [
+    ('Watson NF và cộng sự, AASM & SRS (2015) – Recommended amount of sleep for a healthy adult: joint consensus statement (Người trưởng thành nên ngủ từ 7 giờ trở lên mỗi đêm)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('Stothard ER và cộng sự (2017) – Circadian entrainment to the natural light-dark cycle across seasons and the weekend (Ánh sáng tự nhiên kéo đồng hồ sinh học sớm lên), Current Biology', 'https://pubmed.ncbi.nlm.nih.gov/28162893/'),
+    ('Chang AM và cộng sự (2015) – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness (Màn hình buổi tối làm chậm melatonin, khó vào giấc), PNAS', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+    ('Drake C và cộng sự (2013) – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (Caffeine 6 giờ trước khi ngủ vẫn làm giấc ngủ ngắn lại), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Cleveland Clinic – How to become a morning person (Dời giờ ngủ sớm dần từng bước nhỏ, ánh sáng buổi sáng)', 'https://health.clevelandclinic.org/how-to-become-a-morning-person'),
+    ('Qaseem A và cộng sự, ACP (2016) – Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline (CBT-I là lựa chọn đầu tay cho mất ngủ mạn tính), Annals of Internal Medicine', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 10 (ke-hoach-14-ngay-lay-lai-giac-ngu) -> nguong 27
+NEW_RULES35.append(('n35_ke_hoach_30_ngay_xay_thoi_quen_ngu_truoc', ['anh khoa', '30 ngày', 'trước 23 giờ', '15 phút', 'giờ tắt đèn', 'hạ cánh', 'lịch 4 tuần', 'tuần khó', 'mỏ neo'], 27))
+
+
+# --- lich-ngu-cho-nguoi-lam-ca-ba-ca ---
+SRC['n35_lich_ngu_cho_nguoi_lam_ca_ba_ca'] = [
+    ('NIOSH/CDC (2016) – Shift Work and Sleep (Làm ca, thiếu ngủ và nguy cơ sức khỏe, an toàn lao động), NIOSH Science Blog', 'https://cdc.gov/niosh/bulletin/2016/shift-work.html'),
+    ('Drake CL và cộng sự (2004) – Shift work sleep disorder: prevalence and consequences beyond that of symptomatic day workers (Rối loạn giấc ngủ do làm ca và hậu quả), Sleep', 'https://pubmed.ncbi.nlm.nih.gov/15683134/'),
+    ('American Academy of Sleep Medicine – Shift work (Rối loạn giấc ngủ do làm ca: triệu chứng, cách xử trí), Sleep Education', 'https://sleepeducation.org/sleep-disorders/shift-work/'),
+    ('NIOSH – Training for Nurses on Shift Work and Long Work Hours: buồn ngủ khi lái xe sau ca (Drowsy driving)', 'https://WWW.CDC.GOV/niosh/work-hour-training-for-nurses/longhours/mod11/02.html'),
+    ("The Impact of 12 h Night Shifts on Nurses' Driving Safety (Tác động của ca đêm 12 giờ lên an toàn lái xe của điều dưỡng), PubMed", 'https://pubmed.ncbi.nlm.nih.gov/36976692/'),
+    ('Drake C và cộng sự (2013) – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (Thời điểm dừng caffeine trước giấc ngủ), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Cleveland Clinic – How you can sleep better if you work the night shift (Phòng tối, kính râm, lịch ngủ cho người làm ca đêm)', 'https://health.clevelandclinic.org/how-you-can-sleep-better-if-you-work-the-night-shift'),
+]
+# kwcount: bai nay = 36 | bai khac cao nhat = 7 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 22
+NEW_RULES35.append(('n35_lich_ngu_cho_nguoi_lam_ca_ba_ca', ['anh tài', 'ba ca', 'ca sáng', 'ca chiều', 'xoay ca', 'thuận chiều', 'shift work disorder', 'ngủ trước ca', 'kính râm', 'chuyển ca'], 22))
+
+
+# --- ngu-ngon-mua-thi-thuc-don-va-lich-hoc ---
+SRC['n35_ngu_ngon_mua_thi_thuc_don_va_lich_hoc'] = [
+    ('AASM – Teen Sleep Duration Health Advisory (Thanh thiếu niên 13–18 tuổi nên ngủ 8–10 giờ mỗi đêm), American Academy of Sleep Medicine', 'https://aasm.org/advocacy/position-statements/teen-sleep-duration-health-advisory/'),
+    ('Yoo SS, Hu PT, Gujar N, Jolesz FA, Walker MP (2007) – A deficit in the ability to form new human memories without sleep (Thức trắng làm giảm khả năng ghi nhớ thông tin mới), Nature Neuroscience', 'https://pubmed.ncbi.nlm.nih.gov/17293859/'),
+    ('Okano K và cộng sự (2019) – Sleep quality, duration, and consistency are associated with better academic performance in college students (Ngủ đủ, ngủ đều liên quan kết quả học tập), npj Science of Learning', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6773696'),
+    ('Committee on Nutrition and the Council on Sports Medicine and Fitness, AAP (2011) – Sports drinks and energy drinks for children and adolescents: are they appropriate? (Nước tăng lực không phù hợp với trẻ em, thanh thiếu niên), Pediatrics', 'https://pubmed.ncbi.nlm.nih.gov/21624882/'),
+    ('CDC – The Buzz on Energy Drinks (Nước tăng lực ở học sinh: khuyến cáo cho trường học và phụ huynh)', 'https://www.cdc.gov/healthyschools/nutrition/energy.htm'),
+    ('Chang AM và cộng sự (2015) – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness (Màn hình trước giờ ngủ), PNAS', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 28 (top-tra-cho-sinh-vien-mua-thi) -> nguong 33
+NEW_RULES35.append(('n35_ngu_ngon_mua_thi_thuc_don_va_lich_hoc', ['mùa thi', 'sĩ tử', 'chị trang', 'minh quân', 'lớp 12', 'lịch học', 'thi thử', 'nước tăng lực', 'lo âu thi cử', 'tư lự'], 33))
+
+
+# --- tra-ngay-dau-ve-uong-hang-ngay-duoc-khong ---
+SRC['n35_tra_ngay_dau_ve_uong_hang_ngay_duoc_khong'] = [
+    ('NCCIH – Licorice Root – cam thảo chứa glycyrrhizin dùng nhiều, kéo dài có thể tăng huyết áp, hạ kali máu', 'https://www.nccih.nih.gov/health/licoriceroot'),
+    ('EUR-Lex – Chỉ thị 2004/77/EC – ghi nhãn thực phẩm, đồ uống có glycyrrhizic acid (cơ sở là ý kiến SCF về mức tiêu thụ đều đặn)', 'https://eur-lex.europa.eu/eli/dir/2004/77/oj/eng'),
+    ('WHO/JECFA – cơ sở dữ liệu đánh giá Glycyrrhizinic acid – mức tham khảo lượng glycyrrhizic acid hằng ngày', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/4366'),
+    ('EMA – Public statement on the use of herbal medicinal products containing thujone – thujone liều cao độc thần kinh, cần giới hạn lượng dùng', 'https://www.ema.europa.eu/en/use-herbal-medicinal-products-containing-thujone-scientific-guideline'),
+    ('EMA – Leonuri cardiacae herba (ích mẫu châu Âu) – chuyên luận thảo dược, không khuyến cáo khi mang thai, cho con bú', 'https://www.ema.europa.eu/en/medicines/herbal/leonuri-cardiacae-herba'),
+    ('Memorial Sloan Kettering Cancer Center – Ginger – lưu ý gừng có thể tăng nguy cơ chảy máu khi dùng cùng thuốc chống đông', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger'),
+    ('CDC – About Heavy Menstrual Bleeding – các dấu hiệu kinh ra nhiều cần đi khám', 'https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+]
+# kwcount: bai nay = 33 | bai khac cao nhat = 25 (cam-thao-la-gi) -> nguong 30
+NEW_RULES35.append(('n35_tra_ngay_dau_ve_uong_hang_ngay_duoc_khong', ['uống hằng ngày', 'quãng nghỉ', 'thu hà', 'bà lan', 'glycyrrhizin', 'thujone', 'dùng dài ngày', 'lịch uống', 'kali máu', 'cộng dồn'], 30))
+
+
+# --- me-don-than-va-nhung-ngay-met ---
+SRC['n35_me_don_than_va_nhung_ngay_met'] = [
+    ('NIH Office of Dietary Supplements – Iron Fact Sheet – nhu cầu sắt 18 mg/ngày ở phụ nữ 19–50 tuổi, sắt heme và non-heme, trà cà phê giảm hấp thu', 'https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/'),
+    ('WHO – Anaemia fact sheet – thiếu máu là vấn đề sức khỏe cộng đồng, phụ nữ tuổi sinh sản bị ảnh hưởng nhiều', 'https://www.who.int/news-room/fact-sheets/detail/anaemia'),
+    ('Mayo Clinic – Iron deficiency anemia – kinh nguyệt ra nhiều là nguyên nhân thường gặp, các dấu hiệu thiếu máu', 'https://www.mayoclinic.org/diseases-conditions/iron-deficiency-anemia/symptoms-causes/syc-20355034'),
+    ('CDC/NCHS Data Brief 230 (2015) – Sleep Duration, Quality of Sleep, and Use of Sleep Medication, by Sex and Family Type, 2013–2014 – cha mẹ đơn thân ngủ kém hơn', 'https://www.cdc.gov/nchs/products/databriefs/db230.htm'),
+    ('CDC – About Sleep – người trưởng thành cần ngủ 7 tiếng trở lên mỗi đêm', 'https://cdc.gov/sleep/about/'),
+    ('APA Monitor on Psychology (2021) – Parental burnout – nghiên cứu của Roskam và Mikolajczak về kiệt sức làm cha mẹ', 'https://www.apa.org/monitor/2021/10/cover-parental-burnout'),
+    ('WHO – Depression fact sheet – dấu hiệu trầm cảm và khi nào tìm hỗ trợ', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 24 (nguoi-me-noi-tro-va-nhung-ngay-khong-ten) -> nguong 31
+NEW_RULES35.append(('n35_me_don_than_va_nhung_ngay_met', ['mẹ đơn thân', 'chị hương', 'bé na', 'bin', 'nuôi con một mình', 'kiệt sức làm cha mẹ', 'xin hỗ trợ', 'giao việc cho con', 'thiếu máu thiếu sắt', 'ferritin'], 31))
+
+
+# --- ba-noi-va-am-tra-la-oi-sau-bua-gio ---
+SRC['n35_ba_noi_va_am_tra_la_oi_sau_bua_gio'] = [
+    ('WHO (2023) – Salt reduction fact sheet – khuyến nghị người lớn ăn dưới 5 g muối mỗi ngày', 'https://www.who.int/news-room/fact-sheets/detail/salt-reduction'),
+    ('TTXVN/VietnamPlus – Mức tiêu thụ muối ở người Việt Nam cao gấp khoảng 1,6 lần khuyến nghị', 'https://www.vietnamplus.vn/muc-tieu-thu-muoi-o-nguoi-viet-nam-cao-gap-khoang-16-lan-khuyen-nghi-post1131136.vnp'),
+    ('Buffey và cộng sự (2022), Sports Medicine – Ngắt quãng thời gian ngồi bằng đứng/đi bộ nhẹ và đường huyết sau ăn – đi bộ nhẹ sau bữa ăn', 'https://pubmed.ncbi.nlm.nih.gov/35147898/'),
+    ('WHO Europe (2023) – No level of alcohol consumption is safe for our health – rượu với người cao tuổi ăn cỗ', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('American Family Physician (2021) – Unintentional Weight Loss in Older Adults – sút cân ngoài ý muốn >5% trong 6–12 tháng cần đánh giá', 'https://www.aafp.org/pubs/afp/issues/2021/0700/p34.html'),
+]
+# kwcount: bai nay = 43 | bai khac cao nhat = 34 (bua-com-ngay-tet-cua-gia-dinh-mien-bac) -> nguong 39
+NEW_RULES35.append(('n35_ba_noi_va_am_tra_la_oi_sau_bua_gio', ['cỗ giỗ', 'mâm cỗ', 'bà nội', 'bác hùng', 'xôi gấc', 'thịt đông', 'mâm các cụ', 'nem rán', 'giò lụa'], 39))
+
+
+# --- anh-sale-bat-dong-san-va-bua-trua-ngoai-hang ---
+SRC['n35_anh_sale_bat_dong_san_va_bua_trua_ngoai_hang'] = [
+    ('WHO (2023) – Salt reduction fact sheet – dưới 5 g muối mỗi ngày; muối ẩn trong món ăn ngoài', 'https://www.who.int/news-room/fact-sheets/detail/salt-reduction'),
+    ('Khảo sát muối cộng đồng Malaysia (MyCoSS) – ăn thực phẩm ngoài nhà liên quan lượng natri cao hơn', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8165758/'),
+    ('Harvard T.H. Chan School of Public Health – Healthy Eating Plate – mẹo nửa đĩa rau, 1/4 tinh bột nguyên hạt, 1/4 đạm', 'https://nutritionsource.hsph.harvard.edu/healthy-eating-plate/'),
+    ('WHO (2015) – Hướng dẫn về lượng đường cho người lớn và trẻ em – đường tự do dưới 10%, lý tưởng dưới 5% năng lượng', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('WHO Europe (2023) – No level of alcohol consumption is safe for our health – rượu bia khi tiếp khách', 'https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('USPSTF (2021) – Screening for Prediabetes and Type 2 Diabetes – sàng lọc người 35–70 tuổi thừa cân', 'https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/screening-for-prediabetes-and-type-2-diabetes'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 50 (cai-tra-sua-the-nao) -> nguong 54
+NEW_RULES35.append(('n35_anh_sale_bat_dong_san_va_bua_trua_ngoai_hang', ['anh long', 'ăn trưa ngoài hàng', 'ăn ngoài', 'cơm tấm', 'gọi món', 'nửa đĩa rau', 'tiếp khách', 'trà sữa', '300 bữa trưa'], 54))
+
+
+# --- chang-trai-moi-ra-truong-va-cong-viec-dau ---
+SRC['n35_chang_trai_moi_ra_truong_va_cong_viec_dau'] = [
+    ('WHO (2019) – Burn-out an "occupational phenomenon": International Classification of Diseases (Burnout là hiện tượng nghề nghiệp trong ICD-11, ba biểu hiện), Tổ chức Y tế Thế giới', 'https://www.who.int/standards/classifications/frequently-asked-questions/burn-out-an-occupational-phenomenon'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Khoảng 400 mg caffeine/ngày với người trưởng thành khỏe mạnh)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake C và cộng sự (2013) – Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed (Uống caffeine 6 giờ trước khi ngủ vẫn làm giảm thời gian ngủ), J Clin Sleep Med', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/'),
+    ('Thư viện Pháp luật – Trả lương thử việc có thể cao hơn 85% lương chính thức được không? (Lương thử việc theo Bộ luật Lao động 2019)', 'https://thuvienphapluat.vn/lao-dong-tien-luong/tra-luong-thu-viec-co-the-cao-hon-85-luong-chinh-thuc-duoc-khong-33259.html'),
+    ('Thư viện Pháp luật – Công việc nào phải ký hợp đồng thử việc 2 tháng? (Thời gian thử việc tối đa 60 ngày với trình độ cao đẳng trở lên)', 'https://thuvienphapluat.vn/lao-dong-tien-luong/cong-viec-nao-phai-ky-hop-dong-thu-viec-2-thang-9901.html'),
+    ('CDC – Sleep in Adults (Người trưởng thành cần ngủ từ 7 giờ trở lên mỗi đêm)', 'https://www.cdc.gov/sleep/data-and-statistics/adults.html'),
+    ('Experian – What Is the 50/30/20 Budget Rule? (Quy tắc chia thu nhập 50/30/20)', 'https://experian.com/blogs/ask-experian/what-is-the-50-30-20-rule'),
+]
+# kwcount: bai nay = 42 | bai khac cao nhat = 19 (ca-phe-tra-dac-nuoc-tang-luc-lich-dung) -> nguong 31
+NEW_RULES35.append(('n35_chang_trai_moi_ra_truong_va_cong_viec_dau', ['mới ra trường', 'công việc đầu tiên', 'đức khang', 'thử việc', 'lương thử việc', 'nước tăng lực', '50/30/20', 'trưởng nhóm', 'lương đầu'], 31))
+
+
+# --- mua-tra-duong-tam-an-chinh-hang ---
+SRC['n35_mua_tra_duong_tam_an_chinh_hang'] = [
+    ('Chính phủ (2017) – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – nội dung bắt buộc trên nhãn thực phẩm dùng để đối chiếu hộp trà', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – tự công bố sản phẩm, không phải chứng nhận công dụng', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?tab=1'),
+    ('Bộ Công Thương – Luật Bảo vệ quyền lợi người tiêu dùng năm 2023 chính thức có hiệu lực từ ngày 1/7/2024 – quyền được thông tin, quyền khiếu nại kể cả giao dịch trực tuyến', 'https://moit.gov.vn/tin-tuc/thong-bao/luat-bao-ve-quyen-loi-nguoi-tieu-dung-nam-2023-chinh-thuc-co-hieu-luc-tu-ngay-1-7-2024.html'),
+    ('Báo Tiền Phong – Cảnh báo livestream bán hàng giả, hàng nhái khắp mạng xã hội – thủ đoạn bán hàng giả qua livestream', 'https://tienphong.vn/canh-bao-livestream-ban-hang-gia-hang-nhai-khap-mang-xa-hoi-post1857772.tpo'),
+    ('The Saigon Times (2026) – Bao bì, mã code bị làm nhái, người mua hàng trực tuyến mất điểm tựa – mã vạch, mã code không đủ để xác định thật giả', 'https://thesaigontimes.vn/saigontimes/bao-bi-ma-code-bi-lam-nhai-nguoi-mua-hang-truc-tuyen-mat-diem-tua/'),
+    ('NCCIH (NIH) – Passionflower: Usefulness and Safety – lạc tiên có thể gây buồn ngủ (lưu ý người đang dùng thuốc ngủ)', 'https://nccih.nih.gov/health/passionflower?nav=govd'),
+]
+# kwcount: bai nay = 14 | bai khac cao nhat = 2 (mo-noi-tang-la-gi-va-vi-sao-nguy) -> nguong 9
+NEW_RULES35.append(('n35_mua_tra_duong_tam_an_chinh_hang', ['tâm an chính hãng', 'gian hàng nơi bạn', 'website công ty', 'ty qhub', 'hoàng yến', 'kiểm hàng', 'qua website'], 9))
+
+
+# --- me-bim-va-giam-can-sau-sinh ---
+SRC['n35_me_bim_va_giam_can_sau_sinh'] = [
+    ('NHS – Obesity treatment – tốc độ xuống cân an toàn khoảng 0,5–1 kg mỗi tuần', 'https://www.nhs.uk/conditions/obesity/treatment'),
+    ('ACOG Committee Opinion No. 804 (2020) – Physical Activity and Exercise During Pregnancy and the Postpartum Period – 150 phút/tuần sau sinh, tăng dần', 'https://pubmed.ncbi.nlm.nih.gov/33481513/'),
+    ('Sperstad và cộng sự (2016), British Journal of Sports Medicine – Tách cơ thẳng bụng: 60% ở tuần 6, 32,6% ở tháng 12 sau sinh', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5013086'),
+    ('Gunderson và cộng sự (2008), American Journal of Epidemiology – Ngủ ≤5 giờ lúc 6 tháng sau sinh liên quan giữ cân ≥5 kg lúc 1 năm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3099421/'),
+    ('NICHD/NIH – Nhu cầu năng lượng khi cho con bú – thêm khoảng 450–500 kcal mỗi ngày', 'https://www.nichd.nih.gov/health/topics/breastfeeding/conditioninfo/calories'),
+    ('American Thyroid Association – Postpartum Thyroiditis – viêm tuyến giáp sau sinh gặp ở khoảng 5–10% phụ nữ', 'https://www.thyroid.org/postpartum-thyroiditis'),
+    ('U.S. FDA – Cảnh báo sản phẩm hỗ trợ cân nặng chứa chất ẩn (sibutramine) – vì sao tránh "trà ép cân" không rõ nguồn gốc', 'https://www.fda.gov/drugs/medication-health-fraud/public-notification-slim-trim-u-contains-hidden-drug-ingredient'),
+]
+# kwcount: bai nay = 66 | bai khac cao nhat = 37 (mat-ngu-sau-sinh-me-bim-can-biet-gi) -> nguong 52
+NEW_RULES35.append(('n35_me_bim_va_giam_can_sau_sinh', ['chị thảo', 'mẹ bỉm', 'sau sinh', 'cai sữa', 'tách cơ bụng', 'trà ép cân', 'sibutramine', 'vóc dáng', 'trầm cảm sau sinh', 'tuyến giáp'], 52))
+
+
+RULES[:0] = NEW_RULES35

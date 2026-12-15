@@ -1,0 +1,21 @@
+{# 3 bậc ưu đãi sốc. Trên trang sản phẩm (có p) nút chọn sẵn đúng vị trà với số hộp tương ứng. #}
+{% from "_order.html" import vnd %}{% set ps = p.slug if p is defined and p else '' %}
+<div class="tiers">
+  <a class="tier" href="#dat-hang" {% if ps %}data-order="{{ ps }}" data-qty="1" data-set{% else %}data-scroll-order{% endif %}>
+    <span class="tier__k">Mua 1 hộp</span>
+    <b class="tier__p">{{ vnd(site.price_sale) }}</b>
+    <span class="tier__s">+ phí giao {{ vnd(site.ship_fee) }}</span>
+  </a>
+  <a class="tier tier--hot" href="#dat-hang" {% if ps %}data-order="{{ ps }}" data-qty="2" data-set{% else %}data-scroll-order{% endif %}>
+    <span class="tier__tag">Freeship</span>
+    <span class="tier__k">Mua 2 hộp</span>
+    <b class="tier__p">{{ vnd(site.price_sale * 2) }}</b>
+    <span class="tier__s">Miễn phí giao hàng</span>
+  </a>
+  <a class="tier tier--best" href="#dat-hang" {% if ps %}data-order="{{ ps }}" data-qty="3" data-set{% else %}data-scroll-order{% endif %}>
+    <span class="tier__tag">Hời nhất</span>
+    <span class="tier__k">Mua 3 tặng 1</span>
+    <b class="tier__p">{{ vnd(site.price_sale * 3) }}</b>
+    <span class="tier__s">Nhận <b>4 hộp</b> · {{ vnd(site.promo_unit) }}/hộp<span class="tier__x"> · freeship</span></span>
+  </a>
+</div>

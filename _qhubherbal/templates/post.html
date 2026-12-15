@@ -33,8 +33,8 @@
           <p style="font-size:14px;color:var(--muted);margin:0">{{ pp.tagline }}</p>
           {{ price(site) }}
           <ul class="bens bens--sm" style="justify-content:center">{% for b in pp.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
-          <span class="promo-tag">Mua 2 tặng 1</span>
-          <a class="btn btn--sm" href="#dat-hang" data-order="{{ pp.slug }}" data-qty="2">Mua 2 tặng 1</a>
+          <span class="promo-tag">{{ site.promo }}</span>
+          <a class="btn btn--sm" href="#dat-hang" data-order="{{ pp.slug }}" data-qty="{{ site.promo_qty }}">{{ site.promo }}</a>
           <a class="btn btn--sm btn--ghost" href="/san-pham/{{ pp.slug }}/">Xem sản phẩm</a>
         </div>
         {% endfor %}
@@ -42,7 +42,7 @@
     </div>
   </div>
 </article>
-<div style="margin:30px 0 60px">{{ promo_strip('Đọc xong rồi, mời bạn một tách trà – mua 2 hộp tặng thêm 1') }}</div>
+<div style="margin:30px 0 60px">{{ promo_strip('Đọc xong rồi, mời bạn một tách trà – ưu đãi sốc ' ~ vnd(site.price_sale) ~ '/hộp' if site.flash else 'Đọc xong rồi, mời bạn một tách trà – mua 2 hộp tặng thêm 1', site) }}</div>
 {% if related %}
 <section class="sec sec--dew" style="padding-top:60px">
   <div class="wrap">
@@ -51,5 +51,5 @@
   </div>
 </section>
 {% endif %}
-<section id="order-slot" class="order" data-pre="{{ a.products[0].slug if a.products else '' }}"><span id="dat-hang"></span><div class="wrap" style="text-align:center"><p class="eyebrow eyebrow--light" style="justify-content:center">Đặt hàng nhanh</p><h2>Chọn một hộp trà, gửi một lời thương.</h2><p><a class="btn" href="{% if a.products %}/san-pham/{{ a.products[0].slug }}/{% else %}/san-pham/{% endif %}">Xem &amp; đặt hàng · Mua 2 tặng 1</a> <a class="btn btn--zalo" href="{{ site.zalo_url }}" target="_blank" rel="noopener">Hotline/Zalo {{ site.hotline }}</a></p></div></section>
+<section id="order-slot" class="order" data-pre="{{ a.products[0].slug if a.products else '' }}"><span id="dat-hang"></span><div class="wrap" style="text-align:center"><p class="eyebrow eyebrow--light" style="justify-content:center">Đặt hàng nhanh</p><h2>Chọn một hộp trà, gửi một lời thương.</h2><p><a class="btn" href="{% if a.products %}/san-pham/{{ a.products[0].slug }}/{% else %}/san-pham/{% endif %}">Xem &amp; đặt hàng · {{ site.promo }}</a> <a class="btn btn--zalo" href="{{ site.zalo_url }}" target="_blank" rel="noopener">Hotline/Zalo {{ site.hotline }}</a></p></div></section>
 {% endblock %}

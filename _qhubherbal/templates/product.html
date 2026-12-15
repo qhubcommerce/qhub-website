@@ -21,7 +21,7 @@
       <p class="eyebrow">{{ p.no }} · Trà thảo mộc túi lọc · {{ p.cat }}</p>
       <h1>{{ p.name }}</h1>
       <p class="pd__tag">{{ p.tagline }}</p>
-      <div class="pd__mini"><div class="pd__mini-p"><b>{{ vnd(site.price_sale) }}</b> <s>{{ vnd(site.price_list) }}</s> <span class="promo-tag">Mua 2 tặng 1</span></div><a class="btn btn--sm btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2">Đặt ngay</a></div>
+      <div class="pd__mini"><div class="pd__mini-p"><b>{{ vnd(site.price_sale) }}</b> <s>{{ vnd(site.price_list) }}</s> <span class="promo-tag">{{ site.promo }}</span></div><a class="btn btn--sm btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}">Đặt ngay</a></div>
       <ul class="bens pd__benefits">{% for b in p.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
       <p class="pd__intro">{{ p.intro }}</p>
       <p class="keyslab">Thành phần chính</p>
@@ -29,15 +29,24 @@
       <div class="pd__buy" id="buybox">
         {{ price(site, True) }}
         <ul class="usp usp--sm"><li><b>100% thảo mộc tự nhiên</b></li><li><b>Không thêm đường</b></li><li><b>Không caffeine</b></li><li><b>Túi lọc, pha 5 phút</b></li></ul>
-        <div class="promo-box"><span class="promo-tag">Mua 2 tặng 1</span> <span class="promo-box__cd">Ưu đãi <b>chỉ có khi đặt tại website</b></span><span class="promo-box__t">Mua 2 hộp <b>{{ vnd(site.price_sale*2) }}</b> → nhận <b>3 hộp</b> (hộp tặng bạn tự chọn), <b>tiết kiệm {{ vnd(site.price_sale) }}</b>. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3…</span></div>
+        {% if site.flash %}
+        <p class="pd__cdline">Ưu đãi sốc kết thúc sau <b data-cd>{{ site.flash.d2 }}</b></p>
+        {% include "_tiers.html" %}
         <div class="pd__cta">
-          <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2">Mua 2 tặng 1</a>
+          <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.buy }}" data-set>{{ site.promo }} · {{ vnd(site.price_sale*site.buy) }}</a>
+          <a class="btn btn--lg btn--ghost" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2" data-set>Mua 2 · freeship</a>
+        </div>
+        {% else %}
+        <div class="promo-box"><span class="promo-tag">{{ site.promo }}</span> <span class="promo-box__cd">Ưu đãi <b>chỉ có khi đặt tại website</b></span><span class="promo-box__t">Mua 2 hộp <b>{{ vnd(site.price_sale*2) }}</b> → nhận <b>3 hộp</b> (hộp tặng bạn tự chọn), <b>tiết kiệm {{ vnd(site.price_sale) }}</b>. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3…</span></div>
+        <div class="pd__cta">
+          <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}">{{ site.promo }}</a>
           <a class="btn btn--lg btn--ghost" href="#dat-hang" data-order="{{ p.slug }}">Mua 1 hộp</a>
         </div>
+        {% endif %}
         <div class="pd__cta" style="margin-top:10px">
           <a class="btn btn--zalo btn--block" href="{{ site.zalo_url }}" target="_blank" rel="noopener">Tư vấn Hotline/Zalo <span style="white-space:nowrap">{{ site.hotline }}</span></a>
         </div>
-        <ul class="assure"><li>Miễn phí giao hàng toàn quốc</li><li>Đổi trả {{ site.return_days }} ngày</li><li>Nhận hàng mới trả tiền</li></ul>
+        <ul class="assure"><li>{{ site.ship_txt_long }}</li><li>Đổi trả {{ site.return_days }} ngày</li><li>Nhận hàng mới trả tiền</li></ul>
       </div>
       <dl class="pd__facts">
         <div><dt>Thời điểm gợi ý</dt><dd>{{ p.time }}</dd></div>
@@ -59,7 +68,7 @@
     <div>
       <p class="eyebrow">{% if p.slug == 'duong-tam-an' %}Thân · Tâm · Tuệ{% else %}Theo quan niệm phương Đông{% endif %}</p>
       <div class="dongy">{% for h, d in p.dongy %}<div><b>{{ h }}</b><span>{{ d }}</span></div>{% endfor %}</div>
-      <a class="btn btn--lg" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2" style="margin-top:22px">Mua 2 tặng 1 · {{ vnd(site.price_sale*2) }}</a>
+      <a class="btn btn--lg" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}" style="margin-top:22px">{{ site.promo }} · {{ vnd(site.price_sale*site.promo_qty) }}</a>
     </div>
   </div>
 </section>
@@ -72,9 +81,9 @@
       <h2>Hộp trà {{ p.short }} qua từng khung hình</h2>
     </div>
     <div class="gal">{% for g, alt in p.gallery %}<a href="{{ g }}" data-lb><img src="{{ g }}" alt="{{ alt }}" width="900" height="900" loading="lazy"></a>{% endfor %}{% if p.gallery|length % 4 %}
-      <a class="gal__cta" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2" style="--t: {{ p.tint }}">
+      <a class="gal__cta" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}" style="--t: {{ p.tint }}">
         <img src="/assets/img/products/{{ p.slug }}-scene.webp" alt="" width="900" height="900" loading="lazy">
-        <span class="gal__cta-in"><span class="promo-tag">Mua 2 tặng 1</span><b>{{ p.pain_q }}</b><small>Chỉ áp dụng khi đặt tại website</small><span class="btn btn--sm btn--buy">Đặt {{ p.short }} ngay</span></span>
+        <span class="gal__cta-in"><span class="promo-tag">{{ site.promo }}</span><b>{{ p.pain_q }}</b><small>{% if site.flash %}Ưu đãi sốc {{ vnd(site.price_sale) }}/hộp · đến hết {{ site.flash.d2 }}{% else %}Chỉ áp dụng khi đặt tại website{% endif %}</small><span class="btn btn--sm btn--buy">Đặt {{ p.short }} ngay</span></span>
       </a>{% endif %}</div>
     <p class="fineprint center">Ảnh mang tính minh họa. Thông tin chính xác in trên bao bì sản phẩm.</p>
   </div>
@@ -170,7 +179,7 @@
       <p>{{ p.gift.text }}</p>
       <ul>{% for t in p.gift.points %}<li>{{ t }}</li>{% endfor %}</ul>
       <div class="pdq__price">{{ price(site) }}</div>
-      <a class="btn btn--block btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="2">Mua 2 tặng 1 · {{ vnd(site.price_sale*2) }}</a>
+      <a class="btn btn--block btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}">{{ site.promo }} · {{ vnd(site.price_sale*site.promo_qty) }}</a>
       <a class="btn btn--block btn--zalo" href="{{ site.zalo_url }}" target="_blank" rel="noopener" style="margin-top:8px">Hỏi nhanh qua Zalo</a>
     </aside>
     {% endif %}

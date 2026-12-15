@@ -13,13 +13,42 @@ SRC = os.path.join(ROOT, 'site'); OUT = os.path.join(ROOT, 'dist')
 FORM = json.load(open(os.path.join(ROOT, 'form_config.json'), encoding='utf-8'))
 NOW = datetime.datetime.now()
 VERSION = NOW.strftime('%Y%m%d%H%M%S')
-site = data.SITE
+site = dict(data.SITE)
 products = data.PRODUCTS
+# ===== Ưu đãi sốc (data.FLASH): tự bật trong [start, end] theo giờ Việt Nam, tự tắt sau đó. Ép bật/tắt: FLASH=1 / FLASH=0 =====
+FL = data.FLASH
+VN_TODAY = (datetime.datetime.utcnow() + datetime.timedelta(hours=7)).date().isoformat()
+FLASH_ON = os.environ.get('FLASH', '') == '1' or (os.environ.get('FLASH', '') != '0' and FL['start'] <= VN_TODAY <= FL['end'])
+site.update(list_label='niêm yết', price_niemyet=site['price_list'], price_regular=site['price_sale'], buy=2, get=1, ship_fee=0, freeship_qty=1,
+            promo_qty=2, promo_desc='Mua 2 hộp bất kỳ, tặng 1 hộp tự chọn', ship_txt='Miễn phí giao hàng',
+            ship_txt_long='Miễn phí giao hàng toàn quốc', flash=None)
+if FLASH_ON:
+    _d = lambda s: s[8:10] + '/' + s[5:7]
+    site.update(list_label='giá thường', price_sale=FL['price'], price_list=data.SITE['price_sale'], buy=FL['buy'], get=FL['get'],
+                ship_fee=FL['ship_fee'], freeship_qty=FL['freeship_qty'], promo_qty=FL['buy'],
+                promo=f"Mua {FL['buy']} tặng {FL['get']}",
+                promo_desc=f"Mua {FL['buy']} hộp bất kỳ, tặng thêm {FL['get']} hộp tự chọn",
+                promo_unit=round(FL['price'] * FL['buy'] / (FL['buy'] + FL['get'])),
+                ship_txt=f"Freeship từ {FL['freeship_qty']} hộp", ship_txt_long=f"Miễn phí giao hàng toàn quốc cho đơn từ {FL['freeship_qty']} hộp",
+                promo_long=(f"{FL['name']} từ {_d(FL['start'])} đến hết {_d(FL['end'])}/{FL['end'][:4]}: cả {len(products)} vị trà đồng giá {vnd_s(FL['price'])}đ/hộp "
+                            f"(giá thường {vnd_s(data.SITE['price_sale'])}đ). Mua 1 hộp phí giao hàng {vnd_s(FL['ship_fee'])}đ; mua từ {FL['freeship_qty']} hộp miễn phí giao hàng; "
+                            f"mua {FL['buy']} hộp bất kỳ tặng thêm {FL['get']} hộp tự chọn (cộng dồn: mua 6 tặng 2…). Chỉ áp dụng khi đặt tại website qhubherbal.com, không cộng thêm mã giảm giá."),
+                flash=dict(FL, d1=_d(FL['start']), d2=_d(FL['end']) + '/' + FL['end'][:4], end_iso=FL['end'] + 'T23:59:59+07:00',
+                           off=round((1 - FL['price'] / data.SITE['price_sale']) * 100)))
+    _nv = next((p for p in products if p['slug'] == 'nam-vuong'), None)
+    if _nv:
+        _nv['seo_title'], _nv['seo_desc'] = data.NV_FLASH['seo_title'], data.NV_FLASH['seo_desc']
+        _nv['gift'] = dict(_nv['gift'], points=data.NV_FLASH['gift_points'])
+        _nv['faq'] = [data.NV_FLASH['faq'].get(i, q) for i, q in enumerate(_nv['faq'])]
+    data.FAQ = [(("Ưu đãi sốc cuối năm áp dụng thế nào?", site['promo_long'] + " Hộp tặng chọn ngay trong form đặt hàng."))
+                if 'mua 2 tặng 1 áp dụng' in q[0] else q for q in data.FAQ]
+print('FLASH', 'BẬT' if FLASH_ON else 'tắt', VN_TODAY)
 bys = {p['slug']: p for p in products}
 cats = []
 for p in products:
     if p['cat'] not in cats: cats.append(p['cat'])
     GAL = [('thanh-phan','Thành phần thảo mộc'),('ly-do','Lý do nên chọn'),('ban-dang','Nhịp sống vội vàng'),('tin-hieu','Tín hiệu cơ thể cần được nâng niu'),('combo','Combo mua 2 tặng 1'),('dong-y','Công dụng theo quan niệm phương Đông'),('cach-pha','Cách pha'),('trong-hop','Trong mỗi hộp có gì'),('thong-tin-hop','Thông tin trên hộp'),('cam-ket','Cam kết của QHUB HERBAL'),('hoi-dap','Hỏi đáp nhanh')]
+    if FLASH_ON: GAL = [('uu-dai-soc', 'Ưu đãi sốc 59.000đ/hộp, mua 3 tặng 1')] + [g for g in GAL if g[0] != 'combo']
     p['gallery'] = [(f"{site['media']}/gallery/{p['slug']}-{k}.webp" + ("?v=2" if k == 'thong-tin-hop' else ''), f"{p['name']} – {t}") for k,t in GAL if os.path.exists(os.path.join(ROOT,'media/gallery',f"{p['slug']}-{k}.webp"))]
     for k in ('ings',):
         for ing in p[k]:
@@ -28,7 +57,7 @@ for p in products:
         assert os.path.exists(os.path.join(SRC, 'assets/img/products', p['slug'] + suf + '.webp')), p['slug'] + suf
 
 env = Environment(loader=FileSystemLoader(os.path.join(ROOT, 'templates')), autoescape=True, trim_blocks=True, lstrip_blocks=True)
-SHIP_LD = {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": 0, "currency": "VND"},
+SHIP_LD = {"@type": "OfferShippingDetails", "shippingRate": {"@type": "MonetaryAmount", "value": site['ship_fee'], "currency": "VND"},
     "shippingDestination": {"@type": "DefinedRegion", "addressCountry": "VN"},
     "deliveryTime": {"@type": "ShippingDeliveryTime",
         "handlingTime": {"@type": "QuantitativeValue", "minValue": site['ship_handling'][0], "maxValue": site['ship_handling'][1], "unitCode": "DAY"},
@@ -98,8 +127,8 @@ def slugify_vn(t):
 def inbuy(slug):
     p = bys[slug]
     return (f'<div class="inbuy" style="--c:{p["color"]}"><img src="/assets/img/products/thumb/{slug}.webp" alt="{p["name"]}" width="110" height="158" loading="lazy">'
-            f'<div><b>{p["name"]}</b><p>{p["tagline"]} {p["when_see"]}. Hộp 30 túi lọc × 3 g – <strong style="color:var(--sale)">{vnd_s(site["price_sale"])}đ</strong> <s>{vnd_s(site["price_list"])}đ</s> · <span class="promo-tag">Mua 2 tặng 1</span></p>'
-            f'<div class="btns"><a class="btn btn--sm" href="#dat-hang" data-order="{slug}" data-qty="2">Mua 2 tặng 1</a><a class="btn btn--sm btn--ghost" href="/san-pham/{slug}/">Xem chi tiết</a></div></div></div>')
+            f'<div><b>{p["name"]}</b><p>{p["tagline"]} {p["when_see"]}. Hộp 30 túi lọc × 3 g – <strong style="color:var(--sale)">{vnd_s(site["price_sale"])}đ</strong> <s>{vnd_s(site["price_list"])}đ</s> · <span class="promo-tag">{site["promo"]}</span></p>'
+            f'<div class="btns"><a class="btn btn--sm" href="#dat-hang" data-order="{slug}" data-qty="{site["promo_qty"]}">{site["promo"]}</a><a class="btn btn--sm btn--ghost" href="/san-pham/{slug}/">Xem chi tiết</a></div></div></div>')
 herb_post = {}
 for a in POSTS:
     a['cat_slug'] = a.get('cat', 'thao-moc'); a['cat'] = CATS[a['cat_slug']]
@@ -188,17 +217,17 @@ for i in range(4):
 _vid = site.get('video_youtube', '').strip()
 _m = re.search(r'(?:v=|youtu\.be/|embed/|shorts/)([\w-]{11})', _vid)
 video_id = _m.group(1) if _m else (_vid if re.fullmatch(r'[\w-]{11}', _vid) else '')
-render('index.html', '/', spot=dict(data.SPOTLIGHT, p=bys[data.SPOTLIGHT['slug']]) if getattr(data, 'SPOTLIGHT', None) else None, slider=slider, posts_total=len(POSTS), video_id=video_id, latest=[x for pair in zip(_sp,_tm) for x in pair], title='QHUB HERBAL – Trà thảo mộc túi lọc 100% thiên nhiên',
+render('index.html', '/', **({'og_image': site['domain'] + '/assets/img/og/flash.jpg'} if FLASH_ON else {}), spot=dict(data.SPOTLIGHT, p=bys[data.SPOTLIGHT['slug']]) if getattr(data, 'SPOTLIGHT', None) else None, slider=slider, posts_total=len(POSTS), video_id=video_id, latest=[x for pair in zip(_sp,_tm) for x in pair], title='QHUB HERBAL – Trà thảo mộc túi lọc 100% thiên nhiên',
        description=f"Kế thừa tinh hoa y học thảo mộc phương Đông ngàn đời, đúc kết cùng các nghiên cứu khoa học hiện đại, QHUB HERBAL chắt lọc {len(products)} công thức trà thảo mộc tinh túy, 100% thiên nhiên – an yên trong từng tách trà.")
 render('list.html', '/san-pham/', section='sp', title='Tất cả sản phẩm – Trà thảo mộc túi lọc QHUB HERBAL',
-       description=f"Danh sách trà thảo mộc túi lọc QHUB HERBAL, hộp 30 túi × 3 g, không thêm đường. Giá niêm yết {vnd_s(site['price_list'])}đ, giá ưu đãi {vnd_s(site['price_sale'])}đ/hộp.")
+       description=f"Danh sách trà thảo mộc túi lọc QHUB HERBAL, hộp 30 túi × 3 g, không thêm đường. Giá {site['list_label']} {vnd_s(site['price_list'])}đ, giá ưu đãi {vnd_s(site['price_sale'])}đ/hộp.")
 for p in products:
     ld = json.dumps({"@context": "https://schema.org", "@type": "Product", "name": p['name'], "brand": {"@type": "Brand", "name": "QHUB HERBAL"},
         "image": [site['domain'] + f"/assets/img/products/{p['slug']}.webp", site['domain'] + f"/assets/img/products/{p['slug']}-3d.webp"],
         "description": p['intro'], "gtin13": p['gtin'], "sku": p['gtin'], "category": "Trà thảo mộc túi lọc",
         "offers": {"@type": "Offer", "priceCurrency": "VND", "price": site['price_sale'], "availability": "https://schema.org/InStock",
-                   "itemCondition": "https://schema.org/NewCondition", "priceValidUntil": f"{NOW.year + 1}-12-31",
-                   "priceSpecification": [{"@type": "UnitPriceSpecification", "price": site['price_sale'], "priceCurrency": "VND", "validFrom": "2026-11-11"},
+                   "itemCondition": "https://schema.org/NewCondition", "priceValidUntil": FL['end'] if FLASH_ON else f"{NOW.year + 1}-12-31",
+                   "priceSpecification": [{"@type": "UnitPriceSpecification", "price": site['price_sale'], "priceCurrency": "VND", "validFrom": FL['start'] if FLASH_ON else "2026-11-11"},
                                           {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": site['price_list'], "priceCurrency": "VND"}],
                    "url": site['domain'] + f"/san-pham/{p['slug']}/", "seller": {"@type": "Organization", "name": site['company']},
                    "shippingDetails": SHIP_LD, "hasMerchantReturnPolicy": RETURN_LD}}, ensure_ascii=False)
@@ -217,8 +246,8 @@ for p in products:
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in p['faq']]}, ensure_ascii=False) if p.get('faq') else ''
     render('product.html', f"/san-pham/{p['slug']}/", p=p, others=others[:4] if len(others) > 4 else others,
            title=f"{p['name']} chính hãng QHUB HERBAL – {TITLE_KEYS[p['slug']]}",
-           description=p.get('seo_desc') or f"{p['name']} chính hãng QHUB HERBAL: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ (niêm yết {vnd_s(site['price_list'])}đ).",
-           og_type='product', og_image=f"{site['domain']}/assets/img/og/{p['slug']}.jpg", product_ld=ld, bc_ld=bc_ld, section='sp',
+           description=p.get('seo_desc') or f"{p['name']} chính hãng QHUB HERBAL: {p['when_see'].lower()}. {', '.join(p['keys'])}. Hộp 30 túi lọc × 3 g, không thêm đường. Giá ưu đãi {vnd_s(site['price_sale'])}đ ({site['list_label']} {vnd_s(site['price_list'])}đ).",
+           og_type='product', og_image=f"{site['domain']}/assets/img/og/{'flash-' if FLASH_ON else ''}{p['slug']}.jpg", product_ld=ld, bc_ld=bc_ld, section='sp',
            posts_for=_mine[:6], posts_n=len(_mine), faq_ld=faq_ld)
 
 post_cats = [(k, v, sum(1 for a in POSTS if a['cat_slug'] == k)) for k, v in CATS.items()]
@@ -266,6 +295,8 @@ for a in POSTS:
     render('post.html', f"/kien-thuc/{a['slug']}/", noindex=not a.get('long'), a=a, related=rel, section='kt', og_type='article', og_image=a['cover_url'],
            title=a.get('seo_title', a['title']) + ' | QHUB HERBAL', description=a['desc'], post_ld=json.dumps(ld, ensure_ascii=False))
 
+FLASH_NOTE = (f'<div class="flash-note"><b>{FL["name"]} {site["flash"]["d1"]} – {site["flash"]["d2"]}</b><p>{site["promo_long"]}</p>'
+              f'<p>Trong thời gian chương trình, nội dung này được ưu tiên áp dụng; hết chương trình, giá và chính sách bên dưới áp dụng trở lại.</p></div>') if FLASH_ON else ''
 _contact = f"Hotline/Zalo <a href=\"tel:{site['hotline_raw']}\">{site['hotline']}</a> · Email <a href=\"mailto:{site['email']}\">{site['email']}</a>"
 _owner = site['company'] + f" · Mã số doanh nghiệp/MST {site['mst']}" + (f" do {site['dkdn_place']} cấp lần đầu ngày {site['dkdn_date']}" if site.get('dkdn_date') and site.get('dkdn_place') else '') + f" · Trụ sở: {site['address']}" + (f" · Người đại diện theo pháp luật: {site['legal_rep']} – {site['legal_rep_title']}" if site.get('legal_rep') else '')
 PRIVACY = f"""<p class="eyebrow">Chính sách</p><h1>Chính sách bảo mật và bảo vệ dữ liệu cá nhân</h1>
@@ -288,7 +319,7 @@ _upd = NOW.strftime('%d/%m/%Y')
 _contact = f"Hotline/Zalo <a href=\"tel:{site['hotline_raw']}\">{site['hotline']}</a> · Email <a href=\"mailto:{site['email']}\">{site['email']}</a>"
 SHIP = f"""<p class="eyebrow">Chính sách</p><h1>Chính sách vận chuyển</h1>
 <p>Cập nhật: {_upd}. Áp dụng cho đơn hàng đặt trên qhubherbal.com, qua hotline hoặc Zalo của QHUB HERBAL.</p>
-<h2>1. Phí giao hàng</h2><p><b>Miễn phí giao hàng toàn quốc</b> cho mọi đơn hàng, không yêu cầu giá trị tối thiểu.</p>
+{FLASH_NOTE}<h2>1. Phí giao hàng</h2><p><b>Miễn phí giao hàng toàn quốc</b> cho mọi đơn hàng, không yêu cầu giá trị tối thiểu.</p>
 <h2>2. Phạm vi giao hàng</h2><p>Giao đến tất cả tỉnh, thành phố trên lãnh thổ Việt Nam thông qua các đơn vị vận chuyển đối tác.</p>
 <h2>3. Thời gian giao hàng</h2>
 <table><thead><tr><th>Bước</th><th>Thời gian</th></tr></thead><tbody>
@@ -315,7 +346,7 @@ TERMS = f"""<p class="eyebrow">Điều khoản</p><h1>Điều khoản mua hàng 
 <p>Cập nhật: {_upd}. Website qhubherbal.com là nền tảng thương mại điện tử kinh doanh trực tiếp có chức năng đặt hàng trực tuyến của <b>{site['company']}</b>, bán sản phẩm mang thương hiệu QHUB HERBAL do công ty phân phối.</p>
 <h2>1. Thông tin chủ sở hữu website</h2><p>{_owner}. {_contact}.</p>
 <h2>2. Hàng hóa kinh doanh</h2><p>Trà thảo mộc túi lọc QHUB HERBAL (thực phẩm), sản xuất tại {site['manufacturer']} – {site['iso']}. Mỗi trang sản phẩm công bố tên sản phẩm, thành phần, quy cách, cách dùng, đối tượng lưu ý, giá bán. {site['disclaimer']} Thông tin về thảo mộc trên website mang tính giới thiệu, tham khảo, không thay thế tư vấn của bác sĩ.</p>
-<h2>3. Giá và khuyến mại</h2><p>Giá niêm yết {vnd_s(site['price_list'])}đ/hộp, giá bán ưu đãi {vnd_s(site['price_sale'])}đ/hộp. Giá bán <b>đã bao gồm thuế giá trị gia tăng (nếu có)</b> và <b>đã bao gồm phí giao hàng</b> (miễn phí giao hàng toàn quốc); không phát sinh chi phí nào khác. Giá bán như nhau ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com là "mua 2 tặng 1" (trả 210.000đ nhận 3 hộp – hộp tặng bằng 50% giá trị hàng mua; tính cả phần giảm từ giá niêm yết, tổng ưu đãi cũng đúng 50%), vì vậy chương trình <b>không áp dụng đồng thời với mã giảm giá khác</b> trên website; trên TikTok Shop và Shopee là "mua 3 tặng 1" (trả 315.000đ nhận 4 hộp). Ở mọi kênh, khách đều được chọn hộp tặng khác vị. Chương trình khuyến mại áp dụng theo thời hạn công bố; giá trị cuối cùng của đơn hàng được thông báo lại cho bạn khi xác nhận đơn.</p>
+<h2>3. Giá và khuyến mại</h2>{FLASH_NOTE}<p>Giá niêm yết {vnd_s(site['price_niemyet'])}đ/hộp, giá bán ưu đãi {vnd_s(site['price_regular'])}đ/hộp. Giá bán <b>đã bao gồm thuế giá trị gia tăng (nếu có)</b> và <b>đã bao gồm phí giao hàng</b> (miễn phí giao hàng toàn quốc); không phát sinh chi phí nào khác. Giá bán như nhau ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com là "mua 2 tặng 1" (trả 210.000đ nhận 3 hộp – hộp tặng bằng 50% giá trị hàng mua; tính cả phần giảm từ giá niêm yết, tổng ưu đãi cũng đúng 50%), vì vậy chương trình <b>không áp dụng đồng thời với mã giảm giá khác</b> trên website; trên TikTok Shop và Shopee là "mua 3 tặng 1" (trả 315.000đ nhận 4 hộp). Ở mọi kênh, khách đều được chọn hộp tặng khác vị. Chương trình khuyến mại áp dụng theo thời hạn công bố; giá trị cuối cùng của đơn hàng được thông báo lại cho bạn khi xác nhận đơn.</p>
 <h2>4. Quy trình đặt hàng và xác nhận</h2><ol><li>Chọn sản phẩm, số lượng trong khung đặt hàng; hệ thống hiển thị số hộp, số hộp được tặng và tạm tính để bạn kiểm tra.</li><li>Nhập họ tên, số điện thoại, địa chỉ nhận hàng; đánh dấu đồng ý Chính sách bảo mật và Điều khoản; bấm "Gửi đơn đặt hàng".</li><li>Trong giờ làm việc, QHUB HERBAL gọi điện hoặc nhắn Zalo để xác nhận lại sản phẩm, số lượng, tổng tiền, địa chỉ. Bạn có thể sửa hoặc hủy đơn tại bước này.</li><li>Đơn hàng được coi là giao kết khi hai bên xác nhận qua điện thoại/Zalo. Chúng tôi có thể từ chối đơn có thông tin không chính xác hoặc không liên lạc được.</li></ol>
 <h2>5. Thanh toán, giao hàng, đổi trả</h2><p>Xem chi tiết tại <a href="/chinh-sach-thanh-toan/">Chính sách thanh toán</a> (thanh toán khi nhận hàng – COD), <a href="/chinh-sach-van-chuyen/">Chính sách vận chuyển</a> (miễn phí toàn quốc, 2–5 ngày) và <a href="/chinh-sach-doi-tra/">Chính sách đổi trả và hoàn tiền</a> ({site['return_days']} ngày).</p>
 <h2>6. Điều kiện, giới hạn cung cấp</h2><ul><li>Phạm vi: giao hàng trên lãnh thổ Việt Nam.</li><li>Đơn số lượng lớn, đơn đại lý vui lòng liên hệ hotline để được tư vấn và báo giá riêng.</li><li>Tình trạng còn hàng được xác nhận khi gọi xác nhận đơn; nếu hết hàng, chúng tôi thông báo và bạn có quyền đổi sản phẩm hoặc hủy đơn.</li><li>Một số sản phẩm không dùng cho phụ nữ mang thai, cho con bú (ghi rõ trên trang sản phẩm và bao bì).</li></ul>
@@ -327,7 +358,7 @@ TERMS = f"""<p class="eyebrow">Điều khoản</p><h1>Điều khoản mua hàng 
 PAY = f"""<p class="eyebrow">Chính sách</p><h1>Chính sách thanh toán</h1>
 <p>Cập nhật: {_upd}. Áp dụng cho đơn hàng đặt trên qhubherbal.com, qua hotline hoặc Zalo của QHUB HERBAL.</p>
 <h2>1. Phương thức thanh toán</h2><p><b>Thanh toán khi nhận hàng (COD):</b> bạn kiểm tra hàng rồi thanh toán bằng tiền mặt cho nhân viên giao hàng. Website không yêu cầu đặt cọc, không thu thập thông tin thẻ ngân hàng hay tài khoản thanh toán của bạn.</p>
-<h2>2. Số tiền thanh toán</h2><p>Bằng tổng giá bán các sản phẩm trong đơn đã được hai bên xác nhận qua điện thoại/Zalo. Giá đã bao gồm thuế giá trị gia tăng (nếu có) và phí giao hàng (miễn phí toàn quốc) – không phát sinh khoản thu nào khác. Hộp tặng trong chương trình khuyến mại không tính tiền.</p>
+{FLASH_NOTE}<h2>2. Số tiền thanh toán</h2><p>Bằng tổng giá bán các sản phẩm trong đơn đã được hai bên xác nhận qua điện thoại/Zalo. Giá đã bao gồm thuế giá trị gia tăng (nếu có) và phí giao hàng (miễn phí toàn quốc) – không phát sinh khoản thu nào khác. Hộp tặng trong chương trình khuyến mại không tính tiền.</p>
 <h2>3. Chứng từ</h2><p>Mỗi kiện hàng kèm phiếu giao hàng ghi rõ sản phẩm, số lượng, số tiền thu hộ. Hóa đơn điện tử được xuất theo quy định; nếu cần hóa đơn ghi thông tin doanh nghiệp, vui lòng báo khi xác nhận đơn.</p>
 <h2>4. Hoàn tiền</h2><p>Trường hợp đổi trả theo <a href="/chinh-sach-doi-tra/">Chính sách đổi trả và hoàn tiền</a>, chúng tôi hoàn tiền bằng chuyển khoản vào tài khoản ngân hàng do bạn cung cấp trong vòng 3–7 ngày làm việc kể từ khi nhận lại hàng.</p>
 <h2>5. Cảnh báo giả mạo</h2><p>QHUB HERBAL không bao giờ yêu cầu bạn chuyển khoản trước qua tin nhắn từ số lạ hay cung cấp mã OTP. Khi nghi ngờ, vui lòng gọi hotline <a href="tel:{site['hotline_raw']}">{site['hotline']}</a>.</p>
@@ -351,11 +382,11 @@ render('page.html', '/chinh-sach-doi-tra/', content=RET, title=f"Chính sách đ
 # ---- Chính sách giá ----
 _price_rows = ''.join(
     f"<tr><td><a href=\"/san-pham/{p['slug']}/\">{p['name']}</a></td><td>Hộp trà túi lọc</td>"
-    f"<td>{vnd_s(site['price_list'])}đ</td><td>{vnd_s(site['price_sale'])}đ</td></tr>"
+    f"<td>{vnd_s(site['price_niemyet'])}đ</td><td>{vnd_s(site['price_regular'])}đ</td></tr>"
     for p in products)
 PRICE = f"""<p class="eyebrow">Chính sách</p><h1>Chính sách giá</h1>
 <p>Cập nhật: {_upd}. Áp dụng cho sản phẩm trà thảo mộc túi lọc QHUB HERBAL bán trên website qhubherbal.com.</p>
-<h2>1. Giá niêm yết và giá bán</h2>
+{FLASH_NOTE}<h2>1. Giá niêm yết và giá bán</h2>
 <table><thead><tr><th>Sản phẩm</th><th>Quy cách</th><th>Giá niêm yết</th><th>Giá bán</th></tr></thead><tbody>{_price_rows}</tbody></table>
 <p>Giá được công bố công khai trên từng trang sản phẩm, trong khung đặt hàng và được nhắc lại khi xác nhận đơn.</p>
 <h2>2. Giá đã bao gồm những gì</h2><ul><li>Giá bán <b>đã bao gồm thuế giá trị gia tăng (nếu có)</b>.</li><li><b>Đã bao gồm phí giao hàng</b> – miễn phí giao hàng toàn quốc cho mọi đơn.</li><li>Không thu thêm phí đóng gói, phí thu hộ hay bất kỳ khoản phụ phí nào khác.</li></ul>
@@ -373,7 +404,7 @@ ABOUT = f"""<p class="eyebrow">Về chúng tôi</p><h1>QHUB HERBAL là gì? Thô
 <h2>Thông tin nhanh</h2><ul>
 <li><b>Sản phẩm:</b> {len(products)} dòng trà thảo mộc túi lọc, mỗi dòng cho một nhu cầu: thanh lọc, phái mạnh, giấc ngủ, phái đẹp, tiêu hóa, thư thái.</li>
 <li><b>Quy cách:</b> hộp 30 túi lọc × 3 g (90 g). Không thêm đường, không caffeine, vị ngọt dịu từ thảo mộc (cỏ ngọt, cam thảo, táo đỏ).</li>
-<li><b>Giá:</b> giá niêm yết {vnd_s(site['price_list'])}đ/hộp, giá ưu đãi <b>{vnd_s(site['price_sale'])}đ/hộp</b>.</li>
+<li><b>Giá:</b> giá niêm yết {vnd_s(site['price_niemyet'])}đ/hộp, giá ưu đãi <b>{vnd_s(site['price_regular'])}đ/hộp</b>.{(' ' + site['promo_long']) if FLASH_ON else ''}</li>
 <li><b>Sản xuất:</b> {site['manufacturer']}. {site['iso']}.</li>
 <li><b>Pháp lý:</b> mỗi sản phẩm có hồ sơ tự công bố riêng và mã vạch GS1 riêng (bảng dưới).</li>
 <li><b>Đặt hàng & tư vấn:</b> form trên website, hotline/Zalo <a href="tel:{site['hotline_raw']}">{site['hotline']}</a>, email {site['email']}. QHUB gọi điện xác nhận đơn trước khi giao.</li>
@@ -407,7 +438,7 @@ render('page.html', '/404.html', content=NOTFOUND, title='Không tìm thấy tra
 
 render('fragment_order.html', '/assets/order.html', noindex=True)
 # llms.txt – tóm tắt cho các trợ lý AI
-L = [f"# QHUB HERBAL", "", f"> Thương hiệu trà thảo mộc túi lọc Việt Nam của {site['company']} (MST {site['mst']}). {len(products)} công thức theo quan niệm phương Đông, hộp 30 túi × 3 g, không thêm đường, không caffeine. Giá ưu đãi {vnd_s(site['price_sale'])}đ/hộp (niêm yết {vnd_s(site['price_list'])}đ). Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website có chương trình mua 2 tặng 1 (mua 2 hộp bất kỳ tặng 1 hộp tự chọn, cộng dồn; trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp); hộp tặng đều được chọn khác vị. Sản xuất tại nhà máy đạt ISO 22000:2018. Đặt hàng: {site['domain']} · hotline/Zalo {site['hotline']}.", "",
+L = [f"# QHUB HERBAL", "", f"> Thương hiệu trà thảo mộc túi lọc Việt Nam của {site['company']} (MST {site['mst']}). {len(products)} công thức theo quan niệm phương Đông, hộp 30 túi × 3 g, không thêm đường, không caffeine. Giá ưu đãi {vnd_s(site['price_regular'])}đ/hộp (niêm yết {vnd_s(site['price_niemyet'])}đ).{(' ' + site['promo_long']) if FLASH_ON else ''} Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website có chương trình mua 2 tặng 1 (mua 2 hộp bất kỳ tặng 1 hộp tự chọn, cộng dồn; trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp); hộp tặng đều được chọn khác vị. Sản xuất tại nhà máy đạt ISO 22000:2018. Đặt hàng: {site['domain']} · hotline/Zalo {site['hotline']}.", "",
      "Lưu ý: sản phẩm là thực phẩm, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.", "", "## Sản phẩm"]
 for p in products:
     L.append(f"- [{p['name']}]({site['domain']}/san-pham/{p['slug']}/): {p['tagline']} Dành cho: {p['when_see'].lower()}. Thành phần: {', '.join(i[1] for i in p['ings'])}. Uống: {p['time'].lower()}.")

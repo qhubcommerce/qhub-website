@@ -1,0 +1,20 @@
+{# Khối "Ưu đãi sốc" đầu trang chủ – chỉ hiện khi site.flash đang chạy (data.FLASH) #}
+{% if site.flash %}{% from "_order.html" import vnd %}
+<section class="flash" id="uu-dai-soc" aria-labelledby="flash-title">
+  <h2 id="flash-title" class="sr-only">{{ site.flash.name }}: {{ vnd(site.price_sale) }}/hộp, mua 2 hộp freeship, mua 3 tặng 1 – từ {{ site.flash.d1 }} đến hết {{ site.flash.d2 }}</h2>
+  <a class="flash__ban" href="#dat-hang" data-scroll-order aria-label="Đặt hàng ưu đãi sốc {{ vnd(site.price_sale) }}/hộp">
+    <picture>
+      <source media="(max-width: 760px)" srcset="/assets/img/flash/banner-m-720.webp 720w, /assets/img/flash/banner-m-1080.webp 1080w" sizes="100vw" width="1080" height="1350">
+      <img src="/assets/img/flash/banner-1920.webp" srcset="/assets/img/flash/banner-1200.webp 1200w, /assets/img/flash/banner-1920.webp 1920w" sizes="100vw" width="1920" height="760" alt="Ưu đãi sốc QHUB HERBAL: cả 7 vị trà đồng giá {{ vnd(site.price_sale) }}/hộp (giá thường {{ vnd(site.price_list) }}), mua 2 hộp freeship, mua 3 tặng 1, từ {{ site.flash.d1 }} đến {{ site.flash.d2 }}" fetchpriority="high">
+    </picture>
+  </a>
+  <div class="wrap flash__panel">
+    <div class="flash__cd" aria-live="off">
+      <span class="flash__cd-l">Ưu đãi kết thúc sau</span>
+      <span class="cdx" data-cdx><span><b data-u="d">--</b><small>ngày</small></span><span><b data-u="h">--</b><small>giờ</small></span><span><b data-u="m">--</b><small>phút</small></span><span><b data-u="s">--</b><small>giây</small></span></span>
+      <span class="flash__cd-n">Hạn chót {{ site.flash.d2 }} · chỉ khi đặt tại website</span>
+    </div>
+    {% include "_tiers.html" %}
+  </div>
+</section>
+{% endif %}

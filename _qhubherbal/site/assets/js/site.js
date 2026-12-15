@@ -71,20 +71,21 @@
       var cb = $('input[type=checkbox]', it), q = $('.qty__n', it);
       if (cb.checked) { kinds++; n += Math.max(1, parseInt(q.value, 10) || 1); }
     });
-    var g = Math.floor(n / 2);
-    $('#osum').textContent = fmt(n * QH.price);
+    var g = gifts(n), ship = shipFee(n), tot = n * QH.price + ship;
+    $('#osum').textContent = fmt(tot);
     $('#ocount').textContent = n ? ('Nhận ' + (n + g) + ' hộp' + (g ? ' (tặng ' + g + ')' : '') + ' · tiết kiệm ' + fmt(n * (QH.list - QH.price) + g * QH.list)) : 'Chưa chọn sản phẩm';
+    var B = QH.buy || 2, r = n % B, need = r ? B - r : 0;
     var hint = $('#ohint');
-    if (hint) { hint.hidden = !(n % 2 === 1); hint.textContent = n === 1 ? 'Thêm 1 hộp nữa (loại nào cũng được) để được TẶNG 1 hộp bạn tự chọn.' : 'Thêm 1 hộp nữa để được tặng thêm 1 hộp.'; }
+    if (hint) { hint.hidden = !r; hint.textContent = 'Thêm ' + need + ' hộp nữa (loại nào cũng được) để được TẶNG ' + (g ? 'thêm ' : '') + '1 hộp bạn tự chọn.'; }
     // Thanh tiến độ quà tặng (đúng theo số hộp đã chọn, không đếm ngược, không số ảo)
     var gp = $('#ogprog', form);
     if (gp) {
-      var odd = n % 2 === 1, msg;
-      if (!n) msg = 'Chọn 2 hộp bất kỳ để được TẶNG 1 hộp';
-      else if (odd) msg = 'Thêm 1 hộp nữa (vị nào cũng được) là được TẶNG ' + (g ? 'thêm ' : '') + '1 hộp';
-      else msg = 'Đã mở quà: TẶNG ' + g + ' hộp tự chọn – nhận ' + (n + g) + ' hộp';
+      var odd = !!r, msg;
+      if (!n) msg = 'Chọn ' + B + ' hộp bất kỳ để được TẶNG 1 hộp' + (QH.fsq > 1 ? ' · từ ' + QH.fsq + ' hộp freeship' : '');
+      else if (odd) msg = (ship ? 'Thêm 1 hộp là FREESHIP · ' : '') + 'Thêm ' + need + ' hộp nữa là được TẶNG ' + (g ? 'thêm ' : '') + '1 hộp';
+      else msg = 'Đã mở quà: TẶNG ' + g + ' hộp tự chọn – nhận ' + (n + g) + ' hộp' + (QH.fsq > 1 ? ' · freeship' : '');
       $('#ogmsg', form).textContent = msg;
-      $('#ogbar', form).style.width = (!n ? 0 : odd ? 50 : 100) + '%';
+      $('#ogbar', form).style.width = (!n ? 0 : odd ? Math.round(r / B * 100) : 100) + '%';
       $('#ogadd', form).hidden = !odd;
       var was = gp.classList.contains('is-won');
       gp.classList.toggle('is-won', n > 0 && !odd);
@@ -97,13 +98,15 @@
       ol.innerHTML = '';
       li.forEach(function (t) { var e = document.createElement('li'); e.textContent = t; ol.appendChild(e); });
       if (g) { var e2 = document.createElement('li'); e2.className = 'is-gift'; e2.textContent = 'Quà tặng: ' + g + ' hộp (0đ)'; ol.appendChild(e2); }
-      if (li.length) { var e3 = document.createElement('li'); e3.className = 'is-ship'; e3.textContent = 'Phí giao hàng: miễn phí'; ol.appendChild(e3); }
+      if (li.length) { var e3 = document.createElement('li'); e3.className = 'is-ship' + (ship ? ' is-fee' : ''); e3.textContent = 'Phí giao hàng: ' + (ship ? fmt(ship) + ' (mua thêm 1 hộp là freeship)' : 'miễn phí'); ol.appendChild(e3); }
     }
     // nút đặt hàng hiện luôn số tiền cần trả
     var ob = $('#osubmit', form);
-    if (ob && !ob.disabled) { var lb = n ? 'Đặt hàng · ' + fmt(n * QH.price) : 'Đặt hàng ngay'; ob.setAttribute('data-label', lb); ob.textContent = lb; }
+    if (ob && !ob.disabled) { var lb = n ? 'Đặt hàng · ' + fmt(tot) : 'Đặt hàng ngay'; ob.setAttribute('data-label', lb); ob.textContent = lb; }
     renderGifts(g);
   }
+  function gifts(n) { return Math.floor(n / (QH.buy || 2)) * (QH.get || 1); }
+  function shipFee(n) { return n > 0 && n < (QH.fsq || 1) ? (QH.ship || 0) : 0; }
   var gbox = $('#ogift', form), glist = $('#ogiftl', form), gtpl = $('#ogiftt', form);
   function firstPicked() { var c = $('.pick__item input[type=checkbox]:checked', form); return c ? c.value : null; }
   function renderGifts(g) {
@@ -143,15 +146,15 @@
     var q = $('.qty__n', it); q.value = Math.min(99, (parseInt(q.value, 10) || 1) + 1); recalc();
   });
 
-  function select(slugs, qty) {
+  function select(slugs, qty, exact) {
     slugs.forEach(function (s) {
       var cb = $('input[data-slug="' + s + '"]', form);
-      if (cb) { cb.checked = true; if (qty) { var q = $('.qty__n', cb.closest('.pick__item')); if (q) q.value = Math.max(parseInt(q.value, 10) || 1, qty); } }
+      if (cb) { cb.checked = true; if (qty) { var q = $('.qty__n', cb.closest('.pick__item')); if (q) q.value = exact ? qty : Math.max(parseInt(q.value, 10) || 1, qty); } }
     });
     recalc();
   }
   $$('[data-order]').forEach(function (a) {
-    a.addEventListener('click', function () { select(a.getAttribute('data-order').split(','), parseInt(a.getAttribute('data-qty') || '0', 10)); });
+    a.addEventListener('click', function () { select(a.getAttribute('data-order').split(','), parseInt(a.getAttribute('data-qty') || '0', 10), a.hasAttribute('data-set')); });
   });
   recalc();
   window.QHselect = select;
@@ -188,8 +191,9 @@
     fail.hidden = true; btn.disabled = true; btn.textContent = 'Đang gửi đơn…';
     var src = ''; try { src = (sessionStorage.getItem('qh_land') || '') + (sessionStorage.getItem('qh_src') ? ' | ' + sessionStorage.getItem('qh_src') : ''); } catch (x) {}
     var sdtFmt = sdt.slice(0, 4) + ' ' + sdt.slice(4, 7) + ' ' + sdt.slice(7);
-    var gl = giftLine(), gn = Math.floor(n / 2);
-    var data = { ten: ten, sdt: sdtFmt, diachi: dc || '(Chưa ghi – QHUB hỏi khi gọi xác nhận)', sp: lines.join('; ') + (gl ? ' | TẶNG (mua 2 tặng 1): ' + gl : ''), tong: n + ' hộp – ' + fmt(n * QH.price) + (gn ? ' (+ tặng ' + gn + ' hộp)' : ''), nguon: location.pathname + (src ? ' | ' + src : '') };
+    var gl = giftLine(), gn = gifts(n), sf = shipFee(n), tot = n * QH.price + sf;
+    var tag = QH.end ? 'ƯU ĐÃI SỐC ' + fmt(QH.price) + '/hộp, mua ' + QH.buy + ' tặng ' + QH.get : 'mua ' + QH.buy + ' tặng ' + QH.get;
+    var data = { ten: ten, sdt: sdtFmt, diachi: dc || '(Chưa ghi – QHUB hỏi khi gọi xác nhận)', sp: lines.join('; ') + (gl ? ' | TẶNG (' + tag + '): ' + gl : (QH.end ? ' | ' + tag : '')), tong: n + ' hộp – ' + (sf ? fmt(n * QH.price) + ' + ship ' + fmt(sf) + ' = ' + fmt(tot) : fmt(tot) + ' (freeship)') + (gn ? ' (+ tặng ' + gn + ' hộp)' : ''), nguon: location.pathname + (src ? ' | ' + src : '') };
     var body = new URLSearchParams();
     Object.keys(QH.fields).forEach(function (k) { if (data[k] !== undefined) body.append(QH.fields[k], data[k]); });
 
@@ -200,7 +204,7 @@
       .then(function () {
         if (done) return; done = true; clearTimeout(timer);
         try { sessionStorage.setItem('qh_last', JSON.stringify({ ten: ten, sp: gl ? lines.concat(['Quà tặng: ' + gl]) : lines, tong: data.tong })); } catch (x) {}
-        if (window.gtag) { var its = lines.map(function (l) { var m = l.match(/^(.*) x (\d+)$/); return { item_name: m ? m[1] : l, quantity: m ? +m[2] : 1, price: QH.price }; }); gtag('event', 'generate_lead', { currency: 'VND', value: n * QH.price }); gtag('event', 'purchase', { transaction_id: 'W' + Date.now(), currency: 'VND', value: n * QH.price, items: its }); }
+        if (window.gtag) { var its = lines.map(function (l) { var m = l.match(/^(.*) x (\d+)$/); return { item_name: m ? m[1] : l, quantity: m ? +m[2] : 1, price: QH.price }; }); gtag('event', 'generate_lead', { currency: 'VND', value: tot }); gtag('event', 'purchase', { transaction_id: 'W' + Date.now(), currency: 'VND', value: tot, shipping: sf, items: its }); }
         location.href = '/cam-on/';
       })
       .catch(function () { if (done) return; done = true; clearTimeout(timer); btn.disabled = false; btn.textContent = BTN; fail.hidden = false; });
@@ -261,4 +265,25 @@
     v.querySelector('.vbox__play').addEventListener('click', function () { play(true); });
     if ('IntersectionObserver' in window) new IntersectionObserver(function (es, o) { if (es[0].isIntersecting) { play(false); o.disconnect(); } }, { threshold: 0.5 }).observe(v);
   });
+})();
+
+// ===== Đồng hồ đếm ngược Ưu đãi sốc (QH.end) – thời gian thật đến hạn chót, không giả lập =====
+(function () {
+  if (!window.QH || !QH.end) return;
+  var end = new Date(QH.end).getTime(); if (isNaN(end)) return;
+  var one = document.querySelectorAll('[data-cd]'), many = document.querySelectorAll('[data-cdx]');
+  if (!one.length && !many.length) return;
+  var p2 = function (x) { return (x < 10 ? '0' : '') + x; };
+  function tick() {
+    var t = Math.max(0, Math.floor((end - Date.now()) / 1000));
+    var d = Math.floor(t / 86400), h = Math.floor(t % 86400 / 3600), m = Math.floor(t % 3600 / 60), s = t % 60;
+    var txt = t ? (d ? d + ' ngày ' : '') + p2(h) + ':' + p2(m) + ':' + p2(s) : 'đã kết thúc';
+    for (var i = 0; i < one.length; i++) one[i].textContent = txt;
+    for (var j = 0; j < many.length; j++) {
+      var u = many[j].querySelectorAll('[data-u]'), v = { d: d, h: h, m: m, s: s };
+      for (var k = 0; k < u.length; k++) u[k].textContent = p2(v[u[k].getAttribute('data-u')]);
+    }
+    if (t) setTimeout(tick, 1000 - Date.now() % 1000);
+  }
+  tick();
 })();

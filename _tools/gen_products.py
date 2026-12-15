@@ -80,10 +80,11 @@ HERBAL_BTN = {
 def page(p):
     i=p['id']; url='https://qhub.com.vn/'+p['slug']
     gal=[(f'g-{i}-{k}.jpg',f"{p['name']} — {H['galleryLabels'][k]}",k==1) for k in range(1,6)]
-    thumbs=''.join(f'<button type="button"{' class="fl-off"' if 'mua 2 tặng 1' in a.lower() else ''} data-src="{s}" data-alt="{e(a)}"aria-pressed="{"true" if n==0 else "false"}" aria-label="Xem ảnh: {e(a)}"><img src="{s}" alt="" loading="lazy" decoding="async"></button>' for n,(s,a,b) in enumerate(gal))
+    FLOFF=' class="fl-off"'
+    thumbs=''.join(f'<button type="button"{FLOFF if "mua 2 tặng 1" in a.lower() else ""} data-src="{s}" data-alt="{e(a)}"aria-pressed="{"true" if n==0 else "false"}" aria-label="Xem ảnh: {e(a)}"><img src="{s}" alt="" loading="lazy" decoding="async"></button>' for n,(s,a,b) in enumerate(gal))
     # Ưu đãi sốc cuối năm: ảnh riêng từng vị, chỉ hiện khi products.js bật flash (main.js tự chọn ảnh này)
     FL=H.get('flash')
-    if FL: thumbs=f'<button type="button" class="fl-on" data-src="flash-{i}.jpg" data-alt="{e(p['name'])} – {FL['name']} {vnd(FL['price'])}/hộp" aria-pressed="false" aria-label="Xem ảnh: {FL['name']}"><img src="flash-{i}.jpg" alt="" loading="lazy" decoding="async"></button>'+thumbs
+    if FL: thumbs=f'<button type="button" class="fl-on" data-src="flash-{i}.jpg" data-alt="{e(p["name"])} – {FL["name"]} {vnd(FL["price"])}/hộp" aria-pressed="false" aria-label="Xem ảnh: {FL["name"]}"><img src="flash-{i}.jpg" alt="" loading="lazy" decoding="async"></button>'+thumbs
     ings=''.join((lambda m:f'<li><span>{e(m.group(1))}</span>'+(f'<b>{m.group(2)}</b>' if m.group(2) else '')+'</li>')(re.match(r'(.+?)(?: (\d+%))?$',x)) for x in p['ing'])
     ing_plain=', '.join(p['ing'])
     others=''.join(f'''<a class="mini" href="{o['slug']}" style="--pc:{o['color']};--pt:{o['tint']}"><span class="mi"><img src="g-{o['id']}-2.jpg" alt="" loading="lazy" decoding="async"></span><b>{e(o['name'])}</b><small>{e(o['tagline'])}</small></a>''' for o in P if o['id']!=i)

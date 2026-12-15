@@ -122,7 +122,7 @@ def inbuy(slug):
     p = bys[slug]
     return (f'<div class="inbuy" style="--c:{p["color"]}"><img src="/assets/img/products/thumb/{slug}.webp" alt="{p["name"]}" width="110" height="158" loading="lazy">'
             f'<div><b>{p["name"]}</b><p>{p["tagline"]} {p["when_see"]}. Hộp 30 túi lọc × 3 g – <strong style="color:var(--sale)">{vnd_s(site["price_sale"])}đ</strong> <s>{vnd_s(site["price_list"])}đ</s> · <span class="promo-tag">Mua 2 tặng 1</span></p>'
-            f'<div class="btns"><a class="btn btn--sm" href="#dat-hang" data-order="{slug}" data-qty="{site['promo_qty']}">{site['promo']}</a><a class="btn btn--sm btn--ghost" href="/san-pham/{slug}/">Xem chi tiết</a></div></div></div>')
+            f'<div class="btns"><a class="btn btn--sm" href="#dat-hang" data-order="{slug}" data-qty="{site["promo_qty"]}">{site["promo"]}</a><a class="btn btn--sm btn--ghost" href="/san-pham/{slug}/">Xem chi tiết</a></div></div></div>')
 herb_post = {}
 for a in POSTS:
     a['cat_slug'] = a.get('cat', 'thao-moc'); a['cat'] = CATS[a['cat_slug']]

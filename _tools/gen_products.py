@@ -80,7 +80,10 @@ HERBAL_BTN = {
 def page(p):
     i=p['id']; url='https://qhub.com.vn/'+p['slug']
     gal=[(f'g-{i}-{k}.jpg',f"{p['name']} — {H['galleryLabels'][k]}",k==1) for k in range(1,6)]
-    thumbs=''.join(f'<button type="button" data-src="{s}" data-alt="{e(a)}"aria-pressed="{"true" if n==0 else "false"}" aria-label="Xem ảnh: {e(a)}"><img src="{s}" alt="" loading="lazy" decoding="async"></button>' for n,(s,a,b) in enumerate(gal))
+    thumbs=''.join(f'<button type="button"{' class="fl-off"' if 'mua 2 tặng 1' in a.lower() else ''} data-src="{s}" data-alt="{e(a)}"aria-pressed="{"true" if n==0 else "false"}" aria-label="Xem ảnh: {e(a)}"><img src="{s}" alt="" loading="lazy" decoding="async"></button>' for n,(s,a,b) in enumerate(gal))
+    # Ưu đãi sốc cuối năm: ảnh riêng từng vị, chỉ hiện khi products.js bật flash (main.js tự chọn ảnh này)
+    FL=H.get('flash')
+    if FL: thumbs=f'<button type="button" class="fl-on" data-src="flash-{i}.jpg" data-alt="{e(p['name'])} – {FL['name']} {vnd(FL['price'])}/hộp" aria-pressed="false" aria-label="Xem ảnh: {FL['name']}"><img src="flash-{i}.jpg" alt="" loading="lazy" decoding="async"></button>'+thumbs
     ings=''.join((lambda m:f'<li><span>{e(m.group(1))}</span>'+(f'<b>{m.group(2)}</b>' if m.group(2) else '')+'</li>')(re.match(r'(.+?)(?: (\d+%))?$',x)) for x in p['ing'])
     ing_plain=', '.join(p['ing'])
     others=''.join(f'''<a class="mini" href="{o['slug']}" style="--pc:{o['color']};--pt:{o['tint']}"><span class="mi"><img src="g-{o['id']}-2.jpg" alt="" loading="lazy" decoding="async"></span><b>{e(o['name'])}</b><small>{e(o['tagline'])}</small></a>''' for o in P if o['id']!=i)
@@ -158,8 +161,11 @@ def page(p):
       <p class="tag">{e(p['tagline'])}</p>
       <h1>{e(p['name'])}</h1>
       <p class="lead">{e(p['desc'])}</p>
-      <div class="pd-price"><span class="now">{vnd(H['price'])}</span><span class="old">{vnd(H['priceOld'])}</span><span class="off">-{pct}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), miễn phí giao hàng</span></div>
-      <div class="pd-deal"><b>Mua 2 tặng 1</b><span>Cứ 2 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>
+      <div class="pd-price fl-off"><span class="now">{vnd(H['price'])}</span><span class="old">{vnd(H['priceOld'])}</span><span class="off">-{pct}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), miễn phí giao hàng</span></div>
+      <div class="pd-flash fl-on"><b>⚡ {FL['name'] if FL else ''} {FL['dates'] if FL else ''}</b> · còn <span data-cd>vài ngày</span><br>Tất cả các vị {vnd(FL['price']) if FL else ''}/hộp · Mua 2 hộp miễn phí giao hàng · Mua 3 tặng 1 · Đơn 1 hộp phí giao hàng {vnd(FL['shipFee']) if FL else ''}</div>
+      <div class="pd-price fl-on"><span class="now">{vnd(FL['price']) if FL else ''}</span><span class="old">{vnd(FL['ref']) if FL else ''}</span><span class="off">-{round((1-FL['price']/FL['ref'])*100) if FL else 0}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), freeship từ {FL['freeShipMin'] if FL else 2} hộp</span></div>
+      <div class="pd-deal fl-on"><b>Mua 3 tặng 1</b><span>Cứ 3 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>
+      <div class="pd-deal fl-off"><b>Mua 2 tặng 1</b><span>Cứ 2 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>
       <div class="pd-buy">
         <div class="qty" role="group" aria-label="Số hộp"><button type="button" id="pd-minus" aria-label="Bớt 1 hộp">−</button><input id="pd-qty" type="number" min="1" max="99" value="2" inputmode="numeric" aria-label="Số hộp mua"><button type="button" id="pd-plus" aria-label="Thêm 1 hộp">+</button></div>
         <button class="btn btn-forest" type="button" data-buy="{i}" data-qty="#pd-qty">Đặt mua</button>
@@ -167,7 +173,7 @@ def page(p):
       <p class="pd-calc" id="pd-calc" aria-live="polite"></p>
 {HERBAL_BTN.get(i,'')}      <a class="pd-zalo" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113 để được tư vấn</a>
       <dl class="pd-facts">
-        <div><dt>Giao hàng</dt><dd>Miễn phí toàn quốc</dd></div>
+        <div><dt>Giao hàng</dt><dd><span class="fl-off">Miễn phí toàn quốc</span><span class="fl-on">Freeship từ 2 hộp</span></dd></div>
         <div><dt>Thanh toán</dt><dd>Khi nhận hàng</dd></div>
         <div><dt>Đổi trả</dt><dd>Trong 7 ngày</dd></div>
       </dl>

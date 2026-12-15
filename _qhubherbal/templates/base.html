@@ -21,7 +21,7 @@ else if((m=h.match(/\/san-pham\/([\w-]+)\/?$/)))gtag('event','select_item',{item
 <meta property="og:title" content="{{ title }}">
 <meta property="og:description" content="{{ description }}">
 <meta property="og:url" content="{{ site.domain }}{{ path }}">
-<meta property="og:image" content="{{ og_image|default(site.domain ~ '/assets/img/og.jpg') }}">
+<meta property="og:image" content="{{ og_image|default(site.domain ~ ('/assets/img/flash/og.jpg' if site.flash else '/assets/img/og.jpg')) }}">
 <meta name="twitter:card" content="summary_large_image">
 {% if noindex %}<meta name="robots" content="noindex">{% else %}<meta name="robots" content="index,follow,max-image-preview:large">{% endif %}
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -41,7 +41,7 @@ else if((m=h.match(/\/san-pham\/([\w-]+)\/?$/)))gtag('event','select_item',{item
 </head>
 <body class="{{ body_class|default('') }}">
 <a class="skip" href="#main">Bỏ qua điều hướng</a>
-<a class="promo-bar" href="#dat-hang" data-scroll-order><b class="promo-bar__k"><svg class="gico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg> MUA 2 TẶNG 1</b><span class="promo-bar__d"> · Mua 2 hộp bất kỳ, tặng 1 hộp tự chọn</span> · <b>Chỉ có khi đặt tại website</b><span class="promo-bar__go"> · Đặt ngay →</span></a>
+{% if site.flash %}<a class="promo-bar fbar" href="#dat-hang" data-scroll-order><b class="fbar__k">⚡ ƯU ĐÃI SỐC CUỐI NĂM</b><span class="fbar__d"> · Tất cả 7 vị <b>{{ vnd_s(site.price_sale) }}đ/hộp</b> · Mua 2 freeship · Mua 3 tặng 1</span><span class="fbar__cd" data-cd="{{ site.flash.end }}" hidden> · Còn <i data-u="d">0</i> ngày <i data-u="h">00</i>:<i data-u="m">00</i>:<i data-u="s">00</i></span><span class="fbar__go"> · Đặt ngay →</span></a>{% else %}<a class="promo-bar" href="#dat-hang" data-scroll-order><b class="promo-bar__k"><svg class="gico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg> {{ site.promo|upper }}</b><span class="promo-bar__d"> · {{ site.promo_desc }}</span> · <b>Chỉ có khi đặt tại website</b><span class="promo-bar__go"> · Đặt ngay →</span></a>{% endif %}
 <header class="hdr" id="top">
   <div class="wrap hdr__in">
     <a class="hdr__logo" href="/" aria-label="QHUB HERBAL – Trang chủ">
@@ -132,19 +132,19 @@ else if((m=h.match(/\/san-pham\/([\w-]+)\/?$/)))gtag('event','select_item',{item
     <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path fill="#fff" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
   </a>
 </div>
-<a class="fpromo is-hide" href="#dat-hang" data-scroll-order aria-label="Mua 2 tặng 1 – đặt hàng ngay">
+<a class="fpromo is-hide" href="#dat-hang" data-scroll-order aria-label="{{ site.promo }} – đặt hàng ngay">
   <span class="fpromo__gift" aria-hidden="true"><svg class="gico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>
-  <span class="fpromo__t"><b>MUA 2 TẶNG 1</b><small>Chỉ có tại website</small></span>
+  <span class="fpromo__t">{% if site.flash %}<b>{{ vnd_s(site.price_sale) }}Đ/HỘP · {{ site.promo|upper }}</b><small>Freeship từ 2 hộp · đến 31/12</small>{% else %}<b>{{ site.promo|upper }}</b><small>Chỉ có tại website</small>{% endif %}</span>
   <span class="fpromo__go">Đặt ngay</span>
 </a>
 <div class="mbar">
   <a href="tel:{{ site.hotline_raw }}" class="mbar__call">Gọi Hotline<small style="font-size:10.5px;font-weight:500">{{ site.hotline }}</small></a>
   <a href="{{ site.zalo_url }}" target="_blank" rel="noopener" class="mbar__zalo">Zalo<small>{{ site.hotline }}</small></a>
-  <a href="#dat-hang" class="mbar__order" data-scroll-order>Đặt hàng<small style="font-size:10.5px;font-weight:600">Mua 2 tặng 1</small></a>
+  <a href="#dat-hang" class="mbar__order" data-scroll-order>Đặt hàng<small style="font-size:10.5px;font-weight:600">{{ site.promo }}</small></a>
 </div>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Xem ảnh"><button type="button" aria-label="Đóng">×</button><img alt=""></div>
 
-<script>window.QH={promo:1,formAction:"{{ form.action }}",fields:{{ form.fields_json|safe }},price:{{ site.price_sale }},list:{{ site.price_list }},v:"{{ version }}"};</script>
+<script>window.QH={promo:1,formAction:"{{ form.action }}",fields:{{ form.fields_json|safe }},price:{{ site.price_sale }},list:{{ site.price_list }},buy:{{ site.promo_buy }},shipFee:{{ site.ship_fee }},freeMin:{{ site.free_ship_min }},flash:{{ 1 if site.flash else 0 }},v:"{{ version }}"};</script>
 <script src="/assets/js/site.js?v={{ version }}" defer></script>
 </body>
 </html>

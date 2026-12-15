@@ -1,6 +1,23 @@
 {% extends "base.html" %}
-{% from "_order.html" import order_section, card, price, vnd, post_card, promo_strip %}
+{% from "_order.html" import order_section, card, price, vnd, post_card, promo_strip with context %}
 {% block main %}
+{% if site.flash %}
+<section class="flashban" aria-label="{{ site.flash.name }}">
+  <a class="flashban__img" href="#dat-hang" data-scroll-order>
+    <picture>
+      <source media="(max-width: 760px)" srcset="/assets/img/flash/banner-m-1080.webp" width="1080" height="1080">
+      <img src="/assets/img/flash/banner-1600.webp" width="1600" height="560" alt="{{ site.flash.name }} {{ site.flash.dates }}: tất cả 7 vị trà QHUB HERBAL chỉ {{ vnd(site.price_sale) }}/hộp, mua 2 hộp miễn phí giao hàng, mua 3 tặng 1" fetchpriority="high">
+    </picture>
+  </a>
+  <div class="wrap flashban__bar">
+    <div class="flashban__cd" data-cd="{{ site.flash.end }}" hidden><span>Kết thúc sau</span><i data-u="d">0</i><small>ngày</small><i data-u="h">00</i><small>giờ</small><i data-u="m">00</i><small>phút</small><i data-u="s">00</i><small>giây</small></div>
+    <div class="flashban__deals">
+      <a class="fdeal" href="#dat-hang" data-order="nam-vuong" data-qty="2"><b>2 hộp · {{ vnd(site.price_sale*2) }}</b><span>Miễn phí giao hàng</span></a>
+      <a class="fdeal fdeal--hot" href="#dat-hang" data-order="nam-vuong" data-qty="3"><b>3 hộp · {{ vnd(site.price_sale*3) }}</b><span>Nhận 4 hộp · freeship</span></a>
+    </div>
+  </div>
+</section>
+{% endif %}
 <section class="hero hero--garden">
   <div class="hg__stage">
     <picture class="hg__pic">
@@ -17,13 +34,13 @@
         <p class="hg__script hg__script--m">Mỗi ngày, thương mình một chút.</p>
         <p class="hg__lead">Khám phá những công thức trà thảo mộc dành cho từng khoảnh khắc của bạn.</p>
         <div class="hero__price">
-          <span class="hero__pricelabel">Giá ưu đãi mỗi hộp<br>Miễn phí giao hàng</span>
+          <span class="hero__pricelabel">{% if site.flash %}Ưu đãi sốc · {{ site.flash.dates }}<br>{{ site.ship_short }}{% else %}Giá ưu đãi mỗi hộp<br>Miễn phí giao hàng{% endif %}</span>
           {{ price(site, True) }}
         </div>
-        <div class="hero__promo"><span class="promo-tag">Mua 2 tặng 1</span> <span>Mua 2 hộp bất kỳ, tặng 1 hộp tự chọn – chỉ <b>{{ vnd(site.promo_unit) }}/hộp</b></span>
+        <div class="hero__promo"><span class="promo-tag">{{ site.promo }}</span> <span>{{ site.promo_desc }} – chỉ <b>{{ vnd(site.promo_unit) }}/hộp</b></span>
           <span class="hero__cd">Ưu đãi <b>chỉ có khi đặt tại website</b></span></div>
         <div class="hero__cta">
-          <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-scroll-order>Đặt hàng · Mua 2 tặng 1</a>
+          <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-scroll-order>Đặt hàng · {{ site.promo }}</a>
           <a class="btn btn--lg btn--ghost" href="#chon-tra">Tìm trà hợp với tôi</a>
         </div>
       </div>
@@ -38,7 +55,7 @@
   <ul class="wrap trustbar" aria-label="Điểm nổi bật">
     <li><i>{{ icons[0]|safe }}</i><div><b>ISO 22000:2018</b><span>Nhà máy đạt chứng nhận</span></div></li>
     <li><i>{{ icons[1]|safe }}</i><div><b>{{ products|length }} sản phẩm tự công bố</b><span>Số hồ sơ in trên hộp</span></div></li>
-    <li><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></i><div><b>Miễn phí giao hàng</b><span>Toàn quốc · nhận hàng mới trả tiền</span></div></li>
+    <li><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></i><div><b>{{ site.ship_short }}</b><span>Toàn quốc · nhận hàng mới trả tiền</span></div></li>
     <li><i><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15"/><path d="M4 20v-5h5"/></svg></i><div><b>Đổi trả {{ site.return_days }} ngày</b><span>Hàng lỗi QHUB chịu phí đổi</span></div></li>
   </ul>
 </section>
@@ -52,9 +69,9 @@
       <h2 id="spot-title">{{ spot.title }}</h2>
       <p class="spot__p">{{ spot.text }}</p>
       <ul class="bens">{% for b in sp.benefits %}<li>{{ b }}</li>{% endfor %}</ul>
-      <div class="spot__buy">{{ price(site, True) }}<span class="promo-tag">Mua 2 tặng 1</span></div>
+      <div class="spot__buy">{{ price(site, True) }}<span class="promo-tag">{{ site.promo }}</span></div>
       <div class="spot__cta">
-        <a class="btn btn--lg btn--buy" href="#dat-hang" data-order="{{ sp.slug }}" data-qty="2">Đặt {{ sp.short }} · Mua 2 tặng 1</a>
+        <a class="btn btn--lg btn--buy" href="#dat-hang" data-order="{{ sp.slug }}" data-qty="{{ site.promo_qty }}">Đặt {{ sp.short }} · {{ site.promo }}</a>
         <a class="btn btn--lg btn--ghost" href="/san-pham/{{ sp.slug }}/">Xem chi tiết</a>
       </div>
     </div>
@@ -107,7 +124,7 @@
   </div>
 </section>
 
-{{ promo_strip('Chọn 2 hộp hợp với bạn – QHUB tặng thêm 1 hộp') }}
+{{ promo_strip('Tất cả 7 vị chỉ ' ~ vnd(site.price_sale) ~ '/hộp – mua 3 tặng 1' if site.flash else 'Chọn 2 hộp hợp với bạn – QHUB tặng thêm 1 hộp') }}
 
 <section class="sec" aria-labelledby="why-title">
   <img class="leafblur" src="/assets/img/leaf-p-ca-gai-diep-ha-chau-2.webp" alt="" aria-hidden="true" style="right:-150px;top:30px;width:360px" loading="lazy">
@@ -158,7 +175,7 @@
       </li>
       {% endfor %}
     </ol>
-    <div class="cta-row"><a class="btn btn--lg btn--buy" href="#dat-hang" data-scroll-order>Chọn trà cho ngày của bạn · Mua 2 tặng 1</a></div>
+    <div class="cta-row"><a class="btn btn--lg btn--buy" href="#dat-hang" data-scroll-order>Chọn trà cho ngày của bạn · {{ site.promo }}</a></div>
   </div>
 </section>
 
@@ -190,8 +207,9 @@
   <div class="wrap">
     <div class="sec__head center">
       <p class="eyebrow">Gợi ý quà tặng</p>
-      <h2 id="gift-title">Mua 2 hộp tặng người thương – nhận thêm 1 hộp cho mình</h2>
-      <p>Gợi ý phối hai hộp theo người nhận. Đặt cặp nào cũng được tặng thêm 1 hộp bạn tự chọn.</p>
+      {% if site.flash %}<h2 id="gift-title">Cặp quà 2 hộp chỉ {{ vnd(site.price_sale*2) }} – freeship tận nơi</h2>
+      <p>Gợi ý phối hai hộp theo người nhận. Thêm 1 hộp nữa (đủ 3 hộp) là được tặng thêm 1 hộp bạn tự chọn.</p>{% else %}<h2 id="gift-title">Mua 2 hộp tặng người thương – nhận thêm 1 hộp cho mình</h2>
+      <p>Gợi ý phối hai hộp theo người nhận. Đặt cặp nào cũng được tặng thêm 1 hộp bạn tự chọn.</p>{% endif %}
     </div>
     <div class="gifts">
       {% for name, d, slugs in gifts %}
@@ -200,14 +218,14 @@
         <h3>Cặp đôi “{{ name }}”</h3>
         <p>{{ d }}</p>
         <p class="gift__names">{% for s in slugs %}<a href="/san-pham/{{ s }}/">{{ bys[s].short }}</a>{% if not loop.last %} + {% endif %}{% endfor %}</p>
-        <a class="btn btn--sm" href="#dat-hang" data-order="{{ slugs|join(',') }}">Đặt cặp quà · {{ vnd(site.price_sale*2) }} <small>+ tặng 1 hộp</small></a>
+        <a class="btn btn--sm" href="#dat-hang" data-order="{{ slugs|join(',') }}">Đặt cặp quà · {{ vnd(site.price_sale*2) }} <small>{{ "+ freeship" if site.flash else "+ tặng 1 hộp" }}</small></a>
       </div>
       {% endfor %}
     </div>
   </div>
 </section>
 
-{{ promo_strip('Tặng người thương 2 hộp – nhận thêm 1 hộp cho mình') }}
+{{ promo_strip('Tặng người thương 2 hộp – freeship tận nơi' if site.flash else 'Tặng người thương 2 hộp – nhận thêm 1 hộp cho mình') }}
 
 <section class="sec story" aria-labelledby="story-title">
   <img class="leafblur" src="/assets/img/leaf-p-la-oi-mix-la-sen-2.webp" alt="" aria-hidden="true" style="left:-170px;top:20%;width:380px" loading="lazy">

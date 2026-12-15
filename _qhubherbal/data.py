@@ -41,6 +41,23 @@ SITE = {
     "disclaimer": "Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.",
 }
 
+# ===== Ưu đãi sốc cuối năm (anh Quang chốt 15/12/2026) =====
+# Chỉ áp dụng khi đặt tại website. Trong khung giờ start–end (giờ Việt Nam), build.py tự đổi giá, ưu đãi, phí ship
+# trên toàn site; hết hạn thì build lại là tự về chính sách thường (workflow có lịch build lúc 00:05 ngày 01/01/2027).
+# Mức ưu đãi gộp (giảm giá + tặng hàng) vượt 50%: chỉ được làm trong thời gian Chương trình khuyến mại tập trung quốc gia
+# (hạn mức tới 100%); doanh nghiệp tự thông báo khuyến mại với Sở Công Thương trước khi chạy.
+FLASH = {
+    "name": "Ưu đãi sốc cuối năm",
+    "start": "2026-12-15T00:00:00+07:00",
+    "end": "2026-12-31T23:59:59+07:00",
+    "dates": "15/12 – 31/12/2026",
+    "price": 59000,          # giá mỗi hộp trong chương trình
+    "ref": 105000,           # giá bán ngay trước chương trình (gạch ngang)
+    "buy": 3,                # mua 3 tặng 1, cộng dồn: mua 6 tặng 2…
+    "free_ship_min": 2,      # từ 2 hộp miễn phí giao hàng
+    "ship_fee": 30000,       # đơn 1 hộp: phí giao hàng
+}
+
 WARN_PACK = ("Không sử dụng khi sản phẩm đã hết hạn hoặc bao bì có dấu hiệu hư hỏng, ẩm mốc. "
              "Không dùng cho người mẫn cảm với bất kỳ thành phần nào. Phụ nữ có thai, cho con bú, trẻ em "
              "và người đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng.")

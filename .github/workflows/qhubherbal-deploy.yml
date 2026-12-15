@@ -7,6 +7,10 @@ on:
   push:
     branches: [main]
     paths: ["_qhubherbal/**", ".github/workflows/qhubherbal-deploy.yml"]
+  # Build lại lúc 00:05 ngày 01/01 giờ Việt Nam (17:05 UTC 31/12): chương trình "Ưu đãi sốc cuối năm" (data.FLASH) tự tắt,
+  # web trở về giá và ưu đãi thường mà không cần ai sửa code.
+  schedule:
+    - cron: "5 17 31 12 *"
   workflow_dispatch:
     inputs:
       urls:

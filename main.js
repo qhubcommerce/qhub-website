@@ -85,6 +85,18 @@
     });
   }
 
+  function shipOf(q) { return (H.shipFee && q < H.freeShipMin) ? H.shipFee : 0; }
+  /* Ưu đãi sốc: đếm ngược tới hạn chót thật của chương trình */
+  if (H.isFlash) $$("[data-cd]").forEach(function (el) {
+    var end = Date.parse(H.flash.end), p2 = function (x) { return (x < 10 ? "0" : "") + x; };
+    var tick = function () {
+      var t = Math.floor((end - Date.now()) / 1000);
+      if (t <= 0) { el.hidden = true; return false; }
+      el.textContent = Math.floor(t / 86400) + " ngày " + p2(Math.floor(t % 86400 / 3600)) + ":" + p2(Math.floor(t % 3600 / 60)) + ":" + p2(t % 60);
+      return true;
+    };
+    if (tick()) var iv = setInterval(function () { if (!tick()) clearInterval(iv); }, 1000);
+  });
   /* Trang chi tiết: gallery + số lượng */
   var gal = $(".pd-gallery");
   if (gal) {
@@ -95,13 +107,15 @@
         main.src = b.getAttribute("data-src"); main.alt = b.getAttribute("data-alt");
       });
     });
+    var ft = $(".pd-thumbs button.fl-on", gal);
+    if (H.isFlash && ft) ft.click();
   }
   var pq = $("#pd-qty");
   if (pq) {
     var clampQ = function () { pq.value = Math.max(1, Math.min(99, parseInt(pq.value, 10) || 1)); updPd(); };
     var updPd = function () {
-      var q = parseInt(pq.value, 10) || 1, g = Math.floor(q / H.giftEvery);
-      $("#pd-calc").textContent = "Nhận " + (q + g) + " hộp" + (g ? " (tặng " + g + ")" : "") + " · Tạm tính " + vnd(q * H.price);
+      var q = parseInt(pq.value, 10) || 1, g = Math.floor(q / H.giftEvery), sh = shipOf(q);
+      $("#pd-calc").textContent = "Nhận " + (q + g) + " hộp" + (g ? " (tặng " + g + ")" : "") + " · Tạm tính " + vnd(q * H.price + sh) + (sh ? " (gồm ship " + vnd(sh) + ")" : (H.isFlash ? " · freeship" : ""));
     };
     $("#pd-minus").addEventListener("click", function () { pq.value = (parseInt(pq.value, 10) || 1) - 1; clampQ(); });
     $("#pd-plus").addEventListener("click", function () { pq.value = (parseInt(pq.value, 10) || 1) + 1; clampQ(); });
@@ -119,12 +133,13 @@
     var calc = function () {
       var q = Math.max(1, Math.min(99, parseInt(qty.value, 10) || 1));
       qty.value = q;
-      var gift = Math.floor(q / H.giftEvery);
+      var gift = Math.floor(q / H.giftEvery), sh = shipOf(q), tot = q * H.price + sh;
       $("#s-qty").textContent = q + " hộp × " + vnd(H.price);
       $("#s-gift").textContent = gift > 0 ? "+" + gift + " hộp" : "Mua thêm " + (H.giftEvery - q % H.giftEvery) + " hộp để được tặng 1";
       $("#s-get").textContent = (q + gift) + " hộp";
-      $("#s-total").textContent = vnd(q * H.price);
-      $("#f-gift").value = gift + " hộp"; $("#f-total").value = vnd(q * H.price); $("#f-get").value = (q + gift) + " hộp";
+      var ss = $("#s-ship"); if (ss) ss.textContent = sh ? vnd(sh) + " (từ " + H.freeShipMin + " hộp freeship)" : "Miễn phí";
+      $("#s-total").textContent = vnd(tot);
+      $("#f-gift").value = gift + " hộp"; $("#f-total").value = vnd(tot) + (sh ? " (gồm ship " + vnd(sh) + ")" : "") + (H.isFlash ? " – " + H.flash.name + " " + vnd(H.price) + "/hộp" : ""); $("#f-get").value = (q + gift) + " hộp";
     };
     var open = function (id, q) {
       lastFocus = document.activeElement;
@@ -147,7 +162,7 @@
     $("#q-minus").addEventListener("click", function () { qty.value = (parseInt(qty.value, 10) || 1) - 1; calc(); });
     $("#q-plus").addEventListener("click", function () { qty.value = (parseInt(qty.value, 10) || 1) + 1; calc(); });
     qty.addEventListener("input", calc);
-    submitForm(form, msg, "Đã nhận đơn. QHUB sẽ gọi xác nhận trong giờ làm việc. Đơn được miễn phí giao hàng và thanh toán khi nhận hàng.", function () { form.reset(); calc(); });
+    submitForm(form, msg, "Đã nhận đơn. QHUB sẽ gọi xác nhận trong giờ làm việc. Thanh toán khi nhận hàng.", function () { form.reset(); calc(); });
   }
 
   /* Lead form */

@@ -41,22 +41,11 @@ SITE = {
     "disclaimer": "Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.",
 }
 
-# ===== Ưu đãi sốc cuối năm (anh Quang chốt 15/12/2026) =====
-# Chỉ áp dụng khi đặt tại website. Trong khung giờ start–end (giờ Việt Nam), build.py tự đổi giá, ưu đãi, phí ship
-# trên toàn site; hết hạn thì build lại là tự về chính sách thường (workflow có lịch build lúc 00:05 ngày 01/01/2027).
-# Mức ưu đãi gộp (giảm giá + tặng hàng) vượt 50%: chỉ được làm trong thời gian Chương trình khuyến mại tập trung quốc gia
-# (hạn mức tới 100%); doanh nghiệp tự thông báo khuyến mại với Sở Công Thương trước khi chạy.
-FLASH = {
-    "name": "Ưu đãi sốc cuối năm",
-    "start": "2026-12-15T00:00:00+07:00",
-    "end": "2026-12-31T23:59:59+07:00",
-    "dates": "15/12 – 31/12/2026",
-    "price": 59000,          # giá mỗi hộp trong chương trình
-    "ref": 105000,           # giá bán ngay trước chương trình (gạch ngang)
-    "buy": 3,                # mua 3 tặng 1, cộng dồn: mua 6 tặng 2…
-    "free_ship_min": 2,      # từ 2 hộp miễn phí giao hàng
-    "ship_fee": 30000,       # đơn 1 hộp: phí giao hàng
-}
+# Ưu đãi sốc cuối năm – anh Quang yêu cầu 15/12/2026. build.py tự bật trong [start, end] (giờ VN) và tự tắt sau đó.
+# Trong đợt: đồng giá mọi vị `price`; mua 1 hộp tính phí giao `ship_fee`; từ `freeship_qty` hộp miễn phí giao;
+# mua `buy` tặng `get` (cộng dồn: mua 6 tặng 2…). Giá gạch = giá bán thường SITE["price_sale"].
+FLASH = {"start": "2026-12-15", "end": "2026-12-31", "name": "Ưu đãi sốc cuối năm",
+         "price": 59000, "ship_fee": 30000, "freeship_qty": 2, "buy": 3, "get": 1}
 
 WARN_PACK = ("Không sử dụng khi sản phẩm đã hết hạn hoặc bao bì có dấu hiệu hư hỏng, ẩm mốc. "
              "Không dùng cho người mẫn cảm với bất kỳ thành phần nào. Phụ nữ có thai, cho con bú, trẻ em "
@@ -350,4 +339,17 @@ SPOTLIGHT = {
     "eyebrow": "Được quan tâm nhiều nhất",
     "title": "Trà Nam Vương – vững vàng từ bên trong",
     "text": "Anh ít khi than mệt, nhưng đôi gối mỏi và những buổi sáng rã rời thì không giấu được. Trà Nam Vương phối bảy vị thảo mộc phương Đông – ba kích, nhục thung dung, nấm ngọc cẩu… – thành một tách trà ấm mỗi sáng cho người đàn ông của gia đình.",
+}
+
+# ===== Nội dung Trà Nam Vương trong đợt Ưu đãi sốc (build.py tự thay khi FLASH đang chạy) =====
+NV_FLASH = {
+    "seo_title": "Trà Nam Vương ưu đãi sốc 59.000đ/hộp, mua 3 tặng 1 | QHUB HERBAL",
+    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…). Ưu đãi sốc 15–31/12/2026: 59.000đ/hộp 30 túi, mua 2 hộp freeship, mua 3 tặng 1. Nhận hàng mới trả tiền.",
+    "gift_points": ["Hộp xanh navy ánh vàng, trang nhã khi biếu tặng",
+                    "Ưu đãi sốc: mua 3 tặng 1 – biếu bố, tặng chồng, giữ một hộp cho mình, thêm một hộp tự chọn",
+                    "Mua từ 2 hộp freeship toàn quốc, nhận hàng mới trả tiền"],
+    "faq": {
+        0: ("Trà Nam Vương giá bao nhiêu?", "Từ 15/12 đến hết 31/12/2026, Trà Nam Vương (và cả 7 vị trà QHUB HERBAL) đồng giá ưu đãi sốc 59.000đ/hộp 30 túi lọc, giá thường 105.000đ. Mua 1 hộp phí giao hàng 30.000đ; mua từ 2 hộp miễn phí giao hàng; mua 3 hộp (177.000đ) được tặng thêm 1 hộp tự chọn. Nhận hàng mới trả tiền."),
+        4: ("Một hộp Trà Nam Vương dùng được bao lâu?", "Mỗi hộp có 30 túi lọc. Nếu mỗi ngày dùng 1 túi, một hộp dùng được khoảng một tháng; mua 3 tặng 1 (4 hộp) đủ dùng đều đặn khoảng bốn tháng."),
+    },
 }

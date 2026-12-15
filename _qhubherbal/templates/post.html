@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_order.html" import order_section, price, vnd, post_card, promo_strip with context %}
+{% from "_order.html" import order_section, price, vnd, post_card, promo_strip %}
 {% block head %}<script type="application/ld+json">{{ post_ld|safe }}</script>{% endblock %}
 {% block main %}
 <article class="art">
@@ -42,7 +42,7 @@
     </div>
   </div>
 </article>
-<div style="margin:30px 0 60px">{{ promo_strip('Đọc xong rồi, mời bạn một tách trà – ưu đãi sốc ' ~ vnd(site.price_sale) ~ '/hộp' if site.flash else 'Đọc xong rồi, mời bạn một tách trà – mua 2 hộp tặng thêm 1') }}</div>
+<div style="margin:30px 0 60px">{{ promo_strip('Đọc xong rồi, mời bạn một tách trà – ưu đãi sốc ' ~ vnd(site.price_sale) ~ '/hộp' if site.flash else 'Đọc xong rồi, mời bạn một tách trà – mua 2 hộp tặng thêm 1', site) }}</div>
 {% if related %}
 <section class="sec sec--dew" style="padding-top:60px">
   <div class="wrap">

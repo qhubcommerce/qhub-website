@@ -3,7 +3,7 @@
 {% macro price(site, big=False) %}
 <div class="price{% if big %} price--big{% endif %}">
   <span class="price__sale">{{ vnd(site.price_sale) }}</span>
-  <s class="price__list" aria-label="{{ site.price_list_label }}">{{ vnd(site.price_list) }}</s>
+  <s class="price__list" aria-label="Giá niêm yết">{{ vnd(site.price_list) }}</s>
   <span class="price__off">-{{ ((1 - site.price_sale / site.price_list) * 100)|round|int }}%</span>
 </div>
 {% endmacro %}
@@ -16,14 +16,16 @@
     <div class="order__intro">
       <p class="eyebrow eyebrow--light">Đặt hàng nhanh</p>
       <h2 id="order-title">Chọn một hộp trà, gửi một lời thương.</h2>
-      <p>Chỉ cần <b>tên và số điện thoại</b> – QHUB HERBAL gọi lại xác nhận đơn, hỏi địa chỉ và giao hàng {{ "toàn quốc – " ~ site.ship_short|lower if site.flash else "miễn phí toàn quốc" }}. Nhận hàng mới trả tiền.</p>
+      <p>Chỉ cần <b>tên và số điện thoại</b> – QHUB HERBAL gọi lại xác nhận đơn, hỏi địa chỉ và giao hàng {% if site.flash %}(freeship từ 2 hộp){% else %}miễn phí toàn quốc{% endif %}. Nhận hàng mới trả tiền.</p>
       <ul class="order__perks">
-        {% if site.flash %}<li><b>{{ site.flash.name }} {{ site.flash.dates }}:</b> tất cả các vị chỉ <b>{{ vnd(site.price_sale) }}/hộp</b> (giá trước chương trình {{ vnd(site.price_list) }})</li>
-        <li><b>Mua {{ site.free_ship_min }} hộp: miễn phí giao hàng</b> · đơn 1 hộp phí giao hàng {{ vnd(site.ship_fee) }}</li>
-        <li><b>{{ site.promo_desc }}</b> (được chọn khác vị) – cộng dồn: mua 6 tặng 2…; không áp dụng cùng mã giảm giá khác</li>
-        <li>Ưu đãi <b>chỉ có khi đặt tại website qhubherbal.com</b>, không áp dụng trên Shopee, TikTok Shop</li>
-        {% else %}<li><b>{{ site.promo_desc }}</b> (được chọn khác vị) – cộng dồn: mua 4 tặng 2, mua 6 tặng 3…; ưu đãi đã đúng 50% nên không áp dụng cùng mã giảm giá khác</li>
-        <li>Ưu đãi <b>chỉ có khi đặt tại website qhubherbal.com</b> – trên <a href="{{ site.marketplaces.shopee }}" target="_blank" rel="noopener">Shopee</a>, <a href="{{ site.marketplaces.tiktok_shop }}" target="_blank" rel="noopener">TikTok Shop</a> là mua 3 tặng 1</li>{% endif %}
+        {% if site.flash %}
+        <li><b>Ưu đãi sốc {{ site.flash.d1 }} – {{ site.flash.d2 }}: cả {{ products|length }} vị đồng giá {{ vnd(site.price_sale) }}/hộp</b> (giá thường {{ vnd(site.price_list) }})</li>
+        <li><b>Mua 2 hộp freeship</b> toàn quốc · mua 1 hộp phí giao {{ vnd(site.ship_fee) }}</li>
+        <li><b>Mua 3 hộp bất kỳ, tặng thêm 1 hộp tự chọn</b> – cộng dồn: mua 6 tặng 2…; không áp dụng cùng mã giảm giá khác</li>
+        {% else %}
+        <li><b>Mua 2 hộp bất kỳ, tặng 1 hộp tự chọn</b> (được chọn khác vị) – cộng dồn: mua 4 tặng 2, mua 6 tặng 3…; ưu đãi đã đúng 50% nên không áp dụng cùng mã giảm giá khác</li>
+        {% endif %}
+        {% if site.flash %}<li>Giá sốc <b>chỉ có khi đặt tại website qhubherbal.com</b>, không cộng thêm mã giảm giá khác</li>{% else %}<li>Ưu đãi <b>chỉ có khi đặt tại website qhubherbal.com</b> – trên <a href="{{ site.marketplaces.shopee }}" target="_blank" rel="noopener">Shopee</a>, <a href="{{ site.marketplaces.tiktok_shop }}" target="_blank" rel="noopener">TikTok Shop</a> là mua 3 tặng 1</li>{% endif %}
         <li>100% thảo mộc tự nhiên · không thêm đường · không caffeine · túi lọc pha 5 phút</li>
       </ul>
       <div class="order__zalo">
@@ -39,9 +41,14 @@
       <div class="oq__promo">
         <span class="promo-tag oq__tag">{{ site.promo }}</span>
         <span class="oq__price"><b>{{ vnd(site.price_sale) }}</b>/hộp <s>{{ vnd(site.price_list) }}</s></span>
-        <span class="oq__usp">{{ site.ship_short }} · Nhận hàng mới trả tiền · Đổi trả {{ site.return_days }} ngày</span>
+        <span class="oq__usp">{{ site.ship_txt }} · Nhận hàng mới trả tiền · Đổi trả {{ site.return_days }} ngày</span>
       </div>
 
+      {% if site.flash %}<div class="oq__tiers" aria-label="Bậc ưu đãi">
+        <span><b>1 hộp</b>{{ vnd(site.price_sale) }} + ship {{ vnd(site.ship_fee) }}</span>
+        <span><b>2 hộp</b>{{ vnd(site.price_sale*2) }} · freeship</span>
+        <span class="is-best"><b>3 tặng 1</b>{{ vnd(site.price_sale*3) }} → 4 hộp</span>
+      </div>{% endif %}
       <fieldset class="oform__products">
         <legend>1. Chọn trà <span>(chạm để chọn, chọn được nhiều loại)</span></legend>
         <div class="pick pick--quick">
@@ -136,10 +143,10 @@
 </a>
 {% endmacro %}
 
-{% macro promo_strip(msg) %}
+{% macro promo_strip(msg, site) %}
 <div class="pstrip"><div class="wrap pstrip__in">
   <span class="pstrip__gift" aria-hidden="true"><svg class="gico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></span>
-  <div class="pstrip__t"><b>{{ msg }}</b><span>{{ site.promo }} – <b>chỉ có khi đặt tại website</b></span></div>
+  <div class="pstrip__t"><b>{{ msg }}</b><span>{% if site.flash %}{{ vnd(site.price_sale) }}/hộp · mua 2 freeship · mua 3 tặng 1 – <b>đến hết {{ site.flash.d2 }}</b>{% else %}{{ site.promo }} – <b>chỉ có khi đặt tại website</b>{% endif %}</span></div>
   <a class="btn btn--buy btn--wiggle" href="#dat-hang" data-scroll-order>Đặt hàng ngay</a>
 </div></div>
 {% endmacro %}

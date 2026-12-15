@@ -110,3 +110,10 @@ prep.py, group.py, og.py                 # script dựng ảnh từ PDF trong Pr
   - Ảnh scene tạo bằng `python3 scene.py`.
   - Ảnh hộp gốc (còn lớp bóng xám) lưu ở `media_orig/products/`.
 - **Kiểm tra điện thoại:** chạy `python3 mobaudit.py 360 shots` (server xem trước ở cổng 8766, gộp dist và 2 thư mục ktsite).
+
+## Ưu đãi sốc cuối năm 15–31/12/2026 (anh Quang yêu cầu 15/12/2026)
+- Cấu hình ở `data.FLASH`: đồng giá 59.000đ/hộp (giá gạch = giá bán thường 105.000đ), mua 1 hộp phí giao 30.000đ, từ 2 hộp freeship, mua 3 tặng 1 (cộng dồn).
+- `build.py` tự bật khi ngày giờ VN nằm trong [start, end] và tự trả về "mua 2 tặng 1 / 105.000đ / freeship" ở lần build đầu tiên sau 31/12. Ép bật/tắt: `FLASH=1` / `FLASH=0 python3 build.py`.
+- Khi bật: thanh khuyến mại đỏ có đếm ngược thật đến 23:59:59 31/12, khối banner + 3 bậc ưu đãi đầu trang chủ (`templates/_flash.html`, `_tiers.html`), 3 bậc trên trang sản phẩm, form tính phí giao/hộp tặng theo `QH.buy/get/ship/fsq`, ghi chú ưu đãi đầu các trang chính sách, JSON-LD giá 59.000đ, ảnh OG `og/flash*.jpg`, ảnh đầu bộ sưu tập `gallery/<slug>-uu-dai-soc.webp` (thay ảnh combo mua 2 tặng 1).
+- Ảnh dựng bằng `python3 tools/flash_img.py` (đọc giá/ngày từ data.FLASH) → `site/assets/img/flash/`, `site/assets/img/og/flash*.jpg`, `media/gallery/*-uu-dai-soc.webp`.
+- Bài viết Kiến thức cũ vẫn có câu chữ "mua 2 tặng 1 / 105.000đ" trong thân bài; khung giá, nút mua và form trên các trang đó đã theo ưu đãi sốc.

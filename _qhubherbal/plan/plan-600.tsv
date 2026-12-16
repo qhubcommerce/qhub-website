@@ -570,8 +570,8 @@ night	product	kind	cat	slug	title	status
 32	nam-vuong	viet-lai	top	top-qua-tet-suc-khoe	Top 10 món quà Tết sức khỏe ý nghĩa cho gia đình, đối tác	done 2026-12-06
 32	xau-ho-tim-tam-sen	moi	san-pham	tra-xau-ho-tim-tam-sen-lam-qua-cho	Trà Xấu Hổ Tím – Tâm Sen làm quà cho bố mẹ	done 2026-12-15 01:55
 33	ca-gai-diep-ha-chau	viet-lai	top	6-loai-tra-tui-loc-nen-co-trong-nha	6 loại trà túi lọc nên có sẵn trong tủ bếp gia đình	done 2026-12-16 01:38
-33	ca-gai-diep-ha-chau	moi	cam-nang	ca-gai-leo-moc-o-dau-vung-trong-duoc	Cà gai leo mọc ở đâu, vùng trồng dược liệu nổi tiếng Việt Nam	todo
-33	ca-gai-diep-ha-chau	viet-lai	top	cach-chon-tra-thao-moc-uy-tin	Cách chọn trà thảo mộc uy tín: 8 tiêu chí ai cũng tự kiểm tra được	todo
+33	ca-gai-diep-ha-chau	moi	cam-nang	ca-gai-leo-moc-o-dau-vung-trong-duoc	Cà gai leo mọc ở đâu, vùng trồng dược liệu nổi tiếng Việt Nam	done 2026-12-17 01:41
+33	ca-gai-diep-ha-chau	viet-lai	top	cach-chon-tra-thao-moc-uy-tin	Cách chọn trà thảo mộc uy tín: 8 tiêu chí ai cũng tự kiểm tra được	done 2026-12-17 01:41
 33	nam-vuong	moi	san-pham	tra-nam-vuong-va-ruou-ba-kich-chon-gi	Trà Nam Vương và rượu ba kích: chọn gì cho người lớn tuổi	done 2026-12-06
 33	nam-vuong	viet-lai	top	top-qua-tang-suc-khoe-cho-bo-me	Top 10 quà tặng sức khỏe ý nghĩa cho bố mẹ	done 2026-12-07
 33	nam-vuong	moi	cam-nang	qua-tet-cho-bo-vo-goi-y-theo-ngan	Quà Tết cho bố vợ: gợi ý theo ngân sách	done 2026-12-07
@@ -585,27 +585,27 @@ night	product	kind	cat	slug	title	status
 33	duong-tam-an	moi	cau-chuyen	chang-trai-moi-ra-truong-va-cong-viec-dau	Chàng trai mới ra trường và công việc đầu tiên	done 2026-12-16 01:38
 33	duong-tam-an	viet-lai	san-pham	mua-tra-duong-tam-an-chinh-hang	Mua Trà Dưỡng Tâm An chính hãng ở đâu?	done 2026-12-16 01:38
 33	la-oi-mix-la-sen	viet-lai	cau-chuyen	me-bim-va-giam-can-sau-sinh	Mẹ bỉm và hành trình lấy lại vóc dáng sau khi cai sữa	done 2026-12-16 01:38
-33	ca-gai-diep-ha-chau	moi	cam-nang	nhan-biet-ca-gai-leo-that-va-cay-giong	Nhận biết cà gai leo thật và cây giống cà gai leo	todo
+33	ca-gai-diep-ha-chau	moi	cam-nang	nhan-biet-ca-gai-leo-that-va-cay-giong	Nhận biết cà gai leo thật và cây giống cà gai leo	done 2026-12-17 01:41
 33	nam-vuong	viet-lai	top	top-qua-tang-doi-tac-sep	Top 8 quà tặng sếp, đối tác lịch sự, ý nghĩa	done 2026-12-07
 34	nam-vuong	moi	cam-nang	qua-sinh-nhat-cho-chong-y-nghia-va-tot	Quà sinh nhật cho chồng ý nghĩa và tốt cho sức khỏe	done 2026-12-07
 34	nam-vuong	viet-lai	top	top-tra-cho-nguoi-moi-lung	Top 5 thảo mộc phương Đông quen dùng cho người hay mỏi lưng, mỏi gối	done 2026-12-07
 34	nam-vuong	moi	cam-nang	qua-ngay-cua-cha-nhung-mon-y-nghia	Quà Ngày của Cha: những món ý nghĩa	done 2026-12-07
-34	xau-ho-tim-tam-sen	moi	cam-nang	ngu-ngon-khi-di-cong-tac-khach-san-la	Ngủ ngon khi đi công tác, khách sạn lạ	todo
-34	xau-ho-tim-tam-sen	moi	cau-chuyen	meo-ngu-ngon-cho-nguoi-song-chung-phong	Mẹo ngủ ngon cho người sống chung phòng	todo
-34	xau-ho-tim-tam-sen	moi	cam-nang	mat-ngu-thoi-man-kinh-boc-hoa-ve-dem	Mất ngủ thời mãn kinh: bốc hỏa về đêm	todo
-34	ngay-dau-ve	moi	cam-nang	qua-valentine-cho-ban-gai-tinh-te-va-chu	Quà Valentine cho bạn gái tinh tế và chu đáo	todo
-34	ngay-dau-ve	viet-lai	cau-chuyen	hai-ban-than-va-hop-tra-gui-nhau	Hai cô bạn thân và hộp trà gửi qua bưu điện	todo
-34	ngay-dau-ve	moi	cam-nang	qua-20-10-cho-vo-y-nghia	Quà 20/10 cho vợ ý nghĩa	todo
-34	la-oi-mix-la-sen	viet-lai	cau-chuyen	ong-ngoai-tieu-duong-va-am-tra	Ông ngoại và ấm trà không đường bác sĩ dặn	todo
-34	la-oi-mix-la-sen	viet-lai	cau-chuyen	nhom-ban-va-bua-lau-cuoi-tuan	Nhóm bạn và bữa lẩu cuối tuần	todo
-34	duong-tam-an	moi	cau-chuyen	ba-ngoai-hoc-thien-o-tuoi-70	Bà ngoại học thiền ở tuổi 70	todo
-34	duong-tam-an	viet-lai	cau-chuyen	chi-thu-va-nhung-deadline	Chị Thư và mùa deadline cuối năm	todo
-34	ca-gai-diep-ha-chau	viet-lai	top	tra-tui-loc-va-tra-kho-so-sanh	Trà thảo mộc túi lọc và dược liệu khô: so sánh ưu nhược điểm	todo
-34	ca-gai-diep-ha-chau	moi	cau-chuyen	ong-ba-ta-dung-diep-ha-chau-the-nao	Ông bà ta dùng diệp hạ châu thế nào qua kinh nghiệm dân gian	todo
-34	la-oi-mix-la-sen	viet-lai	cam-nang	di-bo-sau-an-10-phut	Đi bộ 10 phút sau bữa ăn: thói quen nhỏ, lợi ích lớn	todo
-34	ca-gai-diep-ha-chau	viet-lai	top	tra-thao-moc-va-thuc-pham-chuc-nang	Trà thảo mộc, thực phẩm chức năng và thuốc khác nhau thế nào?	todo
+34	xau-ho-tim-tam-sen	moi	cam-nang	ngu-ngon-khi-di-cong-tac-khach-san-la	Ngủ ngon khi đi công tác, khách sạn lạ	done 2026-12-17 01:41
+34	xau-ho-tim-tam-sen	moi	cau-chuyen	meo-ngu-ngon-cho-nguoi-song-chung-phong	Mẹo ngủ ngon cho người sống chung phòng	done 2026-12-17 01:41
+34	xau-ho-tim-tam-sen	moi	cam-nang	mat-ngu-thoi-man-kinh-boc-hoa-ve-dem	Mất ngủ thời mãn kinh: bốc hỏa về đêm	done 2026-12-17 01:41
+34	ngay-dau-ve	moi	cam-nang	qua-valentine-cho-ban-gai-tinh-te-va-chu	Quà Valentine cho bạn gái tinh tế và chu đáo	done 2026-12-17 01:41
+34	ngay-dau-ve	viet-lai	cau-chuyen	hai-ban-than-va-hop-tra-gui-nhau	Hai cô bạn thân và hộp trà gửi qua bưu điện	done 2026-12-17 01:41
+34	ngay-dau-ve	moi	cam-nang	qua-20-10-cho-vo-y-nghia	Quà 20/10 cho vợ ý nghĩa	done 2026-12-17 01:41
+34	la-oi-mix-la-sen	viet-lai	cau-chuyen	ong-ngoai-tieu-duong-va-am-tra	Ông ngoại và ấm trà không đường bác sĩ dặn	done 2026-12-17 01:41
+34	la-oi-mix-la-sen	viet-lai	cau-chuyen	nhom-ban-va-bua-lau-cuoi-tuan	Nhóm bạn và bữa lẩu cuối tuần	done 2026-12-17 01:41
+34	duong-tam-an	moi	cau-chuyen	ba-ngoai-hoc-thien-o-tuoi-70	Bà ngoại học thiền ở tuổi 70	done 2026-12-17 01:41
+34	duong-tam-an	viet-lai	cau-chuyen	chi-thu-va-nhung-deadline	Chị Thư và mùa deadline cuối năm	done 2026-12-17 01:41
+34	ca-gai-diep-ha-chau	viet-lai	top	tra-tui-loc-va-tra-kho-so-sanh	Trà thảo mộc túi lọc và dược liệu khô: so sánh ưu nhược điểm	done 2026-12-17 01:41
+34	ca-gai-diep-ha-chau	moi	cau-chuyen	ong-ba-ta-dung-diep-ha-chau-the-nao	Ông bà ta dùng diệp hạ châu thế nào qua kinh nghiệm dân gian	done 2026-12-17 01:41
+34	la-oi-mix-la-sen	viet-lai	cam-nang	di-bo-sau-an-10-phut	Đi bộ 10 phút sau bữa ăn: thói quen nhỏ, lợi ích lớn	done 2026-12-17 01:41
+34	ca-gai-diep-ha-chau	viet-lai	top	tra-thao-moc-va-thuc-pham-chuc-nang	Trà thảo mộc, thực phẩm chức năng và thuốc khác nhau thế nào?	done 2026-12-17 01:41
 34	nam-vuong	viet-lai	top	top-do-uong-cho-tai-xe-duong-dai	Top 5 đồ uống cho tài xế đường dài (an toàn trên hết)	done 2026-12-08
-35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tang-can-moi-lien-he-khoa	Thiếu ngủ và tăng cân: mối liên hệ khoa học	todo
+35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tang-can-moi-lien-he-khoa	Thiếu ngủ và tăng cân: mối liên hệ khoa học	done 2026-12-17 01:41
 35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-he-mien-dich	Thiếu ngủ và hệ miễn dịch	todo
 35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tai-nan-giao-thong	Thiếu ngủ và tai nạn giao thông	todo
 35	ngay-dau-ve	viet-lai	cau-chuyen	van-dong-vien-nu-va-ngay-thi-dau	Nữ vận động viên và ngày thi đấu trùng kỳ kinh	todo

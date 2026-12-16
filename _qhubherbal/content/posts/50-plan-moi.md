@@ -4485,3 +4485,123 @@ products: duong-tam-an
 Chàng trai mới ra trường và công việc đầu tiên.
 
 [[buy:duong-tam-an]]
+
++++
+slug: ca-gai-leo-moc-o-dau-vung-trong-duoc
+title: Cà gai leo mọc ở đâu? Vùng trồng dược liệu nổi tiếng Việt Nam
+desc: Cà gai leo mọc ở đâu: phân bố tự nhiên, điều kiện sinh thái, các vùng trồng dược liệu theo hướng GACP ở Việt Nam và cách đọc nguồn gốc nguyên liệu khi mua.
+cat: cam-nang
+date: 2026-12-17
+products: ca-gai-diep-ha-chau
++++
+Cà gai leo mọc ở đâu? Vùng trồng dược liệu nổi tiếng Việt Nam.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nhan-biet-ca-gai-leo-that-va-cay-giong
+title: Nhận biết cà gai leo thật và cây giống cà gai leo
+desc: Cách nhận biết cà gai leo thật qua thân, gai, lá, hoa, quả; phân biệt với các loài cà dại dễ nhầm, chọn cây giống và dược liệu khô đúng loài, an toàn.
+cat: cam-nang
+date: 2026-12-17
+products: ca-gai-diep-ha-chau
++++
+Nhận biết cà gai leo thật và cây giống cà gai leo.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: ngu-ngon-khi-di-cong-tac-khach-san-la
+title: Ngủ ngon khi đi công tác: mẹo cho đêm ở khách sạn lạ
+desc: Ngủ ngon khi đi công tác ở khách sạn lạ: hiệu ứng đêm đầu tiên, chọn phòng, ánh sáng, tiếng ồn, lệch múi giờ, caffeine và nghi thức trước giờ ngủ mang theo được.
+cat: cam-nang
+date: 2026-12-17
+products: xau-ho-tim-tam-sen
++++
+Ngủ ngon khi đi công tác: mẹo cho đêm ở khách sạn lạ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: meo-ngu-ngon-cho-nguoi-song-chung-phong
+title: Mẹo ngủ ngon cho người sống chung phòng
+desc: Mẹo ngủ ngon khi sống chung phòng: xử lý tiếng ngáy, ánh sáng, lệch giờ ngủ, thỏa thuận nội quy phòng, nút tai, bịt mắt và khi nào ngáy cần đi khám.
+cat: cam-nang
+date: 2026-12-17
+products: xau-ho-tim-tam-sen
++++
+Mẹo ngủ ngon cho người sống chung phòng.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: mat-ngu-thoi-man-kinh-boc-hoa-ve-dem
+title: Mất ngủ thời mãn kinh: bốc hỏa về đêm và cách ứng phó
+desc: Mất ngủ thời mãn kinh do bốc hỏa, đổ mồ hôi đêm: cơ chế, tỷ lệ gặp, cách làm mát phòng ngủ, lối sống, CBT-I và khi nào cần gặp bác sĩ phụ khoa.
+cat: cam-nang
+date: 2026-12-17
+products: xau-ho-tim-tam-sen
++++
+Mất ngủ thời mãn kinh: bốc hỏa về đêm và cách ứng phó.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: qua-valentine-cho-ban-gai-tinh-te-va-chu
+title: Quà Valentine cho bạn gái tinh tế và chu đáo
+desc: Gợi ý quà Valentine cho bạn gái tinh tế: chọn theo tính cách, ngân sách, quà trải nghiệm, quà chăm sóc, cách viết thiệp và những món nên tránh ngày 14/2.
+cat: cam-nang
+date: 2026-12-17
+products: ngay-dau-ve
++++
+Quà Valentine cho bạn gái tinh tế và chu đáo.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: qua-20-10-cho-vo-y-nghia
+title: Quà 20/10 cho vợ ý nghĩa: gợi ý theo ngân sách
+desc: Quà 20/10 cho vợ ý nghĩa: nguồn gốc ngày Phụ nữ Việt Nam, gợi ý theo ngân sách và tính cách, quà thời gian, quà chăm sóc, cách tặng và lời chúc chân thành.
+cat: cam-nang
+date: 2026-12-17
+products: ngay-dau-ve
++++
+Quà 20/10 cho vợ ý nghĩa: gợi ý theo ngân sách.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: ba-ngoai-hoc-thien-o-tuoi-70
+title: Bà ngoại học thiền ở tuổi 70
+desc: Câu chuyện bà ngoại học thiền ở tuổi 70: thiền cho người cao tuổi bắt đầu thế nào, tư thế an toàn, nghiên cứu về chánh niệm và lưu ý sức khỏe tuổi già.
+cat: cau-chuyen
+date: 2026-12-17
+products: duong-tam-an
++++
+Bà ngoại học thiền ở tuổi 70.
+
+[[buy:duong-tam-an]]
+
++++
+slug: ong-ba-ta-dung-diep-ha-chau-the-nao
+title: Ông bà ta dùng diệp hạ châu thế nào qua kinh nghiệm dân gian
+desc: Ông bà ta dùng diệp hạ châu thế nào: tên gọi, cách hái phơi, sắc nước theo kinh nghiệm dân gian, những ngộ nhận thường gặp và lưu ý an toàn khi dùng.
+cat: cau-chuyen
+date: 2026-12-17
+products: ca-gai-diep-ha-chau
++++
+Ông bà ta dùng diệp hạ châu thế nào qua kinh nghiệm dân gian.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: thieu-ngu-va-tang-can-moi-lien-he-khoa
+title: Thiếu ngủ và tăng cân: mối liên hệ khoa học
+desc: Thiếu ngủ và tăng cân liên quan thế nào: hormone ghrelin, leptin, thèm ăn đêm, nghiên cứu khoa học, cách ngủ đủ để giữ cân nặng hợp lý và khi nào cần đi khám.
+cat: cam-nang
+date: 2026-12-17
+products: xau-ho-tim-tam-sen
++++
+Thiếu ngủ và tăng cân: mối liên hệ khoa học.
+
+[[buy:xau-ho-tim-tam-sen]]

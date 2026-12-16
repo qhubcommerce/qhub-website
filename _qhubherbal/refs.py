@@ -6739,3 +6739,240 @@ NEW_RULES35.append(('n35_me_bim_va_giam_can_sau_sinh', ['chị thảo', 'mẹ b�
 
 
 RULES[:0] = NEW_RULES35
+
+
+# Đêm 36 (17/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES36 = []
+
+
+# --- ca-gai-leo-moc-o-dau-vung-trong-duoc ---
+SRC['n36_ca_gai_leo_moc_o_dau_vung_trong_duoc'] = [
+    ('Flora of China – Solanum procumbens (phân bố: Quảng Đông, Quảng Tây, Hải Nam; Lào, Việt Nam)', 'http://www.efloras.org/florataxon.aspx?flora_id=2&taxon_id=200020599'),
+    ('Tạp chí Khoa học Đại học Huế: Nông nghiệp và Phát triển nông thôn – Solanum procumbens Lour.: nguồn gốc, phân loại, đặc điểm thực vật, thành phần hóa học, chọn giống, trồng trọt, thu hái và sơ chế (bài tổng quan)', 'https://jos.hueuni.edu.vn/index.php/hujos-ard/article/view/7727'),
+    ('Bộ Y tế (2019) – Thông tư 19/2019/TT-BYT quy định thực hành tốt nuôi trồng, thu hái dược liệu (GACP)', 'https://luatvietnam.vn/y-te/thong-tu-19-2019-tt-byt-176386-d1.html'),
+    ('Báo Kinh tế & Đô thị – Xã Mỹ Thành, huyện Mỹ Đức: hiệu quả từ trồng cây dược liệu', 'https://kinhtedothi.vn/xa-my-thanh-huyen-my-duc-hieu-qua-tu-trong-cay-duoc-lieu.html'),
+    ('Báo Tiền Phong – Vùng trồng cà gai leo lớn nhất ở Việt Nam đạt tiêu chuẩn GACP-WHO', 'https://tienphong.vn/vung-trong-ca-gai-leo-lon-nhat-o-viet-nam-dat-tieu-chuan-gacp-who-post1047440.tpo'),
+    ('Báo Nhân Dân (chuyên trang OCOP) – Trà cà gai leo Hợp Hòa, Tuyên Quang', 'https://nhandan.vn/ocop/tra-ca-gai-leo-hop-hoa-prod117.html'),
+    ('Chương trình SWITCH-Asia (Liên minh châu Âu) (2020) – Kỹ thuật trồng, chăm sóc, thu hái, sơ chế và bảo quản cà gai leo', 'https://www.switch-asia.eu/site/assets/files/2649/booklet_ca_gai_leo.pdf'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 15 (duoc-lieu-dat-chuan-gacp-who-nghia-la-gi) -> nguong 27
+NEW_RULES36.append(('n36_ca_gai_leo_moc_o_dau_vung_trong_duoc', ['anh tú', 'mọc ở đâu', 'vùng trồng', 'mỹ thành', 'hợp hòa', 'phân bố tự nhiên', 'sinh thái', 'đạo địa', 'ocop', 'switch-asia'], 27))
+
+# --- cach-chon-tra-thao-moc-uy-tin ---
+SRC['n36_cach_chon_tra_thao_moc_uy_tin'] = [
+    ('Chính phủ (2021) – Nghị định 111/2021/NĐ-CP sửa đổi Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – nội dung bắt buộc trên nhãn', 'https://thuvienphapluat.vn/van-ban/thuong-mai/Nghi-dinh-111-2021-ND-CP-sua-doi-Nghi-dinh-43-2017-ND-CP-497099.aspx'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – tự công bố sản phẩm, cơ sở có ISO 22000/HACCP', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?tab=1'),
+    ('Cổng PBGDPL Cần Thơ (2026) – Tạm ngưng hiệu lực Nghị định 46/2026/NĐ-CP đến khi có Luật An toàn thực phẩm (sửa đổi)', 'https://pbgdpl.cantho.gov.vn/tam-ngung-hieu-luc-nghi-dinh-so-462026nd-cp-den-khi-co-luat-an-toan-thuc-pham-sua-doi'),
+    ('ISO (2018) – ISO 22000:2018 Food safety management systems – yêu cầu đối với hệ thống quản lý an toàn thực phẩm', 'https://www.iso.org/standard/65464.html'),
+    ('WHO (2007) – WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues', 'https://www.who.int/publications/i/item/9789241594448'),
+    ('Tuổi Trẻ (2023) – Bộ Y tế cảnh báo hàng loạt thực phẩm bảo vệ sức khỏe quảng cáo như thuốc chữa bệnh', 'https://tuoitre.vn/bo-y-te-canh-bao-hang-loat-thuc-pham-bao-ve-suc-khoe-quang-cao-nhu-thuoc-chua-benh-2023120808520505.htm'),
+    ('Quốc hội (2025) – Luật Quảng cáo sửa đổi số 75/2025/QH15 – quảng cáo trung thực, trách nhiệm người có ảnh hưởng', 'https://thuvienphapluat.vn/van-ban/Thuong-mai/Luat-Quang-cao-sua-doi-2025-so-75-2025-QH15-555035.aspx'),
+]
+# kwcount: bai nay = 26 | bai khac cao nhat = 14 (gia-tra-ca-gai-leo) -> nguong 21
+NEW_RULES36.append(('n36_cach_chon_tra_thao_moc_uy_tin', ['chọn trà thảo mộc uy tín', '8 tiêu chí', 'tự chấm điểm', 'giá mỗi gram', 'chị hà', 'cảm quan', 'đạt chuẩn', 'livestream'], 21))
+
+# --- nhan-biet-ca-gai-leo-that-va-cay-giong ---
+SRC['n36_nhan_biet_ca_gai_leo_that_va_cay_giong'] = [
+    ('Báo Nghệ An – Cách phân biệt cà gai leo với cà dại', 'https://baonghean.vn/cach-phan-biet-ca-gai-leo-voi-ca-dai-10025739.html'),
+    ('Toxicon (2008) – Solanaceous steroidal glycoalkaloids and poisoning by Solanum torvum, the normally edible susumber berry (Glycoalkaloid steroid họ Cà và các ca ngộ độc quả cà dại hoa trắng)', 'https://www.sciencedirect.com/science/article/abs/pii/S0041010108004546'),
+    ('EFSA CONTAM Panel (2020) – Risk assessment of glycoalkaloids in feed and food, in particular in potatoes and potato-derived products (LOAEL 1 mg glycoalkaloid tổng/kg cân nặng/ngày), EFSA Journal', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7417869/'),
+    ('Tạp chí Công nghệ Sinh học Việt Nam – Phân tích trình tự gen lục lạp trnL-trnF của cây cà gai leo (Solanum procumbens) Việt Nam', 'https://vjs.ac.vn/index.php/vjbt/article/download/15361/384659/406875'),
+    ('Cổng thông tin Yên Bái – Hướng dẫn kỹ thuật trồng, chăm sóc và thu hái cây cà gai leo', 'https://congdanso.yenbai.gov.vn/vi/chi-tiet-tin?id=575'),
+    ('Tạp chí Khoa học Đại học Huế – Solanum procumbens Lour.: đặc điểm thực vật, chọn giống, trồng trọt (bài tổng quan)', 'https://jos.hueuni.edu.vn/index.php/hujos-ard/article/view/7727'),
+]
+# kwcount: bai nay = 27 | bai khac cao nhat = 12 (chi-lan-ke-toan-mua-quyet-toan) -> nguong 20
+NEW_RULES36.append(('n36_nhan_biet_ca_gai_leo_that_va_cay_giong', ['chị lan', 'cà dại hoa trắng', 'solanum torvum', 'gai cua', 'argemone', 'cây giống', 'cây mẹ', 'gai cong', 'lông trắng', 'nhầm loài'], 20))
+
+# --- ngu-ngon-khi-di-cong-tac-khach-san-la ---
+SRC['n36_ngu_ngon_khi_di_cong_tac_khach_san_la'] = [
+    ('Tamaki M. và cộng sự (2016), Current Biology – Night Watch in One Brain Hemisphere during Sleep Associated with the First-Night Effect in Humans – hiệu ứng đêm đầu tiên, bán cầu trái "canh gác"', 'https://pubmed.ncbi.nlm.nih.gov/27112296/'),
+    ('Gooley J.J. và cộng sự (2011), J Clin Endocrinol Metab – Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans – ánh sáng đèn phòng và melatonin', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3047226'),
+    ('Drake C. và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed – caffeine 6 giờ trước khi ngủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Ebrahim I.O. và cộng sự (2013), Alcoholism: Clinical and Experimental Research – Alcohol and sleep I: effects on normal sleep – rượu và nửa sau đêm', 'https://pubmed.ncbi.nlm.nih.gov/23347102/'),
+    ('WHO Europe (2009) – Night noise guidelines for Europe – mục tiêu tiếng ồn ban đêm 40 dB', 'https://www.who.int/europe/publications/i/item/9789289041737'),
+    ('CDC Yellow Book – Jet Lag Disorder – lệch múi giờ, ánh sáng, melatonin', 'https://cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html'),
+    ('Mayo Clinic – Obstructive sleep apnea: Symptoms and causes – dấu hiệu ngưng thở khi ngủ', 'https://www.mayoclinic.org/diseases-conditions/obstructive-sleep-apnea/symptoms-causes/syc-20352090'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 29 (lich-uong-tra-ca-gai-leo-cho-nguoi-ban-ron) -> nguong 34
+NEW_RULES36.append(('n36_ngu_ngon_khi_di_cong_tac_khach_san_la', ['đi công tác', 'khách sạn', 'thanh tùng', 'hiệu ứng đêm đầu tiên', 'người gác đêm', 'tiếp khách', 'tiếp đại lý', 'nhận phòng', 'bộ đồ ngủ', 'bán cầu não trái'], 34))
+
+# --- meo-ngu-ngon-cho-nguoi-song-chung-phong ---
+SRC['n36_meo_ngu_ngon_cho_nguoi_song_chung_phong'] = [
+    ('WHO (1999) – Guidelines for community noise – tiếng ồn nền phòng ngủ 30 dB(A)', 'https://www.who.int/publications-detail-redirect/a68672'),
+    ('WHO Europe (2009) – Night noise guidelines for Europe – mục tiêu tiếng ồn ban đêm 40 dB', 'https://www.who.int/europe/publications/i/item/9789289041737'),
+    ('Hu R.F. và cộng sự (2010), Critical Care – Effects of earplugs and eye masks on nocturnal sleep, melatonin and cortisol in a simulated intensive care unit environment – nút tai và bịt mắt', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC2887188'),
+    ('Gooley J.J. và cộng sự (2011), J Clin Endocrinol Metab – Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans – ánh sáng đèn phòng', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3047226'),
+    ('Mayo Clinic – Obstructive sleep apnea: Symptoms and causes – dấu hiệu ngưng thở khi ngủ', 'https://www.mayoclinic.org/diseases-conditions/obstructive-sleep-apnea/symptoms-causes/syc-20352090'),
+]
+# kwcount: bai nay = 58 | bai khac cao nhat = 16 (tra-ngay-dau-ve-cho-sinh-vien) -> nguong 38
+NEW_RULES36.append(('n36_meo_ngu_ngon_cho_nguoi_song_chung_phong', ['chung phòng', 'bạn cùng phòng', 'ký túc xá', 'bảo ngọc', 'nội quy phòng', 'nút tai', 'rèm giường', 'giờ yên lặng', 'đèn kẹp', 'báo thức rung'], 38))
+
+# --- mat-ngu-thoi-man-kinh-boc-hoa-ve-dem ---
+SRC['n36_mat_ngu_thoi_man_kinh_boc_hoa_ve_dem'] = [
+    ('Avis NE và cộng sự (2015), JAMA Internal Medicine – Duration of menopausal vasomotor symptoms over the menopause transition (SWAN) – triệu chứng vận mạch ở nhiều phụ nữ kéo dài nhiều năm', 'https://pubmed.ncbi.nlm.nih.gov/25686030/'),
+    ('The Menopause Society/NAMS (2023) – Nonhormone therapy position statement – CBT, thôi miên lâm sàng, SSRI/SNRI, gabapentin, fezolinetant được khuyến nghị; thảo dược, làm mát chưa đủ bằng chứng', 'https://menopause.org/wp-content/uploads/press-release/nonhormone-therapy-position-statement-release.pdf'),
+    ('McCurry SM và cộng sự (2016), JAMA Internal Medicine – Telephone-based CBT for insomnia in perimenopausal and postmenopausal women with vasomotor symptoms (MsFLASH)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4935624'),
+    ('The North American Menopause Society (2022) – The 2022 hormone therapy position statement – lợi ích/nguy cơ với phụ nữ dưới 60 tuổi hoặc trong 10 năm sau mãn kinh', 'https://pubmed.ncbi.nlm.nih.gov/35797481/'),
+    ('NIH Office of Dietary Supplements – Black Cohosh fact sheet – hiệu quả không thống nhất, báo cáo tổn thương gan', 'https://ods.od.nih.gov/factsheets/BlackCohosh-HealthProfessional'),
+    ('Mayo Clinic – Hot flashes: diagnosis and treatment – yếu tố kích phát và cách làm mát', 'https://www.mayoclinic.org/diseases-conditions/hot-flashes/diagnosis-treatment/drc-20352795'),
+    ('Harvard Health Publishing – New help for hot flashes – nhóm thuốc chặn thụ thể NK3 (fezolinetant)', 'https://www.health.harvard.edu/womens-health/new-help-for-hot-flashes'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 13 (tien-man-kinh-kinh-nguyet-thay-doi-the-nao) -> nguong 33
+NEW_RULES36.append(('n36_mat_ngu_thoi_man_kinh_boc_hoa_ve_dem', ['chị hằng', 'bốc hỏa', 'vận mạch', 'swan', 'the menopause society', 'msflash', 'fezolinetant', 'vùng trung tính nhiệt', 'black cohosh', 'tiệm may'], 33))
+
+# --- qua-valentine-cho-ban-gai-tinh-te-va-chu ---
+SRC['n36_qua_valentine_cho_ban_gai_tinh_te_va_chu'] = [
+    ("HISTORY.com Editors – History of Valentine's Day – nguồn gốc ngày thánh Valentine, sử liệu mờ nhạt, tranh cãi về Lupercalia", 'https://www.history.com/articles/history-of-valentines-day'),
+    ("The Conversation – Valentine's Day's connection with love was probably invented by Chaucer and other 14th-century poets – thơ Chaucer gắn 14/2 với tình yêu", 'https://theconversation.edu.au/valentines-days-connection-with-love-was-probably-invented-by-chaucer-and-other-14th-century-poets-199544'),
+    ('Library of Congress (2016) – Esther Howland and the business of love – thiệp Valentine thương mại ở Mỹ thập niên 1840', 'https://blogs.loc.gov/inside_adams/2016/03/esther-howland-and-the-business-of-love/'),
+    ('University of Toronto – The science of gift giving (Chan & Mogilner, Journal of Consumer Research 2017) – quà trải nghiệm gắn kết hơn quà vật chất', 'https://www.utoronto.ca/news/science-gift-giving-u-t-research-best-kind-present-receive'),
+    ("Stanford Graduate School of Business (2011) – Give Them the Gift They're Expecting (Gino & Flynn) – người nhận quý món họ đã yêu cầu", 'https://www.gsb.stanford.edu/insights/give-them-gift-theyre-expecting'),
+    ('NHS – Period pain – nguyên nhân và cách tự chăm sóc (chườm ấm, vận động), khi nào đi khám', 'https://www.nhs.uk/conditions/period-pain/'),
+]
+# kwcount: bai nay = 61 | bai khac cao nhat = 5 (qua-tang-ban-gai-nhung-ngay-dau) -> nguong 34
+NEW_RULES36.append(('n36_qua_valentine_cho_ban_gai_tinh_te_va_chu', ['quà valentine', 'valentine', '14/2', 'bảo trâm', 'gấu bông', 'chaucer', 'quà trải nghiệm', 'thiệp valentine', 'bạn gái', 'lớp làm nến'], 34))
+
+# --- hai-ban-than-va-hop-tra-gui-nhau ---
+SRC['n36_hai_ban_than_va_hop_tra_gui_nhau'] = [
+    ('WHO (30/6/2025) – Social connection linked to improved health and reduced risk of early death – 1/6 người cô đơn, khoảng 871.000 ca tử vong/năm', 'https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('Holt-Lunstad J. và cộng sự (2010), PLoS Medicine – Social Relationships and Mortality Risk: A Meta-analytic Review – 148 nghiên cứu, khả năng sống sót cao hơn ~50%', 'https://journals.plos.org/plosmedicine/article/info:doi/10.1371/journal.pmed.1000316'),
+    ('NHS – Periods – chu kỳ trung bình khoảng 28 ngày, hành kinh 2–7 ngày', 'https://www.nhs.uk/conditions/periods/'),
+    ('PubMed – Women do not synchronize their menstrual cycles – không có bằng chứng chu kỳ kinh "đồng bộ"', 'https://pubmed.ncbi.nlm.nih.gov/26181612/'),
+    ('ACOG Committee Opinion No. 760 – Dysmenorrhea and Endometriosis in the Adolescent – đau bụng kinh kéo dài cần đánh giá lạc nội mạc tử cung', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('WHO – Endometriosis fact sheet – khoảng 10% phụ nữ, trẻ em gái tuổi sinh sản; chẩn đoán thường muộn', 'https://who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('NHS – Period pain – chườm ấm, tập thể dục, xoa bóp, thuốc giảm đau không kê đơn; khi nào gặp bác sĩ', 'https://www.nhs.uk/conditions/period-pain/'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 27 (lam-viec-tu-xa-va-cam-giac-co-don) -> nguong 30
+NEW_RULES36.append(('n36_hai_ban_than_va_hop_tra_gui_nhau', ['bạn thân', 'khánh vy', 'thảo ngân', 'hộp quà tháng', 'uống trà đi, đừng ăn kem', 'bưu điện', 'đóng gói', 'cô đơn', 'đồng bộ chu kỳ', 'tình bạn'], 30))
+
+# --- qua-20-10-cho-vo-y-nghia ---
+SRC['n36_qua_20_10_cho_vo_y_nghia'] = [
+    ('Báo Văn hóa – Ngày này năm xưa: Thành lập Hội Phụ nữ phản đế Việt Nam (20/10/1930) – nguồn gốc ngày Phụ nữ Việt Nam', 'https://baovanhoa.vn/chinh-tri/thanh-lap-hoi-phu-nu-phan-de-viet-nam-1930-277222.html'),
+    ('Dân trí (2025) – Phụ nữ làm việc nhà không công 15,5 giờ/tuần, gần gấp đôi nam giới', 'https://dantri.com.vn/thoi-su/phu-nu-lam-viec-nha-khong-cong-155-giotuan-gan-gap-doi-nam-gioi-20250412193300160.htm'),
+    ('Tuổi Trẻ (2023) – 1/3 nữ giới ở Việt Nam không có thời gian giải trí trong ngày (Điều tra sử dụng thời gian 2022, Ngân hàng Thế giới)', 'https://tuoitre.vn/1-3-nu-gioi-o-viet-nam-khong-co-thoi-gian-giai-tri-trong-ngay-20230520101446874.htm'),
+    ('VietnamPlus – Phụ nữ Việt Nam đóng góp 110 triệu giờ làm việc không lương mỗi ngày', 'https://www.vietnamplus.vn/phu-nu-viet-nam-dong-gop-110-trieu-gio-lam-viec-khong-luong-moi-ngay-post411851.vnp'),
+    ('TIME (2022) – Sharing chores can improve relationships, study – chia sẻ việc nhà và mức hài lòng trong quan hệ', 'https://time.com/6168794/sharing-chores-can-improve-relationships-study'),
+    ("Algoe S.B., Gable S.L., Maisel N.C. (2010), Personal Relationships – It's the little things: Everyday gratitude as a booster shot for romantic relationships", 'https://labs.psych.ucsb.edu/gable/shelly/publications/414'),
+    ('WHO – Depression fact sheet – triệu chứng gần như cả ngày, kéo dài ít nhất hai tuần; có thể chẩn đoán và hỗ trợ', 'https://www.who.int/en/news-room/fact-sheets/detail/Depression'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 20 (chang-trai-chon-qua-20-10-cho-me-va) -> nguong 36
+NEW_RULES36.append(('n36_qua_20_10_cho_vo_y_nghia', ['quà 20/10 cho vợ', '20/10', 'quà thời gian', 'thanh trúc', 'không bếp', 'việc nhà không lương', 'phiếu quà', 'nhận việc', 'hội phụ nữ phản đế', 'lời chúc 20/10'], 36))
+
+# --- ong-ngoai-tieu-duong-va-am-tra ---
+SRC['n36_ong_ngoai_tieu_duong_va_am_tra'] = [
+    ('WHO – Healthy diet (fact sheet) – đường tự do dưới 10% tổng năng lượng, tốt hơn dưới 5%', 'https://www.who.int/news-room/fact-sheets/detail/healthy-diet'),
+    ('ADA (2025) – Glycemic Goals and Hypoglycemia: Standards of Care in Diabetes – mục tiêu HbA1c dưới 7% cho nhiều người trưởng thành, cá thể hóa', 'https://pubmed.ncbi.nlm.nih.gov/39651981/'),
+    ('CDC – Treatment of Low Blood Sugar (Hypoglycemia) – ngưỡng dưới 70 mg/dL, quy tắc 15–15', 'https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html'),
+    ('CDC – Your Feet and Diabetes – xem và chăm sóc bàn chân hằng ngày', 'https://www.cdc.gov/diabetes/library/features/healthy-feet.html'),
+    ('CDC – Diabetes Meal Planning – phương pháp đĩa ăn: 1/2 rau, 1/4 đạm, 1/4 tinh bột', 'https://cdc.gov/diabetes/healthy-eating/diabetes-meal-planning.html'),
+    ('Reynolds AN và cộng sự (2016), Diabetologia – đi bộ 10 phút sau mỗi bữa và đường huyết sau ăn ở người tiểu đường type 2', 'https://pubmed.ncbi.nlm.nih.gov/27747394/'),
+    ('Báo Đại Đoàn Kết – 7 triệu người Việt mắc đái tháo đường', 'https://daidoanket.vn/7-trieu-nguoi-viet-mac-dai-thao-duong-10274948.html'),
+]
+# kwcount: bai nay = 44 | bai khac cao nhat = 26 (ngam-chan-thao-duoc-cho-nam-gioi-cach-lam) -> nguong 36
+NEW_RULES36.append(('n36_ong_ngoai_tieu_duong_va_am_tra', ['ông lộc', 'ông ngoại', 'kiêng ngọt', 'hba1c', 'hạ đường huyết', 'quy tắc 15–15', 'bàn chân', 'đĩa ăn', 'cuốn sổ', 'thái bình'], 36))
+
+# --- nhom-ban-va-bua-lau-cuoi-tuan ---
+SRC['n36_nhom_ban_va_bua_lau_cuoi_tuan'] = [
+    ('WHO – Salt reduction (fact sheet) – người trưởng thành ăn dưới 5 g muối/ngày', 'https://www.who.int/news-room/fact-sheets/detail/salt-reduction'),
+    ('VietnamPlus – Mức tiêu thụ muối ở người Việt Nam cao gấp khoảng 1,6 lần khuyến nghị', 'https://www.vietnamplus.vn/muc-tieu-thu-muoi-o-nguoi-viet-nam-cao-gap-khoang-16-lan-khuyen-nghi-post1131136.vnp'),
+    ('WHO – Five keys to safer food manual – giữ sạch, để riêng sống/chín, nấu chín kỹ', 'https://who.int/publications/i/item/9789241594639'),
+    ('WHO (2023) – No level of alcohol consumption is safe for our health', 'https://www.who.int/azerbaijan/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+    ('Báo Đại biểu Nhân dân – Quốc hội thông qua Luật Trật tự, an toàn giao thông đường bộ (cấm lái xe khi có nồng độ cồn)', 'https://daibieunhandan.vn/quoc-hoi-thong-qua-luat-trat-tu-an-toan-giao-thong-duong-bo-10340299.html'),
+    ('LuatVietnam – Quy định về nồng độ cồn tại Nghị định 168/2024/NĐ-CP', 'https://luatvietnam.vn/hanh-chinh/-quy-dinh-tai-nghi-dinh-168-ve-nong-do-con-570-103987-article.html'),
+    ('Franke A và cộng sự (2008), J Gastrointestin Liver Dis – đi bộ sau ăn làm dạ dày rỗng nhanh hơn, rượu mạnh/espresso thì không', 'https://pubmed.ncbi.nlm.nih.gov/18392240/'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 10 (che-do-an-cho-nguoi-hay-an-ngoai) -> nguong 25
+NEW_RULES36.append(('n36_nhom_ban_va_bua_lau_cuoi_tuan', ['luật lẩu', 'nồi lẩu', 'nước lẩu', 'viên thả lẩu', 'tài xế tỉnh', 'hội sáu người', 'nước chấm', 'đồ sống', 'đũa riêng', 'ăn lẩu cuối tuần'], 25))
+
+# --- ba-ngoai-hoc-thien-o-tuoi-70 ---
+SRC['n36_ba_ngoai_hoc_thien_o_tuoi_70'] = [
+    ('NCCIH/NIH – Meditation and Mindfulness: Effectiveness and Safety – thiền nhìn chung an toàn, hiếm gặp trải nghiệm tiêu cực, không dùng thay chăm sóc y tế', 'https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety'),
+    ('Creswell và cs. (2012), Brain, Behavior, and Immunity – MBSR training reduces loneliness and pro-inflammatory gene expression in older adults: a small RCT', 'https://pubmed.ncbi.nlm.nih.gov/22820409/'),
+    ('PubMed (2020) – Effects of mindfulness meditation interventions on depression in older adults: A meta-analysis', 'https://pubmed.ncbi.nlm.nih.gov/32666805/'),
+    ('WHO (2025) – Social connection linked to improved health and reduced risk of early death – 1/6 người bị ảnh hưởng bởi cô đơn, 871.000 ca tử vong/năm', 'https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO – Mental health of older adults (fact sheet) – cô lập, cô đơn là yếu tố nguy cơ', 'https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults'),
+    ('WHO – Falls (fact sheet) – té ngã gây hàng trăm nghìn ca tử vong mỗi năm, người trên 60 tuổi chịu nhiều nhất', 'https://www.who.int/news-room/fact-sheets/detail/falls'),
+    ("Alzheimer's Association – 10 Early Signs and Symptoms of Alzheimer's – 10 dấu hiệu cảnh báo sa sút trí tuệ", 'https://www.alz.org/alzheimers-dementia/10_signs'),
+]
+# kwcount: bai nay = 25 | bai khac cao nhat = 14 (nguoi-linh-ve-huu-va-bai-the-duc-moi) -> nguong 20
+NEW_RULES36.append(('n36_ba_ngoai_hoc_thien_o_tuoi_70', ['bà liên', 'thiền cho người cao tuổi', 'ngồi ghế có tựa', 'thiền đi chậm', 'đứng dậy ba nhịp', 'cô lập xã hội', 'sa sút trí tuệ', 'lớp thiền', 'té ngã', 'nín thở'], 20))
+
+# --- chi-thu-va-nhung-deadline ---
+SRC['n36_chi_thu_va_nhung_deadline'] = [
+    ('WHO – Stress (Questions and answers) – định nghĩa căng thẳng là phản ứng tự nhiên trước tình huống khó khăn', 'https://www.who.int/news-room/questions-and-answers/item/stress'),
+    ('WHO (2019) – Burn-out an "occupational phenomenon": International Classification of Diseases – ba biểu hiện burnout trong ICD-11', 'https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases'),
+    ('WHO, ILO (2021) – Long working hours increasing deaths from heart disease and stroke – 745.000 ca tử vong liên quan làm từ 55 giờ/tuần', 'https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo'),
+    ('Aeon, Faber, Panaccio (2021), PLOS ONE – Does time management work? A meta-analysis – liên quan rõ hơn với sức khỏe tinh thần so với hiệu suất', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7799745'),
+    ('Albulescu và cs. (2022), PLOS ONE – micro-breaks meta-analysis – nghỉ ngắn ≤10 phút tăng năng lượng, giảm mệt mỏi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/'),
+    ('Balban và cs. (2023), Cell Reports Medicine – Brief structured respiration practices enhance mood and reduce physiological arousal – thở dài theo chu kỳ 5 phút/ngày', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947'),
+    ('FDA – Spilling the Beans: How Much Caffeine Is Too Much? – 400 mg/ngày với người trưởng thành khỏe mạnh', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+]
+# kwcount: bai nay = 19 | bai khac cao nhat = 11 (chi-truong-phong-nhan-su-va-mua-tuyen-dung) -> nguong 16
+NEW_RULES36.append(('n36_chi_thu_va_nhung_deadline', ['chị thư', 'mùa deadline cuối năm', 'ma trận eisenhower', 'time-blocking', 'khoảng lặng 15h30', 'trưởng phòng marketing', 'giao người khác', 'làm việc sâu', '55 giờ', 'cyclic sighing'], 16))
+
+# --- tra-tui-loc-va-tra-kho-so-sanh ---
+SRC['n36_tra_tui_loc_va_tra_kho_so_sanh'] = [
+    ('Hernandez và cộng sự (2019), Environmental Science & Technology – Plastic Teabags Release Billions of Microparticles and Nanoparticles into Tea', 'https://pubmed.ncbi.nlm.nih.gov/31552738/'),
+    ('Đại học McGill (2019) – Some plastic with your tea? – túi trà nhựa giải phóng hàng tỷ vi hạt', 'https://www.mcgill.ca/newsroom/node/188014'),
+    ('Nhóm Đại học Tự trị Barcelona (2024) – Teabag-derived micro/nanoplastics as a surrogate for real-life exposure scenarios', 'https://pubmed.ncbi.nlm.nih.gov/39542373/'),
+    ('Which? (Anh) – Is there plastic in your tea? – khảo sát nhựa trong túi trà, kể cả túi giấy', 'https://www.which.co.uk/news/article/is-there-plastic-in-your-tea-aIY8X5t1gpcm'),
+    ('WHO (2007) – WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues', 'https://www.who.int/publications/i/item/9789241594448'),
+    ('CFIA (Canada) – Bacterial pathogens in dried herbs and teas – khảo sát có mục tiêu', 'https://inspection.canada.ca/en/food-safety-industry/food-chemistry-and-microbiology/food-safety-testing-reports-and-journal-articles/bacterial-pathogens-dried-herbs-and-teas'),
+    ('Tiền Phong – Mối họa từ dược liệu kém chất lượng – dược liệu trôi nổi, nguồn gốc không rõ', 'https://tienphong.vn/Suc-Khoe/597467/Moi-hoa-tu-duoc-lieu-kem-chat-luong-tpp.html'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 13 (nguoi-me-noi-tro-va-nhung-ngay-khong-ten) -> nguong 26
+NEW_RULES36.append(('n36_tra_tui_loc_va_tra_kho_so_sanh', ['vi nhựa', 'hernandez', 'nylon', 'hạt nano', 'dược liệu khô', 'anh tuấn', 'chị ngọc', 'lá vối'], 26))
+
+# --- ong-ba-ta-dung-diep-ha-chau-the-nao ---
+SRC['n36_ong_ba_ta_dung_diep_ha_chau_the_nao'] = [
+    ('Xia Y, Luo H, Liu JP, Gluud C (2011) – Phyllanthus species for chronic hepatitis B virus infection (Tổng quan Cochrane về Phyllanthus ở người viêm gan B mạn), Cochrane Database of Systematic Reviews', 'https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008960.pub2/full'),
+    ('Cochrane – Phyllanthus species versus antiviral drugs for chronic hepatitis B virus infection (Phyllanthus so với thuốc kháng virus)', 'https://www.cochrane.org/evidence/CD009004_phyllanthus-species-versus-antiviral-drugs-chronic-hepatitis-b-virus-infection'),
+    ('Thyagarajan SP và cộng sự (1988) – Effect of Phyllanthus amarus on chronic carriers of hepatitis B virus, The Lancet (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/2901611/?dopt=Abstract'),
+    ('Liu J, Lin H, McIntosh H (2001) – Genus Phyllanthus for chronic hepatitis B virus infection: a systematic review, Journal of Viral Hepatitis', 'https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2893.2001.00307.x'),
+    ('WHO – Hepatitis B fact sheet (254 triệu người sống với viêm gan B mạn năm 2022; thuốc kháng virus)', 'https://www.who.int/news-room/fact-sheets/detail/hepatitis-B'),
+    ('Srividya N, Periwal S (1995) – Diuretic, hypotensive and hypoglycaemic effect of Phyllanthus amarus (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/8786163'),
+    ('Cổng thông tin Bộ Y tế – Tự ý ngừng thuốc, dùng thuốc không rõ nguồn gốc để điều trị viêm gan B: gánh hậu quả khôn lường', 'https://moh.gov.vn/tin-lien-quan/-/asset_publisher/vjYyM7O9aWnX/content/tu-y-ngung-thuoc-dung-thuoc-khong-ro-nguon-goc-e-ieu-tri-viem-gan-b-ganh-hau-qua-khon-luong?inheritRedirect=false'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 15 (gia-dinh-ba-the-he-va-bua-com-chung) -> nguong 28
+NEW_RULES36.append(('n36_ong_ba_ta_dung_diep_ha_chau_the_nao', ['bà tư', 'minh thư', 'cậu sáu', 'chó đẻ', 'nong', 'gác bếp', 'hái phơi', 'trúng thì dừng', 'thyagarajan', 'ông bà ta'], 28))
+
+# --- di-bo-sau-an-10-phut ---
+SRC['n36_di_bo_sau_an_10_phut'] = [
+    ('Reynolds AN và cộng sự (2016), Diabetologia – Advice to walk after meals is more effective for lowering postprandial glycaemia in type 2 diabetes', 'https://pubmed.ncbi.nlm.nih.gov/27747394/'),
+    ('Buffey AJ và cộng sự (2022), Sports Medicine – ngắt quãng ngồi lâu bằng đứng và đi bộ nhẹ: phân tích gộp về đường huyết sau ăn', 'https://pubmed.ncbi.nlm.nih.gov/35147898/'),
+    ('Franke A và cộng sự (2008), J Gastrointestin Liver Dis – đi bộ sau ăn và tốc độ làm rỗng dạ dày', 'https://pubmed.ncbi.nlm.nih.gov/18392240/'),
+    ('WHO – Physical activity (fact sheet) – 150–300 phút/tuần cường độ vừa, tập cơ 2 ngày/tuần', 'https://www.who.int/News-Room/Fact-Sheets/Detail/Physical-Activity'),
+    ('CDC – How to Measure Physical Activity Intensity – bài kiểm tra nói chuyện', 'https://www.cdc.gov/physical-activity-basics/measuring/index.html'),
+    ('NIDDK – Eating, Diet, & Nutrition for GER & GERD – tránh nằm 3 giờ sau ăn', 'https://niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition'),
+]
+# kwcount: bai nay = 41 | bai khac cao nhat = 13 (ket-hop-tra-ca-gai-va-tra-la-oi) -> nguong 28
+NEW_RULES36.append(('n36_di_bo_sau_an_10_phut', ['chị hoa', 'đi bộ sau bữa ăn', 'đi bộ sau ăn', 'mười phút', 'sau bữa tối', 'reynolds', 'buffey', 'bách bộ', 'kiểm tra nói chuyện', 'biên hòa'], 28))
+
+# --- tra-thao-moc-va-thuc-pham-chuc-nang ---
+SRC['n36_tra_thao_moc_va_thuc_pham_chuc_nang'] = [
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – tự công bố và đăng ký bản công bố sản phẩm', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx?tab=1'),
+    ('Bộ Y tế (2014) – Thông tư 43/2014/TT-BYT quy định quản lý thực phẩm chức năng – phân nhóm thực phẩm chức năng', 'https://thuvienphapluat.vn/van-ban/the-thao-y-te/Thong-tu-43-2014-TT-BYT-quan-ly-thuc-pham-chuc-nang-258938.aspx'),
+    ('Quốc hội (2024) – Luật số 44/2024/QH15 sửa đổi, bổ sung Luật Dược – thuốc, thuốc dược liệu, đăng ký lưu hành', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Luat-Duoc-sua-doi-2024-so-44-2024-QH15-583839.aspx?tab=1'),
+    ("NCCIH (NIH) – Herb-Drug Interactions: What the Science Says – St. John's wort và tương tác thuốc", 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('NIH Office of Dietary Supplements – Dietary Supplements: What You Need to Know – tương tác với thuốc, báo cho nhân viên y tế', 'https://ods.od.nih.gov/factsheets/WYNTK-Consumer/'),
+    ('NCCIH (NIH) – Licorice Root – glycyrrhizin, huyết áp và kali máu', 'https://www.nccih.nih.gov/health/licoriceroot'),
+    ('Tuổi Trẻ (2023) – Bộ Y tế cảnh báo hàng loạt thực phẩm bảo vệ sức khỏe quảng cáo như thuốc chữa bệnh', 'https://tuoitre.vn/bo-y-te-canh-bao-hang-loat-thuc-pham-bao-ve-suc-khoe-quang-cao-nhu-thuoc-chua-benh-2023120808520505.htm'),
+]
+# kwcount: bai nay = 59 | bai khac cao nhat = 28 (tra-ca-gai-leo-dang-tui-loc-cao-vien) -> nguong 44
+NEW_RULES36.append(('n36_tra_thao_moc_va_thuc_pham_chuc_nang', ['bà lan', 'luật dược', 'thông tư 43/2014', 'đăng ký bản công bố', 'thực phẩm bảo vệ sức khỏe', 'số đăng ký', 'viên thảo dược', 'dược thực đồng nguyên', 'chị hương'], 44))
+
+# --- thieu-ngu-va-tang-can-moi-lien-he-khoa ---
+SRC['n36_thieu_ngu_va_tang_can_moi_lien_he_khoa'] = [
+    ('Spiegel K và cộng sự (2004), Annals of Internal Medicine – Sleep curtailment in healthy young men: leptin giảm, ghrelin tăng, đói và thèm đồ nhiều tinh bột tăng', 'https://pubmed.ncbi.nlm.nih.gov/15583226/'),
+    ('Taheri S và cộng sự (2004), PLoS Medicine – Short sleep duration is associated with reduced leptin, elevated ghrelin, and increased body mass index', 'https://pubmed.ncbi.nlm.nih.gov/15602591/'),
+    ('Al Khatib HK và cộng sự (2017), European Journal of Clinical Nutrition – Phân tích tổng hợp: ngủ thiếu một phần làm ăn thêm khoảng 385 kcal/ngày', 'https://www.nature.com/articles/ejcn2016201'),
+    ('Markwald RR và cộng sự (2013), PNAS – Impact of insufficient sleep on total daily energy expenditure, food intake, and weight gain', 'https://pubmed.ncbi.nlm.nih.gov/23479616/'),
+    ('Cappuccio FP và cộng sự (2008), Sleep – Meta-analysis of short sleep duration and obesity in children and adults', 'https://pubmed.ncbi.nlm.nih.gov/18517032/'),
+    ('Tasali E và cộng sự (2022), JAMA Internal Medicine – Ngủ thêm khoảng 1,2 giờ, ăn ít calo hơn ở người thừa cân', 'https://pubmed.ncbi.nlm.nih.gov/35129580/'),
+    ('CDC (2016), MMWR – Prevalence of Healthy Sleep Duration among Adults, United States 2014 – khuyến nghị ngủ 7 giờ trở lên', 'https://www.cdc.gov/mmwr/volumes/65/wr/mm6506a1.htm'),
+]
+# kwcount: bai nay = 23 | bai khac cao nhat = 5 (top-5-tra-thao-moc-cho-phu-nu-hay) -> nguong 15
+NEW_RULES36.append(('n36_thieu_ngu_va_tang_can_moi_lien_he_khoa', ['leptin', 'ghrelin', 'markwald', 'cappuccio', 'nedeltcheva', 'khối nạc', 'ngủ thiếu', 'tasali', 'al khatib', 'taheri'], 15))
+
+
+RULES[:0] = NEW_RULES36

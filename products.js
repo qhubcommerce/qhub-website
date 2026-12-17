@@ -1,13 +1,13 @@
 /* QHUB HERBAL — dữ liệu sản phẩm dùng chung cho trang chủ, trang thương hiệu và trang chi tiết */
 window.QHUB_HERBAL = {
   priceOld: 140000,
-  price: 105000,
+  price: 99000,
   giftEvery: 2,
   shipFee: 0,
   freeShipMin: 1,
   /* Ưu đãi sốc cuối năm (anh Quang chốt 15/12/2026). Trong khung giờ này trang tự đổi giá, ưu đãi, phí ship;
      hết hạn tự về chính sách thường, không cần sửa code. Đồng bộ với FLASH trong _qhubherbal/data.py. */
-  flash: { name: "Ưu đãi sốc cuối năm", dates: "15/12 – 31/12/2026", start: "2026-12-15T00:00:00+07:00", end: "2026-12-31T23:59:59+07:00",
+  flash: { name: "Ưu đãi sốc cuối năm", dates: "15/12 – 31/12/2026", start: "2026-12-15T00:00:00+07:00", end: "2026-12-16T23:59:59+07:00",
            price: 59000, ref: 105000, buy: 3, freeShipMin: 2, shipFee: 30000 },
   pack: "30 gói × 3 g (tịnh 90 g)",
   brew: "1 túi lọc + 200 ml nước 95–100 °C, hãm 5 phút",

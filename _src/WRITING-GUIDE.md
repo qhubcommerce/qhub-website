@@ -105,11 +105,13 @@ Người đọc là người mua trà, không phải chủ shop. Mục tiêu: tr
 
 ## Bài có nhắc tới QHUB HERBAL (thương hiệu trà do chính QHUB xây)
 - QHUB HERBAL là ví dụ THẬT duy nhất được dùng làm "kinh nghiệm của đội QHUB". Không bịa doanh số, số đơn, số khách hay đánh giá; chỉ kể quy trình đội đã làm (chọn sản phẩm, tự công bố, bao bì, mã vạch, ảnh, kênh bán, chính sách ưu đãi theo kênh).
-- Hiện có 7 sản phẩm, mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ ở mọi kênh. **Ưu đãi khác nhau theo kênh (anh Quang xác nhận 17/11/2026):**
-  - **TikTok Shop và Shopee: mua 3 tặng 1** – khách trả 3 × 105.000đ = 315.000đ, nhận 4 hộp; hộp tặng bằng khoảng 33% giá trị hàng mua; tính cả phần giảm từ 140.000đ thì khách nhận 4 hộp (giá niêm yết 560.000đ) với 315.000đ, tổng ưu đãi khoảng 43,75%.
-  - **Website qhubherbal.com: mua 2 tặng 1** – khách trả 210.000đ, nhận 3 hộp; hộp tặng bằng 50% giá trị hàng mua, tính cả phần giảm giá thì tổng ưu đãi cũng đúng 50% (3 hộp niêm yết 420.000đ, trả 210.000đ), nên trên website không chồng thêm mã giảm giá.
-  - Ở mọi kênh, khách được chọn hộp tặng khác vị (anh Quang xác nhận 17/11/2026).
-  - KHÔNG viết "mua 2 tặng 1" khi nói về sàn, KHÔNG viết "một chính sách cho mọi kênh". Ví dụ tính phí sàn với đơn combo thì dùng mua 3 tặng 1 (4 hộp, 315.000đ).
+- Hiện có 7 sản phẩm, mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. **Từ 17/12/2026 (anh Quang chốt): giá bán trên website 99.000đ/hộp.** Ưu đãi khác nhau theo kênh:
+  - **Website qhubherbal.com và qhub.com.vn: mua 2 tặng 1** – khách trả 198.000đ, nhận 3 hộp (khoảng 66.000đ/hộp), hộp tặng được chọn vị khác, miễn phí giao hàng, không chồng thêm mã giảm giá. Không viết "đúng 50%" hay "sát trần khuyến mại".
+  - **TikTok Shop và Shopee: mua 3 tặng 1**, giá trên sàn có thể khác website – không nêu con số giá sàn, viết "giá theo giỏ hàng trên sàn".
+  - Ở mọi kênh, khách được chọn hộp tặng khác vị.
+  - Chương trình "Ưu đãi sốc cuối năm" 59.000đ đã dừng ngày 16/12/2026; không nhắc lại trong bài mới.
+  - Bài cũ (viết trước 17/12/2026) còn ví dụ 105.000đ/210.000đ/315.000đ: khi sửa bài cũ thì cập nhật theo giá mới và tính lại mọi con số liên quan (phí, %, lãi), không thay số máy móc.
+  - KHÔNG viết "mua 2 tặng 1" khi nói về sàn, KHÔNG viết "một chính sách cho mọi kênh". Ví dụ tính phí sàn với đơn combo thì dùng mua 3 tặng 1 (4 hộp) và ghi rõ là giá giả định.
 - Khi nhắc tên sản phẩm, link tới trang sản phẩm trên qhub.com.vn:
   - Trà Cà Gai – Diệp Hạ Châu `/tra-ca-gai-diep-ha-chau.html` · Trà Nam Vương `/tra-nam-vuong.html` · Trà Xấu Hổ Tím – Tâm Sen `/tra-xau-ho-tim-tam-sen.html` · Trà Ngày Dâu Về `/tra-ngay-dau-ve.html` · Trà Lá Ổi Mix Lá Sen `/tra-la-oi-mix-la-sen.html` · Trà Dưỡng Tâm An `/tra-duong-tam-an.html`
   - **Trà Dưỡng Nhan** `/tra-duong-nhan.html` (mới, ra mắt 13/11/2026): 9 vị lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt; không thêm đường, không caffeine; khách hàng chính là phụ nữ 18–40 bận rộn và người mua làm quà; tự công bố 39/ANH KHOI/2026; mã vạch EAN-13 8936244311836.

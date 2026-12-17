@@ -299,7 +299,7 @@ HERBAL_CTA = """<aside class="kt-cta">
   <img src="/herbal-symbol-forest.png" alt="" width="64" height="64">
   <div>
     <h2>Trà thảo mộc QHUB HERBAL</h2>
-    <p>Bảy vị trà thảo mộc túi lọc do đội QHUB tự xây dựng, mỗi hộp 30 gói × 3 g, giá 105.000đ/hộp (niêm yết 140.000đ). Trên TikTok Shop và Shopee đang có ưu đãi mua 3 tặng 1; trên website qhubherbal.com là mua 2 tặng 1. Trà là thực phẩm, không phải là thuốc.</p>
+    <p>Bảy vị trà thảo mộc túi lọc do đội QHUB tự xây dựng, mỗi hộp 30 gói × 3 g, giá 99.000đ/hộp (niêm yết 140.000đ). Trên TikTok Shop và Shopee đang có ưu đãi mua 3 tặng 1; trên website qhubherbal.com là mua 2 tặng 1. Trà là thực phẩm, không phải là thuốc.</p>
     <a class="btn btn-primary" href="/qhub-herbal.html">Xem bảy vị trà</a>
     <a class="kt-cta-link" href="https://qhubherbal.com/" target="_blank" rel="noopener">Hoặc mua tại qhubherbal.com</a>
   </div>

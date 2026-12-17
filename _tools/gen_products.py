@@ -77,13 +77,53 @@ def meta_desc(p):
 HERBAL_BTN = {
     "dn": '      <a class="btn pd-herbal" href="https://qhubherbal.com/san-pham/duong-nhan/?utm_source=qhub.com.vn&amp;utm_medium=referral&amp;utm_campaign=trang-tra-cu" style="width:100%;margin:4px 0 12px;background:#fff;color:var(--forest);box-shadow:inset 0 0 0 2px var(--forest)">Đặt hàng trên web QHUB HERBAL →</a>\n',
 }
+import importlib.util as _ilu
+_sp=_ilu.spec_from_file_location("qh_data", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "_qhubherbal", "data.py")); _qd=_ilu.module_from_spec(_sp); _sp.loader.exec_module(_qd)
+POWER=getattr(_qd,"POWER",{})
+# Bỏ mọi phần tử class fl-on khi chương trình flash đã hết hạn
+def strip_flon(s):
+    n=0
+    while True:
+        m=re.search(r'<(\w+)\b[^>]*\bclass="[^"]*\bfl-on\b[^"]*"[^>]*>',s)
+        if not m: return s,n
+        tag=m.group(1); depth=1; pos=m.end()
+        if tag in('img','source','br','input'): end=m.end()
+        else:
+            while depth:
+                o=re.compile(r'<(/?)%s\b[^>]*>'%tag).search(s,pos)
+                depth+= -1 if o.group(1) else 1; pos=o.end()
+            end=pos
+        ls=s.rfind('\n',0,m.start())+1
+        if s[ls:m.start()].strip()=='' and s[end:end+1]=='\n': s=s[:ls]+s[end+1:]
+        else: s=s[:m.start()]+s[end:]
+        n+=1
+
+def _dt_ended(F):
+    import datetime as _dt
+    return _dt.datetime.fromisoformat(F['end']) < _dt.datetime.now(_dt.timezone.utc)
+
 def page(p):
     i=p['id']; url='https://qhub.com.vn/'+p['slug']
-    gal=[(f'g-{i}-{k}.jpg',f"{p['name']} — {H['galleryLabels'][k]}",k==1) for k in range(1,6)]
+    base=p['slug'][:-5]
+    gal=[(f'{base}-uu-dai.webp',f"{p['name']} — ưu đãi mua 2 tặng 1 khi đặt tại website",True),(f'{base}-cong-dung.webp',f"{p['name']} — công dụng từng vị thảo mộc",False)]+[(f'g-{i}-{k}.jpg',f"{p['name']} — {H['galleryLabels'][k]}",False) for k in range(1,6)]
+    pw=POWER.get(base[4:])
+    power_html=('' if not pw else f'''<section class="pd-sec pd-power">
+  <div class="wrap">
+    <h2>{e(pw[0])}</h2>
+    <p class="sub">Từng vị trong túi {e(p['name'])} và công dụng của nó theo kinh nghiệm dân gian, quan niệm phương Đông.</p>
+    <ul class="pd-check pd-power-list">'''+''.join(f'<li><b>{e(t)}</b>{e(d)}</li>' for _k,t,d in pw[1])+'''</ul>
+    <p class="pd-note">Công dụng nêu trên là của từng vị thảo mộc theo kinh nghiệm dân gian và quan niệm phương Đông. Sản phẩm là trà thảo mộc túi lọc, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+  </div>
+</section>
+
+''')
     FLOFF=' class="fl-off"'
     thumbs=''.join(f'<button type="button"{FLOFF if "mua 2 tặng 1" in a.lower() else ""} data-src="{s}" data-alt="{e(a)}"aria-pressed="{"true" if n==0 else "false"}" aria-label="Xem ảnh: {e(a)}"><img src="{s}" alt="" loading="lazy" decoding="async"></button>' for n,(s,a,b) in enumerate(gal))
     # Ưu đãi sốc cuối năm: ảnh riêng từng vị, chỉ hiện khi products.js bật flash (main.js tự chọn ảnh này)
     FL=H.get('flash')
+    # Chương trình đã kết thúc thì không in khối flash ra HTML (tránh giá cũ còn trong mã nguồn)
+    import datetime as _dt
+    if FL and _dt.datetime.fromisoformat(FL['end']) < _dt.datetime.now(_dt.timezone.utc): FL=None
     if FL: thumbs=f'<button type="button" class="fl-on" data-src="flash-{i}.jpg" data-alt="{e(p["name"])} – {FL["name"]} {vnd(FL["price"])}/hộp" aria-pressed="false" aria-label="Xem ảnh: {FL["name"]}"><img src="flash-{i}.jpg" alt="" loading="lazy" decoding="async"></button>'+thumbs
     ings=''.join((lambda m:f'<li><span>{e(m.group(1))}</span>'+(f'<b>{m.group(2)}</b>' if m.group(2) else '')+'</li>')(re.match(r'(.+?)(?: (\d+%))?$',x)) for x in p['ing'])
     ing_plain=', '.join(p['ing'])
@@ -101,7 +141,7 @@ def page(p):
     ing_names=[re.sub(r'\s*\d+%','',x) for x in p['ing']]
     sweet=(" Vị ngọt nhẹ đến từ cỏ ngọt." if any('Cỏ ngọt' in x for x in ing_names) else "")
     faq=[
-     (f"{p['name']} chính hãng giá bao nhiêu?", f"{vnd(H['price'])}/hộp 30 túi lọc (giá niêm yết {vnd(H['priceOld'])}), cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1: trả 210.000đ nhận 3 hộp. Trên TikTok Shop và Shopee là mua 3 tặng 1: trả 315.000đ nhận 4 hộp. Hộp tặng được chọn vị khác."),
+     (f"{p['name']} chính hãng giá bao nhiêu?", f"{vnd(H['price'])}/hộp 30 túi lọc (giá niêm yết {vnd(H['priceOld'])}). Đặt tại website được mua 2 tặng 1: trả {vnd(2*H['price'])} nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng. Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn."),
      (f"Trong túi {p['name']} có những gì?", f"{len(ing_names)} vị: {', '.join(x.lower() if j else x for j,x in enumerate(ing_names))}. Thành phần in đầy đủ trên hộp, theo hồ sơ tự công bố số {p['tcb']}."),
      (f"Pha {p['name']} thế nào cho ngon?", "Cho 1 túi lọc vào cốc, rót khoảng 200 ml nước sôi 95–100 °C, hãm 5 phút rồi thưởng thức khi còn ấm. Có thể hãm thêm nước lần hai nếu thích vị nhạt hơn."),
      (f"{p['name']} có thêm đường không?", "Không thêm đường."+sweet+" Mỗi túi lọc 3 g, hộp 30 túi, khối lượng tịnh 90 g."),
@@ -155,7 +195,7 @@ def page(p):
 <section class="pd-top" id="mua">
   <div class="wrap">
     <div class="pd-gallery">
-      <div class="pd-main"><img src="g-{i}-1.jpg" alt="{e(p['name'])} — combo mua 2 tặng 1" width="1080" height="1080" fetchpriority="high"></div>
+      <div class="pd-main"><img src="{base}-uu-dai.webp" alt="{e(p['name'])} — ưu đãi mua 2 tặng 1 khi đặt tại website" width="900" height="900" fetchpriority="high"></div>
       <div class="pd-thumbs">{thumbs}</div>
     </div>
     <div class="pd-info">
@@ -163,9 +203,9 @@ def page(p):
       <h1>{e(p['name'])}</h1>
       <p class="lead">{e(p['desc'])}</p>
       <div class="pd-price fl-off"><span class="now">{vnd(H['price'])}</span><span class="old">{vnd(H['priceOld'])}</span><span class="off">-{pct}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), miễn phí giao hàng</span></div>
-      <div class="pd-flash fl-on"><b>⚡ {FL['name'] if FL else ''} {FL['dates'] if FL else ''}</b> · còn <span data-cd>vài ngày</span><br>Tất cả các vị {vnd(FL['price']) if FL else ''}/hộp · Mua 2 hộp miễn phí giao hàng · Mua 3 tặng 1 · Đơn 1 hộp phí giao hàng {vnd(FL['shipFee']) if FL else ''}</div>
-      <div class="pd-price fl-on"><span class="now">{vnd(FL['price']) if FL else ''}</span><span class="old">{vnd(FL['ref']) if FL else ''}</span><span class="off">-{round((1-FL['price']/FL['ref'])*100) if FL else 0}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), freeship từ {FL['freeShipMin'] if FL else 2} hộp</span></div>
-      <div class="pd-deal fl-on"><b>Mua 3 tặng 1</b><span>Cứ 3 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>
+{'' if not FL else f'''      <div class="pd-flash fl-on"><b>⚡ {FL['name'] if FL else ''} {FL['dates'] if FL else ''}</b> · còn <span data-cd>vài ngày</span><br>Tất cả các vị {vnd(FL['price']) if FL else ''}/hộp · Mua 2 hộp miễn phí giao hàng · Mua 3 tặng 1 · Đơn 1 hộp phí giao hàng {vnd(FL['shipFee']) if FL else ''}</div>'''}
+{'' if not FL else f'''      <div class="pd-price fl-on"><span class="now">{vnd(FL['price']) if FL else ''}</span><span class="old">{vnd(FL['ref']) if FL else ''}</span><span class="off">-{round((1-FL['price']/FL['ref'])*100) if FL else 0}%</span><span class="unit">/ hộp 30 túi lọc · Giá đã gồm thuế (nếu có), freeship từ {FL['freeShipMin'] if FL else 2} hộp</span></div>'''}
+{'' if not FL else f'''      <div class="pd-deal fl-on"><b>Mua 3 tặng 1</b><span>Cứ 3 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>'''}
       <div class="pd-deal fl-off"><b>Mua 2 tặng 1</b><span>Cứ 2 hộp được tặng thêm 1 hộp. Hộp tặng được chọn vị khác.</span></div>
       <div class="pd-buy">
         <div class="qty" role="group" aria-label="Số hộp"><button type="button" id="pd-minus" aria-label="Bớt 1 hộp">−</button><input id="pd-qty" type="number" min="1" max="99" value="2" inputmode="numeric" aria-label="Số hộp mua"><button type="button" id="pd-plus" aria-label="Thêm 1 hộp">+</button></div>
@@ -250,7 +290,7 @@ def page(p):
   </div>
 </section>
 
-<section class="pd-sec pd-auth">
+{power_html}<section class="pd-sec pd-auth">
   <div class="wrap pd-two top">
     <div>
       <h2>Nhận biết {e(p['name'])} chính hãng</h2>
@@ -295,5 +335,7 @@ def page(p):
 </html>
 '''
 for p in P:
-    open(f"{SITE}/{p['slug']}",'w',encoding='utf-8').write(fix_imgs(page(p)))
+    _html=fix_imgs(page(p))
+    if not H.get('flash') or _dt_ended(H['flash']): _html=strip_flon(_html)[0]
+    open(f"{SITE}/{p['slug']}",'w',encoding='utf-8').write(_html)
     print('wrote',p['slug'])

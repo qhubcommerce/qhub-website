@@ -472,7 +472,7 @@ section{scroll-margin-top:70px}
 .pd-gallery{position:sticky;top:92px}
 .pd-main{position:relative;aspect-ratio:1/1;border-radius:var(--radius-l);overflow:hidden;background:var(--pt);box-shadow:0 0 0 1px rgba(0,0,0,.05)}
 .pd-main img{width:100%;height:100%;object-fit:cover}
-.pd-thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.pd-thumbs{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-top:12px}
 .pd-thumbs button{padding:0;border:0;background:var(--pt);aspect-ratio:1/1;border-radius:12px;overflow:hidden;cursor:pointer;box-shadow:0 0 0 1px rgba(0,0,0,.06);opacity:.72;transition:opacity .15s,box-shadow .15s}
 .pd-thumbs button:hover{opacity:1}
 .pd-thumbs button[aria-pressed="true"]{opacity:1;box-shadow:0 0 0 2.5px var(--pc)}
@@ -759,3 +759,8 @@ html.is-flash .pd-price .now{color:#b3182b}
 html.is-flash .pd-deal b{background:#b3182b}
 html.is-flash img.fl-on{display:block!important}
 html.is-flash div.pd-price.fl-on,html.is-flash div.pd-deal.fl-on{display:flex!important}
+
+/* Công dụng từng vị thảo mộc (17/12/2026) */
+.pd-power-list{grid-template-columns:repeat(2,1fr);max-width:980px}
+.pd-note{margin-top:14px;font-size:13.5px;color:#6B7280;max-width:980px}
+@media (max-width:760px){.pd-power-list{grid-template-columns:1fr}}

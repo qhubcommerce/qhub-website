@@ -172,7 +172,7 @@ Không có hộp trà nào thay cho việc khám bệnh. Hãy đi khám nếu:
 | 6 | Số tự công bố 35/ANH KHOI/2026; mã vạch 8936244311522 | Sản phẩm tự công bố theo quy định – không phải "Bộ Y tế cấp phép" |
 | 7 | Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng; khuyến cáo phụ nữ có thai, cho con bú, trẻ em và người đang dùng thuốc hỏi ý kiến bác sĩ | Đọc kỹ dòng cảnh báo trước khi dùng cho người thân |
 
-Về hương vị, nước trà màu vàng nâu, vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt – hợp với người quen uống một tách trà ấm buổi sáng hoặc sau bữa cơm. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Về hương vị, nước trà màu vàng nâu, vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt – hợp với người quen uống một tách trà ấm buổi sáng hoặc sau bữa cơm. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -156,7 +156,7 @@ Nếu bạn tìm một thức uống không đường, có vị để thay ly tr
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Không thêm đường, không caffeine; vị ngọt dịu đến từ cỏ ngọt.
 - **Hương vị:** thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm mát và mùi gạo lứt rang ấm áp. Mùa hè có thể pha xong để nguội.
 - **Cách dùng gợi ý:** 1 túi với khoảng 200 ml nước sôi, ủ khoảng 5 phút; 1–2 túi mỗi ngày, sau bữa ăn 15–30 phút. Không thay cho nước lọc.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Trà Lá Ổi Mix Lá Sen không làm xuống cân, không đốt mỡ và không thay thế chế độ ăn, vận động hay tư vấn của bác sĩ. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

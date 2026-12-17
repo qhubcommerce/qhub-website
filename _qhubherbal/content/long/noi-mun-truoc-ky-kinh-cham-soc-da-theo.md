@@ -181,7 +181,7 @@ Bên cạnh chăm da và nếp sinh hoạt, nhiều chị em thích có một th
 
 Cần nói rõ: đây chỉ là một thức uống ấm cho thói quen tự chăm sóc trong những ngày ấy. Trà không liên quan đến việc xử lý mụn – làn da vẫn cần quy trình chăm sóc phù hợp và bác sĩ da liễu khi mụn nặng.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

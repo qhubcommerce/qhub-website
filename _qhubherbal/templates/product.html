@@ -57,6 +57,27 @@
   </div>
 </section>
 
+{% set pw = power.get(p.slug) %}{% if pw %}
+<section class="sec power" style="--c: {{ p.color }}; --t: {{ p.tint }}" aria-labelledby="power-title">
+  <div class="wrap">
+    <div class="sec__head center">
+      <p class="eyebrow">Sức mạnh từ thảo mộc</p>
+      <h2 id="power-title">{{ pw[0] }}</h2>
+    </div>
+    <div class="power__grid">
+      {% for key, t, d in pw[1] %}
+      <div class="power__card">
+        <img src="{{ herb_img(key) }}" alt="{{ herb_uses[key][0] if key in herb_uses else t }} – ảnh minh họa" width="132" height="132" loading="lazy">
+        <h3>{{ t }}</h3>
+        <p>{{ d }}</p>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="cta-row"><a class="btn btn--lg btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}">{{ site.promo }} · {{ vnd(site.price_sale*site.promo_qty) }}</a></div>
+    <p class="fineprint center">Công dụng nêu trên là của từng vị thảo mộc theo kinh nghiệm dân gian và quan niệm phương Đông. Sản phẩm là thực phẩm (trà thảo mộc túi lọc), không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+  </div>
+</section>
+{% endif %}
 <section class="sec sec--mint" style="--c: {{ p.color }}">
   <div class="wrap pd2">
     <div>
@@ -105,6 +126,7 @@
         <div>
           <h3>{{ name }}{% if pct %} <span class="ing__pct">{{ pct }}</span>{% endif %} <span class="ing__role">{{ role }}</span></h3>
           {% if latin %}<p class="ing__latin">{{ latin }}</p>{% endif %}
+          {% set u = herb_uses.get(key) %}{% if u %}<p class="ing__use"><b>{{ u[0] }}</b>{{ u[1] }}</p>{% endif %}
           <p class="ing__prop">{{ prop }}</p>
           <p class="ing__note">{{ note }}</p>
           {% if herb_post.get(key) %}<a class="ing__more" href="/kien-thuc/{{ herb_post[key] }}/">Tìm hiểu về {{ name|lower }} →</a>{% endif %}

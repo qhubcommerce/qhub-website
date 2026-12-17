@@ -141,7 +141,7 @@ Nếu bạn muốn thay ly trà sữa hay nước ngọt sau bữa ăn bằng m�
 
 Cần nói rõ: nước trà này **không cung cấp lượng chất xơ đáng kể** và không thay được rau quả. Trà Lá Ổi Mix Lá Sen là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng và không có tác dụng đối với đường ruột hay bất kỳ bệnh nào.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị. Miễn phí vận chuyển toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị. Miễn phí vận chuyển toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

@@ -140,7 +140,7 @@ Nếu sau khi so sánh, bạn thấy mình hợp với hướng vị Việt – 
 
 Cách pha: 1 gói với 150–250 ml nước sôi, đậy nắp hãm 5–7 phút, uống khi còn ấm, 1–2 gói mỗi ngày. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

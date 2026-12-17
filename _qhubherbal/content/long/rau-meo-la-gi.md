@@ -137,7 +137,7 @@ Bài [uống đủ nước mỗi ngày](/kien-thuc/uong-du-nuoc-moi-ngay/) và b
 
 Râu mèo **không có trong công thức Trà Nam Vương**. Nếu điều bạn đang tìm là một món quà là thức uống thảo mộc ấm, không cồn, không caffeine, pha bằng túi lọc tiện mang theo cho chồng, cho bố hay đồng nghiệp nam, có thể cân nhắc [Trà Nam Vương](/san-pham/nam-vuong/). Công thức gồm ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt, phối theo Quân – Thần – Tá – Sứ: ba kích và nhục thung dung là Quân; nấm ngọc cẩu và mú từn là Thần; kim tiền thảo và dứa dại là Tá; cỏ ngọt là Sứ. Đây là mô tả cách phối các vị theo quan niệm phương Đông, không phải tuyên bố về tác dụng của trà.
 
-Mỗi hộp 30 túi lọc × 3 g, gói nhỏ gọn để trong hộc xe hay ngăn bàn; chỉ cần nước nóng và vài phút là có một tách trà vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt, không thêm đường. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng, và không thay được nước lọc trong lượng nước cần uống mỗi ngày. Giá bán 105.000đ/hộp; đặt trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
+Mỗi hộp 30 túi lọc × 3 g, gói nhỏ gọn để trong hộc xe hay ngăn bàn; chỉ cần nước nóng và vài phút là có một tách trà vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt, không thêm đường. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng, và không thay được nước lọc trong lượng nước cần uống mỗi ngày. Giá bán 99.000đ/hộp; đặt trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:nam-vuong]]
 

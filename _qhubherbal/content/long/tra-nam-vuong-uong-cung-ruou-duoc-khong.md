@@ -146,7 +146,7 @@ Trà Nam Vương của QHUB HERBAL là trà thảo mộc túi lọc gồm bảy 
 
 Cách dùng hợp lý là **thay chỗ** cho ly rượu: pha một ấm lúc tiếp khách buổi sáng hoặc đầu giờ chiều, đặt sẵn trên bàn để có thứ nâng chén mời nhau. Không ngâm túi trà vào rượu, không trộn nước trà với rượu, không uống trà để "giải rượu". Trà là thực phẩm, không làm giảm tác hại của cồn; điều làm giảm tác hại của cồn là uống ít đi. Xem thêm thành phần và cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
 
 [[buy:nam-vuong]]
 

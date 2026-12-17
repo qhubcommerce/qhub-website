@@ -161,7 +161,7 @@ Nếu ông bà đã được bác sĩ cho phép và thích vị trà thảo mộ
 
 **Lưu ý về Trà Lá Ổi Mix Lá Sen:** trà có lá ổi 50% nên chứa tanin; ông bà đang táo bón nên tạm ngưng loại này.
 
-Mỗi hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -160,7 +160,7 @@ Bác sĩ sẽ xác định nguyên nhân và đưa ra phương pháp điều tr�
 
 Táo đỏ là một vị trong công thức **Trà Ngày Dâu Về** của QHUB HERBAL. Theo nhãn, trà gồm **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo**. Trong cách phối Quân – Thần – Tá – Sứ, táo đỏ thuộc nhóm Tá, đứng cùng gừng như cặp "sinh khương – đại táo" quen thuộc của bếp Á Đông: vị cay ấm của gừng được làm tròn bởi vị ngọt dịu của táo đỏ và cam thảo, nên nước trà có hương ấm nồng, hậu ngọt nhẹ dù không thêm đường. Trà không có lá trà nên không chứa caffeine, đóng hộp 30 túi lọc × 3 g; mỗi túi chia cho nhiều vị nên lượng đường tự nhiên trong tách trà nhỏ hơn nhiều so với ăn vài quả táo khô.
 
-Cần nói rõ: đây là một thức uống thảo mộc cho những buổi chiều muốn có một tách gì đó ấm áp, không phải sản phẩm "bổ máu" hay có tác dụng lên kinh nguyệt. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá bán 105.000đ/hộp (niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
+Cần nói rõ: đây là một thức uống thảo mộc cho những buổi chiều muốn có một tách gì đó ấm áp, không phải sản phẩm "bổ máu" hay có tác dụng lên kinh nguyệt. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá bán 99.000đ/hộp (niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 [[buy:ngay-dau-ve]]
 

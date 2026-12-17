@@ -148,7 +148,7 @@ Thói quen khó bỏ nhất của Thư không phải là thức khuya, mà là l
 
 **Trà Dưỡng Nhan** của QHUB HERBAL là trà túi lọc gồm 9 vị: hoa hồng, kỷ tử (Quân), táo đỏ, đông trùng hạ thảo – loài *Cordyceps militaris* nuôi trồng (Thần), hoa nhài, tía tô, lá sen, hoa cúc (Tá) và cỏ ngọt (Sứ). Trà không thêm đường, không caffeine, hương hoa hồng và hoa nhài thoang thoảng, hậu ngọt nhẹ từ cỏ ngọt và táo đỏ. Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút; có thể pha thêm nước lần hai. Một ly trà ấm như vậy hợp với khoảng nghỉ 10 phút giữa hai khối học, thay cho ly trà sữa ngọt – còn sự tỉnh táo trong phòng thi vẫn đến từ giấc ngủ, bữa ăn và cách ôn bài.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

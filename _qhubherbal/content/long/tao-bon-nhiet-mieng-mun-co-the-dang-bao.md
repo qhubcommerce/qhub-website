@@ -148,7 +148,7 @@ Khi bỏ ly trà sữa buổi chiều, nhiều người chọn nước lọc, n�
 - **Cách pha:** 1 túi lọc với 200 ml nước sôi 95–100 °C, đậy nắp 5 phút. Uống ấm, hoặc để nguội rồi cất tủ lạnh dùng trong ngày. Mỗi ngày 1–2 túi là đủ; nước lọc vẫn là nguồn nước chính.
 - **Pháp lý:** thực phẩm thông thường, tự công bố số 35/ANH KHOI/2026, mã vạch 8936244311522. Trà là thức uống, không phải thuốc nhuận tràng, không phải sản phẩm chăm sóc da; trà không làm hết mụn, không làm lành nhiệt miệng và không thay được chất xơ trong bữa ăn.
 - **Lưu ý an toàn:** không dùng nếu mẫn cảm với bất kỳ thành phần nào. Phụ nữ có thai, cho con bú, trẻ em và người đang dùng thuốc hoặc đang theo dõi bệnh mạn tính nên hỏi ý kiến bác sĩ trước khi dùng. Diệp hạ châu, giảo cổ lam có tính mát theo quan niệm phương Đông, nên người hay lạnh bụng, tạng hàn chỉ dùng vừa phải và không uống lúc bụng đói.
-- **Giá:** 105.000đ/hộp 30 túi × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, nhận hàng mới trả tiền. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/) hoặc hỏi qua Zalo 0941 255 055.
+- **Giá:** 99.000đ/hộp 30 túi × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, nhận hàng mới trả tiền. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/) hoặc hỏi qua Zalo 0941 255 055.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -6,7 +6,7 @@ desc: Trà Ngày Dâu Về cho nữ sinh viên xa nhà: chuẩn bị góc ấm t
 - Đau bụng kinh đến mức phải nghỉ học có bình thường không? :: Không nên coi là bình thường. Đau đến mức phải bỏ học, thuốc giảm đau thông thường không đỡ, hoặc đau tăng dần qua từng năm là lý do để đi khám phụ khoa, vì có thể liên quan đến lạc nội mạc tử cung hay bệnh lý khác.
 - Uống Trà Ngày Dâu Về có thay được thuốc giảm đau không? :: Không. Trà là thực phẩm, chỉ là một thức uống ấm trong nghi thức chăm sóc bản thân. Nếu cần thuốc giảm đau, hãy đọc kỹ hướng dẫn, hỏi dược sĩ hoặc bác sĩ, nhất là khi có bệnh dạ dày, hen hay đang dùng thuốc khác.
 - Sinh viên ít tiền thì ăn gì để đủ sắt trong kỳ kinh? :: Ưu tiên những món rẻ mà giàu sắt như trứng, đậu phụ, đậu các loại, tiết, gan (lượng vừa phải), thịt bò xay, rau lá xanh đậm, ăn kèm trái cây có vitamin C. Tránh uống trà, cà phê ngay sát bữa ăn chính.
-- Mua Trà Ngày Dâu Về chung với bạn cùng phòng có lợi gì? :: Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, chia ba thì mỗi người khoảng 70.000đ một hộp. Ưu đãi này không cộng dồn thêm mã giảm giá.
+- Mua Trà Ngày Dâu Về chung với bạn cùng phòng có lợi gì? :: Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, chia ba thì mỗi người khoảng 66.000đ một hộp. Ưu đãi này không cộng dồn thêm mã giảm giá.
 +++
 Nguyễn Khánh Linh, 19 tuổi, sinh viên năm nhất ngành kế toán, quê ở Đô Lương, Nghệ An, đang ở phòng tám người trong một khu ký túc xá ở Thủ Đức, TP.HCM. Ở nhà, cứ đến "ngày ấy" là mẹ nấu nồi nước gừng, nhắc Linh đi tất, không cho tắm khuya. Tháng đầu tiên xa nhà, kỳ kinh đến đúng hôm có bài kiểm tra giữa kỳ môn Kinh tế vi mô. Linh ôm bụng ngồi cuối giảng đường, trong ba lô không có lấy một miếng băng dự phòng, không túi chườm, không ai nhắc. Về phòng, bình nước nóng chung đã hết, cô nằm co trên giường tầng, nhắn tin cho mẹ mà không dám kể vì sợ mẹ lo.
 
@@ -158,7 +158,7 @@ Khi không có bếp, một túi trà lọc là cách gần nhất để có "c�
 
 **Cách pha trong ký túc xá:** 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút. Muốn mang lên lớp, pha thẳng trong bình giữ nhiệt, lấy túi ra sau 5–7 phút để vị không quá đậm. Gợi ý dùng 1–2 túi mỗi ngày, sau bữa ăn, từ khoảng 3–5 ngày trước ngày dự kiến có kinh đến những ngày đầu của kỳ.
 
-**Giá và chuyện "chia với bạn cùng phòng":** hộp 30 túi lọc × 3 g, giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị và không cộng thêm mã giảm giá. Ba bạn cùng phòng góp chung, mỗi người khoảng 70.000đ một hộp. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Chi phí từng túi có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/).
+**Giá và chuyện "chia với bạn cùng phòng":** hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị và không cộng thêm mã giảm giá. Ba bạn cùng phòng góp chung, mỗi người khoảng 66.000đ một hộp. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Chi phí từng túi có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

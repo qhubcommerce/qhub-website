@@ -159,7 +159,7 @@ Giữa một ngày dồn dập, đôi khi điều ta thiếu chỉ là năm phú
 
 Cách dùng gợi ý: pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút. Trong lúc chờ, thử ba nhịp thở chậm hoặc đọc một trang cẩm nang của WHO. Đó là một nghi thức thư giãn nhỏ, không hơn. Cần nói rõ: Trà Dưỡng Tâm An không làm đẹp da, không giúp hết mụn, không làm giảm căng thẳng và không có tác dụng an thần. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc, không thay thế việc chăm da đúng cách hay đi khám.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng có thể chọn khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-tam-an]]
 

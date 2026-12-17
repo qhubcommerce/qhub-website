@@ -164,7 +164,7 @@ Khi đã bỏ bia buổi tối và giảm cà phê, nhiều người muốn có 
 
 Cần nói rõ: Trà Lá Ổi Mix Lá Sen là thức uống, không phải là thuốc và không có tác dụng với bệnh trào ngược. Phản ứng với đồ uống ở người trào ngược rất khác nhau, nên nếu muốn thử, hãy **bắt đầu với lượng nhỏ** (nửa tách) sau bữa ăn 15–30 phút, **uống ấm, không uống quá nóng**, không uống sát giờ ngủ, và **ngưng ngay nếu thấy ợ nóng, khó chịu hơn**. Ghi trải nghiệm này vào nhật ký ăn uống như mọi món khác.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

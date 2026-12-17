@@ -162,7 +162,7 @@ Nhiều bệnh viện tuyến tỉnh và tuyến trung ương có khoa tâm th�
 
 Nếu bạn tìm một thức uống có vị đậm đà để đặt vào chỗ chén rượu thuốc, **Trà Nam Vương** của QHUB HERBAL là một lựa chọn quen vị với những người từng uống rượu ba kích. Công thức gồm bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt, phối theo nguyên tắc Quân – Thần – Tá – Sứ. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ, hậu ngọt dịu; không có cồn, không caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước vừa sôi, ủ 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không giải rượu và không thay cho việc cai rượu có hỗ trợ y tế khi cần. Xem đầy đủ thành phần tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

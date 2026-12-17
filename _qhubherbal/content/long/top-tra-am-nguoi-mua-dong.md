@@ -169,7 +169,7 @@ Nếu sau khi so sánh bạn thấy vị thảo mộc rễ củ hợp với mìn
 
 **Cách pha:** hãm 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút; có thể chế thêm nước lần hai. Hợp uống buổi sáng hoặc đầu giờ chiều như một tách nước ấm; nên hạn chế uống sát giờ ngủ để bớt dậy đêm đi tiểu. Xem đầy đủ thành phần, số tự công bố và cách dùng tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-**Giá:** niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+**Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

@@ -49,7 +49,7 @@ Sản phẩm tốt **không quảng cáo chữa bệnh**, có khuyến cáo rõ 
 - Số tự công bố **35/ANH KHOI/2026**, mã vạch GS1 riêng.
 - Nhà máy Anh Khôi đạt **ISO 22000:2018**.
 - Không thêm đường, không caffeine.
-- Hộp 30 túi × 3 g, **105.000đ** (niêm yết 140.000đ).
+- Hộp 30 túi × 3 g, **99.000đ** (niêm yết 140.000đ).
 
 [[buy:ca-gai-diep-ha-chau]]
 
@@ -59,7 +59,7 @@ title: Giá trà cà gai leo bao nhiêu? Vì sao có loại rẻ, loại đắt?
 desc: Giá trà cà gai leo túi lọc trên thị trường dao động thế nào, yếu tố nào quyết định giá, cách tính chi phí mỗi ngày và nên chọn mức giá nào cho hợp lý.
 cat: san-pham
 products: ca-gai-diep-ha-chau
-- Trà cà gai leo QHUB giá bao nhiêu? :: Hộp 30 túi lọc × 3 g giá ưu đãi 105.000đ (niêm yết 140.000đ), khoảng 3.500đ mỗi túi.
+- Trà cà gai leo QHUB giá bao nhiêu? :: Hộp 30 túi lọc × 3 g giá ưu đãi 99.000đ (niêm yết 140.000đ), khoảng 3.300đ mỗi túi.
 - Trà rẻ có nên mua không? :: Giá rẻ không xấu, nhưng cần kiểm tra thành phần, hồ sơ công bố và nguồn gốc.
 +++
 Trà cà gai leo có loại vài chục nghìn một gói, có loại vài trăm nghìn một hộp. Vì sao chênh lệch lớn như vậy?
@@ -77,8 +77,8 @@ Trà cà gai leo có loại vài chục nghìn một gói, có loại vài trăm
 
 Cách so sánh công bằng nhất là **giá mỗi túi** (mỗi lần dùng):
 
-- Hộp 30 túi giá 105.000đ → **3.500đ/túi**.
-- Uống 1 túi/ngày → khoảng **105.000đ/tháng** – rẻ hơn một cốc trà sữa mỗi tuần.
+- Hộp 30 túi giá 99.000đ → **3.300đ/túi**.
+- Uống 1 túi/ngày → khoảng **99.000đ/tháng** – rẻ hơn một cốc trà sữa mỗi tuần.
 
 ## Rẻ quá cũng cần cẩn thận
 
@@ -88,7 +88,7 @@ Cách so sánh công bằng nhất là **giá mỗi túi** (mỗi lần dùng):
 
 ## Giá Trà Cà Gai – Diệp Hạ Châu QHUB HERBAL
 
-**105.000đ/hộp** (giá niêm yết 140.000đ) – 30 túi × 3 g, 6 vị thảo mộc, nhà máy ISO 22000:2018. Đặt nhiều hộp, QHUB tư vấn phí giao hàng khi gọi xác nhận.
+**99.000đ/hộp** (giá niêm yết 140.000đ) – 30 túi × 3 g, 6 vị thảo mộc, nhà máy ISO 22000:2018. Đặt nhiều hộp, QHUB tư vấn phí giao hàng khi gọi xác nhận.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -146,7 +146,7 @@ Người chưa được chẩn đoán nhưng có yếu tố nguy cơ (thừa câ
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** chát nhẹ của lá ổi, thơm lá sen, bùi gạo lứt rang, hậu ngọt dịu từ cỏ ngọt – một lựa chọn cho người muốn bỏ ly trà đá đường mà vẫn thích vị có hậu.
 - **Cách dùng gợi ý:** 1 túi với khoảng 200 ml nước sôi, ủ khoảng 5 phút; 1–2 túi mỗi ngày, sau bữa ăn 30–60 phút, cách thuốc 1–2 giờ.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Trà Lá Ổi Mix Lá Sen không có tác dụng hạ hay ổn định đường huyết, không thay thế thuốc và không thay cho chế độ ăn, vận động mà bác sĩ hướng dẫn. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

@@ -135,7 +135,7 @@ Nếu bạn muốn có hương hoa cúc trong tách trà buổi tối mà không
 
 Trà là thực phẩm thông thường đã tự công bố, không phải thuốc. Cách dùng hợp lý là xem nó như một bước trong nghi thức buổi tối: hãm 1 túi với 150–200 ml nước sôi, ủ khoảng 5 phút, hít hương hoa cúc trước khi nhấp ngụm đầu, uống xong trước giờ ngủ khoảng 1–2 tiếng. Xem thêm tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá bán 105.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

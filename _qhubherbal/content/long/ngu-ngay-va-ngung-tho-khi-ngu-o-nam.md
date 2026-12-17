@@ -133,7 +133,7 @@ Với người như anh Lực, một thay đổi cụ thể là **bớt rượu 
 
 Cần nói thẳng: **trà không làm bớt ngáy, không có tác dụng với ngưng thở khi ngủ và không thay được việc đi khám, đo giấc ngủ hay dùng CPAP**. Nên uống trước giờ ngủ 2–3 tiếng để hạn chế dậy tiểu đêm; pha một túi 3 g với khoảng 200 ml nước vừa sôi, ủ 5–7 phút. Thành phần đầy đủ có tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

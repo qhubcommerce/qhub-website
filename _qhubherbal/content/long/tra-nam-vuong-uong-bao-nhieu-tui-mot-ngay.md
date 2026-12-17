@@ -89,15 +89,15 @@ Hai lưu ý đặc biệt:
 
 ## Một hộp dùng bao lâu và chi phí mỗi ngày
 
-Mỗi hộp Trà Nam Vương có 30 túi lọc × 3 g, giá bán 105.000đ (giá niêm yết 140.000đ), cùng giá trên mọi kênh. Ưu đãi tặng hộp thì khác nhau theo kênh.
+Mỗi hộp Trà Nam Vương có 30 túi lọc × 3 g, giá bán 99.000đ (giá niêm yết 140.000đ), cùng giá trên mọi kênh. Ưu đãi tặng hộp thì khác nhau theo kênh.
 
 | Cách mua | Số túi | Tổng tiền | Giá mỗi túi | Dùng 1 túi/ngày | Dùng 2 túi/ngày |
 |---|---|---|---|---|---|
-| Mua lẻ 1 hộp | 30 | 105.000đ | 3.500đ | Khoảng 30 ngày | Khoảng 15 ngày |
-| Website qhubherbal.com: mua 2 tặng 1 | 90 | 210.000đ | Khoảng 2.333đ | Khoảng 3 tháng | Khoảng 45 ngày |
-| Shopee, TikTok Shop: mua 3 tặng 1 | 120 | 315.000đ | Khoảng 2.625đ | Khoảng 4 tháng | Khoảng 2 tháng |
+| Mua lẻ 1 hộp | 30 | 99.000đ | 3.300đ | Khoảng 30 ngày | Khoảng 15 ngày |
+| Website qhubherbal.com: mua 2 tặng 1 | 90 | 198.000đ | Khoảng 2.200đ | Khoảng 3 tháng | Khoảng 45 ngày |
+| Shopee, TikTok Shop: mua 3 tặng 1 | 120 | 297.000đ | Khoảng 2.475đ | Khoảng 4 tháng | Khoảng 2 tháng |
 
-Với mức 1 túi mỗi ngày, chi phí vào khoảng 2.300–3.500đ, tùy cách mua. Ở cả hai hình thức ưu đãi, bạn đều được chọn hộp tặng khác vị. Bài [giá Trà Nam Vương](/kien-thuc/gia-tra-nam-vuong/) có thêm thông tin về cách nhận biết hộp chính hãng.
+Với mức 1 túi mỗi ngày, chi phí vào khoảng 2.300–3.300đ, tùy cách mua. Ở cả hai hình thức ưu đãi, bạn đều được chọn hộp tặng khác vị. Bài [giá Trà Nam Vương](/kien-thuc/gia-tra-nam-vuong/) có thêm thông tin về cách nhận biết hộp chính hãng.
 
 **Bảo quản:** đóng kín hộp sau khi mở, để nơi khô ráo, thoáng mát, tránh ánh nắng và hơi ẩm; không để gần bếp hay nồi cơm điện. Dùng trong hạn in trên hộp. Túi trà đã hãm nên bỏ trong ngày, không để qua đêm để pha lại.
 
@@ -150,7 +150,7 @@ Với đàn ông từ 40 tuổi, khám sức khỏe định kỳ mỗi năm (huy
 
 Hộp 30 túi lọc × 3 g; 1–2 túi mỗi ngày với người trưởng thành khỏe mạnh, mỗi túi pha với khoảng 200 ml nước vừa sôi, ủ 5–7 phút. Xem đầy đủ thông tin tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com: mua 2 tặng 1, trả 210.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá. Shopee, TikTok Shop: mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Cần hỏi thêm về lượng dùng, gọi hoặc nhắn Zalo 0941 255 055.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá. Shopee, TikTok Shop: mua 3 tặng 1, trả 297.000đ nhận 4 hộp. Được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Cần hỏi thêm về lượng dùng, gọi hoặc nhắn Zalo 0941 255 055.
 
 [[buy:nam-vuong]]
 

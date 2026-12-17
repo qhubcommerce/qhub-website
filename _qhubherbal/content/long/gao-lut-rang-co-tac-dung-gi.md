@@ -165,7 +165,7 @@ Gạo lứt rang **có mặt** trong công thức Trà Lá Ổi Mix Lá Sen củ
 
 Trà dạng túi lọc 3 g, tiện cho người không có thời gian tự rang gạo mỗi tuần: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút. Trà không thêm đường, không có lá chè nên không caffeine, vị ngọt nhẹ đến từ cỏ ngọt. Có thể dùng như một thức uống ấm sau bữa ăn khoảng 15–30 phút, hoặc thay ly nước ngọt buổi chiều. Trà Lá Ổi Mix Lá Sen là thức uống, không phải là thuốc và không thay được bữa ăn hay việc khám bệnh.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

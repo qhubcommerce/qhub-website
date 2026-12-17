@@ -150,7 +150,7 @@ Thảo mộc không thay được việc thăm khám khi bạn có:
 
 Đây là thức uống thảo mộc ấm cho những ngày ấy: pha một túi với khoảng 200 ml nước sôi, đậy nắp 5 phút, vị gừng ấm nhẹ, hậu ngọt của táo đỏ và cam thảo, không thêm đường. Trà không thay thế thầy thuốc trong việc đánh giá kinh nguyệt, và mọi vấn đề về chu kỳ vẫn cần được khám.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

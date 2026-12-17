@@ -151,7 +151,7 @@ Bộ ba quen thuộc này cũng có mặt trong **Trà Dưỡng Nhan** của QHU
 
 Khác với bát chè, tách trà không có đường phèn, không có lá trà nên không chứa caffeine; hương hồng và nhài lên trước, hậu vị ngọt dịu của táo đỏ, kỷ tử và cỏ ngọt. Đây là một thức uống hương hoa cho khoảng nghỉ giữa buổi, thay cho ly trà sữa nhiều đường – không phải sản phẩm làm đẹp da. Hộp 30 gói × 3 g, mỗi gói pha với khoảng 200 ml nước sôi, ủ 5 phút. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

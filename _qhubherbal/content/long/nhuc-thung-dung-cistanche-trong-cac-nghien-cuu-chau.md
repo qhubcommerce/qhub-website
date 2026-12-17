@@ -143,7 +143,7 @@ Hãy gặp bác sĩ nếu bạn có:
 
 Với những ai muốn thưởng thức nhục thung dung ở dạng thức uống không cồn, **Trà Nam Vương** của QHUB HERBAL có nhục thung dung trong công thức, phối theo cách Quân – Thần – Tá – Sứ: nhục thung dung và ba kích là vị Quân; nấm ngọc cẩu và mú từn là vị Thần; kim tiền thảo và dứa dại là vị Tá; cỏ ngọt là vị Sứ. Theo quan niệm phương Đông, hai vị Tá có tính mát, được đặt vào để hòa lại tính ấm của nhóm vị Quân.
 
-Các nghiên cứu nêu trong bài làm trên chiết xuất nhục thung dung chuẩn hóa hoặc sản phẩm phối hợp khác, nên **không phải là kết quả của Trà Nam Vương**. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nước trà có vị ngọt ấm, hơi chát nhẹ của rễ củ, không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Các nghiên cứu nêu trong bài làm trên chiết xuất nhục thung dung chuẩn hóa hoặc sản phẩm phối hợp khác, nên **không phải là kết quả của Trà Nam Vương**. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nước trà có vị ngọt ấm, hơi chát nhẹ của rễ củ, không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

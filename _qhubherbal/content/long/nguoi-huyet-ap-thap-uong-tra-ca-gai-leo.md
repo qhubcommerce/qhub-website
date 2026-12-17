@@ -171,7 +171,7 @@ Gọi cấp cứu ngay nếu có lú lẫn, da lạnh ẩm, thở nhanh nông, m
 
 **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL là trà thảo mộc túi lọc gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Trà không thêm đường; vị ngọt nhẹ đến từ cỏ ngọt. Nước trà màu vàng nâu, vị đắng nhẹ, thanh, hậu ngọt dịu – hợp với người quen uống một tách trà ấm sau bữa cơm thay cho cà phê hay nước ngọt. Túi lọc 3 g giúp bạn dễ chủ động pha nhạt hay đậm theo khẩu vị.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

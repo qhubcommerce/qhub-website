@@ -168,7 +168,7 @@ Ngải cứu và các món ăn ấm không thay được việc thăm khám khi 
 
 Đây là một thức uống thảo mộc ấm cho những ngày ấy, khi bạn muốn thay ly trà sữa bằng một tách nóng không đường. Pha một túi với khoảng 200 ml nước sôi, đậy nắp 5 phút: mùi ngải thoang thoảng, vị gừng ấm nhẹ, hậu ngọt của táo đỏ và cam thảo. Trà không thay thế việc thăm khám, và mọi vấn đề về chu kỳ kinh nguyệt vẫn cần được bác sĩ đánh giá.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

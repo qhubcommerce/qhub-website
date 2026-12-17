@@ -181,7 +181,7 @@ Với những ai thích hương cúc vàng nhưng ngại tự chỉnh nhiệt đ
 
 Trong tách trà, hoa cúc vàng góp phần hương thơm mát, cân lại hậu đắng của tâm sen; cỏ ngọt cho vị ngọt nhẹ mà không cần thêm đường. Không có lá trà nên không caffeine, hợp làm thức uống ấm trong nghi thức thư giãn buổi tối của người lớn. Theo quan niệm phương Đông, cúc vàng là vị dùng với ý thanh nhiệt, bình Can; đó là công năng truyền thống của vị thảo mộc, không phải tuyên bố về tác dụng của trà.
 
-Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp ủ 5 phút. Hộp 30 túi lọc, thực phẩm thông thường đã tự công bố. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp ủ 5 phút. Hộp 30 túi lọc, thực phẩm thông thường đã tự công bố. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

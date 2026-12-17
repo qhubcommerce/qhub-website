@@ -154,7 +154,7 @@ Khi bớt bia rượu, nhiều người thấy "trống tay" nhất vào những
 
 Cần nói rõ: Trà Nam Vương là thực phẩm thông thường, không phải thuốc, không có tác dụng hỗ trợ sinh sản hay cải thiện chất lượng tinh trùng, và không thay cho việc ăn uống lành mạnh, bỏ thuốc lá hay đi khám. Nó chỉ đơn giản là một thức uống thay chỗ cho lon bia trong tay bạn. Khi đang chuẩn bị có con, **hãy hỏi bác sĩ trước khi dùng bất kỳ loại thảo mộc nào**, kể cả trà túi lọc. Xem thành phần chi tiết tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

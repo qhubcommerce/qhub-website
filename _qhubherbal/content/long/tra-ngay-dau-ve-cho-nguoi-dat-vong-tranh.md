@@ -131,7 +131,7 @@ Không cần chờ đến lịch tái khám nếu bạn có một trong các d�
 
 Với người đặt vòng, cách dùng hợp lý là: chỉ dùng khi kỳ kinh của bạn đã ổn định, không thuộc nhóm cần hỏi bác sĩ; mỗi lần một túi 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút; ghi chú kỳ kinh trong tháng đầu dùng và ngưng nếu thấy ra nhiều hơn bất thường. Nếu bạn đang ở giai đoạn kinh nhiều như Trang, hãy mang hộp trà theo khi tái khám để bác sĩ xem thành phần và trả lời trực tiếp. Đọc thêm bài [ai không nên uống Trà Ngày Dâu Về](/kien-thuc/ai-khong-nen-uong-tra-ngay-dau-ve/) và xem chi tiết tại [trang sản phẩm](/san-pham/ngay-dau-ve/).
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

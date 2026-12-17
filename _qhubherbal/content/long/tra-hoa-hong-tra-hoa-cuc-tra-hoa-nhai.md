@@ -188,7 +188,7 @@ Pha bằng nước khoảng 90 °C, ủ 4 phút. Nếu hương nhài lấn át, 
 
 Nếu bạn thích cả ba hương hoa nhưng không muốn tự cân đong, **Trà Dưỡng Nhan** của QHUB HERBAL là một lựa chọn phối sẵn cả hoa hồng, hoa nhài và hoa cúc trong một túi lọc. Công thức gồm 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, kỷ tử** (Quân); **táo đỏ, đông trùng hạ thảo** *Cordyceps militaris* nuôi trồng (Thần); **hoa nhài, tía tô, lá sen, hoa cúc** (Tá); **cỏ ngọt** (Sứ). Hương hồng và nhài lên trước, hoa cúc cho độ thanh, hậu vị ngọt dịu từ táo đỏ, kỷ tử, cỏ ngọt. Trà không có lá trà nên **không chứa caffeine**, không thêm đường; mỗi túi 3 g pha với khoảng 200 ml nước 95–100 °C, ủ 5 phút.
 
-So với tự phối hoa rời, trà túi lọc tiện hơn nhưng bạn không chỉnh được tỷ lệ từng hoa; ai thích tùy biến hương vị vẫn có thể tự phối như hướng dẫn ở trên. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
+So với tự phối hoa rời, trà túi lọc tiện hơn nhưng bạn không chỉnh được tỷ lệ từng hoa; ai thích tùy biến hương vị vẫn có thể tự phối như hướng dẫn ở trên. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

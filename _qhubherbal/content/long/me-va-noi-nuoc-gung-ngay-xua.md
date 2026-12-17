@@ -126,7 +126,7 @@ Tôi đã ba mươi tuổi, sống một mình trong căn hộ nhỏ ở quận 
 
 **Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, gồm **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo**; không thêm đường, không caffeine. Theo quan niệm phương Đông, gừng và ngải cứu là những vị tính ấm, táo đỏ vị ngọt, cam thảo làm hài hòa các vị – đó là mô tả về từng vị thảo mộc trong kinh nghiệm dân gian, không phải tác dụng của sản phẩm. Với tôi, đó là một thức uống có hương vị gợi nhớ bếp nhà, tiện mang theo đến chỗ làm. Trà không thay thuốc và không thay việc đi khám khi đau bụng kinh bất thường.
 
-Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

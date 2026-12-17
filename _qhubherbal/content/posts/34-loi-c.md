@@ -260,11 +260,11 @@ Một số sản phẩm "trà giảm cân lá sen" từng bị phát hiện tr�
 +++
 slug: gia-tra-la-oi-mix-la-sen
 title: Giá Trà Lá Ổi Mix Lá Sen bao nhiêu? Mua ở đâu?
-desc: Trà Lá Ổi Mix Lá Sen QHUB HERBAL giá 105.000đ/hộp 30 túi. Chi phí mỗi ngày, thông tin sản phẩm và cách đặt mua chính hãng.
+desc: Trà Lá Ổi Mix Lá Sen QHUB HERBAL giá 99.000đ/hộp 30 túi. Chi phí mỗi ngày, thông tin sản phẩm và cách đặt mua chính hãng.
 cat: san-pham
 products: la-oi-mix-la-sen
 +++
-**Giá: 105.000đ/hộp** (niêm yết 140.000đ) – 30 túi × 3 g, khoảng 3.500đ/túi.
+**Giá: 99.000đ/hộp** (niêm yết 140.000đ) – 30 túi × 3 g, khoảng 3.300đ/túi.
 
 ## Thông tin
 

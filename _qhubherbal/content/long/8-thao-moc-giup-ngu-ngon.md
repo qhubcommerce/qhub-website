@@ -139,7 +139,7 @@ Thảo mộc không thay thế việc thăm khám. Hãy gặp bác sĩ nếu:
 
 Nếu bạn thích một thức uống thảo mộc ấm, tiện pha cho buổi tối, **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là dòng trà buổi tối phối sẵn một số vị quen thuộc trong bài: **xấu hổ tím 30%, tâm sen 10%**, cùng lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt. Công thức không có lá vông, toan táo nhân, oải hương, valerian hay chamomile; hoa cúc trong trà là hoa cúc vàng. Theo quan niệm phương Đông, các vị trong công thức thường được dùng để thanh tâm; còn với người uống, đây đơn giản là một tách trà thanh, hơi đắng nhẹ của tâm sen, thoảng hương cúc và hậu ngọt cỏ ngọt, không chứa caffeine, không thêm đường.
 
-Pha một túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống chậm như một phần của nghi thức thư giãn trước giờ ngủ. Trà không thay thế thuốc ngủ hay các phương pháp điều trị mất ngủ theo bác sĩ. Hộp 30 túi lọc, giá 105.000đ (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Pha một túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống chậm như một phần của nghi thức thư giãn trước giờ ngủ. Trà không thay thế thuốc ngủ hay các phương pháp điều trị mất ngủ theo bác sĩ. Hộp 30 túi lọc, giá 99.000đ (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

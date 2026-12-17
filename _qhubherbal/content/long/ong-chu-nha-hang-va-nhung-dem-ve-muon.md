@@ -153,7 +153,7 @@ Trong ca tối, chủ quán và nhân viên nhà hàng thường uống cà phê
 
 **Lưu ý:** không dùng cho trẻ em, phụ nữ có thai hoặc cho con bú. Người có bệnh gan, bệnh thận, tăng huyết áp, tiểu đường, bệnh mạn tính hoặc đang dùng thuốc cần hỏi ý kiến bác sĩ trước khi dùng. Không pha trà với rượu.
 
-**Giá và ưu đãi:** 105.000đ/hộp 30 túi (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+**Giá và ưu đãi:** 99.000đ/hộp 30 túi (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:nam-vuong]]
 

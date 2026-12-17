@@ -98,7 +98,7 @@ Nếu bạn là sinh viên từ 18 tuổi, khỏe mạnh và muốn thử:
 1. **Lượng:** 1–2 gói mỗi ngày, mỗi gói pha khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút.
 2. **Thời điểm:** giờ nghỉ chiều – đúng lúc bạn hay order trà sữa; hoặc buổi tối trước giờ ngủ khoảng 2–3 tiếng để tránh dậy đi tiểu đêm.
 3. **Ở ký túc xá:** một ấm siêu tốc nhỏ (nếu ký túc xá cho phép) hoặc bình giữ nhiệt; pha buổi sáng, để nguội mang lên giảng đường.
-4. **Chi phí:** với giá bán 105.000đ/hộp 30 gói, mỗi gói khoảng 3.500đ – thấp hơn nhiều một ly trà sữa. Nếu mua tại website theo ưu đãi mua 2 tặng 1, chi phí mỗi gói còn thấp hơn.
+4. **Chi phí:** với giá bán 99.000đ/hộp 30 gói, mỗi gói khoảng 3.300đ – thấp hơn nhiều một ly trà sữa. Nếu mua tại website theo ưu đãi mua 2 tặng 1, chi phí mỗi gói còn thấp hơn.
 5. **Không thêm đường, sữa đặc** – nếu thêm, bạn lại quay về điểm xuất phát.
 6. **Kết hợp bữa phụ có đạm:** trứng luộc, sữa chua không đường, sữa đậu nành không đường, trái cây nguyên quả, vì trà không phải là bữa ăn.
 
@@ -135,7 +135,7 @@ Theo quan niệm phương Đông, tuổi trẻ thường được xem là thể 
 
 **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị: hoa hồng, kỷ tử (Quân); táo đỏ, đông trùng hạ thảo – *Cordyceps militaris* nuôi trồng (Thần); hoa nhài, tía tô, lá sen, hoa cúc (Tá); cỏ ngọt (Sứ). Nước trà màu hổ phách nhạt, hương hồng và nhài lên trước, hậu vị ngọt dịu. Trà không thêm đường, không chứa caffeine, đóng hộp 30 gói × 3 g. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng tăng tập trung hay làm đẹp da.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1 (đều được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1 (đều được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

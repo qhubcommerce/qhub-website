@@ -148,7 +148,7 @@ Người đang dùng viên sắt, canxi hay thuốc điều trị bệnh mạn t
 - **Vai trò trong công thức:** lá ổi là Quân, giữ vị chủ đạo; lá sen là Thần, cho hương thơm; giảo cổ lam, gạo lứt rang là Tá; cỏ ngọt là Sứ, điều vị cho hậu ngọt dịu.
 - **Hương vị:** chát nhẹ của lá ổi, thơm lá sen, bùi mùi gạo rang. Người thích nhạt có thể pha với nhiều nước hơn.
 - **Cách dùng gợi ý:** 1 túi với 200–300 ml nước sôi, ủ 3–5 phút, không bóp túi; 1–2 túi mỗi ngày, sau bữa ăn 30–60 phút.
-- **Giá và ưu đãi:** hộp 30 túi × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Chi tiết chi phí mỗi túi có trong bài [giá Trà Lá Ổi Mix Lá Sen](/kien-thuc/gia-tra-la-oi-mix-la-sen/).
+- **Giá và ưu đãi:** hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Chi tiết chi phí mỗi túi có trong bài [giá Trà Lá Ổi Mix Lá Sen](/kien-thuc/gia-tra-la-oi-mix-la-sen/).
 
 Đây là một thức uống thảo mộc không đường cho thói quen sau bữa cơm, thay cho nước ngọt, trà sữa. Trà không có tác dụng lên bệnh nào và không thay thế thuốc; với người dễ táo bón, cách pha và lượng uống quan trọng hơn thói quen "càng đậm càng tốt". Xem thêm tại [trang sản phẩm Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 

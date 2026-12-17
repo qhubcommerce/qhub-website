@@ -22,7 +22,7 @@ SITE = {
     "media": "https://qhubherbal-media.pages.dev",
     "media_img": "https://qhubherbal-img.pages.dev",
     "price_list": 140000,
-    "price_sale": 105000,
+    "price_sale": 99000,
     "promo": "Mua 2 tặng 1",
     "promo_long": "Mua 2 hộp bất kỳ, tặng thêm 1 hộp bạn tự chọn – mua 4 tặng 2, mua 6 tặng 3… Ưu đãi mua 2 tặng 1 chỉ áp dụng khi đặt hàng trực tiếp tại website qhubherbal.com (gian hàng Shopee, TikTok Shop áp dụng mua 3 tặng 1). Giá bán như nhau ở mọi kênh; ưu đãi website đã ở mức tối đa nên không áp dụng thêm mã giảm giá.",
     "video_youtube": "",
@@ -34,7 +34,7 @@ SITE = {
     "social": {"youtube": "https://www.youtube.com/@QHUBHERBAL", "facebook": "https://www.facebook.com/qhubherbalofficial", "tiktok": "https://www.tiktok.com/@qhubherbal.com"},
     # Gian hàng sàn: hiện ở footer ("Mua trên sàn") + khai báo sameAs (05/12/2026 anh Quang yêu cầu gắn link)
     "marketplaces": {"shopee": "https://shopee.vn/qhubherbal", "tiktok_shop": "https://www.tiktok.com/@qhubherbal.com"},
-    "promo_unit": 70000,
+    "promo_unit": 66000,
     "manufacturer": "Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi",
     "manufacturer_addr": "Số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa",
     "iso": "Nhà máy đạt chứng nhận ISO 22000:2018 (GL 0561/2025-FSMS · GLOBALCERT)",
@@ -44,7 +44,8 @@ SITE = {
 # Ưu đãi sốc cuối năm – anh Quang yêu cầu 15/12/2026. build.py tự bật trong [start, end] (giờ VN) và tự tắt sau đó.
 # Trong đợt: đồng giá mọi vị `price`; mua 1 hộp tính phí giao `ship_fee`; từ `freeship_qty` hộp miễn phí giao;
 # mua `buy` tặng `get` (cộng dồn: mua 6 tặng 2…). Giá gạch = giá bán thường SITE["price_sale"].
-FLASH = {"start": "2026-12-15", "end": "2026-12-31", "name": "Ưu đãi sốc cuối năm",
+# 17/12/2026: anh Quang dừng sớm (bán không hiệu quả), quay về 140.000đ → 99.000đ, mua 2 tặng 1.
+FLASH = {"start": "2026-12-15", "end": "2026-12-16", "name": "Ưu đãi sốc cuối năm",
          "price": 59000, "ship_fee": 30000, "freeship_qty": 2, "buy": 3, "get": 1}
 
 WARN_PACK = ("Không sử dụng khi sản phẩm đã hết hạn hoặc bao bì có dấu hiệu hư hỏng, ẩm mốc. "
@@ -267,7 +268,7 @@ PRODUCTS = [
 ]
 
 FAQ = [
-  ("Chương trình mua 2 tặng 1 áp dụng thế nào?", "Cứ mua 2 hộp bất kỳ (có thể khác loại) là bạn được tặng thêm 1 hộp, tự chọn trong 7 loại. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3… Bạn chọn hộp tặng ngay trong form đặt hàng; tính ra chỉ khoảng 70.000đ một hộp. Ưu đãi mua 2 tặng 1 chỉ có khi đặt hàng trực tiếp tại website qhubherbal.com; trên gian hàng Shopee, TikTok Shop là mua 3 tặng 1 (cũng được chọn hộp tặng khác vị). Ưu đãi website đã ở mức tối đa nên không cộng thêm mã giảm giá."),
+  ("Chương trình mua 2 tặng 1 áp dụng thế nào?", "Cứ mua 2 hộp bất kỳ (có thể khác loại) là bạn được tặng thêm 1 hộp, tự chọn trong 7 loại. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3… Bạn chọn hộp tặng ngay trong form đặt hàng; tính ra chỉ khoảng 66.000đ một hộp. Ưu đãi mua 2 tặng 1 chỉ có khi đặt hàng trực tiếp tại website qhubherbal.com; trên gian hàng Shopee, TikTok Shop là mua 3 tặng 1 (cũng được chọn hộp tặng khác vị). Ưu đãi website đã ở mức tối đa nên không cộng thêm mã giảm giá."),
   ("Trà QHUB HERBAL có phải là thuốc không?", "Không. Đây là thực phẩm – trà thảo mộc túi lọc đã được tự công bố theo quy định. Trà là người bạn chăm sóc hằng ngày, không phải là thuốc và không thay thế thuốc chữa bệnh."),
   ("Bao lâu thì tôi cảm nhận được?", "Thảo mộc làm việc từ tốn. QHUB mong bạn dùng đều đặn như một thói quen nhỏ, cùng giấc ngủ đủ, bữa ăn điều độ, vận động nhẹ nhàng – và lắng nghe cảm nhận của chính mình."),
   ("Phụ nữ có thai, cho con bú dùng được không?", "Không dùng Trà Ngày Dâu Về và Trà Nam Vương. Với các loại khác, bạn hãy hỏi ý kiến bác sĩ trước khi dùng nhé."),
@@ -310,7 +311,7 @@ TRUST = [
 _NV = next(p for p in PRODUCTS if p['slug'] == 'nam-vuong')
 _NV.update({
     "seo_title": "Trà Nam Vương – Trà thảo mộc cho nam giới, mua 2 tặng 1 | QHUB HERBAL",
-    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 105.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
+    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 99.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
     # từ khóa để chọn bài viết liên quan nhất hiện dưới trang sản phẩm
     "rel_kw": ["nam vương", "nam giới", "đàn ông", "phái mạnh", "con trai", "ba kích", "nhục thung dung", "ngọc cẩu", "mú từn",
                "kim tiền thảo", "thận", "lưng", "gối", "chồng", "người cha", "quà", "sức bền", "phong độ", "trung niên", "tuổi 40"],
@@ -322,7 +323,7 @@ _NV.update({
                    "Giao tận nơi miễn phí toàn quốc, nhận hàng mới trả tiền"],
     },
     "faq": [
-        ("Trà Nam Vương giá bao nhiêu?", "Giá ưu đãi 105.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền."),
+        ("Trà Nam Vương giá bao nhiêu?", "Giá ưu đãi 99.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền."),
         ("Mua Trà Nam Vương chính hãng ở đâu?", "Đặt trực tiếp trên website qhubherbal.com hoặc gọi/nhắn Zalo 0941 255 055. Trà còn bán tại gian hàng QHUB HERBAL trên Shopee và TikTok Shop (ưu đãi trên sàn là mua 3 tặng 1). Hộp chính hãng in số tự công bố 24/ANH KHOI/2026 và mã vạch 8936244311553."),
         ("Trà Nam Vương gồm những thành phần gì?", "Bảy vị thảo mộc: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Không thêm đường, không caffeine; vị ngọt nhẹ đến từ cỏ ngọt."),
         ("Uống Trà Nam Vương thế nào, lúc nào là hợp?", "Hãm 1 túi lọc với 200 ml nước sôi 95–100 °C trong 5 phút. Hợp uống buổi sáng hoặc đầu giờ chiều như một thói quen mỗi ngày; nên hạn chế uống sát giờ ngủ."),
@@ -349,7 +350,86 @@ NV_FLASH = {
                     "Ưu đãi sốc: mua 3 tặng 1 – biếu bố, tặng chồng, giữ một hộp cho mình, thêm một hộp tự chọn",
                     "Mua từ 2 hộp freeship toàn quốc, nhận hàng mới trả tiền"],
     "faq": {
-        0: ("Trà Nam Vương giá bao nhiêu?", "Từ 15/12 đến hết 31/12/2026, Trà Nam Vương (và cả 7 vị trà QHUB HERBAL) đồng giá ưu đãi sốc 59.000đ/hộp 30 túi lọc, giá thường 105.000đ. Mua 1 hộp phí giao hàng 30.000đ; mua từ 2 hộp miễn phí giao hàng; mua 3 hộp (177.000đ) được tặng thêm 1 hộp tự chọn. Nhận hàng mới trả tiền."),
+        0: ("Trà Nam Vương giá bao nhiêu?", "Từ 15/12 đến hết 31/12/2026, Trà Nam Vương (và cả 7 vị trà QHUB HERBAL) đồng giá ưu đãi sốc 59.000đ/hộp 30 túi lọc, giá thường 99.000đ. Mua 1 hộp phí giao hàng 30.000đ; mua từ 2 hộp miễn phí giao hàng; mua 3 hộp (177.000đ) được tặng thêm 1 hộp tự chọn. Nhận hàng mới trả tiền."),
         4: ("Một hộp Trà Nam Vương dùng được bao lâu?", "Mỗi hộp có 30 túi lọc. Nếu mỗi ngày dùng 1 túi, một hộp dùng được khoảng một tháng; mua 3 tặng 1 (4 hộp) đủ dùng đều đặn khoảng bốn tháng."),
     },
+}
+
+# ===== Công dụng từng vị thảo mộc theo kinh nghiệm dân gian / quan niệm phương Đông (17/12/2026) =====
+# Viết về VỊ THẢO MỘC, không phải tuyên bố tác dụng của trà (quy tắc R1 – claude/quy-tac-quang-cao-qhubherbal.md).
+# key -> (công năng ngắn, đoạn mô tả)
+HERB_USES = {
+  "ca-gai-leo": ("Thanh nhiệt · giải độc · mát gan", "Vị thảo mộc Nam được người Việt tin dùng qua bao thế hệ, nhất là ở những nhà có người hay tiếp khách, bia rượu. Theo kinh nghiệm dân gian, cà gai leo giúp thanh nhiệt, giải độc, làm mát gan."),
+  "diep-ha-chau": ("Thanh can · tiêu độc · lợi tiểu", "Cây “chó đẻ” mọc khắp vườn quê nhưng có tên trong Dược điển Việt Nam. Người xưa dùng diệp hạ châu khi nóng trong, mụn nhọt, nước tiểu vàng – một vị “làm mát” kinh điển của phương Đông."),
+  "xa-den": ("Thanh nhiệt · tiêu độc", "Vị lá rừng của đồng bào Mường vùng Hòa Bình. Theo kinh nghiệm dân gian, xạ đen được nấu nước uống để thanh nhiệt, tiêu độc, làm dịu cảm giác nóng trong."),
+  "an-xoa": ("Thanh nhiệt · giải độc", "Còn gọi là tổ kén cái, mọc ở trung du và Tây Nguyên. Bà con thường phối an xoa cùng cà gai leo – cặp đôi thanh nhiệt, giải độc quen thuộc của thảo mộc Việt."),
+  "giao-co-lam": ("Thanh nhiệt · bồi bổ · tỉnh táo", "Được gọi là “cỏ trường thọ”, “sâm Nam”, chứa nhóm saponin gypenoside họ hàng với nhân sâm. Theo quan niệm phương Đông, giảo cổ lam vừa thanh nhiệt vừa bồi bổ, cho cảm giác tỉnh táo, nhẹ người."),
+  "co-ngot": ("Ngọt tự nhiên · không thêm đường", "Lá cỏ ngọt ngọt hơn đường nhiều lần mà hầu như không có năng lượng – vị “Sứ” điều hòa giúp trà dễ uống, hậu ngọt thanh, không cần thêm một hạt đường nào."),
+  "nhuc-thung-dung": ("Ôn bổ Thận dương · bồi bổ sức lực", "Được ví như “sâm của sa mạc”, là vị quý trong các bài bồi bổ cho phái mạnh của phương Đông. Theo quan niệm truyền thống, nhục thung dung ôn bổ Thận dương, nuôi dưỡng sức lực từ gốc."),
+  "ba-kich": ("Bổ Thận dương · mạnh gân cốt, lưng gối", "Rễ ba kích tím – đặc sản núi rừng Quảng Ninh – là vị kinh điển của người đàn ông trong thảo mộc truyền thống: bổ Thận dương, mạnh gân cốt, vững lưng gối, bớt mỏi mệt."),
+  "mu-tun": ("Bồi bổ sinh lực · mạnh gân cốt", "Dây leo quý của núi rừng Tây Bắc, bà con dân tộc Thái, H’Mông vẫn truyền tai nhau như “bảo vật” cho đàn ông. Theo kinh nghiệm dân gian, mú từn giúp bồi bổ sinh lực, mạnh gân cốt."),
+  "nam-ngoc-cau": ("Ôn bổ Thận · vững lưng gối", "Còn gọi là tỏa dương – loài nấm hiếm mọc ký sinh trên rễ cây rừng già Hà Giang. Phương Đông xếp ngọc cẩu vào nhóm vị ôn bổ Thận, giúp lưng gối vững vàng, cơ thể ấm áp."),
+  "kim-tien-thao": ("Lợi tiểu · thanh nhiệt", "Lá tròn như đồng tiền vàng, là vị thảo mộc Việt quen thuộc. Theo kinh nghiệm dân gian, kim tiền thảo lợi tiểu, thanh nhiệt, giúp đường tiểu thông thoáng, nhẹ nhõm."),
+  "dua-dai": ("Lợi tiểu · thanh nhiệt", "Dứa dại mọc ven sông, ven biển miền Trung. Người xưa dùng rễ và quả dứa dại để lợi tiểu, thanh nhiệt, thường phối cùng các vị bồi bổ cho Thận."),
+  "xau-ho-tim": ("An thần · dễ vào giấc", "Chiếc lá khép mình khi chạm nhẹ – cây trinh nữ hoa tím. Theo kinh nghiệm dân gian, xấu hổ được dùng cho người khó ngủ, ngủ chập chờn, hay trằn trọc về đêm."),
+  "tam-sen": ("Thanh tâm · an thần", "Mầm xanh nằm giữa hạt sen – tinh túy của đầm sen Việt. Theo quan niệm phương Đông, tâm sen thanh tâm hỏa, an thần, là vị quen thuộc cho những đêm lòng nhiều suy nghĩ."),
+  "lac-tien": ("An thần · thư giãn", "Cây chùm bao leo hàng rào quê, quả chín vàng thơm. Từ lâu dân gian đã nấu lạc tiên cho người hay hồi hộp, khó ngủ – một vị an thần dịu nhẹ của vườn nhà Việt."),
+  "dinh-lang": ("Bồi bổ · dẻo dai · ăn ngủ tốt", "Được gọi là “nhân sâm của người nghèo”. Theo kinh nghiệm dân gian, đinh lăng bồi bổ cơ thể, giúp ăn ngon ngủ tốt, tăng sự dẻo dai, minh mẫn."),
+  "hoa-cuc-vang": ("Thanh nhiệt · sáng mắt · thư thái", "Hoa cúc vàng nhỏ, hương dịu. Phương Đông dùng cúc hoa để thanh nhiệt, làm sáng mắt, dịu đầu óc sau một ngày dài trước màn hình."),
+  "hoa-cuc": ("Thư giãn · thanh nhiệt", "Hương cúc dịu dàng là “liều thư giãn” quen thuộc của người Á Đông. Theo quan niệm truyền thống, hoa cúc thanh nhiệt, giúp tâm trí lắng lại, nhẹ nhõm."),
+  "ich-mau": ("Hoạt huyết · điều kinh", "Đúng như tên gọi “có ích cho người mẹ”, ích mẫu là vị thảo mộc quý của phụ nữ trong y học truyền thống: hoạt huyết, điều kinh, giúp những ngày ấy nhẹ nhàng hơn."),
+  "ngai-cuu": ("Ôn kinh · ấm bụng", "Vị lá quen trong căn bếp mẹ. Theo kinh nghiệm dân gian, ngải cứu ôn kinh, tán hàn, làm ấm bụng dưới – bà, mẹ vẫn dùng cho con gái mỗi khi bụng lạnh, đau âm ỉ."),
+  "co-mau": ("Bổ huyết · hoạt huyết", "Cây cỏ máu, còn gọi là huyết đằng, thân cắt ra có nhựa đỏ như máu. Dân gian dùng cỏ máu để bổ huyết, hoạt huyết cho phụ nữ, nhất là sau những ngày mệt mỏi."),
+  "gung": ("Ấm bụng · tán hàn", "Lát gừng cay ấm – “vị thuốc” trong mọi căn bếp Việt. Theo quan niệm phương Đông, gừng ôn trung, tán hàn, làm ấm bụng, ấm tay chân trong ngày se lạnh."),
+  "mam-xoi": ("Bổ Can Thận · dưỡng âm", "Quả mâm xôi đỏ mọng của núi rừng. Phương Đông dùng mâm xôi để bổ Can Thận, dưỡng âm – một vị dịu dàng cho sức khỏe nữ giới."),
+  "tao-do": ("Bổ huyết · an thần", "Đại táo ngọt thơm – vị “bổ khí huyết” nổi tiếng của phương Đông. Theo quan niệm truyền thống, táo đỏ bổ tỳ, dưỡng huyết, an thần, cho sắc mặt hồng hào, tươi tắn."),
+  "thien-nien-kien": ("Ấm gân cốt · trừ phong thấp", "Thân rễ thơm cay ấm của rừng già. Theo kinh nghiệm dân gian, thiên niên kiện trừ phong thấp, mạnh gân cốt, giữ ấm cơ thể."),
+  "cam-thao": ("Điều hòa các vị · vị ngọt dịu", "Vị “quốc lão” có mặt trong rất nhiều bài thảo mộc phương Đông: điều hòa các vị, cho trà hậu ngọt dịu, êm cổ."),
+  "la-oi": ("Kiện tỳ · làm se · nhẹ bụng", "Búp ổi non – bài thuốc dân gian mà nhà nào cũng biết. Theo kinh nghiệm dân gian, lá ổi kiện tỳ, làm se, dùng khi đầy bụng, ăn uống không tiêu."),
+  "la-sen": ("Thanh nhiệt · giải thử", "Lá sen hương mát của đầm sen Việt. Phương Đông dùng lá sen để thanh nhiệt, giải thử, làm dịu cái nóng bức và cảm giác ngán dầu mỡ."),
+  "gao-lut": ("Ấm tỳ vị · thơm bùi", "Gạo lứt rang vàng cho nước trà thơm bùi như cơm mới. Theo quan niệm phương Đông, gạo lứt rang ấm tỳ vị, giữ cho bụng êm sau bữa ăn."),
+  "tia-to": ("Hành khí · tán hàn", "Lá tía tô tím – vị rau thơm mà cũng là vị thảo mộc quen của chị em. Theo quan niệm phương Đông, tía tô hành khí, tán hàn, cho người nhẹ nhõm, thoáng đãng."),
+  "hoa-hong": ("Hành khí giải uất · tươi tắn", "Nụ hồng thơm ngát. Phương Đông dùng hoa hồng để hành khí, giải uất, hoạt huyết – giúp lòng nhẹ nhõm, nét mặt tươi tắn hơn."),
+  "ky-tu": ("Bổ Can Thận · sáng mắt · dưỡng nhan", "Hạt kỷ tử đỏ mọng – bí quyết “trú nhan” của các mỹ nhân phương Đông. Theo quan niệm truyền thống, kỷ tử bổ Can Thận, sáng mắt, giữ nét thanh xuân."),
+  "dong-trung-ha-thao": ("Bồi bổ Phế Thận", "Vị quý hiếm của vùng núi cao. Theo quan niệm truyền thống phương Đông, đông trùng hạ thảo bồi bổ Phế, Thận, giúp cơ thể khỏe khoắn."),
+  "hoa-nhai": ("Lý khí · hương thư thái", "Hương nhài thanh khiết, ngọt dịu. Phương Đông dùng hoa nhài để lý khí, khai uất – mùi hương khiến lòng dịu lại, đầu óc thư thái."),
+}
+
+# Khối "Công dụng nổi bật" mỗi sản phẩm: nói về BỘ THẢO MỘC trong công thức (không gán công dụng cho trà).
+POWER = {
+  "ca-gai-diep-ha-chau": ("Bộ ba thảo mộc “thanh nhiệt – giải độc” nổi tiếng nhất của người Việt", [
+      ("ca-gai-leo", "40% cà gai leo làm chủ lực", "Vị thảo mộc Nam gắn với người hay bia rượu, tiếp khách – dân gian dùng để thanh nhiệt, giải độc, mát gan."),
+      ("diep-ha-chau", "15% diệp hạ châu – vị “làm mát” kinh điển", "Theo quan niệm phương Đông: thanh can, tiêu độc, lợi tiểu – quen dùng khi nóng trong, mụn nhọt."),
+      ("xa-den", "Xạ đen, an xoa, giảo cổ lam tiếp sức", "Ba vị cùng nhóm thanh nhiệt, tiêu độc, phối hài hòa để nước trà thanh, mát, dễ uống mỗi ngày."),
+      ("co-ngot", "Hậu ngọt tự nhiên, không đường", "Cỏ ngọt điều vị đắng – uống thay nước lọc cả ngày mà không lo đường, không caffeine.")]),
+  "nam-vuong": ("Bốn “bảo vật” núi rừng cho phong độ người đàn ông", [
+      ("ba-kich", "Ba kích tím – vị kinh điển của phái mạnh", "Theo thảo mộc truyền thống: bổ Thận dương, mạnh gân cốt, vững lưng gối, bớt mỏi mệt."),
+      ("nhuc-thung-dung", "Nhục thung dung – “sâm của sa mạc”", "Vị quý trong các bài bồi bổ của phương Đông, ôn bổ Thận dương, nuôi dưỡng sức lực từ gốc."),
+      ("mu-tun", "Mú từn & nấm ngọc cẩu – báu vật Tây Bắc", "Bà con vùng cao truyền tai nhau để bồi bổ sinh lực, mạnh gân cốt, giữ cơ thể ấm áp, vững vàng."),
+      ("kim-tien-thao", "Kim tiền thảo & dứa dại cân bằng", "Hai vị lợi tiểu, thanh nhiệt giúp công thức ôn bổ mà không nóng, uống đều đặn mỗi ngày.")]),
+  "xau-ho-tim-tam-sen": ("Năm vị thảo mộc Việt quen dùng cho những đêm khó ngủ", [
+      ("xau-ho-tim", "30% xấu hổ tím làm chủ", "Theo kinh nghiệm dân gian, lá xấu hổ được dùng cho người khó ngủ, ngủ chập chờn, hay trằn trọc."),
+      ("tam-sen", "10% tâm sen – tinh túy đầm sen", "Phương Đông dùng tâm sen để thanh tâm, an thần cho những đêm lòng còn nhiều suy nghĩ."),
+      ("lac-tien", "Lạc tiên & đinh lăng nâng đỡ", "Lạc tiên – vị an thần dịu nhẹ của vườn quê; đinh lăng – “nhân sâm người nghèo”, giúp ăn ngon ngủ tốt."),
+      ("hoa-cuc-vang", "Hoa cúc vàng dịu đầu óc", "Hương cúc thanh nhiệt, giúp tâm trí lắng xuống sau một ngày dài – không caffeine, uống buổi tối thật yên tâm.")]),
+  "ngay-dau-ve": ("Tám vị thảo mộc ấm áp – “bạn thân” của phụ nữ những ngày ấy", [
+      ("ich-mau", "Ích mẫu – vị quý của người mẹ", "Y học truyền thống dùng ích mẫu để hoạt huyết, điều kinh, cho những ngày ấy nhẹ nhàng hơn."),
+      ("ngai-cuu", "Ngải cứu & gừng làm ấm bụng", "Theo kinh nghiệm dân gian: ôn kinh, tán hàn, ấm bụng dưới, ấm tay chân khi trời trở lạnh."),
+      ("co-mau", "Cỏ máu & táo đỏ dưỡng huyết", "Hai vị bổ huyết quen thuộc của phương Đông, giúp sắc mặt hồng hào, cơ thể bớt uể oải."),
+      ("mam-xoi", "Mâm xôi, thiên niên kiện, cam thảo", "Bổ Can Thận, ấm gân cốt và điều hòa vị – tách trà ấm, thơm, hậu ngọt dịu.")]),
+  "la-oi-mix-la-sen": ("Búp ổi, lá sen – bài thảo mộc “nhẹ bụng” của mọi nhà Việt", [
+      ("la-oi", "50% búp ổi non làm chủ", "Theo kinh nghiệm dân gian, lá ổi kiện tỳ, làm se – dùng khi đầy bụng, ăn uống khó tiêu."),
+      ("la-sen", "20% lá sen thơm mát", "Phương Đông dùng lá sen để thanh nhiệt, giải thử, làm dịu cảm giác ngán dầu mỡ sau bữa tiệc."),
+      ("gao-lut", "Gạo lứt rang thơm bùi", "Ấm tỳ vị, cho nước trà thơm như cơm mới – uống ngay sau bữa ăn thật dễ chịu."),
+      ("giao-co-lam", "Giảo cổ lam & cỏ ngọt", "“Cỏ trường thọ” thanh nhiệt, bồi bổ; cỏ ngọt cho hậu ngọt tự nhiên, không thêm đường.")]),
+  "duong-tam-an": ("Bốn vị thảo mộc dịu dàng cho tâm trí được nghỉ ngơi", [
+      ("lac-tien", "Lạc tiên – vị an thần của vườn quê", "Dân gian nấu lạc tiên cho người hay hồi hộp, bồn chồn, khó ngủ – dịu nhẹ, lành tính."),
+      ("tam-sen", "Tâm sen thanh tâm", "Theo quan niệm phương Đông, tâm sen thanh tâm hỏa, an thần, giúp lòng lắng lại."),
+      ("dinh-lang", "Đinh lăng – “nhân sâm người nghèo”", "Bồi bổ, giúp ăn ngon ngủ tốt, minh mẫn, dẻo dai cho người làm việc trí óc."),
+      ("hoa-cuc", "Hoa cúc thư giãn", "Hương cúc dịu dàng – “liều thư giãn” quen thuộc của người Á Đông sau một ngày căng thẳng.")]),
+  "duong-nhan": ("Chín vị hoa và thảo mộc – bí quyết “dưỡng nhan” của phụ nữ phương Đông", [
+      ("hoa-hong", "Hoa hồng & hoa nhài – hương của sự tươi tắn", "Phương Đông dùng hai loài hoa này để hành khí, giải uất, giúp lòng nhẹ nhõm, nét mặt rạng rỡ."),
+      ("ky-tu", "Kỷ tử – bí quyết “trú nhan”", "Theo quan niệm truyền thống: bổ Can Thận, sáng mắt, giữ nét thanh xuân."),
+      ("tao-do", "Táo đỏ dưỡng huyết", "Vị bổ khí huyết nổi tiếng – nền tảng của sắc mặt hồng hào theo quan niệm phương Đông."),
+      ("la-sen", "Lá sen, tía tô, hoa cúc thanh mát", "Thanh nhiệt, hành khí, cho nước trà thơm hương hoa, dịu ngọt mà không thêm đường.")]),
 }

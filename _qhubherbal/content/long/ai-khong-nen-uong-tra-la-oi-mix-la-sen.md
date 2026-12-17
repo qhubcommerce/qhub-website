@@ -142,7 +142,7 @@ Nếu bạn không thuộc các nhóm trên, hoặc đã hỏi bác sĩ và đư
 
 [**Trà Lá Ổi Mix Lá Sen**](/san-pham/la-oi-mix-la-sen/) của QHUB HERBAL là trà thảo mộc túi lọc, thực phẩm thông thường đã tự công bố, sản xuất bởi CÔNG TY TNHH QHUB COMMERCE. Thành phần đúng nhãn: lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Trà không có lá trà nên không chứa caffeine, không thêm đường.
 
-Về hương vị, nước trà màu vàng nâu, vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo rang ấm và hậu ngọt nhẹ từ cỏ ngọt. Đây là một thức uống không đường thay cho trà đá pha đường hay nước ngọt sau bữa ăn, không phải sản phẩm dành cho mục đích sức khỏe nào. Hộp 30 gói × 3 g, giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị.
+Về hương vị, nước trà màu vàng nâu, vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo rang ấm và hậu ngọt nhẹ từ cỏ ngọt. Đây là một thức uống không đường thay cho trà đá pha đường hay nước ngọt sau bữa ăn, không phải sản phẩm dành cho mục đích sức khỏe nào. Hộp 30 gói × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:la-oi-mix-la-sen]]
 

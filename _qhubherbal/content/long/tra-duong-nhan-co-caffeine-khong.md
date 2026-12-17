@@ -146,7 +146,7 @@ Bỏ caffeine buổi tối là bước đơn giản, nhưng hãy đi khám nếu
 
 **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, kỷ tử** là Quân; **táo đỏ, đông trùng hạ thảo** (*Cordyceps militaris* nuôi trồng) là Thần; **hoa nhài, tía tô, lá sen, hoa cúc** là Tá; **cỏ ngọt** là Sứ. Nước trà màu hổ phách nhạt, hương hồng và nhài lên trước, hậu vị ngọt dịu. Trà không thêm đường, không có lá trà nên không chứa caffeine – một thức uống hương hoa cho khoảng nghỉ cuối ngày, thay cho ly trà sữa. Trà không có tác dụng giúp ngủ ngon; đó chỉ là một nghi thức nhỏ, dễ chịu.
 
-Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

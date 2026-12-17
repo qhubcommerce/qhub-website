@@ -149,7 +149,7 @@ Nếu bạn quen tay với một ly gì đó buổi tối khi còn ngồi trư�
 
 Cách dùng gợi ý cho người làm việc muộn: pha 1 túi với 150–200 ml nước sôi, hãm 5–7 phút, uống khi trà còn ấm. Hãy coi khoảng thời gian chờ trà nguội bớt là tín hiệu để đứng dậy, rời màn hình, nhìn ra xa và thở chậm vài nhịp – rồi viết ghi chú bàn giao và đi về. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

@@ -147,7 +147,7 @@ Nhiều doanh nghiệp có chương trình hỗ trợ nhân viên (EAP) hoặc l
 
 Trong lịch mới, chị Thư giữ một điểm neo lúc 3 giờ chiều: năm phút rời màn hình, đứng bên cửa sổ, thở chậm, cầm một tách nước ấm. Nếu bạn muốn khoảng lặng ấy có một thức uống không caffeine, **Trà Dưỡng Tâm An** của QHUB HERBAL là một lựa chọn: trà thảo mộc túi lọc gồm bốn vị lạc tiên (Quân), tâm sen (Thần), đinh lăng (Tá) và hoa cúc vàng (Sứ), không caffeine, không thêm đường. Hương vị: hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen – thanh mà không gắt. Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường được dùng để dưỡng tâm, thanh tâm; đó là công năng truyền thống của từng vị thảo mộc, không phải tuyên bố về tác dụng của trà. Pha 1 gói với khoảng 200 ml nước sôi, đậy nắp 5–7 phút – vừa đủ thời gian cho một bài thở chậm. Xem thông tin tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

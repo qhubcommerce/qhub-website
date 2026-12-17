@@ -156,7 +156,7 @@ Hộp trà Trâm tìm thấy trong tủ chiều hôm ấy là Trà Dưỡng Nhan
 
 Đây là thực phẩm thông thường đã tự công bố, một thức uống hương hoa cho những phút thư thả và thói quen tự chăm sóc, không phải thuốc. Vì không có caffeine, trà có thể pha vào buổi chiều mà không lo cảm giác bồn chồn như trà xanh đặc hay cà phê. Cách pha: một túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút; một ấm nhỏ có thể pha 2 túi với khoảng 400 ml nước. Xem thêm tại trang [Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

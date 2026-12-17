@@ -74,7 +74,7 @@ cat: san-pham
 products: nam-vuong
 - Một hộp Trà Nam Vương dùng được bao lâu? :: Hộp 30 túi, uống 1 túi/ngày dùng được khoảng 1 tháng.
 +++
-**Trà Nam Vương** của QHUB HERBAL có giá **105.000đ/hộp** (giá niêm yết 140.000đ).
+**Trà Nam Vương** của QHUB HERBAL có giá **99.000đ/hộp** (giá niêm yết 140.000đ).
 
 ## Quy cách
 
@@ -84,8 +84,8 @@ products: nam-vuong
 
 ## Chi phí mỗi ngày
 
-- 105.000đ ÷ 30 túi = **3.500đ/túi**.
-- Uống 1 túi/ngày ≈ **105.000đ/tháng**.
+- 99.000đ ÷ 30 túi = **3.300đ/túi**.
+- Uống 1 túi/ngày ≈ **99.000đ/tháng**.
 
 So với một bình rượu thuốc hay một liệu trình sắc thuốc, đây là cách tiện và tiết kiệm để duy trì thói quen.
 

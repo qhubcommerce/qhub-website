@@ -160,7 +160,7 @@ Khi bắt đầu giảm bớt cân, nhiều người gặp khó nhất ở đồ
 
 Cần nói rõ: Trà Cà Gai – Diệp Hạ Châu là thực phẩm thông thường đã tự công bố, không phải thuốc, không giúp giảm mỡ gan, không có tác dụng hạ men gan hay làm thay đổi kết quả xét nghiệm. Điều thay đổi lá gan là việc bạn giảm 5–10% cân nặng, bỏ rượu bia, vận động và đi khám đúng hẹn; tách trà chỉ là một đồ uống không đường thay cho ly nước ngọt trong hành trình ấy. Xem thành phần chi tiết tại [trang sản phẩm Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

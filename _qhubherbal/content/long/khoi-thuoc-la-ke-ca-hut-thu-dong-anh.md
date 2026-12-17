@@ -143,7 +143,7 @@ Công thức gồm 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, 
 
 Cần nói rõ: **Trà Dưỡng Nhan không có tác dụng gì lên làn da, không làm giảm tác hại của khói thuốc và không thay được việc bỏ thuốc.** Tên "Dưỡng Nhan" là tên dòng sản phẩm, không phải lời hứa về da. Đây đơn giản là một thức uống hương hoa cho thói quen tự chăm sóc.
 
-Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:duong-nhan]]
 

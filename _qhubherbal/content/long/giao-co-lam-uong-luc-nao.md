@@ -125,7 +125,7 @@ Giảo cổ lam **có mặt như một thành phần** trong công thức Trà L
 
 Trà dạng túi lọc 3 g, không thêm đường, không có lá chè nên không caffeine. Thời điểm uống gợi ý là sau bữa ăn 15–30 phút, 1–2 túi mỗi ngày, mỗi túi hãm với khoảng 200 ml nước sôi trong 5 phút. Trà Lá Ổi Mix Lá Sen là thức uống, không phải là thuốc và không thay được thuốc bác sĩ đã kê.
 
-Mỗi hộp 30 gói, giá niêm yết 140.000đ, giá bán 105.000đ, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh; **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

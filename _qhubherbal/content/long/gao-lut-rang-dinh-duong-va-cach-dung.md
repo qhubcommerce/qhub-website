@@ -149,7 +149,7 @@ Sách *Hoàng Đế Nội Kinh* viết: **"Ngũ cốc vi dưỡng, ngũ quả vi
 
 Gạo lứt rang **có trong công thức** **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL, cùng **lá ổi 50% (Quân), lá sen 20% (Thần), giảo cổ lam và gạo lứt rang (Tá), cỏ ngọt (Sứ)**. Ở đây gạo lứt rang đóng vai trò hương vị: mùi thơm bùi của ngũ cốc rang làm tròn vị chát của lá ổi, vị đắng nhẹ của lá sen và giảo cổ lam. Trà là thức uống thanh mát sau bữa ăn, không thêm đường, không caffeine, hộp 30 túi lọc × 3 g, tiện hơn việc tự rang và hãm mỗi ngày.
 
-Cần nói rõ: lượng gạo lứt rang trong một túi trà rất nhỏ và bạn chỉ uống phần nước hãm, nên **một tách trà không cung cấp chất xơ, magie hay vitamin B1 như khi ăn cơm gạo lứt**. Nếu bạn muốn hưởng giá trị dinh dưỡng của gạo lứt, hãy đưa nó vào bữa cơm; còn tách trà là thức uống thay cho nước ngọt, trà sữa. Cách pha: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút. Giá bán 105.000đ/hộp (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, miễn phí giao hàng toàn quốc.
+Cần nói rõ: lượng gạo lứt rang trong một túi trà rất nhỏ và bạn chỉ uống phần nước hãm, nên **một tách trà không cung cấp chất xơ, magie hay vitamin B1 như khi ăn cơm gạo lứt**. Nếu bạn muốn hưởng giá trị dinh dưỡng của gạo lứt, hãy đưa nó vào bữa cơm; còn tách trà là thức uống thay cho nước ngọt, trà sữa. Cách pha: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút. Giá bán 99.000đ/hộp (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, miễn phí giao hàng toàn quốc.
 
 [[buy:la-oi-mix-la-sen]]
 

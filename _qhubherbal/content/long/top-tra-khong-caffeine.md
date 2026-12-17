@@ -187,7 +187,7 @@ Nếu muốn một tách trà thảo mộc phối sẵn, không phải tự cân
 
 [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**; vị chát nhẹ, thơm mùi gạo rang, là thức uống thanh mát sau bữa ăn. Trà cũng không có lá chè nên không caffeine.
 
-Cả hai là thực phẩm thông thường đã tự công bố, hộp 30 túi lọc × 3 g; pha 1 túi với 200 ml nước sôi, ủ 5 phút. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cả hai là thực phẩm thông thường đã tự công bố, hộp 30 túi lọc × 3 g; pha 1 túi với 200 ml nước sôi, ủ 5 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

@@ -168,7 +168,7 @@ Chia túi lớn thành nhiều lọ nhỏ kín, có gói hút ẩm thực phẩm
 
 Nếu bạn ngại tự chọn, tự cân và bảo quản nụ hồng, **Trà Dưỡng Nhan** của QHUB HERBAL là một lựa chọn túi lọc có sẵn hoa hồng – vị Quân cùng kỷ tử. Công thức đúng theo nhãn gồm 9 vị: **hoa hồng, kỷ tử** (Quân); **táo đỏ, đông trùng hạ thảo** – loại *Cordyceps militaris* nuôi trồng (Thần); **hoa nhài, tía tô, lá sen, hoa cúc** (Tá); **cỏ ngọt** (Sứ). Bạn có thể đọc thêm về cách hoa hồng thường được phối với táo đỏ, kỷ tử trong bài [Táo đỏ, kỷ tử, hoa hồng](/kien-thuc/tao-do-ky-tu-hoa-hong/).
 
-Trà không thêm đường, không có lá chè nên không chứa caffeine; hộp 30 túi lọc × 3 g, mỗi túi pha với khoảng 200 ml nước vừa sôi, đậy nắp 5 phút. Đây là một thức uống hương hoa cho khoảng nghỉ buổi chiều, thay cho ly trà sữa – không phải sản phẩm chăm sóc da, không làm trắng hay đẹp da và không thay thế thuốc. Giá bán 105.000đ/hộp; trên website qhubherbal.com đang có chương trình mua 2 tặng 1 (được chọn hộp tặng khác vị).
+Trà không thêm đường, không có lá chè nên không chứa caffeine; hộp 30 túi lọc × 3 g, mỗi túi pha với khoảng 200 ml nước vừa sôi, đậy nắp 5 phút. Đây là một thức uống hương hoa cho khoảng nghỉ buổi chiều, thay cho ly trà sữa – không phải sản phẩm chăm sóc da, không làm trắng hay đẹp da và không thay thế thuốc. Giá bán 99.000đ/hộp; trên website qhubherbal.com đang có chương trình mua 2 tặng 1 (được chọn hộp tặng khác vị).
 
 [[buy:duong-nhan]]
 

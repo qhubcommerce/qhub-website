@@ -144,7 +144,7 @@ Trở lại Hà Nội, Nam không có vườn, nhưng vẫn nhớ vị đắng n
 
 Nếu bạn cũng ở xa quê và muốn có một tách thảo mộc với những vị quen thuộc ấy, **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL là một lựa chọn tiện lợi. Công thức gồm cà gai leo 40% và diệp hạ châu 15%, cùng xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Theo quan niệm phương Đông, cà gai leo tính ấm nhẹ, diệp hạ châu tính mát – hai vị thường được dân gian dùng cùng nhau. Nước trà có vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; không caffeine, không thêm đường. Dược liệu đã được sơ chế, đóng túi lọc 3 g, nên bạn không phải tự nhận diện cây, rửa, phơi như khi tự hái. Pha 1 túi với khoảng 200 ml nước sôi, ủ 5–7 phút; mỗi ngày 1–2 túi là vừa.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được mua 2 tặng 1 và có thể chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được mua 2 tặng 1 và có thể chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

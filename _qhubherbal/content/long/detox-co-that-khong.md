@@ -154,7 +154,7 @@ Cần nói thẳng: Trà Dưỡng Nhan không phải "trà detox". Trà không c
 
 [Trà Dưỡng Nhan](/san-pham/duong-nhan/) gồm 9 vị đúng như nhãn: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt. Công thức phối theo Quân – Thần – Tá – Sứ: hoa hồng, kỷ tử làm Quân; táo đỏ, đông trùng hạ thảo làm Thần; hoa nhài, tía tô, lá sen, hoa cúc làm Tá; cỏ ngọt làm Sứ cho vị ngọt nhẹ. Hương hoa hồng, hoa nhài hòa với vị ngọt dịu của táo đỏ, kỷ tử, hợp với một khoảng nghỉ buổi chiều.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website được ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website được ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-nhan]]
 

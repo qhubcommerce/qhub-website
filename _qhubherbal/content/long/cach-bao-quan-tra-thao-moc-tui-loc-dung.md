@@ -154,7 +154,7 @@ Với chị Mai, mặt hàng được khách hỏi nhiều mùa cuối năm là 
 
 **Lưu ý:** không dùng cho trẻ em, phụ nữ có thai hoặc cho con bú. Người có bệnh thận, bệnh mạn tính hoặc đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng. Ngưng dùng nếu thấy biểu hiện bất thường.
 
-**Giá và ưu đãi:** 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Đơn số lượng lớn, đơn đại lý vui lòng gọi hoặc nhắn Zalo 0941 255 055 để được tư vấn và báo giá riêng.
+**Giá và ưu đãi:** 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Đơn số lượng lớn, đơn đại lý vui lòng gọi hoặc nhắn Zalo 0941 255 055 để được tư vấn và báo giá riêng.
 
 [[buy:nam-vuong]]
 

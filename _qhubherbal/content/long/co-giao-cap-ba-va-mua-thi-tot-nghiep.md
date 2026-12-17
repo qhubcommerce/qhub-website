@@ -148,7 +148,7 @@ Nếu buổi tối cô vẫn quen pha một ly gì đó khi ngồi vào bàn ch�
 
 Cách pha gợi ý: 1 túi với 150–200 ml nước sôi, hãm 5–7 phút, uống ấm. Một túi lọc nhỏ dễ mang theo trong cặp, có thể pha bằng bình giữ nhiệt ở phòng giáo viên. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, và không thay cho việc nghỉ giọng hay khám tai mũi họng khi cần.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

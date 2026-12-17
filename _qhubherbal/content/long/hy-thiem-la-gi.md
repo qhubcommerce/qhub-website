@@ -121,7 +121,7 @@ Hy thiêm **không có trong công thức Trà Nam Vương**. Nếu bạn cũng 
 
 Theo quan niệm phương Đông, ba kích và nhục thung dung là các vị tính ấm, còn kim tiền thảo, dứa dại tính mát, được phối để hòa vị. Đây là mô tả về từng vị thảo mộc theo kinh nghiệm truyền thống, không phải tuyên bố về tác dụng của trà. Bạn có thể đọc thêm về vị chủ đạo trong bài [ba kích là gì](/kien-thuc/ba-kich-la-gi/).
 
-Hộp 30 túi lọc × 3 g, pha với nước sôi vài phút là có một tách trà ấm, vị ngọt nhẹ, không cần thêm đường. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng, và không thay cho việc khám, dùng thuốc theo bác sĩ. Giá bán 105.000đ/hộp; đặt tại website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
+Hộp 30 túi lọc × 3 g, pha với nước sôi vài phút là có một tách trà ấm, vị ngọt nhẹ, không cần thêm đường. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng, và không thay cho việc khám, dùng thuốc theo bác sĩ. Giá bán 99.000đ/hộp; đặt tại website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:nam-vuong]]
 

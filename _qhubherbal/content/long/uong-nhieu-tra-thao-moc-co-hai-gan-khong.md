@@ -148,7 +148,7 @@ Nhiều người tìm đến bài này vì đang uống hoặc định uống **
 
 Nước trà màu vàng nâu, mùi cây cỏ khô, vị đắng nhẹ rồi ngọt dịu nhờ cỏ ngọt, không thêm đường, không caffeine. Cách pha: một gói với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Đúng như tinh thần của bài, hãy uống **điều độ**: một đến hai gói mỗi ngày, uống ấm sau bữa ăn, không gộp nhiều gói cho đậm, không uống thay nước lọc và không dùng cùng lúc với nhiều sản phẩm thảo mộc khác.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ca-gai-diep-ha-chau]]
 

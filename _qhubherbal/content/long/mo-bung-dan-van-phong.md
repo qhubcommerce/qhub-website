@@ -186,7 +186,7 @@ Trong các thay đổi ở trên, bỏ trà sữa, nước ngọt thường là 
 
 Cần nói rõ: đây là thực phẩm thông thường, một thức uống thay cho đồ uống có đường – không phải sản phẩm kiểm soát cân nặng, không tác động lên mỡ bụng hay vòng eo. Vòng eo chỉ thay đổi nhờ vận động, ăn uống, giấc ngủ và những gì bạn làm theo hướng dẫn của bác sĩ.
 
-Hộp 30 túi lọc 3 g, mỗi túi pha với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc 3 g, mỗi túi pha với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

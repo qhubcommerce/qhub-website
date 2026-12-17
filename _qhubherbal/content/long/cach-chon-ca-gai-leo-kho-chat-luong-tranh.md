@@ -181,7 +181,7 @@ Không phải ai cũng có thời gian soi từng khúc thân, sàng đất, ng�
 
 Mỗi lần pha một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; nước màu hổ phách nhạt, vị đắng nhẹ, hậu ngọt từ cỏ ngọt, không thêm đường, không chứa caffeine. Muốn so sánh kỹ hai cách dùng, bạn có thể đọc bài [trà túi lọc hay cà gai leo khô](/kien-thuc/tra-tui-loc-hay-ca-gai-leo-kho/).
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

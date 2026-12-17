@@ -158,7 +158,7 @@ Cần nói rõ: các nghiên cứu nêu trong bài dùng trà giảo cổ lam đ
 
 Về hương vị, nước trà màu vàng nâu, mùi cây cỏ khô, vị đắng nhẹ rồi ngọt dịu nơi cuống họng, không caffeine. Cách pha: một gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút; uống ấm sau bữa ăn như một thức uống thay nước ngọt, mỗi ngày một đến hai gói là vừa.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ca-gai-diep-ha-chau]]
 

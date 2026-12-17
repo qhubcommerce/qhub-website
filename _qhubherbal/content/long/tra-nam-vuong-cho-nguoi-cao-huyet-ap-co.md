@@ -143,7 +143,7 @@ Trà Nam Vương của QHUB HERBAL là trà thảo mộc túi lọc gồm bảy 
 
 Nước trà màu hổ phách, vị ngọt nhẹ của cỏ ngọt, hậu vị hơi chát của rễ củ. Với nhiều gia đình, một tách trà ấm sau bữa sáng là dịp để con cái ngồi cùng bố mẹ, hỏi han chuyện thuốc men, chuyện sổ huyết áp tuần này. Xem đầy đủ thành phần và cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
 
 [[buy:nam-vuong]]
 

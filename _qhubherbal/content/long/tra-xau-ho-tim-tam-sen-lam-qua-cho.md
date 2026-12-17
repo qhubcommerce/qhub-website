@@ -4,7 +4,7 @@ desc: Mua Trà Xấu Hổ Tím – Tâm Sen làm quà cho bố mẹ dịp Tết 
 - Bố đang uống thuốc huyết áp có nên tặng trà có tâm sen không? :: Nên để bác sĩ của bố xem thành phần trước. Tâm sen chứa alkaloid được nghiên cứu về tác động lên huyết áp, nhịp tim (chủ yếu trên động vật), nên người đang dùng thuốc hạ áp cần thận trọng, nhất là nếu hay choáng khi đứng dậy.
 - Nên giới thiệu hộp trà với bố mẹ thế nào? :: Hãy nói rõ đây là một thức uống ấm không caffeine để thay trà đặc buổi chiều, không phải thuốc. Nhấn mạnh không được bỏ hay giảm thuốc đang dùng để uống trà, và đưa kèm hướng dẫn pha nhạt, giờ uống.
 - Người cao tuổi ngủ ít, dậy sớm có phải mất ngủ không? :: Không hẳn. Theo MedlinePlus, khi về già người ta thường buồn ngủ sớm, dậy sớm và thức giấc nhiều lần hơn trong đêm. Nhưng nếu khó ngủ từ 3 đêm mỗi tuần, kéo dài nhiều tháng và mệt mỏi ban ngày, bố mẹ nên được đưa đi khám.
-- Mua quà Tết trên website QHUB HERBAL có ưu đãi gì? :: Giá bán 105.000đ/hộp (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Trên TikTok Shop và Shopee là mua 3 tặng 1.
+- Mua quà Tết trên website QHUB HERBAL có ưu đãi gì? :: Giá bán 99.000đ/hộp (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Trên TikTok Shop và Shopee là mua 3 tặng 1.
 +++
 Anh Hồ Minh Đức, 34 tuổi, kỹ sư phần mềm ở Thủ Đức, TP.HCM, đã ba cái Tết chỉ về quê Thanh Chương, Nghệ An được đúng bốn ngày. Năm nay anh xin nghỉ từ 27 Tết. Tối thứ Năm nào anh cũng gọi video cho bố mẹ, và mấy tháng gần đây cuộc gọi thường bắt đầu bằng một câu của mẹ: "Mẹ dạo ni ba giờ sáng đã thức, nằm nghe gà gáy tới sáng." Mẹ anh, bà Nguyễn Thị Thoa, 62 tuổi, bán tạp hóa đầu ngõ. Bố anh, ông Hồ Văn Lợi, 66 tuổi, giáo viên cấp hai về hưu, vẫn giữ thói quen chiều nào cũng pha ấm trà xanh đặc ngồi với mấy ông bạn già, và mỗi sáng uống một viên thuốc huyết áp.
 
@@ -163,7 +163,7 @@ Với mất ngủ mạn tính, Hội Bác sĩ Hoa Kỳ (ACP) khuyến nghị li�
 
 **Trà Xấu Hổ Tím – Tâm Sen** là dòng trà buổi tối của QHUB HERBAL, trà thảo mộc túi lọc gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không có lá trà nên không caffeine, không thêm đường. Nước trà vàng nhạt, hương hoa cúc thanh, vị đắng dịu của tâm sen và hậu ngọt tự nhiên – hợp với bố mẹ thích một cốc nước ấm chậm rãi buổi chiều thay ấm trà đặc. Túi lọc 3 g dễ pha, dễ chia lượng nhỏ.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán **105.000đ/hộp**. Khi đặt tại website, bạn được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp) và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng – tiện nếu bạn gửi thẳng về quê cho bố mẹ. Xem chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán **99.000đ/hộp**. Khi đặt tại website, bạn được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp) và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng – tiện nếu bạn gửi thẳng về quê cho bố mẹ. Xem chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
 
 [[buy:xau-ho-tim-tam-sen]]
 

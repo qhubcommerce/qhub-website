@@ -138,7 +138,7 @@ Khi đã có kế hoạch cùng bác sĩ, phần còn lại là những thói qu
 
 **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là trà túi lọc gồm **xấu hổ tím 30%, tâm sen 10%**, cùng lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không chứa caffeine, không thêm đường. Nước trà có hương hoa cúc thanh nhẹ, vị đắng dịu của tâm sen và hậu ngọt từ cỏ ngọt. Theo quan niệm phương Đông, xấu hổ tím, tâm sen và lạc tiên là những vị người xưa quen dùng với ý thanh tâm – đó là kinh nghiệm truyền thống về từng vị, không phải tác dụng của sản phẩm. Trà không phải thuốc ngủ, không giúp ngủ ngon và không thay thế thuốc bác sĩ đã kê.
 
-Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút, uống trước giờ ngủ 2–3 tiếng. Hộp 30 gói × 3 g, là thực phẩm thông thường đã tự công bố. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút, uống trước giờ ngủ 2–3 tiếng. Hộp 30 gói × 3 g, là thực phẩm thông thường đã tự công bố. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

@@ -10,7 +10,7 @@
       <p class="eyebrow">Góc kiến thức QHUB HERBAL</p>
       <h1>{{ h1 }}{% if page > 1 %} – trang {{ page }}{% endif %}</h1>
       <p>{{ intro }}</p>
-      {% if prod %}<p><a class="btn btn--sm" href="/san-pham/{{ prod.slug }}/">Xem {{ prod.name }}</a> <a class="btn btn--sm btn--ghost" href="#dat-hang" data-order="{{ prod.slug }}">Đặt mua · 105.000đ</a></p>{% endif %}
+      {% if prod %}<p><a class="btn btn--sm" href="/san-pham/{{ prod.slug }}/">Xem {{ prod.name }}</a> <a class="btn btn--sm btn--ghost" href="#dat-hang" data-order="{{ prod.slug }}">Đặt mua · {{ '{:,}'.format(site.price_sale).replace(',', '.') }}đ</a></p>{% endif %}
     </div>
     <nav class="chips" aria-label="Chủ đề">
       <a class="chip{% if cur == 'all' %} is-on{% endif %}" href="/kien-thuc/">Tất cả</a>
@@ -23,5 +23,5 @@
     {% if pager %}<nav class="pager" aria-label="Phân trang">{% for n, u in pager %}<a href="{{ u }}"{% if n == page %} aria-current="page" class="is-on"{% endif %}>{{ n }}</a>{% endfor %}</nav>{% endif %}
   </div>
 </section>
-<section id="order-slot" class="order"><span id="dat-hang"></span><div class="wrap" style="text-align:center"><h2>Chọn một hộp trà, gửi một lời thương.</h2><p><a class="btn" href="/san-pham/">Xem &amp; đặt hàng · 105.000đ</a></p></div></section>
+<section id="order-slot" class="order"><span id="dat-hang"></span><div class="wrap" style="text-align:center"><h2>Chọn một hộp trà, gửi một lời thương.</h2><p><a class="btn" href="/san-pham/">Xem &amp; đặt hàng · {{ '{:,}'.format(site.price_sale).replace(',', '.') }}đ</a></p></div></section>
 {% endblock %}

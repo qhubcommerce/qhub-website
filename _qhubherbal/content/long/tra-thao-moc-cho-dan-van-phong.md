@@ -185,7 +185,7 @@ Trong bảng trên, **Trà Dưỡng Tâm An** là dòng hợp với khung 14–1
 
 Đây là một lựa chọn không đường, không caffeine cho giờ giải lao chiều, thay cho ly trà sữa. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá), có thể chọn hộp tặng khác vị để thử dòng trà cho khung giờ khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá), có thể chọn hộp tặng khác vị để thử dòng trà cho khung giờ khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

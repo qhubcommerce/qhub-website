@@ -164,7 +164,7 @@ Giảm trà sữa là thay đổi lối sống, không thay cho kiểm tra sức
 
 Xin nói rõ để tránh hiểu lầm: trà này không phải sản phẩm kiểm soát cân nặng và không "trung hòa" ly trà sữa bạn đã uống. Giá trị của nó đơn giản là **một thức uống có hương vị, không đường**, để đặt vào đúng khung giờ trước đây dành cho trà sữa. Cách pha cho dân văn phòng: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút; hoặc pha 2–3 túi vào bình 600–700 ml, để nguội rồi thêm đá – vừa đúng thể tích một ly size L, có đá lạnh và có cái để "nhâm nhi" như cũ.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; nếu mua trên TikTok Shop hoặc Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; nếu mua trên TikTok Shop hoặc Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

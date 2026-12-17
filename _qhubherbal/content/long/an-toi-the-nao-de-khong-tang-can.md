@@ -143,7 +143,7 @@ Muốn biết tốc độ xuống cân thế nào là an toàn, xem bài [xuốn
 
 Thói quen nhâm nhi sau bữa tối khó bỏ, nhưng có thể thay đổi "món" trong ly. Thay vì lon bia hay ly nước ngọt khi xem tivi, một tách trà thảo mộc ấm, không đường là cách khép lại bữa tối nhẹ nhàng. **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL phối **lá ổi 50% (Quân), lá sen 20% (Thần), giảo cổ lam và gạo lứt rang (Tá), cỏ ngọt (Sứ)**: vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo lứt rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt. Không thêm đường, không có lá chè nên không chứa caffeine – một thức uống thanh mát, uống ấm sau bữa ăn.
 
-Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống ấm sau bữa tối 15–30 phút; nên uống trước giờ ngủ 1–2 tiếng để không phải thức dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống ấm sau bữa tối 15–30 phút; nên uống trước giờ ngủ 1–2 tiếng để không phải thức dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

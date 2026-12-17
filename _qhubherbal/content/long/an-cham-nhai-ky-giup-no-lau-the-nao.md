@@ -162,7 +162,7 @@ Cần nói rõ: trà không làm bạn no lâu hơn và không phải công cụ
 
 **Lưu ý khi dùng:** Lá ổi giàu tanin – **người đang táo bón nên tạm ngưng**. **Phụ nữ có thai, cho con bú, người đang dùng thuốc đái tháo đường hoặc thuốc mỡ máu** nên hỏi ý kiến bác sĩ trước khi dùng. Không dùng thay nước lọc. Trẻ nhỏ nên ưu tiên nước lọc và sữa.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

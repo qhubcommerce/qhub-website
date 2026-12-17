@@ -160,7 +160,7 @@ Trà không thêm đường, không có chất tạo ngọt tổng hợp, không
 
 **Cách pha:** 1 túi với khoảng 200 ml nước vừa sôi, đậy nắp 5 phút rồi nhấc túi ra. Muốn uống lạnh, pha nóng trước rồi để nguội, cất ngăn mát và uống trong ngày; chi tiết trong bài [Trà Dưỡng Nhan uống lạnh được không](/kien-thuc/tra-duong-nhan-uong-lanh-duoc-khong/).
 
-**Thông tin sản phẩm:** hộp 30 túi lọc × 3 g, thực phẩm thông thường, tự công bố số 39/ANH KHOI/2026, mã vạch 8936244311836. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Hộp tặng được chọn khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
+**Thông tin sản phẩm:** hộp 30 túi lọc × 3 g, thực phẩm thông thường, tự công bố số 39/ANH KHOI/2026, mã vạch 8936244311836. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Hộp tặng được chọn khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
 [[buy:duong-nhan]]
 

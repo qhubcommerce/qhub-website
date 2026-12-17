@@ -24,7 +24,7 @@ Cả hai đều là đồ uống ấm, không phải thuốc. Điều có bằng
 | Caffeine | Không | Không |
 | Thời gian chuẩn bị | 10–20 phút nếu nấu gừng tươi | Khoảng 5–7 phút hãm |
 | Nhóm cần thận trọng | Người trào ngược, đau dạ dày, dùng thuốc chống đông, sắp phẫu thuật | Như trà gừng, thêm: phụ nữ có thai, cho con bú, người ra kinh nhiều, người tăng huyết áp hay thiếu kali (vì có cam thảo) |
-| Chi phí mỗi cốc | Thấp, tùy giá gừng theo mùa | Khoảng 2.300–3.500đ/gói tùy ưu đãi |
+| Chi phí mỗi cốc | Thấp, tùy giá gừng theo mùa | Khoảng 2.300–3.300đ/gói tùy ưu đãi |
 
 ## Thành phần: một vị và tám vị
 
@@ -116,8 +116,8 @@ Trà gừng tươi tự nấu gần như luôn rẻ hơn: một củ gừng pha 
 
 | Cách mua | Số tiền | Số gói | Chi phí mỗi gói |
 |---|---|---|---|
-| 1 hộp giá bán | 105.000đ | 30 | Khoảng 3.500đ |
-| Mua 2 tặng 1 tại website | 210.000đ | 90 | Khoảng 2.330đ |
+| 1 hộp giá bán | 99.000đ | 30 | Khoảng 3.300đ |
+| Mua 2 tặng 1 tại website | 198.000đ | 90 | Khoảng 2.330đ |
 
 Chi phí mỗi cốc trà túi lọc cao hơn, đổi lại tám vị đã phối sẵn và không cần thời gian chuẩn bị.
 
@@ -164,7 +164,7 @@ Gợi ý dùng: hãm 1 túi với 150–200 ml nước sôi trong 5–7 phút, u
 
 **Lưu ý an toàn:** không dùng khi mang thai, nghi có thai hoặc cho con bú. Người ra kinh nhiều, người đang dùng thuốc chống đông hoặc chống kết tập tiểu cầu, người tăng huyết áp, bệnh tim, gan, thận hoặc đang dùng thuốc điều trị bệnh mạn tính phải hỏi ý kiến bác sĩ trước khi dùng.
 
-Giá bán 105.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Khi đặt tại website: mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Khi đặt tại website: mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

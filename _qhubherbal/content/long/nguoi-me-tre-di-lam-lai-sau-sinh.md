@@ -167,7 +167,7 @@ Quay lại với chị Hà. Trong giỏ quà đồng nghiệp gửi mừng chị
 
 Nhưng chị đang cho bé Bơ bú mẹ, và trên hộp ghi rõ mẹ cho con bú cần hỏi ý kiến bác sĩ trước khi dùng. Một số vị trong công thức như đông trùng hạ thảo, hoa nhài chưa có đủ dữ liệu an toàn khi cho con bú (chi tiết trong bài [Ai không nên uống Trà Dưỡng Nhan](/kien-thuc/ai-khong-nen-uong-tra-duong-nhan/)). Vì vậy chị không tự ý pha uống. Chị cất hộp trà lên kệ, ghi vào sổ khám để hỏi bác sĩ sản khoa ở lần khám tới; nếu bác sĩ chưa đồng ý, chị để dành đến khi con cai sữa – khi đó, một tách trà hoa ấm, không đường giữa giờ chiều sẽ thay cho ly trà sữa mà chị vẫn hay gọi trước khi mang bầu.
 
-Với người không thuộc nhóm cần thận trọng, Trà Dưỡng Nhan là thức uống hương hoa phối 9 vị theo Quân – Thần – Tá – Sứ (hoa hồng, kỷ tử là Quân). Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Với người không thuộc nhóm cần thận trọng, Trà Dưỡng Nhan là thức uống hương hoa phối 9 vị theo Quân – Thần – Tá – Sứ (hoa hồng, kỷ tử là Quân). Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

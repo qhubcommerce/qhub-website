@@ -159,7 +159,7 @@ Không phải ai cũng có bụi dứa dại sau nhà hay thời gian ngồi can
 
 Vai trò của dứa dại trong công thức chính là vai trò "Tá" mà phần trên đã nói: một vị điều hòa, không phải vị chính, và lượng trong mỗi túi 3 g phối nhiều vị là nhỏ. Nước trà màu hổ phách, vị ngọt ấm của rễ củ núi rừng, chát nhẹ ở cuối; công thức không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Pha một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút là có một tách trà ấm cho buổi sáng hay đầu giờ chiều.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); nếu mua trên TikTok Shop hoặc Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); nếu mua trên TikTok Shop hoặc Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

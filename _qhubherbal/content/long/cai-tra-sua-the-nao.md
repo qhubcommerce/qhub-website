@@ -133,10 +133,10 @@ Giả sử một ly trà sữa có giá khoảng 40.000 đ (con số minh họa,
 | Thói quen | Số ly trà sữa/tháng | Chi phí trà sữa | Đồ uống thay thế | Tổng/tháng |
 |---|---|---|---|---|
 | Trước: 1 ly/ngày | 30 | 1.200.000 đ | 0 | 1.200.000 đ |
-| Sau lộ trình: 1–2 ly/tuần | khoảng 6 | 240.000 đ | 24 túi trà × 3.500 đ = 84.000 đ | 324.000 đ |
+| Sau lộ trình: 1–2 ly/tuần | khoảng 6 | 240.000 đ | 24 túi trà × 3.300 đ = 84.000 đ | 324.000 đ |
 | **Tiết kiệm** | | | | **khoảng 876.000 đ/tháng** |
 
-Một năm, khoản chênh lệch vào khoảng **10,5 triệu đồng** – đủ cho một chuyến du lịch, vài buổi khám răng, hay một khóa học mới. (Giá túi trà tính theo hộp 30 túi giá bán 105.000 đ.)
+Một năm, khoản chênh lệch vào khoảng **10,5 triệu đồng** – đủ cho một chuyến du lịch, vài buổi khám răng, hay một khóa học mới. (Giá túi trà tính theo hộp 30 túi giá bán 99.000 đ.)
 
 ## Uống gì thay trà sữa?
 

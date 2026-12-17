@@ -162,7 +162,7 @@ Hãy khuyến khích người thân đi khám chuyên khoa tâm thần hoặc t�
 
 Trà gồm bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt, phối theo nguyên tắc Quân – Thần – Tá – Sứ. Nước trà màu nâu hổ phách, mùi gỗ và rễ củ, vị ngọt ấm hơi chát. Trà không chứa caffeine, không có cồn, không thêm đường, nên có thể là đồ uống thay cho lon bia buổi tối. Mỗi hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc. Thông tin đầy đủ có tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

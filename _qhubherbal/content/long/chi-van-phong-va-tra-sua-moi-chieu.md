@@ -154,7 +154,7 @@ Nếu bạn đang mang thai, cho con bú hoặc đang dùng thuốc, hãy hỏi 
 
 Xin nói rõ: đây chỉ là **một thức uống có hương vị, không thêm đường**, để đặt vào đúng khung giờ trước đây dành cho trà sữa – không phải sản phẩm kiểm soát cân nặng và không "bù trừ" cho cốc trà sữa đã uống. Cách pha ở văn phòng: hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5 phút; hoặc pha 2–3 túi vào bình 600–700 ml từ sáng, để nguội rồi thêm đá để có một cốc mát mang ra bàn pantry lúc 3 giờ.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

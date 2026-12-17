@@ -142,7 +142,7 @@ Vì bài viết này nói về tương tác, chúng tôi cũng muốn nói thẳ
 
 Dù là thực phẩm, trà vẫn được làm từ các vị thảo mộc có hoạt chất. Trong đó, giảo cổ lam là vị mà một số cơ sở dữ liệu về tương tác thảo dược – thuốc có lưu ý khi dùng cùng thuốc chống đông; còn dữ liệu tương tác của toàn bộ công thức với thuốc tây chưa được nghiên cứu. Vì vậy, **nếu bạn đang dùng thuốc hằng ngày – nhất là thuốc tiểu đường, thuốc huyết áp, thuốc chống đông – hãy hỏi bác sĩ hoặc dược sĩ trước khi uống Trà Cà Gai – Diệp Hạ Châu**, mang theo hộp trà để họ xem thành phần.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop, Shopee là mua 3 tặng 1; mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop, Shopee là mua 3 tặng 1; mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ca-gai-diep-ha-chau]]
 

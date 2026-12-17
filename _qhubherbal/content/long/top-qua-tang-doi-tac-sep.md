@@ -175,7 +175,7 @@ Nếu bạn chọn món số 4 hoặc muốn thêm hộp trà vào giỏ quà, d
 
 [[buy:ca-gai-diep-ha-chau]]
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Đơn số lượng lớn cho công ty, vui lòng gọi hoặc nhắn Zalo 0941 255 055 để được tư vấn; nếu cần hóa đơn ghi thông tin doanh nghiệp, hãy báo khi QHUB gọi xác nhận đơn.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Đơn số lượng lớn cho công ty, vui lòng gọi hoặc nhắn Zalo 0941 255 055 để được tư vấn; nếu cần hóa đơn ghi thông tin doanh nghiệp, hãy báo khi QHUB gọi xác nhận đơn.
 
 **Lưu ý:** không dùng cho trẻ em, phụ nữ có thai hoặc cho con bú, người mẫn cảm với bất kỳ thành phần nào. Người có bệnh gan, bệnh thận, bệnh mạn tính hoặc đang dùng thuốc (huyết áp, tiểu đường, chống đông…) nên hỏi ý kiến bác sĩ trước khi dùng. Diệp hạ châu, giảo cổ lam có tính mát theo quan niệm phương Đông, người hay lạnh bụng nên dùng vừa phải. Ngưng dùng nếu thấy biểu hiện bất thường.
 

@@ -150,7 +150,7 @@ Trong danh sách "nước uống tuần trực" của anh Phong, sau 14 giờ ch
 
 Theo quan niệm phương Đông, tâm sen và lạc tiên là những vị thường được dùng với ý thanh tâm, còn hoa cúc vàng có tính mát. Đó là công năng truyền thống của từng vị thảo mộc, không phải tác dụng của hộp trà. Với anh Phong, một tách trà ấm pha lúc 21 giờ là nghi thức nhỏ đánh dấu "đã bàn giao xong, giờ là thời gian của mình", thay cho lon nước tăng lực ngày trước. Thông tin chi tiết có tại [trang sản phẩm Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; kênh nào cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; kênh nào cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

@@ -177,7 +177,7 @@ Về tính vị từng thành phần, theo quan niệm phương Đông: **lá se
 
 Cách pha một cốc: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút. Một bình 1 lít: 3–4 túi. Mỗi người lớn 1–2 túi mỗi ngày.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

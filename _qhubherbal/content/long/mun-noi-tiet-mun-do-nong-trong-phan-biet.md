@@ -151,7 +151,7 @@ Nếu bạn đang tập bớt trà sữa, nước ngọt – nhóm đồ uống 
 
 **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Nước trà vàng nâu trong, vị đắng nhẹ thanh, hậu ngọt dịu của cỏ ngọt; không thêm đường, không caffeine. Theo quan niệm phương Đông, diệp hạ châu, xạ đen, giảo cổ lam là những vị tính mát; đó là thông tin truyền thống về từng vị thảo mộc. Trà không có tác dụng với mụn trứng cá và không thay được việc chăm sóc da hay khám da liễu – nó chỉ là một thức uống dễ chịu thay cho cốc đồ uống ngọt buổi chiều. Mỗi hộp 30 túi lọc 3 g, mỗi ngày 1–2 túi, pha với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút. Thành phần đầy đủ có tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -183,7 +183,7 @@ Với người đã có chẩn đoán ung thư: hãy tái khám đúng hẹn, v�
 
 Nếu bạn tò mò về hương vị xạ đen mà không muốn mua lá khô trôi nổi, xạ đen có mặt như **một vị trong công thức Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL, bên cạnh cà gai leo 40%, diệp hạ châu 15%, an xoa, giảo cổ lam và cỏ ngọt. Trong tách trà, xạ đen góp phần vào nét chát nhẹ và sắc nâu hổ phách, hòa với vị đắng dịu của cà gai leo và hậu ngọt của cỏ ngọt. Đây là thức uống thảo mộc để thưởng thức hằng ngày, không thay thế thuốc hay bất kỳ phương pháp điều trị nào; các nghiên cứu nhắc trong bài là nghiên cứu về vị thảo mộc, không phải về sản phẩm.
 
-Mỗi hộp 30 gói × 3 g, thành phần in rõ trên bao bì. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút; không cần thêm đường, không có caffeine. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói × 3 g, thành phần in rõ trên bao bì. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút; không cần thêm đường, không có caffeine. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

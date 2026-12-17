@@ -162,7 +162,7 @@ Theo kinh nghiệm dân gian, lá ổi có vị chát, hơi đắng, thường �
 - **Phân loại:** thực phẩm thông thường đã tự công bố (số 46/ANH KHOI/2026); không phải thuốc, không phải thực phẩm chức năng.
 - **Định lượng:** 30 túi lọc × 3 g mỗi hộp (90 g).
 - **Hương vị:** chát nhẹ của lá ổi, thơm lá sen, bùi gạo lứt rang, hậu ngọt dịu từ cỏ ngọt. Pha mỗi túi với khoảng 200 ml nước sôi, hãm 5–7 phút, uống sau bữa ăn.
-- **Giá:** niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh – khoảng 1.167đ mỗi gram. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị. Miễn phí vận chuyển toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+- **Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh – khoảng 1.100đ mỗi gram. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị. Miễn phí vận chuyển toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 Trà Lá Ổi Mix Lá Sen không có tác dụng lên đường huyết, cân nặng hay bất kỳ bệnh nào, và không thay thế thuốc; nó chỉ là một thức uống thảo mộc không đường cho thói quen hằng ngày. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

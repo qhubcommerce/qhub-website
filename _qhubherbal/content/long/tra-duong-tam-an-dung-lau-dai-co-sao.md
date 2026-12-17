@@ -149,7 +149,7 @@ Hướng dẫn thực hành lâm sàng của Hiệp hội Bác sĩ Hoa Kỳ (ACP
 
 Cách dùng lâu dài gợi ý: 1–2 gói mỗi ngày, mỗi gói pha với 150–250 ml nước sôi, hãm 5–7 phút, uống vào buổi chiều muộn hoặc buổi tối khi đã xong việc. Nghỉ 1–2 ngày mỗi tuần nếu bạn uống đều đặn nhiều tháng. Không pha đặc nhiều gói một lúc. Xem thành phần, số tự công bố và cách pha chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá bán 105.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

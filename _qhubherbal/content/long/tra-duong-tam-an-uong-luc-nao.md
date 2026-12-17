@@ -171,7 +171,7 @@ Bác sĩ có thể tìm ra nguyên nhân cụ thể – từ ngưng thở khi ng
 
 Trà Dưỡng Tâm An là trà thảo mộc túi lọc gồm lạc tiên, tâm sen, đinh lăng và hoa cúc, không thêm đường, không caffeine. Mỗi hộp 30 túi × 3 g, đủ khoảng một tháng nếu dùng mỗi ngày một túi. Một tách trà ấm sau bữa tối là nghi thức thư giãn nhẹ nhàng để khép lại một ngày, hoặc là thức uống thay ly cà phê buổi chiều cho người muốn bớt caffeine.
 
-Giá bán 105.000đ/hộp (niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
+Giá bán 99.000đ/hộp (niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

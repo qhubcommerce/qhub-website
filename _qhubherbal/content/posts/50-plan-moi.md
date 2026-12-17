@@ -2373,7 +2373,7 @@ Kinh nghiệm đi bơi, đi du lịch trong kỳ kinh nguyệt.
 +++
 slug: gia-tra-duong-nhan-bao-nhieu
 title: Giá Trà Dưỡng Nhan bao nhiêu? Mua chính hãng ở đâu
-desc: Giá Trà Dưỡng Nhan 105.000đ/hộp 30 gói, mua 2 tặng 1 tại website qhubherbal.com; cách nhận biết hàng chính hãng, kênh mua, giao hàng, đổi trả và thanh toán khi nhận hàng.
+desc: Giá Trà Dưỡng Nhan 99.000đ/hộp 30 gói, mua 2 tặng 1 tại website qhubherbal.com; cách nhận biết hàng chính hãng, kênh mua, giao hàng, đổi trả và thanh toán khi nhận hàng.
 cat: san-pham
 date: 2026-12-01
 products: duong-nhan

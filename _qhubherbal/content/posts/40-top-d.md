@@ -174,7 +174,7 @@ cat: top
 products: ca-gai-diep-ha-chau,nam-vuong,xau-ho-tim-tam-sen,ngay-dau-ve,la-oi-mix-la-sen,duong-tam-an
 - QHUB HERBAL là thương hiệu của công ty nào? :: Thương hiệu của CÔNG TY TNHH QHUB COMMERCE (MST 5400570349), Khu Vai, xã An Nghĩa, tỉnh Phú Thọ.
 - Trà QHUB HERBAL sản xuất ở đâu? :: Tại nhà máy Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi, đạt chứng nhận ISO 22000:2018.
-- Giá trà QHUB HERBAL bao nhiêu? :: Giá ưu đãi 105.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ).
+- Giá trà QHUB HERBAL bao nhiêu? :: Giá ưu đãi 99.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ).
 +++
 Bài viết này do QHUB HERBAL viết, trình bày các **dữ kiện có thể kiểm chứng** để bạn tự đánh giá – không có xếp hạng hay đánh giá do chúng tôi tự đặt ra.
 
@@ -184,7 +184,7 @@ Bài viết này do QHUB HERBAL viết, trình bày các **dữ kiện có thể
 - **Nhà máy sản xuất**: Anh Khôi – chứng nhận ISO 22000:2018 (GL 0561/2025-FSMS, GLOBALCERT), phạm vi sản xuất trà túi lọc.
 - **Pháp lý**: mỗi sản phẩm có số tự công bố và mã vạch GS1 riêng.
 - **Quy cách**: hộp 30 túi lọc × 3 g, không đường, không caffeine.
-- **Giá**: 105.000đ/hộp.
+- **Giá**: 99.000đ/hộp.
 
 ## 6 dòng trà
 
@@ -199,7 +199,7 @@ Bài viết này do QHUB HERBAL viết, trình bày các **dữ kiện có thể
 
 ## Điểm mạnh
 
-Công thức theo Quân – Thần – Tá – Sứ, ghi tỷ lệ vị chủ đạo, không đường, giá mỗi túi khoảng 3.500đ.
+Công thức theo Quân – Thần – Tá – Sứ, ghi tỷ lệ vị chủ đạo, không đường, giá mỗi túi khoảng 3.300đ.
 
 ## Giới hạn – nói thật
 
@@ -228,7 +228,7 @@ products: ca-gai-diep-ha-chau,nam-vuong,xau-ho-tim-tam-sen,ngay-dau-ve,la-oi-mix
 | Lá Ổi Mix Lá Sen | Lá ổi 50%, lá sen 20% | Thanh, thơm gạo rang | Sau ăn | Táo bón |
 | Dưỡng Tâm An | Lạc tiên, tâm sen, hoa cúc | Thanh dịu | Chiều | Dị ứng họ Cúc |
 
-Tất cả: 30 túi × 3 g, không đường, không caffeine, 105.000đ/hộp.
+Tất cả: 30 túi × 3 g, không đường, không caffeine, 99.000đ/hộp.
 
 [[buy:ca-gai-diep-ha-chau]]
 

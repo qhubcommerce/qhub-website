@@ -132,7 +132,7 @@ Theo kinh nghiệm thảo mộc truyền thống, cỏ ngọt có vị ngọt, t
 
 **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt. Trong công thức, cỏ ngọt giữ vai Sứ, tạo hậu ngọt nhẹ để vị chát của lá ổi, vị đắng nhẹ của lá sen, giảo cổ lam dịu lại; trà **không thêm đường**, không có lá chè nên không chứa caffeine. Nước trà vàng nâu trong, thơm bùi gạo lứt rang, thoảng hương lá sen, chát nhẹ, hậu ngọt dịu. Cỏ ngọt cũng có mặt trong một số trà QHUB khác như Trà Cà Gai – Diệp Hạ Châu, Trà Nam Vương, Trà Xấu Hổ Tím – Tâm Sen và Trà Dưỡng Nhan. Bạn có thể tìm hiểu thêm về vị chính trong bài [lá ổi có tác dụng gì](/kien-thuc/la-oi-co-tac-dung-gi/) hoặc xem [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Mỗi hộp 30 túi lọc 3 g; mỗi ngày 1–2 túi, pha với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút, uống ấm sau bữa ăn. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 túi lọc 3 g; mỗi ngày 1–2 túi, pha với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút, uống ấm sau bữa ăn. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

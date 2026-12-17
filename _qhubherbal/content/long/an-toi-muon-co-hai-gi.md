@@ -172,7 +172,7 @@ Với nhiều người làm việc muộn, ly bia hay chai nước ngọt sau b�
 
 **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL phối theo nguyên tắc Quân – Thần – Tá – Sứ: **lá ổi 50% (Quân), lá sen 20% (Thần), giảo cổ lam và gạo lứt rang (Tá), cỏ ngọt (Sứ)**. Nước trà có vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo lứt rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt. Trà không thêm đường, không có lá chè nên không chứa caffeine – một thức uống thanh mát sau bữa ăn. Theo kinh nghiệm dân gian, lá sen được xem là vị có tính mát, còn gạo lứt rang thường được rang lên để nấu nước uống thơm, dễ uống trong bữa cơm gia đình; đây là mô tả về từng vị theo quan niệm truyền thống, không phải công dụng của sản phẩm.
 
-Cách dùng gợi ý: 1 gói 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa tối 15–30 phút. Nên uống trước giờ ngủ ít nhất 1 tiếng để hạn chế dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói. Khi đặt tại website qhubherbal.com, bạn được mua 2 tặng 1 và được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1.
+Cách dùng gợi ý: 1 gói 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa tối 15–30 phút. Nên uống trước giờ ngủ ít nhất 1 tiếng để hạn chế dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói. Khi đặt tại website qhubherbal.com, bạn được mua 2 tặng 1 và được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

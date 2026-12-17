@@ -151,7 +151,7 @@ Nhiều người mới tập thấy dễ duy trì hơn khi có một "tín hiệ
 
 Cách pha: một túi trà với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; có thể pha lại lần hai. Vì không có caffeine, bạn có thể dùng cho buổi thiền tối mà không lo bị tỉnh như khi uống cà phê hay trà xanh.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Khi đặt tại website, bạn được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Khi đặt tại website, bạn được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

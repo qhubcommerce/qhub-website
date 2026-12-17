@@ -151,7 +151,7 @@ Với những ai quen hương vị rễ củ núi rừng nhưng muốn tránh xa
 
 Nước trà màu hổ phách, vị ngọt ấm, chát nhẹ ở cuối; công thức không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Cách dùng là pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút rồi thưởng thức khi còn ấm. **QHUB HERBAL không khuyến khích ngâm Trà Nam Vương vào rượu.** Trà túi lọc được làm để pha với nước nóng; đem ngâm rượu thì thứ bạn uống vẫn là rượu, với đủ những rủi ro của cồn và của rượu nền đã nói ở trên. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc và không phải thực phẩm chức năng.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1, có thể chọn hộp tặng khác vị; nếu mua trên TikTok Shop hoặc Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1, có thể chọn hộp tặng khác vị; nếu mua trên TikTok Shop hoặc Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

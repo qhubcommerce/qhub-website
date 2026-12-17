@@ -166,7 +166,7 @@ Khi đi khám, hãy mang theo túi thảo mộc hoặc ảnh chụp nhãn sản 
 
 Cà gai leo dễ bị dùng sai một phần vì cách nấu ước lượng: một nắm to, một nồi đặc, mỗi lần một khác. Nếu bạn vẫn muốn có một thức uống thảo mộc vị cà gai leo cho những buổi chiều thong thả, **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL là một lựa chọn có thành phần và tỷ lệ in rõ: cà gai leo 40%, diệp hạ châu 15%, cùng xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Theo quan niệm phương Đông, cách phối này đặt một vị tính ấm nhẹ bên cạnh các vị tính mát cho hài hòa; đó là công năng truyền thống của từng vị thảo mộc, không phải tuyên bố về tác dụng của trà.
 
-Mỗi hộp 30 gói × 3 g. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút, được tách trà màu hổ phách nhạt, vị đắng nhẹ đặc trưng của cà gai leo và hậu ngọt dịu từ cỏ ngọt, không cần thêm đường, không có caffeine. Vì trong công thức đã có nhiều vị, khi dùng trà này bạn không cần nấu thêm các nồi thảo mộc khác cùng lúc. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói × 3 g. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút, được tách trà màu hổ phách nhạt, vị đắng nhẹ đặc trưng của cà gai leo và hậu ngọt dịu từ cỏ ngọt, không cần thêm đường, không có caffeine. Vì trong công thức đã có nhiều vị, khi dùng trà này bạn không cần nấu thêm các nồi thảo mộc khác cùng lúc. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -132,7 +132,7 @@ Theo quan niệm phương Đông, ăn uống thất thường, lúc no lúc đó
 
 Sau buổi chiều suýt ngã quỵ, anh Lộc mua một bình giữ nhiệt 1,5 lít cho nước lọc, và một bình nhỏ 500 ml. Cô em gái làm công nhân ở Bình Dương gửi cho anh một hộp [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) của QHUB HERBAL, dặn "anh uống cái này thay trà sữa đi". Tối nào về phòng trọ, anh pha một túi với nước sôi, để nguội rồi đổ vào bình nhỏ, sáng mang theo. Nước lọc là chính; bình trà là thứ anh nhâm nhi lúc chờ lấy món, khi thèm một chút vị khác ngoài nước lọc mà không muốn uống đồ ngọt.
 
-Trà gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**; không thêm đường, không có lá chè nên không chứa caffeine. Nước trà để nguội có vị thanh, chát nhẹ, mùi gạo rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt. Hộp 30 túi lọc × 3 g, giá bán 105.000đ/hộp (niêm yết 140.000đ); đặt trên website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị, còn TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Trà gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**; không thêm đường, không có lá chè nên không chứa caffeine. Nước trà để nguội có vị thanh, chát nhẹ, mùi gạo rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt. Hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (niêm yết 140.000đ); đặt trên website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị, còn TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Bình trà không thay được nước lọc, không thay được bữa trưa đúng giờ, và không phải cách bù nước khi đang mất nhiều mồ hôi. Nó chỉ là một lựa chọn không đường thay cho ly trà sữa.
 

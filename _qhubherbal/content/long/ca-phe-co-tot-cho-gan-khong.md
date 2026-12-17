@@ -138,7 +138,7 @@ Có thể chọn nước lọc với lát chanh, nước ấm với gừng, trà
 - **Hương vị:** đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; uống ấm hoặc để nguội.
 - **Cách pha:** mỗi gói 3 g với khoảng 200 ml nước sôi, ủ 5 phút; 1–2 gói mỗi ngày là đủ.
 - **Phân loại:** thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
-- **Giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng, đổi trả 7 ngày.
+- **Giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng, đổi trả 7 ngày.
 
 Cần nói rõ: trà này là một đồ uống thảo mộc không caffeine cho buổi chiều tối, không có tác dụng lên gan, không thay thế việc khám và theo dõi men gan.
 

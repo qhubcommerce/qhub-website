@@ -140,7 +140,7 @@ Với Thư, thứ khó bỏ nhất không phải vị ngọt mà là **nghi th�
 
 **Trà Dưỡng Nhan** của QHUB HERBAL là trà túi lọc gồm 9 vị theo nhãn: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt. Nước trà có hương hoa hồng, hoa nhài dịu ngọt, hậu ngọt thanh từ táo đỏ, kỷ tử và cỏ ngọt; không thêm đường, không có lá trà nên không chứa caffeine, có thể uống vào buổi chiều. Pha 1 túi với khoảng 200 ml nước sôi, ủ 5 phút; uống nóng hay để mát mang vào phòng họp đều được. Đây là một thức uống cho thói quen nghỉ ngơi, không phải sản phẩm tăng năng lượng hay thay cho giấc ngủ.
 
-Mọi kênh cùng giá niêm yết 140.000đ, giá bán 105.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Mọi kênh cùng giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

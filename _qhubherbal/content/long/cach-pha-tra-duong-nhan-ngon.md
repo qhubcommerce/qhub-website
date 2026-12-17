@@ -184,7 +184,7 @@ Pha trà là chuyện thường ngày, nhưng hãy gặp bác sĩ nếu:
 
 Trà Dưỡng Nhan là dòng trà hương hoa của QHUB HERBAL, gồm đúng 9 vị trên nhãn: hoa hồng, kỷ tử, táo đỏ, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), hoa nhài, tía tô, lá sen, hoa cúc và cỏ ngọt. Trà **không thêm đường, không caffeine**, đóng hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 39/ANH KHOI/2026. Đây là một thức uống hương hoa cho khoảng nghỉ trong ngày và là lựa chọn thay ly trà sữa – không phải sản phẩm chăm sóc da, không làm trắng da hay đẹp da.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (trả 210.000đ nhận 3 hộp, không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (trả 198.000đ nhận 3 hộp, không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

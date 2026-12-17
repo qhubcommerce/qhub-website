@@ -1,10 +1,10 @@
 +++
 title: Mua Trà Ngày Dâu Về chính hãng ở đâu?
 desc: Mua Trà Ngày Dâu Về chính hãng ở đâu: website qhubherbal.com, TikTok Shop, Shopee; cách đọc nhãn theo Nghị định 43/2017, dấu hiệu hàng giả, kiểm tra khi nhận, đổi trả và bảo quản.
-- Mua Trà Ngày Dâu Về chính hãng ở đâu? :: Trà Ngày Dâu Về được bán chính thức qua website qhubherbal.com, gian hàng chính thức của QHUB HERBAL trên TikTok Shop và Shopee; có thể hỏi thêm qua hotline/Zalo 0941 255 055. Giá bán 105.000đ/hộp như nhau ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh.
-- Mua trên website và trên sàn khác nhau thế nào? :: Cùng giá 105.000đ/hộp. Trên website qhubherbal.com là mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Kênh nào cũng được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày và thanh toán khi nhận hàng.
+- Mua Trà Ngày Dâu Về chính hãng ở đâu? :: Trà Ngày Dâu Về được bán chính thức qua website qhubherbal.com, gian hàng chính thức của QHUB HERBAL trên TikTok Shop và Shopee; có thể hỏi thêm qua hotline/Zalo 0941 255 055. Giá bán 99.000đ/hộp như nhau ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh.
+- Mua trên website và trên sàn khác nhau thế nào? :: Cùng giá 99.000đ/hộp. Trên website qhubherbal.com là mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Kênh nào cũng được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày và thanh toán khi nhận hàng.
 - Làm sao biết hộp Trà Ngày Dâu Về là hàng thật? :: Đối chiếu nhãn: tổ chức chịu trách nhiệm là CÔNG TY TNHH QHUB COMMERCE, đủ 8 vị ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo, quy cách 30 túi × 3 g, số tự công bố 32/ANH KHOI/2026, mã vạch 8936244311560, ngày sản xuất và hạn sử dụng in rõ. Thông tin nào không khớp thì gọi hotline để đối chiếu trước khi dùng.
-- Trà Ngày Dâu Về bán giá rẻ hơn 105.000đ có phải hàng giả không? :: Chưa chắc là giả, nhưng giá thấp hẳn so với giá bán chính thức là dấu hiệu cần cẩn trọng, nhất là khi người bán chỉ nhận chuyển khoản trước, không cho kiểm hàng hoặc quảng cáo trà như thuốc. Ưu đãi chính thức chỉ là mua 2 tặng 1 trên website và mua 3 tặng 1 trên sàn.
+- Trà Ngày Dâu Về bán giá rẻ hơn 99.000đ có phải hàng giả không? :: Chưa chắc là giả, nhưng giá thấp hẳn so với giá bán chính thức là dấu hiệu cần cẩn trọng, nhất là khi người bán chỉ nhận chuyển khoản trước, không cho kiểm hàng hoặc quảng cáo trà như thuốc. Ưu đãi chính thức chỉ là mua 2 tặng 1 trên website và mua 3 tặng 1 trên sàn.
 - Nhận hàng rồi thấy lỗi thì đổi trả thế nào? :: Kiểm tra hộp ngay khi nhận; nếu hộp móp méo, sai vị, gần hết hạn hoặc túi trà ẩm mốc, chụp ảnh hoặc quay video và liên hệ hotline/Zalo 0941 255 055 hoặc gian hàng nơi bạn đặt trong vòng 7 ngày để được hướng dẫn đổi trả.
 +++
 Đoàn Mỹ Duyên, 31 tuổi, kế toán một công ty may ở Biên Hòa, lướt điện thoại lúc nghỉ trưa thì gặp một phiên livestream bán "trà ngày dâu" với giá 59.000đ một hộp, "mua 5 tặng 5, chỉ hôm nay". Người bán mặc áo blouse trắng, nói chắc nịch rằng uống ba ngày là "hết đau bụng kinh, kinh đều như đồng hồ". Muốn chốt đơn thì nhắn tin, chuyển khoản trước, "hàng xách tay nên không xuất hóa đơn".
@@ -15,15 +15,15 @@ Bài viết này trả lời lần lượt: mua ở đâu cho đúng hàng, nhì
 
 ## Mua Trà Ngày Dâu Về chính hãng ở đâu?
 
-**Trà Ngày Dâu Về chính hãng được bán qua ba kênh: website qhubherbal.com, gian hàng chính thức của QHUB HERBAL trên TikTok Shop và trên Shopee. Ngoài ra có hotline/Zalo 0941 255 055 để hỏi thông tin hoặc đối chiếu hộp trà.** Giá bán là 105.000đ/hộp (giá niêm yết 140.000đ) ở mọi kênh; chỉ có ưu đãi tặng hộp là khác nhau giữa website và sàn.
+**Trà Ngày Dâu Về chính hãng được bán qua ba kênh: website qhubherbal.com, gian hàng chính thức của QHUB HERBAL trên TikTok Shop và trên Shopee. Ngoài ra có hotline/Zalo 0941 255 055 để hỏi thông tin hoặc đối chiếu hộp trà.** Giá bán là 99.000đ/hộp (giá niêm yết 140.000đ) ở mọi kênh; chỉ có ưu đãi tặng hộp là khác nhau giữa website và sàn.
 
 Sản phẩm do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm, được sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt chứng nhận ISO 22000:2018. Bài này không liệt kê cửa hàng hay đại lý bán lẻ nào, vì các kênh chính thức được công bố là ba kênh trên. Nếu bạn thấy Trà Ngày Dâu Về ở một nơi khác, hãy gọi hotline để hỏi trước khi mua.
 
 | Kênh | Giá bán | Ưu đãi tặng hộp | Thanh toán | Giao hàng, đổi trả |
 |---|---|---|---|---|
-| Website qhubherbal.com | 105.000đ/hộp | Mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), không cộng thêm mã giảm giá | Khi nhận hàng (COD) | Miễn phí giao toàn quốc, đổi trả 7 ngày |
-| TikTok Shop (gian hàng chính thức) | 105.000đ/hộp | Mua 3 tặng 1 | COD hoặc các hình thức của sàn | Miễn phí giao toàn quốc, đổi trả 7 ngày |
-| Shopee (gian hàng chính thức) | 105.000đ/hộp | Mua 3 tặng 1 | COD hoặc các hình thức của sàn | Miễn phí giao toàn quốc, đổi trả 7 ngày |
+| Website qhubherbal.com | 99.000đ/hộp | Mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), không cộng thêm mã giảm giá | Khi nhận hàng (COD) | Miễn phí giao toàn quốc, đổi trả 7 ngày |
+| TikTok Shop (gian hàng chính thức) | 99.000đ/hộp | Mua 3 tặng 1 | COD hoặc các hình thức của sàn | Miễn phí giao toàn quốc, đổi trả 7 ngày |
+| Shopee (gian hàng chính thức) | 99.000đ/hộp | Mua 3 tặng 1 | COD hoặc các hình thức của sàn | Miễn phí giao toàn quốc, đổi trả 7 ngày |
 | Hotline/Zalo 0941 255 055 | – | – | – | Hỏi thông tin, đối chiếu hộp trà, hỗ trợ đổi trả |
 
 Ở kênh nào bạn cũng được chọn hộp tặng khác vị, tiện khi muốn chia cho người nhà không hợp Trà Ngày Dâu Về.
@@ -59,11 +59,11 @@ Một hộp Trà Ngày Dâu Về có 30 túi lọc. Nếu dùng 1–2 túi mỗi
 
 | Cách mua | Số tiền trả | Số hộp nhận | Giá bình quân mỗi hộp | Giá bình quân mỗi túi |
 |---|---|---|---|---|
-| Mua lẻ 1 hộp | 105.000đ | 1 | 105.000đ | khoảng 3.500đ |
-| Website: mua 2 tặng 1 | 210.000đ | 3 | 70.000đ | khoảng 2.300đ |
-| TikTok Shop, Shopee: mua 3 tặng 1 | 315.000đ | 4 | 78.750đ | khoảng 2.600đ |
+| Mua lẻ 1 hộp | 99.000đ | 1 | 99.000đ | khoảng 3.300đ |
+| Website: mua 2 tặng 1 | 198.000đ | 3 | 66.000đ | khoảng 2.200đ |
+| TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 | 74.250đ | khoảng 2.600đ |
 
-Phân tích chi tiết hơn về chi phí mỗi ngày và một hộp dùng được bao lâu có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/). Điều đáng nhớ ở đây: không có kênh chính thức nào bán dưới 105.000đ/hộp, cũng không có chương trình "mua 5 tặng 5".
+Phân tích chi tiết hơn về chi phí mỗi ngày và một hộp dùng được bao lâu có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/). Điều đáng nhớ ở đây: không có kênh chính thức nào bán dưới 99.000đ/hộp, cũng không có chương trình "mua 5 tặng 5".
 
 ## Nhận biết hộp trà chính hãng qua nhãn
 
@@ -110,7 +110,7 @@ Báo chí trong nước năm 2026 liên tục cảnh báo tình trạng hàng gi
 
 | Người bán nói hoặc làm | Vì sao đáng ngờ |
 |---|---|
-| Giá thấp hẳn 105.000đ/hộp, "xả kho", "mua 5 tặng 5" | Không trùng với bất kỳ ưu đãi chính thức nào |
+| Giá thấp hẳn 99.000đ/hộp, "xả kho", "mua 5 tặng 5" | Không trùng với bất kỳ ưu đãi chính thức nào |
 | Hứa "hết đau bụng kinh", "kinh đều ngay", "uống là có kết quả" | Thực phẩm không được quảng cáo như thuốc; lời hứa càng lớn càng đáng ngờ |
 | Người mặc áo blouse, tự xưng bác sĩ, lương y "khuyên dùng" | Quảng cáo thực phẩm không được dùng hình ảnh nhân viên y tế |
 | Chỉ nhận chuyển khoản trước, không cho kiểm hàng | Bạn mất quyền xem hàng trước khi trả tiền |
@@ -181,7 +181,7 @@ Một hộp trà, dù chính hãng, không thay cho việc thăm khám. Hãy đi
 
 **Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 32/ANH KHOI/2026, mã vạch 8936244311560, sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt ISO 22000:2018. Thành phần gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo; không thêm đường, không caffeine. Nước trà có vị ấm của gừng, mùi thảo mộc của ngải cứu và hậu ngọt nhẹ của cam thảo, táo đỏ.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

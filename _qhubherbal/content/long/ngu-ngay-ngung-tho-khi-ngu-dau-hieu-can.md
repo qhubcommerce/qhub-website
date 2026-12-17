@@ -166,7 +166,7 @@ Bỏ rượu bia buổi tối là một trong những thay đổi có ích. Nế
 
 Cần nói rõ: **trà không làm bớt ngáy, không có tác dụng với ngưng thở khi ngủ và không thay được việc đi khám, đo giấc ngủ hay CPAP**. Nó chỉ là một thức uống dễ chịu cho buổi tối không rượu bia.
 
-Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút; uống trước giờ ngủ 2–3 tiếng để hạn chế thức dậy đi tiểu. Hộp 30 gói × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút; uống trước giờ ngủ 2–3 tiếng để hạn chế thức dậy đi tiểu. Hộp 30 gói × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

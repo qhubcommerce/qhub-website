@@ -143,7 +143,7 @@ Một quy ước chỉ cấm thì khó giữ; có thêm một việc dễ chịu
 - **Về từng vị theo quan niệm phương Đông:** tâm sen vị đắng, tính hàn, thường được dùng để thanh tâm; lạc tiên và hoa cúc là những vị quen thuộc trong các bài thảo mộc buổi tối. Đây là công năng truyền thống của từng vị thảo mộc, không phải tuyên bố về tác dụng của sản phẩm.
 - **Hương vị:** hương hoa cúc thanh nhẹ, vị đắng dịu của tâm sen, hậu ngọt tự nhiên từ cỏ ngọt. Không caffeine, không thêm đường.
 - **Cách dùng gợi ý:** 1 túi (3 g) với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm khoảng 30–60 phút trước giờ ngủ; ấm 500 ml cho hai người dùng 2 túi.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 Xem đầy đủ thông tin tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 

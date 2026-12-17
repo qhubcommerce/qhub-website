@@ -170,7 +170,7 @@ Trà là đồ uống, không liên quan đến việc chẩn đoán hay xử l�
 
 [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) là trà thảo mộc túi lọc gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Không có lá chè nên không chứa caffeine, không thêm đường. Hộp 30 túi lọc × 3 g. Nước trà màu vàng nâu, mùi gạo rang thơm bùi, thoảng lá sen, vị thanh, chát nhẹ, hậu ngọt dịu; uống nóng sau bữa ăn hoặc pha bình để mát đều hợp. Gợi ý dùng 1–2 túi mỗi ngày, cách bữa ăn khoảng 1 giờ nếu bạn cần chú ý chuyện hấp thu sắt.
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

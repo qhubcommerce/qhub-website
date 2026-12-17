@@ -147,7 +147,7 @@ Xin nói thật rõ: tách trà chỉ là một khoảnh khắc nghỉ ngơi d�
 
 [[buy:duong-tam-an]]
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 **Lưu ý:** phụ nữ có thai, cho con bú, trẻ em, người đang dùng thuốc chống trầm cảm, thuốc an thần, thuốc ngủ hoặc thuốc huyết áp, người huyết áp thấp, người dị ứng với cây họ Cúc nên hỏi ý kiến bác sĩ trước khi dùng. Tâm sen có chứa higenamine – chất nằm trong danh mục cấm của Cơ quan Phòng chống Doping Thế giới (WADA) – nên vận động viên thi đấu cần lưu ý. Ngưng dùng nếu có biểu hiện bất thường.
 

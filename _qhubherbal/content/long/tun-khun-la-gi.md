@@ -139,7 +139,7 @@ Tứn khửn **không có trong công thức Trà Nam Vương**. Nếu điều b
 
 Theo quan niệm phương Đông, ba kích và nhục thung dung là những vị tính ấm; kim tiền thảo, dứa dại tính mát, được phối để hòa lại. Đây là mô tả về từng vị thảo mộc theo kinh nghiệm truyền thống, không phải tuyên bố về tác dụng của trà.
 
-Hộp 30 túi lọc × 3 g, pha với nước sôi vài phút là có một tách trà ấm, vị ngọt nhẹ của rễ củ, không cần thêm đường – một lựa chọn để thay chén rượu trong những buổi bố con ngồi nói chuyện. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 105.000đ/hộp; đặt trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
+Hộp 30 túi lọc × 3 g, pha với nước sôi vài phút là có một tách trà ấm, vị ngọt nhẹ của rễ củ, không cần thêm đường – một lựa chọn để thay chén rượu trong những buổi bố con ngồi nói chuyện. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 99.000đ/hộp; đặt trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:nam-vuong]]
 

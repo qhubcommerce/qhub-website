@@ -168,7 +168,7 @@ Những dấu hiệu sau cần gặp bác sĩ, không phải đổi loại trà:
 - **Phân loại:** thực phẩm thông thường đã tự công bố (số 46/ANH KHOI/2026); không phải thuốc, không phải thực phẩm chức năng.
 - **Định lượng:** 30 túi lọc × 3 g mỗi hộp (90 g).
 - **Hương vị:** chát nhẹ của lá ổi, thơm lá sen, bùi gạo lứt rang. Pha mỗi túi với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống sau bữa ăn.
-- **Giá:** niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh – khoảng 1.167đ mỗi gram. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh – khoảng 1.100đ mỗi gram. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Bạn có thể hỏi chất liệu túi lọc hay bản tự công bố khi đặt hàng, như với mọi người bán. Trà Lá Ổi Mix Lá Sen không có tác dụng lên cân nặng, huyết áp hay bất kỳ bệnh nào, và không thay thế thuốc. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

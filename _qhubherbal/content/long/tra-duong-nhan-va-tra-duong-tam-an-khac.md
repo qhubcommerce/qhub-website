@@ -165,7 +165,7 @@ Trà thảo mộc không thay được việc thăm khám. Hãy đi khám nếu 
 
 ## Thông tin sản phẩm và ưu đãi
 
-Cả hai sản phẩm là trà túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, sản xuất tại nhà máy Anh Khôi (Thanh Hóa). Mọi kênh cùng giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp; ưu đãi tặng hộp khác nhau theo kênh. Khi đặt trên website qhubherbal.com, chương trình **mua 2 tặng 1** cho phép chọn hộp tặng khác vị – nếu muốn thử cả hai như Lan Chi, bạn có thể kết hợp. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Cả hai sản phẩm là trà túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, sản xuất tại nhà máy Anh Khôi (Thanh Hóa). Mọi kênh cùng giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp; ưu đãi tặng hộp khác nhau theo kênh. Khi đặt trên website qhubherbal.com, chương trình **mua 2 tặng 1** cho phép chọn hộp tặng khác vị – nếu muốn thử cả hai như Lan Chi, bạn có thể kết hợp. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 **Trà Dưỡng Nhan** – 9 vị hương hoa hồng, hoa nhài, táo đỏ, kỷ tử, không thêm đường, không caffeine; một tách cho buổi sáng hay giữa chiều, thơm cả khi uống nóng lẫn để mát.
 

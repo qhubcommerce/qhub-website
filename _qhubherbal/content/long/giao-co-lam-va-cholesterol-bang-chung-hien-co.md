@@ -155,7 +155,7 @@ Giảo cổ lam là một trong sáu vị của **Trà Cà Gai – Diệp Hạ C
 
 Cần nói thẳng: **Trà Cà Gai – Diệp Hạ Châu không làm giảm cholesterol hay mỡ máu**, và không phải là lựa chọn thay thế statin. Các nghiên cứu nêu trên dùng chiết xuất giảo cổ lam chuẩn hóa hoặc trà giảo cổ lam đơn vị 6 g/ngày; một gói trà 3 g phối sáu vị chứa lượng giảo cổ lam ít hơn nhiều, và chưa từng được nghiên cứu về mỡ máu. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc.
 
-Cách pha: một gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Hộp 30 gói, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Cách pha: một gói 3 g với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Hộp 30 gói, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ca-gai-diep-ha-chau]]
 

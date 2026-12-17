@@ -160,7 +160,7 @@ Trà phối 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, kỷ t�
 
 Cần nói rõ: tách trà chỉ cho cảm giác ấm tay, thơm và thư thả lúc uống. Trà Dưỡng Nhan không giữ ấm cơ thể thay áo ấm, không làm da hết nứt nẻ, không có tác dụng làm đẹp da; những việc đó là phần của quần áo đủ lớp, kem dưỡng ẩm, găng tay, bữa ăn nóng và giấc ngủ đủ.
 
-Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:duong-nhan]]
 

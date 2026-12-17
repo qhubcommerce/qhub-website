@@ -135,7 +135,7 @@ Trà không thêm đường, không có lá chè nên không chứa caffeine. H�
 
 [[buy:ngay-dau-ve]]
 
-**Lưu ý khi dùng:** Trà Ngày Dâu Về **không dùng khi mang thai, nghi có thai hoặc đang cho con bú** – như Thảo đang bầu thì không dùng. Người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi ý kiến bác sĩ trước khi dùng. Công thức có cam thảo, nên người tăng huyết áp, bệnh tim, gan, thận cũng nên hỏi bác sĩ. Trà không dành cho trẻ em. Ngưng dùng nếu có biểu hiện bất thường. Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+**Lưu ý khi dùng:** Trà Ngày Dâu Về **không dùng khi mang thai, nghi có thai hoặc đang cho con bú** – như Thảo đang bầu thì không dùng. Người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi ý kiến bác sĩ trước khi dùng. Công thức có cam thảo, nên người tăng huyết áp, bệnh tim, gan, thận cũng nên hỏi bác sĩ. Trà không dành cho trẻ em. Ngưng dùng nếu có biểu hiện bất thường. Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

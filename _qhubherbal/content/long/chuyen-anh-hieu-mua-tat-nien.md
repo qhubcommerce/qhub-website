@@ -133,7 +133,7 @@ Trong kế hoạch của anh Hiếu, thứ cần nhất là một ly không cồ
 
 Cần nói thật rõ: Trà Cà Gai – Diệp Hạ Châu là thực phẩm thông thường đã tự công bố, không phải thuốc. Trà không làm tỉnh rượu, không làm giảm cồn trong máu, không thay cho việc giảm rượu bia và đi khám. Vai trò của nó chỉ là một thức uống thay chỗ ly rượu ngay từ đầu. Xem thành phần tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Giá bán 105.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

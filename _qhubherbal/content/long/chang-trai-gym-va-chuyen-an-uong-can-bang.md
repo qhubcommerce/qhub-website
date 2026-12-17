@@ -171,7 +171,7 @@ Trong kế hoạch ăn uống cân bằng, phần dễ thay đổi nhất là đ
 
 Công thức gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Nước trà có vị thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm mát, mùi gạo lứt rang ấm và hậu ngọt nhẹ từ cỏ ngọt. Theo quan niệm phương Đông, lá sen là vị thường dùng trong các món "thanh thử" mùa nóng, còn gạo lứt rang là vị quen thuộc của nước uống hằng ngày trong nhiều gia đình Việt. Đây chỉ là mô tả truyền thống về từng vị, không phải tác dụng của trà. Trà không thay bữa ăn, không thay nước lọc, và không liên quan gì đến chuyện tăng cơ hay giảm mỡ – nó đơn giản là một thức uống thay cho lon nước ngọt.
 
-Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm; hoặc pha 2–3 túi vào bình 700 ml, để nguội rồi cho vào tủ lạnh, mang theo đến phòng tập. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
+Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm; hoặc pha 2–3 túi vào bình 700 ml, để nguội rồi cho vào tủ lạnh, mang theo đến phòng tập. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

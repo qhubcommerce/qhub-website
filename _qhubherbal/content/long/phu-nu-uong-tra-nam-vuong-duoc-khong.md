@@ -136,7 +136,7 @@ Ngoài ra, phụ nữ từ 40 tuổi nên khám sức khỏe định kỳ mỗi 
 
 Hộp 30 túi lọc × 3 g. Cách pha: 1 túi với khoảng 200 ml nước vừa sôi, ủ 5–7 phút; 1–2 túi mỗi ngày với người trưởng thành khỏe mạnh, uống sau bữa sáng hoặc đầu giờ chiều. Xem đầy đủ thông tin tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, và **được chọn hộp tặng khác vị**, nên chị có thể mua hai hộp Nam Vương cho chồng và chọn hộp thứ ba là vị mình thích. Trên Shopee và TikTok Shop, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, và **được chọn hộp tặng khác vị**, nên chị có thể mua hai hộp Nam Vương cho chồng và chọn hộp thứ ba là vị mình thích. Trên Shopee và TikTok Shop, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
 
 [[buy:nam-vuong]]
 

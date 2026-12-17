@@ -142,7 +142,7 @@ Trà gồm tám vị đúng nhãn: **ích mẫu, ngải cứu, cỏ máu, gừng
 
 Tách trà chỉ đơn giản là một thức uống ấm, vị gừng nhẹ quyện ngọt táo đỏ, không thêm đường, không caffeine, cho những ngày ấy khi bạn muốn có thứ gì nóng trong tay. Pha 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống khi còn ấm.
 
-Giá bán 105.000đ/hộp 30 túi (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không áp dụng cùng mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Thông tin thành phần có tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Giá bán 99.000đ/hộp 30 túi (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không áp dụng cùng mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Thông tin thành phần có tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

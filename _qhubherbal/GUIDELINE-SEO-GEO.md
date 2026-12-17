@@ -10,7 +10,7 @@
   - Thông tin pháp lý: công ty, MST.
   - Nhà máy đạt ISO 22000:2018, số tự công bố và mã vạch của từng sản phẩm.
   - Thành phần và tỷ lệ của từng loại trà.
-  - Giá: 105.000đ/hộp, niêm yết 140.000đ.
+  - Giá: 99.000đ/hộp, niêm yết 140.000đ.
   - Hộp 30 túi × 3 g, không đường, không caffeine.
   - Cách đặt hàng.
 
@@ -166,8 +166,8 @@ Anh Quang yêu cầu mỗi bài phải dài 2–3 trang, đọc như một bài 
 **Tuân thủ:** giữ nguyên toàn bộ quy định ở phần đầu tài liệu (không "chữa/trị/điều trị", không tên bệnh làm công dụng, không "ích tinh/tráng dương"…).
 
 ## Giá & ưu đãi theo kênh (cập nhật 17/11/2026 – bắt buộc khi nhắc giá/khuyến mại)
-- Mọi kênh cùng giá: niêm yết 140.000đ, giá bán 105.000đ/hộp (30 gói × 3 g).
-- **Website qhubherbal.com: mua 2 tặng 1** – trả 210.000đ nhận 3 hộp. Hộp tặng = 50% giá trị hàng mua; tính cả phần giảm từ giá niêm yết cũng đúng 50% (3 hộp niêm yết 420.000đ, trả 210.000đ) → sát trần khuyến mại 50%, **không chồng thêm mã giảm giá/voucher** trên website.
-- **TikTok Shop, Shopee: mua 3 tặng 1** – trả 315.000đ nhận 4 hộp (hộp tặng ≈33,3%; tính cả phần giảm từ niêm yết là 43,75%).
+- Mọi kênh cùng giá: niêm yết 140.000đ, giá bán 99.000đ/hộp (30 gói × 3 g).
+- **Website qhubherbal.com: mua 2 tặng 1** – trả 198.000đ nhận 3 hộp. Hộp tặng = 50% giá trị hàng mua; tính cả phần giảm từ giá niêm yết cũng đúng 50% (3 hộp niêm yết 420.000đ, trả 198.000đ) → sát trần khuyến mại 50%, **không chồng thêm mã giảm giá/voucher** trên website.
+- **TikTok Shop, Shopee: mua 3 tặng 1** – trả 297.000đ nhận 4 hộp (hộp tặng ≈33,3%; tính cả phần giảm từ niêm yết là 43,75%).
 - Ở mọi kênh khách đều được chọn hộp tặng khác vị.
 - Cách viết: "mua 2 tặng 1 khi đặt tại website"; nhắc sàn thì "mua 3 tặng 1". Không viết "một chính sách cho mọi kênh"; nếu cần nói thì viết "cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh".

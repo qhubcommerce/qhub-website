@@ -172,7 +172,7 @@ Nếu sau khi đã điều chỉnh thói quen, bạn vẫn muốn có một tác
 
 Theo quan niệm phương Đông, ba kích và nhục thung dung là vị Quân tính ấm, mú từn và nấm ngọc cẩu là vị Thần, kim tiền thảo và dứa dại tính mát làm Tá, cỏ ngọt làm Sứ điều vị; đây là mô tả tính vị truyền thống của từng vị, không phải tuyên bố về tác dụng của trà. Nước trà màu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ, không caffeine, không thêm đường. Sản phẩm là thực phẩm thông thường, số tự công bố 24/ANH KHOI/2026; hộp 30 túi lọc × 3 g, mỗi ngày 1–2 túi với người trưởng thành khỏe mạnh. Xem thêm tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 210.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá. Shopee, TikTok Shop: mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá. Shopee, TikTok Shop: mua 3 tặng 1, trả 297.000đ nhận 4 hộp. Được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
 
 [[buy:nam-vuong]]
 

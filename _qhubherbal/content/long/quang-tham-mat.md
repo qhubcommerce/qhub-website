@@ -150,7 +150,7 @@ Phần lớn quầng thâm là vấn đề thẩm mỹ. Tuy vậy, hãy đi khá
 
 Tối hôm đó, điều Thư nhận ra không liên quan đến kem mắt: cô thức khuya với ly trà sữa thứ hai, dụi mắt liên tục vì ngứa, và chưa từng khám viêm mũi dị ứng. Nếu bạn cũng đang tìm cách thay ly đồ uống ngọt buổi tối bằng một nghi thức thư giãn nhẹ nhàng hơn, một tách trà thảo mộc không đường, không caffeine là một lựa chọn.
 
-**Trà Dưỡng Nhan** của QHUB HERBAL là trà túi lọc hương hoa gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt; không thêm đường, không caffeine. Hương hoa hồng, hoa nhài lên trước, vị ngọt nhẹ, nước màu hổ phách nhạt. Cần nói rõ: Trà Dưỡng Nhan không làm mờ quầng thâm và không có tác dụng đẹp da; đây chỉ là thức uống hương hoa không đường cho khoảng thư giãn buổi tối, thay cho ly trà sữa. Hộp 30 gói × 3 g, giá bán 105.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1. Thành phần, cách pha có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
+**Trà Dưỡng Nhan** của QHUB HERBAL là trà túi lọc hương hoa gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt; không thêm đường, không caffeine. Hương hoa hồng, hoa nhài lên trước, vị ngọt nhẹ, nước màu hổ phách nhạt. Cần nói rõ: Trà Dưỡng Nhan không làm mờ quầng thâm và không có tác dụng đẹp da; đây chỉ là thức uống hương hoa không đường cho khoảng thư giãn buổi tối, thay cho ly trà sữa. Hộp 30 gói × 3 g, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1. Thành phần, cách pha có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
 [[buy:duong-nhan]]
 

@@ -148,7 +148,7 @@ Ngoài ra, người có **triglyceride rất cao, gan nhiễm mỡ, tiểu đư�
 
 Nếu bạn muốn bỏ thói quen gọi nước ngọt có ga hay trà sữa sau bữa ăn, một tách trà thảo mộc ấm, không đường là lựa chọn dễ bắt đầu. **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL phối **lá ổi 50% (Quân), lá sen 20% (Thần), giảo cổ lam và gạo lứt rang (Tá), cỏ ngọt (Sứ)**. Vị chát dịu của lá ổi, hương lá sen thanh, mùi thơm bùi của gạo lứt rang và hậu ngọt nhẹ từ cỏ ngọt tạo nên một thức uống thanh mát sau bữa ăn; trà không thêm đường, không caffeine.
 
-Xin nói thẳng để bạn khỏi hiểu lầm: trà này **không làm tan dầu mỡ, không thay đổi lượng chất béo bạn đã ăn vào**. Giá trị của nó nằm ở hương vị và thói quen: thay một chai nước ngọt bằng một tách trà không đường. Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa ăn 15–30 phút; mùa nóng có thể pha bình để nguội uống trong ngày. Hộp 30 túi lọc, giá bán 105.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, còn trên TikTok Shop, Shopee là mua 3 tặng 1; miễn phí giao hàng toàn quốc.
+Xin nói thẳng để bạn khỏi hiểu lầm: trà này **không làm tan dầu mỡ, không thay đổi lượng chất béo bạn đã ăn vào**. Giá trị của nó nằm ở hương vị và thói quen: thay một chai nước ngọt bằng một tách trà không đường. Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa ăn 15–30 phút; mùa nóng có thể pha bình để nguội uống trong ngày. Hộp 30 túi lọc, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, còn trên TikTok Shop, Shopee là mua 3 tặng 1; miễn phí giao hàng toàn quốc.
 
 [[buy:la-oi-mix-la-sen]]
 

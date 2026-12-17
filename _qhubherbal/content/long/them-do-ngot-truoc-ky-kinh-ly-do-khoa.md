@@ -125,7 +125,7 @@ Công thức theo nhãn gồm tám vị, phối theo cấu trúc Quân – Thầ
 
 Cách pha: một gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút; uống ấm vào giờ ăn phụ buổi chiều.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ngay-dau-ve]]
 

@@ -5,7 +5,7 @@ desc: Mua trà cà gai leo ở đâu uy tín? Tiêu chí chọn nơi bán: nhãn
 - Làm sao nhận biết trà cà gai leo trôi nổi? :: Dấu hiệu thường gặp là không có nhãn hoặc nhãn thiếu tên, địa chỉ tổ chức chịu trách nhiệm; không có hạn dùng hay hạn dùng bị dán đè; không ghi thành phần, tỷ lệ; quảng cáo như thuốc; người bán không cung cấp được bản tự công bố khi được hỏi.
 - Mua trà cà gai leo trên Shopee, TikTok Shop có an toàn không? :: Có thể mua được nếu chọn đúng gian hàng chính hãng do thương hiệu vận hành, đặt hàng và thanh toán trong ứng dụng của sàn, giữ lịch sử đơn hàng. Hãy đối chiếu tên gian hàng với thông tin trên website chính thức và tránh giao dịch chuyển khoản riêng ngoài sàn.
 - Trà cà gai leo bán ở chợ có dùng được không? :: Không phải hàng ở chợ nào cũng kém, nhưng dược liệu bán cân thường không có nhãn, khó biết nguồn gốc, đúng loài và cách bảo quản. Nếu mua, hãy chọn hàng khô, sạch, không mùi mốc và hỏi rõ nơi thu hái; người đang dùng thuốc nên hỏi bác sĩ trước khi uống.
-- Mua Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL ở đâu? :: Tại website qhubherbal.com (mua 2 tặng 1) hoặc gian hàng QHUB HERBAL trên TikTok Shop, Shopee (mua 3 tặng 1). Giá bán 105.000đ mỗi hộp, cùng giá ở mọi kênh; được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- Mua Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL ở đâu? :: Tại website qhubherbal.com (mua 2 tặng 1) hoặc gian hàng QHUB HERBAL trên TikTok Shop, Shopee (mua 3 tặng 1). Giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh; được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
 +++
 Anh Nguyễn Hoàng Long, 33 tuổi, kỹ sư phần mềm ở Hà Nội, nhận cuộc gọi của mẹ từ Thái Bình vào một tối thứ Năm. Bố anh, 65 tuổi, đang uống thuốc theo dõi viêm gan B ở bệnh viện tỉnh, vừa mua hai lọ "cao cà gai leo gia truyền" từ một người bán hàng quen trong buổi livestream trên mạng xã hội, giá gần một triệu đồng. Lọ cao không có nhãn, chỉ dán một mẩu giấy in "cao nguyên chất". Người bán còn bảo "uống cái này thì giảm được thuốc". Mẹ anh lo, nhờ anh "tìm chỗ nào mua cho đàng hoàng".
 
@@ -166,11 +166,11 @@ Nếu bạn đã cân nhắc theo các tiêu chí trên và muốn thử Trà C�
 
 | Kênh | Giá bán | Ưu đãi | Ghi chú |
 |---|---|---|---|
-| Website qhubherbal.com | 105.000đ/hộp | Mua 2 tặng 1 (trả 210.000đ nhận 3 hộp) | Không áp dụng cùng mã giảm giá |
-| TikTok Shop | 105.000đ/hộp | Mua 3 tặng 1 (trả 315.000đ nhận 4 hộp) | Đặt tại gian hàng QHUB HERBAL |
-| Shopee | 105.000đ/hộp | Mua 3 tặng 1 (trả 315.000đ nhận 4 hộp) | Đặt tại gian hàng QHUB HERBAL |
+| Website qhubherbal.com | 99.000đ/hộp | Mua 2 tặng 1 (trả 198.000đ nhận 3 hộp) | Không áp dụng cùng mã giảm giá |
+| TikTok Shop | 99.000đ/hộp | Mua 3 tặng 1 (trả 297.000đ nhận 4 hộp) | Đặt tại gian hàng QHUB HERBAL |
+| Shopee | 99.000đ/hộp | Mua 3 tặng 1 (trả 297.000đ nhận 4 hộp) | Đặt tại gian hàng QHUB HERBAL |
 
-Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Ở mọi kênh, bạn đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Nếu chưa chắc gian hàng trên sàn có phải của QHUB HERBAL hay không, bạn có thể hỏi qua hotline/Zalo 0941 255 055 trước khi đặt.
+Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Ở mọi kênh, bạn đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Nếu chưa chắc gian hàng trên sàn có phải của QHUB HERBAL hay không, bạn có thể hỏi qua hotline/Zalo 0941 255 055 trước khi đặt.
 
 Trà Cà Gai – Diệp Hạ Châu không có tác dụng hạ men gan, bảo vệ gan hay thay thế thuốc; đây chỉ là một lựa chọn đồ uống thảo mộc không đường cho thói quen hằng ngày.
 

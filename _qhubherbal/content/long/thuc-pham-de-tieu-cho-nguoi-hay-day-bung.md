@@ -194,7 +194,7 @@ Người đang dùng thuốc giảm đau nhóm NSAID, aspirin, người có ti�
 
 Với nhiều gia đình Việt, xong bữa là pha ấm trà. Nếu bạn muốn một thức uống không caffeine cho thói quen này, **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL là một lựa chọn: lá ổi 50% làm chủ, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt. Vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo lứt rang thơm bùi như cơm cháy và hậu ngọt nhẹ từ cỏ ngọt – đây là một thức uống thanh mát sau bữa ăn, không thêm đường, không caffeine.
 
-Cách pha: 1 túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống ấm. Lá ổi có tanin, mà tanin có thể làm giảm hấp thu sắt không phải heme từ thực vật, nên hãy uống **cách bữa ăn giàu sắt khoảng 1–2 tiếng**; người đang thiếu máu thiếu sắt càng nên lưu ý. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Cách pha: 1 túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống ấm. Lá ổi có tanin, mà tanin có thể làm giảm hấp thu sắt không phải heme từ thực vật, nên hãy uống **cách bữa ăn giàu sắt khoảng 1–2 tiếng**; người đang thiếu máu thiếu sắt càng nên lưu ý. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

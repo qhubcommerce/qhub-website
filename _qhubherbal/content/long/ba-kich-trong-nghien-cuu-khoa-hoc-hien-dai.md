@@ -147,7 +147,7 @@ Không có kết quả nghiên cứu nào về ba kích thay thế được vi�
 
 Với những ai muốn thưởng thức ba kích ở dạng thức uống không cồn, **Trà Nam Vương** của QHUB HERBAL có ba kích trong công thức, phối cùng sáu vị khác theo cách Quân – Thần – Tá – Sứ: ba kích và nhục thung dung là vị Quân; nấm ngọc cẩu và mú từn là vị Thần; kim tiền thảo và dứa dại là vị Tá; cỏ ngọt là vị Sứ cho hậu vị ngọt dịu. Theo quan niệm phương Đông, nhóm vị Tá có tính mát, được đặt vào để hòa lại tính ấm của các vị Quân.
 
-Cần nói rõ: các nghiên cứu trong bài này làm trên chiết xuất ba kích, phần lớn ở động vật, nên **không phải là kết quả của Trà Nam Vương**. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nước trà có vị ngọt ấm, hơi chát nhẹ của rễ củ, không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (chọn được hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cần nói rõ: các nghiên cứu trong bài này làm trên chiết xuất ba kích, phần lớn ở động vật, nên **không phải là kết quả của Trà Nam Vương**. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nước trà có vị ngọt ấm, hơi chát nhẹ của rễ củ, không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (chọn được hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

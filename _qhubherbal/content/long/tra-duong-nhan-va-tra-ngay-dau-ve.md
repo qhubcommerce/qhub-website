@@ -169,7 +169,7 @@ Hãy đi khám phụ khoa, đừng chỉ dựa vào trà hay mẹo tại nhà, n
 
 ## Thông tin sản phẩm và ưu đãi
 
-Cả hai sản phẩm đều là trà túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, sản xuất tại nhà máy Anh Khôi (Thanh Hóa). Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp. Khi đặt trực tiếp trên website, chương trình **mua 2 tặng 1** cho phép chọn hộp khác loại – nên nếu bạn muốn thử cả hai như chị Phương, có thể kết hợp. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Cả hai sản phẩm đều là trà túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, sản xuất tại nhà máy Anh Khôi (Thanh Hóa). Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp. Khi đặt trực tiếp trên website, chương trình **mua 2 tặng 1** cho phép chọn hộp khác loại – nên nếu bạn muốn thử cả hai như chị Phương, có thể kết hợp. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 **Trà Dưỡng Nhan** – 9 vị hương hoa, không thêm đường, không caffeine; một thức uống cho khoảng nghỉ buổi sáng hay giữa chiều.
 

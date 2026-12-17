@@ -1,8 +1,8 @@
 +++
-desc: Giá Trà Lá Ổi Mix Lá Sen 105.000đ/hộp 30 túi (niêm yết 140.000đ); website mua 2 tặng 1, Shopee, TikTok Shop mua 3 tặng 1. Chi phí mỗi túi, dùng bao lâu, mua ở đâu chính hãng.
-- Trà Lá Ổi Mix Lá Sen giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 105.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.500đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (210.000đ nhận 3 hộp) thì khoảng 2.333đ mỗi túi.
+desc: Giá Trà Lá Ổi Mix Lá Sen 99.000đ/hộp 30 túi (niêm yết 140.000đ); website mua 2 tặng 1, Shopee, TikTok Shop mua 3 tặng 1. Chi phí mỗi túi, dùng bao lâu, mua ở đâu chính hãng.
+- Trà Lá Ổi Mix Lá Sen giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
 - Mua Trà Lá Ổi Mix Lá Sen ở đâu chính hãng? :: Tại website qhubherbal.com, qua Zalo/điện thoại 0941 255 055, hoặc gian hàng chính thức của QHUB HERBAL trên Shopee và TikTok Shop. Hộp chính hãng ghi CÔNG TY TNHH QHUB COMMERCE, số tự công bố 46/ANH KHOI/2026 và mã vạch 8936244311546.
-- Ưu đãi trên Shopee, TikTok Shop có giống website không? :: Giá bán mỗi hộp như nhau, nhưng ưu đãi khác theo kênh: website mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- Ưu đãi trên Shopee, TikTok Shop có giống website không? :: Giá bán mỗi hộp như nhau, nhưng ưu đãi khác theo kênh: website mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
 - Một hộp Trà Lá Ổi Mix Lá Sen dùng được bao lâu? :: Một người uống 1 túi mỗi ngày thì một hộp 30 túi đủ khoảng 1 tháng; uống 2 túi mỗi ngày thì khoảng 15 ngày. Gia đình pha bình 1 lít với 3 túi mỗi ngày thì một hộp đủ khoảng 10 ngày.
 - Ai không nên mua Trà Lá Ổi Mix Lá Sen? :: Người đang táo bón nên tạm ngưng vì lá ổi giàu tanin, có tính se. Người có bệnh nền, đang dùng thuốc điều trị tiểu đường, huyết áp, chống đông, người thiếu máu, phụ nữ có thai, cho con bú và trẻ nhỏ nên hỏi bác sĩ trước khi dùng.
 +++
@@ -12,16 +12,16 @@ Nhưng chị Hương không mua theo cảm hứng. Chị muốn biết rõ giá 
 
 ## Giá Trà Lá Ổi Mix Lá Sen bao nhiêu?
 
-**Trà Lá Ổi Mix Lá Sen của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 105.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên Shopee và TikTok Shop là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.500đ.**
+**Trà Lá Ổi Mix Lá Sen của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên Shopee và TikTok Shop là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
 
 | Thông tin | Chi tiết |
 |---|---|
 | Quy cách | Hộp 30 túi lọc × 3 g (90 g trà) |
 | Thành phần đúng nhãn | Lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 105.000đ/hộp, cùng giá ở mọi kênh |
-| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
-| Ưu đãi Shopee, TikTok Shop | Mua 3 tặng 1: trả 315.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
+| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
+| Ưu đãi Shopee, TikTok Shop | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
 | Pháp lý | Thực phẩm thông thường, tự công bố số 46/ANH KHOI/2026, mã vạch 8936244311546 |
 
@@ -59,15 +59,15 @@ Chị Hương làm đúng việc chị vẫn làm ở bếp trường: chia tổ
 | Cách mua | Trả | Nhận | Số túi | Chi phí mỗi túi |
 |---|---|---|---|---|
 | Theo giá niêm yết (để so sánh) | 140.000đ | 1 hộp | 30 | Khoảng 4.667đ |
-| Mua lẻ, mọi kênh | 105.000đ | 1 hộp | 30 | 3.500đ |
-| Website: mua 2 tặng 1 | 210.000đ | 3 hộp | 90 | Khoảng 2.333đ |
-| Shopee, TikTok Shop: mua 3 tặng 1 | 315.000đ | 4 hộp | 120 | 2.625đ |
+| Mua lẻ, mọi kênh | 99.000đ | 1 hộp | 30 | 3.300đ |
+| Website: mua 2 tặng 1 | 198.000đ | 3 hộp | 90 | Khoảng 2.200đ |
+| Shopee, TikTok Shop: mua 3 tặng 1 | 297.000đ | 4 hộp | 120 | 2.475đ |
 
 Ba điều chị rút ra:
 
-1. **Trên website, đặt 2 hộp là nhận 3 hộp.** Bạn trả 210.000đ cho 2 hộp và được tặng hộp thứ ba. Hộp tặng có thể là Trà Lá Ổi Mix Lá Sen hoặc một vị khác của QHUB HERBAL, tùy bạn chọn khi đặt.
-2. **Ưu đãi website đã sát mức trần khuyến mại.** Tổng giá niêm yết 3 hộp là 420.000đ, bạn trả 210.000đ, tức phần ưu đãi đúng 50%. Vì thế ưu đãi này không áp dụng chồng thêm mã giảm giá, voucher và không kèm quà khác.
-3. **Sàn phù hợp với người quen mua trong ứng dụng.** Trên Shopee, TikTok Shop, mua 3 tặng 1 cho chi phí 2.625đ mỗi túi; tổng giá niêm yết 4 hộp là 560.000đ, bạn trả 315.000đ.
+1. **Trên website, đặt 2 hộp là nhận 3 hộp.** Bạn trả 198.000đ cho 2 hộp và được tặng hộp thứ ba. Hộp tặng có thể là Trà Lá Ổi Mix Lá Sen hoặc một vị khác của QHUB HERBAL, tùy bạn chọn khi đặt.
+2. **Ưu đãi website đã là giá tốt.** Tổng giá niêm yết 3 hộp là 420.000đ, bạn trả 198.000đ, tức chỉ khoảng 66.000đ mỗi hộp. Ưu đãi này không áp dụng chồng thêm mã giảm giá, voucher và không kèm quà khác.
+3. **Sàn phù hợp với người quen mua trong ứng dụng.** Trên Shopee, TikTok Shop, mua 3 tặng 1 cho chi phí 2.475đ mỗi túi; tổng giá niêm yết 4 hộp là 560.000đ, bạn trả 297.000đ.
 
 So với một cốc trà sữa vài chục nghìn đồng, một túi trà vài nghìn đồng là khoản chi nhỏ; điều chị Hương quan tâm hơn là khoản đường bớt đi, vì trà không thêm đường.
 
@@ -77,9 +77,9 @@ So với một cốc trà sữa vài chục nghìn đồng, một túi trà vài
 
 | Cách dùng | Túi mỗi ngày | 1 hộp (30 túi) đủ cho | Chi phí mỗi ngày khi mua lẻ | Chi phí mỗi ngày theo ưu đãi website |
 |---|---|---|---|---|
-| 1 người, 1 túi sau bữa trưa | 1 | Khoảng 30 ngày | 3.500đ | Khoảng 2.333đ |
-| 1 người, 2 túi (sau bữa trưa và tối) | 2 | Khoảng 15 ngày | 7.000đ | Khoảng 4.667đ |
-| Gia đình, bình 1 lít pha 3 túi | 3 | Khoảng 10 ngày | 10.500đ | Khoảng 7.000đ |
+| 1 người, 1 túi sau bữa trưa | 1 | Khoảng 30 ngày | 3.300đ | Khoảng 2.200đ |
+| 1 người, 2 túi (sau bữa trưa và tối) | 2 | Khoảng 15 ngày | 6.600đ | Khoảng 4.667đ |
+| Gia đình, bình 1 lít pha 3 túi | 3 | Khoảng 10 ngày | 10.500đ | Khoảng 6.600đ |
 | Gia đình, bình 1 lít pha 4 túi (đậm hơn) | 4 | Khoảng 7 ngày | 14.000đ | Khoảng 9.333đ |
 
 Với nhà chị Hương, bình 1 lít pha 3 túi sau bữa tối là vừa; combo 3 hộp (90 túi) từ website đủ khoảng một tháng. Đừng mua dư chỉ vì rẻ: xem hạn sử dụng trên hộp và chỉ mua lượng chắc chắn dùng hết trước hạn.
@@ -99,7 +99,7 @@ Trà Lá Ổi Mix Lá Sen do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm v
 | Shopee | Vào gian hàng chính thức theo đường dẫn từ website, thêm 3 hộp | Mua 3 tặng 1 |
 | TikTok Shop | Vào gian hàng chính thức theo đường dẫn từ website | Mua 3 tặng 1 |
 
-Ở mọi kênh: giá bán 105.000đ/hộp, được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Thông tin thành phần, cách dùng đầy đủ có tại [trang sản phẩm Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Ở mọi kênh: giá bán 99.000đ/hộp, được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Thông tin thành phần, cách dùng đầy đủ có tại [trang sản phẩm Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 ## Cách nhận biết Trà Lá Ổi Mix Lá Sen chính hãng
 
@@ -117,7 +117,7 @@ Theo Nghị định 43/2017/NĐ-CP về nhãn hàng hóa, nhãn thực phẩm ph
 
 **Về chữ "tự công bố".** Theo Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm, thực phẩm thông thường như trà thảo mộc túi lọc được lưu hành theo diện tự công bố: doanh nghiệp có kết quả kiểm nghiệm các chỉ tiêu an toàn, tự công bố sản phẩm và tự chịu trách nhiệm. Tự công bố không phải giấy chứng nhận công dụng. Vì vậy, một hộp trà thảo mộc tự nhận "được cấp phép như thuốc" hay "chứng nhận tác dụng" mới là điều đáng nghi.
 
-**Cảnh giác giá rẻ bất thường.** Ưu đãi chính thức đã nêu rõ ở trên. Nơi bán rao "xả kho" thấp hơn hẳn 105.000đ/hộp, chỉ bán qua tin nhắn, đòi chuyển khoản trước, không cho kiểm hàng, hay dùng hình người mặc áo blouse trắng để quảng cáo đều là dấu hiệu nên dừng lại. Lỡ mua phải hàng nghi giả, giữ lại hộp, hóa đơn, ảnh chụp trang bán và gọi hotline 0941 255 055 để đối chiếu.
+**Cảnh giác giá rẻ bất thường.** Ưu đãi chính thức đã nêu rõ ở trên. Nơi bán rao "xả kho" thấp hơn hẳn 99.000đ/hộp, chỉ bán qua tin nhắn, đòi chuyển khoản trước, không cho kiểm hàng, hay dùng hình người mặc áo blouse trắng để quảng cáo đều là dấu hiệu nên dừng lại. Lỡ mua phải hàng nghi giả, giữ lại hộp, hóa đơn, ảnh chụp trang bán và gọi hotline 0941 255 055 để đối chiếu.
 
 ## Bảo quản thế nào để không phí trà?
 
@@ -172,7 +172,7 @@ Những gợi ý ăn uống cho người đang táo bón có trong bài [táo b�
 
 **Trà Lá Ổi Mix Lá Sen** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 46/ANH KHOI/2026, mã vạch 8936244311546. Thành phần đúng nhãn: lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt; không thêm đường, không caffeine. Hương vị: chát nhẹ của lá ổi, thơm lá sen, bùi mùi gạo rang, hậu ngọt dịu.
 
-Hộp 30 túi × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1, được chọn hộp tặng khác vị. Hỏi thêm qua Zalo 0941 255 055.
+Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, Shopee và TikTok Shop mua 3 tặng 1, được chọn hộp tặng khác vị. Hỏi thêm qua Zalo 0941 255 055.
 
 Đây là một thức uống thảo mộc không đường cho thói quen sau bữa cơm, thay cho nước ngọt hay trà sữa; trà không có tác dụng lên bệnh nào và không thay thế thuốc. Cảm nhận chi tiết về hương vị có trong bài [review Trà Lá Ổi Mix Lá Sen](/kien-thuc/review-tra-la-oi-mix-la-sen/).
 
@@ -182,7 +182,7 @@ Hộp 30 túi × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá �
 
 ## Lời kết
 
-Bảng tính của chị Hương có ba dòng: mua lẻ 3.500đ một túi, website khoảng 2.333đ, sàn 2.625đ. Chị đặt trên website 2 hộp, chọn hộp tặng một vị khác, thanh toán khi nhận hàng. Bình trà pha sau bữa tối đặt cạnh bình nước lọc; hai đứa nhỏ rót trà thay chai nước ngọt.
+Bảng tính của chị Hương có ba dòng: mua lẻ 3.300đ một túi, website khoảng 2.200đ, sàn 2.475đ. Chị đặt trên website 2 hộp, chọn hộp tặng một vị khác, thanh toán khi nhận hàng. Bình trà pha sau bữa tối đặt cạnh bình nước lọc; hai đứa nhỏ rót trà thay chai nước ngọt.
 
 Còn bố chồng chị chưa uống. Ở buổi tái khám, bác sĩ xem lại danh sách thuốc của ông, dặn ăn thêm rau, khoai lang, chuối chín, uống đủ nước và đi bộ quanh xóm mỗi chiều. Vài tuần sau, ông đi ngoài đều hơn, nhờ những thay đổi ấy và theo dõi của bác sĩ. Chị Hương ghi thêm một dòng vào sổ: "Bố hỏi bác sĩ trước khi uống trà." Một hộp trà là khoản chi nhỏ; sức khỏe của cả nhà vẫn nằm ở bữa cơm, giấc ngủ và những buổi khám đúng hẹn.
 

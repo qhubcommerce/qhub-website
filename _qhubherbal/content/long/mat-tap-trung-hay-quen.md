@@ -155,7 +155,7 @@ Trong lịch làm việc theo khối, những phút nghỉ giữa giờ quan tr�
 
 Nước trà có hương hoa cúc dịu, vị thanh và hậu đắng nhẹ của tâm sen. Trà không có lá trà nên không chứa caffeine – có thể thay tách cà phê thứ ba trong buổi chiều. Hộp 30 gói túi lọc, mỗi gói 3 g; pha một gói với khoảng 200 ml nước sôi, ủ khoảng 5 phút. Sản phẩm là thực phẩm thông thường, không có tác dụng cải thiện trí nhớ hay sự tập trung.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-tam-an]]
 

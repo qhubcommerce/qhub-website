@@ -13,7 +13,7 @@ Website bán hàng của thương hiệu **QHUB HERBAL** (thuộc CÔNG TY TNHH 
   - Sheet: https://docs.google.com/spreadsheets/d/1jcy5gCytXa80Y938WqIVChEDOe6O8wR5z1bN57E7a4k/edit
   - Endpoint & mã trường nằm trong `form_config.json`. Không đổi tên/thứ tự câu hỏi trong Google Form, nếu không mã `entry.*` sẽ sai.
 - **Hotline/Zalo:** 0941 255 055 · Email hiển thị: qhubherbal@qhub.com.vn
-- **Giá:** niêm yết 140.000đ, giá ưu đãi 105.000đ/hộp. Sửa ở `data.py` → `SITE`.
+- **Giá:** niêm yết 140.000đ, giá ưu đãi 99.000đ/hộp. Sửa ở `data.py` → `SITE`.
 
 ## Mã nguồn lưu ở đâu
 - **Bản mới nhất v2** (11/11/2026, có 400 bài viết): thư mục Drive "QHUB HERBAL – Mã nguồn website (11-11-2026)" của tài khoản quangnv.cozy@gmail.com, folder ID `1aNX3CtrFq40UooPO5O1lmOnregrfuGPk`.
@@ -86,7 +86,7 @@ prep.py, group.py, og.py                 # script dựng ảnh từ PDF trong Pr
 - **Màu sắc:** dùng xanh lá ổi (hộp Lá Ổi Mix Lá Sen): nút nền #d4e799→#b6d268, chữ #1d4224. Nền kem-xanh có họa tiết lá vẽ nét (`site/assets/img/leaf-line.svg`); họa tiết trang trí `deco-oi.svg`, `deco-sen.svg`, `deco-cuc.svg`.
 - **Cách gọi:** không dùng chữ "Đông y" trên toàn site, thay bằng "quan niệm/thảo mộc phương Đông", "người xưa".
 - **Mua 2 tặng 1 (chỉ khi đặt tại website; cập nhật 17/11/2026):**
-  - giá mọi kênh 140.000đ niêm yết / 105.000đ bán; website mua 2 tặng 1 (tổng ưu đãi đúng 50%, không chồng mã giảm giá); TikTok Shop, Shopee mua 3 tặng 1; mọi kênh được chọn hộp tặng khác vị;
+  - giá mọi kênh 140.000đ niêm yết / 99.000đ bán; website mua 2 tặng 1 (tổng ưu đãi đúng 50%, không chồng mã giảm giá); TikTok Shop, Shopee mua 3 tặng 1; mọi kênh được chọn hộp tặng khác vị;
   - không còn đồng hồ đếm ngược (đã bỏ 12/11/2026);
   - nút treo `.fpromo` chỉ hiện khi đã cuộn quá 500px và ẩn khi đang ở form đặt hàng;
   - form tự tính số hộp tặng; dòng sản phẩm trong Sheet ghi "| TẶNG (mua 2 tặng 1): …".
@@ -112,8 +112,8 @@ prep.py, group.py, og.py                 # script dựng ảnh từ PDF trong Pr
 - **Kiểm tra điện thoại:** chạy `python3 mobaudit.py 360 shots` (server xem trước ở cổng 8766, gộp dist và 2 thư mục ktsite).
 
 ## Ưu đãi sốc cuối năm 15–31/12/2026 (anh Quang yêu cầu 15/12/2026)
-- Cấu hình ở `data.FLASH`: đồng giá 59.000đ/hộp (giá gạch = giá bán thường 105.000đ), mua 1 hộp phí giao 30.000đ, từ 2 hộp freeship, mua 3 tặng 1 (cộng dồn).
-- `build.py` tự bật khi ngày giờ VN nằm trong [start, end] và tự trả về "mua 2 tặng 1 / 105.000đ / freeship" ở lần build đầu tiên sau 31/12. Ép bật/tắt: `FLASH=1` / `FLASH=0 python3 build.py`.
+- Cấu hình ở `data.FLASH`: đồng giá 59.000đ/hộp (giá gạch = giá bán thường 99.000đ), mua 1 hộp phí giao 30.000đ, từ 2 hộp freeship, mua 3 tặng 1 (cộng dồn).
+- `build.py` tự bật khi ngày giờ VN nằm trong [start, end] và tự trả về "mua 2 tặng 1 / 99.000đ / freeship" ở lần build đầu tiên sau 31/12. Ép bật/tắt: `FLASH=1` / `FLASH=0 python3 build.py`.
 - Khi bật: thanh khuyến mại đỏ có đếm ngược thật đến 23:59:59 31/12, khối banner + 3 bậc ưu đãi đầu trang chủ (`templates/_flash.html`, `_tiers.html`), 3 bậc trên trang sản phẩm, form tính phí giao/hộp tặng theo `QH.buy/get/ship/fsq`, ghi chú ưu đãi đầu các trang chính sách, JSON-LD giá 59.000đ, ảnh OG `og/flash*.jpg`, ảnh đầu bộ sưu tập `gallery/<slug>-uu-dai-soc.webp` (thay ảnh combo mua 2 tặng 1).
 - Ảnh dựng bằng `python3 tools/flash_img.py` (đọc giá/ngày từ data.FLASH) → `site/assets/img/flash/`, `site/assets/img/og/flash*.jpg`, `media/gallery/*-uu-dai-soc.webp`.
-- Bài viết Kiến thức cũ vẫn có câu chữ "mua 2 tặng 1 / 105.000đ" trong thân bài; khung giá, nút mua và form trên các trang đó đã theo ưu đãi sốc.
+- Bài viết Kiến thức cũ vẫn có câu chữ "mua 2 tặng 1 / 99.000đ" trong thân bài; khung giá, nút mua và form trên các trang đó đã theo ưu đãi sốc.

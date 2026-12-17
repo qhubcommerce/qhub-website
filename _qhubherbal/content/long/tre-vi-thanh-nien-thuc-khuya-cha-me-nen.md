@@ -172,7 +172,7 @@ Khi con khó ngủ, nhiều cha mẹ nghĩ ngay đến một loại "nước u�
 
 Nhưng một nghi thức buổi tối yên tĩnh của chính cha mẹ lại có ý nghĩa với cả nhà. Con học theo những gì bố mẹ làm hơn là những gì bố mẹ nói. Khi chị Hương cất điện thoại lúc 22 giờ, pha một tách trà ấm ngồi đọc sách ở phòng khách, chị đang "dạy" con về giờ nghỉ mà không cần một lời nhắc.
 
-**Trà Xấu Hổ Tím – Tâm Sen** là dòng trà buổi tối của QHUB HERBAL dành cho người lớn: xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt; không có lá trà nên không caffeine, không thêm đường; hương hoa cúc, vị đắng dịu hậu ngọt. Trà là thực phẩm thông thường đã tự công bố, hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website được mua 2 tặng 1 (không chồng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+**Trà Xấu Hổ Tím – Tâm Sen** là dòng trà buổi tối của QHUB HERBAL dành cho người lớn: xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt; không có lá trà nên không caffeine, không thêm đường; hương hoa cúc, vị đắng dịu hậu ngọt. Trà là thực phẩm thông thường đã tự công bố, hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website được mua 2 tặng 1 (không chồng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

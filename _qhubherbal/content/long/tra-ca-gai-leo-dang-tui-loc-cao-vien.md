@@ -157,7 +157,7 @@ Nếu nhu cầu của bạn là một thức uống thảo mộc hằng ngày, *
 - **Định lượng:** hộp 30 gói × 3 g; mỗi gói khoảng 1,2 g cà gai leo, pha 1 gói với khoảng 200 ml nước vừa sôi, đậy nắp 5–7 phút.
 - **Hương vị:** đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; không thêm đường. Theo quan niệm phương Đông, cà gai leo tính ấm làm chủ, cân lại các vị tính mát như diệp hạ châu, giảo cổ lam – đây là thông tin về từng vị thảo mộc, không phải tuyên bố về tác dụng của trà.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website**, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website**, còn trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

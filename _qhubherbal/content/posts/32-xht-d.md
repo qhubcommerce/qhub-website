@@ -100,11 +100,11 @@ Uống **30–60 phút trước giờ ngủ**. Uống sớm hơn để tránh ph
 +++
 slug: gia-tra-xau-ho-tim-tam-sen
 title: Giá Trà Xấu Hổ Tím – Tâm Sen bao nhiêu? Mua ở đâu chính hãng?
-desc: Trà Xấu Hổ Tím – Tâm Sen QHUB HERBAL giá 105.000đ/hộp 30 túi. Chi phí mỗi đêm, thông tin sản phẩm và cách đặt mua chính hãng qua website, hotline, Zalo.
+desc: Trà Xấu Hổ Tím – Tâm Sen QHUB HERBAL giá 99.000đ/hộp 30 túi. Chi phí mỗi đêm, thông tin sản phẩm và cách đặt mua chính hãng qua website, hotline, Zalo.
 cat: san-pham
 products: xau-ho-tim-tam-sen
 +++
-**Giá: 105.000đ/hộp** (niêm yết 140.000đ).
+**Giá: 99.000đ/hộp** (niêm yết 140.000đ).
 
 ## Thông tin sản phẩm
 
@@ -115,7 +115,7 @@ products: xau-ho-tim-tam-sen
 
 ## Chi phí mỗi đêm
 
-105.000đ ÷ 30 = **3.500đ/đêm** – một tháng cho những buổi tối thư thái.
+99.000đ ÷ 30 = **3.300đ/đêm** – một tháng cho những buổi tối thư thái.
 
 ## Mua chính hãng
 

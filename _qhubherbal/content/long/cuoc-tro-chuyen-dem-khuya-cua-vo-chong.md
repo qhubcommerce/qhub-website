@@ -157,7 +157,7 @@ Cách pha: một túi lọc 3 g với khoảng 200 ml nước vừa sôi, đậy
 
 Trà là thực phẩm thông thường, không thay được việc đo huyết áp, khám giấc ngủ hay lời dặn của bác sĩ; nó chỉ là một cái cớ dễ chịu để hai người ngồi xuống cùng nhau. Xem đầy đủ thành phần, số tự công bố và cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp 30 túi (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên Shopee và TikTok Shop, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp 30 túi (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên Shopee và TikTok Shop, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
 
 [[buy:nam-vuong]]
 

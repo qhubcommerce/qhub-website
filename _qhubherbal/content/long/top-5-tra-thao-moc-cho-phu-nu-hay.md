@@ -173,7 +173,7 @@ Công thức gồm 9 vị theo nguyên tắc Quân – Thần – Tá – Sứ: 
 
 Về hương vị, nước trà màu vàng hồng, mùi hoa hồng và hoa nhài nổi lên trước, hậu ngọt nhẹ. Pha 1 túi 3 g với khoảng 200 ml nước 95–100 °C, ủ 5 phút; có thể uống nóng hoặc để nguội thêm đá vào buổi chiều. Với người hay thức khuya, một tách nhỏ trước giờ ngủ 1–2 tiếng là thời điểm hợp lý. Đây là thức uống hương hoa không đường cho nghi thức nghỉ ngơi, không phải sản phẩm làm đẹp và không thay được giấc ngủ.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Khi đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Khi đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

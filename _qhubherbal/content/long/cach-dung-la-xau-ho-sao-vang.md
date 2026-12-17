@@ -166,7 +166,7 @@ Không phải ai cũng có thời gian hái, phơi, sao, và không phải ai c�
 
 Cách pha: một túi lọc với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống ấm khoảng một giờ trước giờ ngủ như một nghi thức khép lại ngày. Mỗi ngày 1–2 túi là đủ.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

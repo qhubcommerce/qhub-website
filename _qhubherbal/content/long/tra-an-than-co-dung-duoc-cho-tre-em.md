@@ -144,7 +144,7 @@ Quay lại tách trà buổi tối của chị Diệp. [Trà Xấu Hổ Tím –
 
 Công thức gồm **xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt**; không có lá chè nên không caffeine, không thêm đường. Vị đắng dịu của tâm sen, hương hoa cúc vàng và vị ngọt nhẹ từ cỏ ngọt hợp với nghi thức thư giãn của người lớn, khi con đã ngủ hoặc khi cả nhà cùng đọc sách. Trà là thực phẩm thông thường đã tự công bố, hộp 30 túi lọc × 3 g; pha 1 túi với khoảng 200 ml nước sôi, ủ 5 phút.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá); trên TikTok Shop và Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

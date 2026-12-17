@@ -174,7 +174,7 @@ Công thức gồm 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, 
 
 Cần nói thật rõ: **Trà Dưỡng Nhan không thay kem chống nắng và không có tác dụng gì lên da.** Uống trà không chặn được tia UV, không làm mờ vết sạm, không giảm nguy cơ ung thư da. Tên gọi "Dưỡng Nhan" là tên dòng sản phẩm, không phải lời hứa về làn da. Đây chỉ là một thức uống thơm, không đường cho thói quen tự chăm sóc – còn việc bảo vệ da vẫn là kem chống nắng, áo, mũ và bóng râm.
 
-Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Hộp 30 gói × 3 g; sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:duong-nhan]]
 

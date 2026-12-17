@@ -137,7 +137,7 @@ Chuẩn bị có con là hành trình của hai người, và những thói quen
 
 Nếu người chồng muốn một thức uống ấm, không đường thay cho bia rượu, **Trà Nam Vương** của QHUB HERBAL là một lựa chọn. Công thức gồm ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt; nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ, không chứa caffeine, không thêm đường. Mỗi ngày 1–2 túi 3 g, pha với khoảng 200 ml nước vừa sôi, uống sau bữa sáng hoặc đầu giờ chiều. Đây là thực phẩm thông thường, không phải thuốc, không có tác dụng liên quan đến khả năng sinh sản và không thay thế việc khám, xét nghiệm. Người vợ đang chuẩn bị mang thai, đang mang thai hoặc cho con bú không dùng trà này; chị có thể chọn nước ấm hay đồ uống bác sĩ sản khoa đồng ý để cùng chồng giữ nghi thức.
 
-Giá bán 105.000đ/hộp 30 túi (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1.
+Giá bán 99.000đ/hộp 30 túi (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1.
 
 [[buy:nam-vuong]]
 

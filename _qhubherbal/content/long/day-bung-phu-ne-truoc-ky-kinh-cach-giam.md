@@ -148,7 +148,7 @@ Theo quan niệm phương Đông, tình trạng phù, nặng nề, bụng trư�
 
 Bên cạnh bữa ăn nhạt muối và bình nước lọc, nhiều chị em thích có một thức uống ấm để nhâm nhi lúc nghỉ tay. **Trà Ngày Dâu Về** của QHUB HERBAL là trà thảo mộc túi lọc với thành phần đúng nhãn gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo. Nước trà có hương cay ấm nhẹ của gừng, chút đắng thơm của ngải cứu, hậu ngọt từ táo đỏ và cam thảo, không cần thêm đường – một lựa chọn để thay ly trà sữa hay nước ngọt có ga trong tuần trước kỳ kinh. Theo quan niệm phương Đông, gừng, ngải cứu, táo đỏ là những vị tính ấm quen thuộc; đây là công năng truyền thống của từng vị thảo mộc, không phải tuyên bố về tác dụng của trà.
 
-Trà không thay thế việc bớt muối, uống đủ nước và vận động như đã nói ở trên. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm. Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Trà không thay thế việc bớt muối, uống đủ nước và vận động như đã nói ở trên. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm. Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

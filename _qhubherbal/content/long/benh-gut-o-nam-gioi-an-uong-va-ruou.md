@@ -160,7 +160,7 @@ Phần khó nhất với đàn ông như anh Hùng là thay thói quen ở bàn 
 
 Cần nói rõ: Trà Nam Vương là thực phẩm thông thường, không làm hạ axit uric, không phải thuốc và không thay được thuốc hạ urat hay thuốc phòng cơn bác sĩ đã kê. Việc có kim tiền thảo trong công thức chỉ phản ánh công năng truyền thống của vị thảo mộc này theo quan niệm phương Đông. Không pha trà với rượu hay dùng trà để ngâm rượu. Thông tin chi tiết có ở [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1.
 
 [[buy:nam-vuong]]
 

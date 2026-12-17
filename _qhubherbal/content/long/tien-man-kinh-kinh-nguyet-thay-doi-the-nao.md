@@ -161,7 +161,7 @@ Trà là thực phẩm, chỉ là một thức uống ấm áp cho nghi thức t
 
 [[buy:ngay-dau-ve]]
 
-**Lưu ý quan trọng:** Trà Ngày Dâu Về **không dùng khi mang thai, nghi có thai hoặc đang cho con bú** – vì tiền mãn kinh vẫn có thể mang thai, nếu chậm kinh hãy thử thai trước. **Người đang ra kinh nhiều, kinh kéo dài hoặc đang dùng thuốc chống đông phải hỏi ý kiến bác sĩ trước khi dùng.** Người có bệnh tim mạch, tăng huyết áp, bệnh gan, thận hoặc đang dùng thuốc thường xuyên cũng nên hỏi bác sĩ. Ra máu sau mãn kinh thì cần đi khám, không tự xử lý tại nhà. Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp 30 túi; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+**Lưu ý quan trọng:** Trà Ngày Dâu Về **không dùng khi mang thai, nghi có thai hoặc đang cho con bú** – vì tiền mãn kinh vẫn có thể mang thai, nếu chậm kinh hãy thử thai trước. **Người đang ra kinh nhiều, kinh kéo dài hoặc đang dùng thuốc chống đông phải hỏi ý kiến bác sĩ trước khi dùng.** Người có bệnh tim mạch, tăng huyết áp, bệnh gan, thận hoặc đang dùng thuốc thường xuyên cũng nên hỏi bác sĩ. Ra máu sau mãn kinh thì cần đi khám, không tự xử lý tại nhà. Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp 30 túi; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

@@ -166,7 +166,7 @@ Trong những món tôi gửi về cho bố, có một hộp trà. Không phải
 
 Trà **không làm hết mỏi vai, mỏi lưng, không thay nước lọc trên công trường** và không thay được thuốc huyết áp hay lời dặn của bác sĩ. Pha một túi 3 g với khoảng 200 ml nước vừa sôi, ủ 5–7 phút. Thành phần đầy đủ xem tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

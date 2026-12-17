@@ -146,7 +146,7 @@ Trên nhãn **Trà Ngày Dâu Về** của QHUB HERBAL có vị **cỏ máu**, �
 
 **Lưu ý:** không dùng khi mang thai, nghi có thai hoặc cho con bú. Người ra kinh nhiều, người đang dùng thuốc chống đông hoặc chống kết tập tiểu cầu, người tăng huyết áp, bệnh tim, gan, thận hoặc đang dùng thuốc khác phải hỏi ý kiến bác sĩ trước khi dùng.
 
-Giá bán 105.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Khi đặt tại website: mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Khi đặt tại website: mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

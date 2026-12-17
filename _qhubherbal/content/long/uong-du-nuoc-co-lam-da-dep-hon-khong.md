@@ -152,7 +152,7 @@ Cách dưỡng tân dịch theo kinh nghiệm dân gian thiên về **ăn uống
 
 Nếu bạn thấy nước lọc nhạt nhẽo và hay "quên" uống, đổi vị bằng một tách trà không đường là một cách để thêm nước vào ngày mà không thêm đường. **Trà Dưỡng Nhan** của QHUB HERBAL là một lựa chọn như vậy: phối 9 vị gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt; hương hồng, nhài lên trước, hậu vị ngọt dịu từ táo đỏ, kỷ tử và cỏ ngọt. Trà không thêm đường, không có lá trà nên không chứa caffeine; mỗi túi 3 g pha với khoảng 200 ml nước – lượng nước đó được tính vào tổng nước trong ngày như mọi đồ uống khác.
 
-Cần nói rõ: Trà Dưỡng Nhan không làm da đẹp hơn và không thay thế nước lọc, kem dưỡng ẩm hay kem chống nắng; tên gọi không phải lời hứa về làn da. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Cần nói rõ: Trà Dưỡng Nhan không làm da đẹp hơn và không thay thế nước lọc, kem dưỡng ẩm hay kem chống nắng; tên gọi không phải lời hứa về làn da. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

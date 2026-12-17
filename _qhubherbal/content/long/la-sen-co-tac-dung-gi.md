@@ -150,7 +150,7 @@ Chúng tôi nói rõ: các nghiên cứu về chiết xuất lá sen kể trên 
 
 **Lưu ý khi dùng:** Lá ổi trong công thức giàu tanin – **người đang táo bón nên tạm ngưng**. **Phụ nữ có thai, cho con bú, người huyết áp thấp, người đang dùng thuốc đái tháo đường, thuốc huyết áp hoặc thuốc mỡ máu** nên hỏi ý kiến bác sĩ trước khi dùng. Không dùng thay nước lọc. Ngưng dùng nếu có biểu hiện bất thường.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, chọn được hộp tặng khác vị. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

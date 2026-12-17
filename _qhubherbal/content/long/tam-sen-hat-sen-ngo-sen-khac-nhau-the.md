@@ -147,7 +147,7 @@ Trong các bộ phận của cây sen, **chỉ tâm sen** có mặt trong **Trà
 - **Theo quan niệm phương Đông**, tâm sen là vị đắng, tính hàn, thường được dùng để thanh tâm; ở đây tâm sen được phối với tỷ lệ vừa phải cùng các vị dịu như hoa cúc, đinh lăng và cỏ ngọt. Các nghiên cứu về alkaloid tâm sen nêu trên là nghiên cứu về vị thảo mộc, không phải về sản phẩm trà.
 - **Hương vị:** đắng nhẹ thanh của tâm sen, hương hoa cúc, hậu ngọt từ cỏ ngọt. Không caffeine, không thêm đường. Sản phẩm là thực phẩm thông thường đã tự công bố số 28/ANH KHOI/2026, mã vạch 8936244311539.
 - **Cách dùng gợi ý:** 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm vào buổi tối như một nghi thức thư giãn cuối ngày; không dùng thay nước lọc.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 Xem đầy đủ thông tin tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 

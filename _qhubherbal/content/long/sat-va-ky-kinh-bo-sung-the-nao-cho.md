@@ -172,7 +172,7 @@ Nếu bạn thích một thức uống ấm cho những ngày ấy, **Trà Ngày
 
 Như mọi loại trà thảo mộc khác, trà có polyphenol, nên hãy áp dụng đúng nguyên tắc ở trên: **uống cách bữa ăn giàu sắt và cách giờ uống viên sắt khoảng 1–2 giờ**, chẳng hạn vào giữa buổi chiều hoặc buổi tối trước khi đi ngủ vài tiếng. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

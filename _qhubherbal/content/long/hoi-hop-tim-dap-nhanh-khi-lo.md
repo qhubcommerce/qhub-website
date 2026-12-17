@@ -170,7 +170,7 @@ Cần nói thẳng: **không loại trà nào làm tim bớt đập nhanh hay th
 
 **Trà Dưỡng Tâm An** của QHUB HERBAL là trà túi lọc gồm bốn vị: **lạc tiên, tâm sen, đinh lăng và hoa cúc**. Trà **không chứa caffeine** vì không có lá chè hay cà phê, không thêm đường. Tách trà có hương hoa cúc dịu, vị thanh và hậu đắng nhẹ của tâm sen. Trong công thức, lạc tiên và tâm sen là các vị mà theo quan niệm phương Đông thường được dùng để dưỡng tâm, thanh tâm; đó là câu chuyện truyền thống của từng vị thảo mộc, còn với người uống, đây đơn giản là một thức uống ấm cho khoảng nghỉ.
 
-Cách dùng: pha 1 túi với khoảng 200 ml nước sôi, ủ chừng 5 phút. Trong lúc chờ trà ngấm, bạn có thể tập thở chậm 4–6. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày và thanh toán khi nhận hàng.
+Cách dùng: pha 1 túi với khoảng 200 ml nước sôi, ủ chừng 5 phút. Trong lúc chờ trà ngấm, bạn có thể tập thở chậm 4–6. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày và thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

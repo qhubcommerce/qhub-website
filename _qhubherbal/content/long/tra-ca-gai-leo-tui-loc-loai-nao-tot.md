@@ -158,7 +158,7 @@ Trà là đồ uống, không phải câu trả lời cho các vấn đề về 
 - **Thành phần ghi rõ:** cà gai leo 40%, diệp hạ châu 15%, cùng xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Vị ngọt nhẹ đến từ cỏ ngọt, không thêm đường.
 - **Định lượng:** 30 gói × 3 g mỗi hộp (90 g).
 - **Phân loại:** thực phẩm thông thường đã tự công bố; không phải thuốc, không phải thực phẩm chức năng.
-- **Giá:** niêm yết 140.000đ, giá bán 105.000đ/hộp ở mọi kênh – tương đương khoảng 1.167đ mỗi gram. Đặt tại website qhubherbal.com có ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, khoảng 778đ mỗi gram); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị.
+- **Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp ở mọi kênh – tương đương khoảng 1.100đ mỗi gram. Đặt tại website qhubherbal.com có ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, khoảng 733đ mỗi gram); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng có thể chọn khác vị.
 - **Hương vị:** đắng nhẹ, thanh, hậu ngọt dịu; pha mỗi gói với khoảng 200 ml nước sôi, hãm 5 phút.
 
 Trà Cà Gai – Diệp Hạ Châu không có tác dụng hạ men gan, bảo vệ gan hay thay thế thuốc; nó chỉ là một lựa chọn đồ uống thảo mộc không đường cho thói quen hằng ngày.

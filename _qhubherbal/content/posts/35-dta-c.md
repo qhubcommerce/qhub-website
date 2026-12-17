@@ -169,11 +169,11 @@ Lạc tiên, tâm sen, đinh lăng, hoa cúc vàng. Số tự công bố 36/ANH 
 +++
 slug: gia-tra-duong-tam-an
 title: Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?
-desc: Trà Dưỡng Tâm An QHUB HERBAL giá 105.000đ/hộp 30 túi. Chi phí mỗi ngày, thông tin sản phẩm và cách đặt mua chính hãng.
+desc: Trà Dưỡng Tâm An QHUB HERBAL giá 99.000đ/hộp 30 túi. Chi phí mỗi ngày, thông tin sản phẩm và cách đặt mua chính hãng.
 cat: san-pham
 products: duong-tam-an
 +++
-**105.000đ/hộp** (niêm yết 140.000đ) – 30 túi × 3 g ≈ 3.500đ/túi.
+**99.000đ/hộp** (niêm yết 140.000đ) – 30 túi × 3 g ≈ 3.300đ/túi.
 
 - Thành phần: lạc tiên, tâm sen, đinh lăng, hoa cúc vàng.
 - Không đường, không caffeine.

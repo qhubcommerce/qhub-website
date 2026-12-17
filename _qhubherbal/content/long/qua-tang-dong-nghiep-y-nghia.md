@@ -141,7 +141,7 @@ Bài [quà tặng người đang áp lực công việc](/kien-thuc/qua-tang-ngu
 
 Nếu người nhận là người hay uống nước ấm buổi chiều, không dị ứng cây họ Cúc, không mang thai và không dùng thuốc dài ngày, một hộp trà thảo mộc là món quà gọn nhẹ. **Trà Dưỡng Tâm An** của QHUB HERBAL là trà thảo mộc túi lọc gồm bốn vị: lạc tiên (Quân), tâm sen (Thần), đinh lăng (Tá) và hoa cúc (Sứ). Tách trà có hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen; trà không có lá chè nên không chứa caffeine, không thêm đường. Bài [Trà Dưỡng Tâm An vị thế nào](/kien-thuc/tra-duong-tam-an-vi-the-nao/) mô tả kỹ hương vị để bạn đoán xem người nhận có hợp không.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ – nằm trong mức dưới 200 nghìn. Khi đặt tại website, bạn được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, tiện cho ba phần quà trong buổi trao quà cuối năm hoặc chia cho cả nhóm; trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ – nằm trong mức dưới 200 nghìn. Khi đặt tại website, bạn được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, tiện cho ba phần quà trong buổi trao quà cuối năm hoặc chia cho cả nhóm; trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

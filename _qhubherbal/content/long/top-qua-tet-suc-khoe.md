@@ -158,7 +158,7 @@ Nếu bạn chọn món thứ 7 trong danh sách, **Trà Nam Vương** của QHU
 
 Nếu người nhận là phụ nữ hoặc cả gia đình, QHUB còn có các dòng trà thảo mộc khác để bạn phối hộp quà theo vị.
 
-**Giá và ưu đãi:** giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+**Giá và ưu đãi:** giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 **Đặt quà Tết số lượng lớn:** ghi chú số lượng khi đặt trên website hoặc gọi, nhắn Zalo 0941 255 055, QHUB gọi lại xác nhận đơn. Các yêu cầu riêng cho quà doanh nghiệp (thiệp, đóng gói, thời gian giao) nên trao đổi trực tiếp để được báo rõ trước khi chốt.
 

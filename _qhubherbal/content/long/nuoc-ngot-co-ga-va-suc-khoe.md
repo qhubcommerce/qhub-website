@@ -157,7 +157,7 @@ Người đã được chẩn đoán tiểu đường nên hỏi bác sĩ về �
 
 Xin nói rõ: hậu ngọt của trà đến từ cỏ ngọt – một vị thảo mộc thuộc nhóm stevia mà hướng dẫn WHO 2023 nhắc đến – nên trà không được giới thiệu như công cụ kiểm soát cân nặng. Giá trị của nó là **một thức uống có hương vị, không đường, để lạnh được**, đặt vào chỗ của lon nước ngọt. Cách pha cho người hay đi đường: pha 3–4 túi lọc với khoảng 1 lít nước sôi, ủ 5–7 phút, để nguội rồi cho vào bình giữ nhiệt có đá; ở nhà, 1 túi 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa ăn.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

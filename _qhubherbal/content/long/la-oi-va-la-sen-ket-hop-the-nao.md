@@ -174,7 +174,7 @@ Nếu bạn thích cặp lá ổi – lá sen nhưng không có thời gian hái
 
 Các nghiên cứu về lá ổi, lá sen nhắc trong bài là nghiên cứu về **từng vị thảo mộc** (phần lớn với chiết xuất, trên tế bào, động vật hoặc nhóm nhỏ người tình nguyện), không phải kết quả của sản phẩm trà. Cách pha: 1 túi lọc với khoảng 200 ml nước sôi, ủ 5 phút; uống ấm hoặc để nguội tùy thích. Bạn có thể xem thêm thông tin tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website: mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website: mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

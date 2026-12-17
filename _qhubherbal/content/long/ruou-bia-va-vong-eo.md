@@ -150,7 +150,7 @@ Khó nhất ở bàn nhậu thường không phải là lượng bia, mà là b�
 
 Xin nói rõ: đây là một thức uống thay thế, không phải thứ "giải rượu" hay làm nhỏ vòng eo. Những gì thay đổi vòng eo là tổng lượng cồn, đồ nhắm, vận động và giấc ngủ như đã nói ở trên.
 
-Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ 5 phút; muốn uống lạnh thì pha đậm hơn rồi thêm đá. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói. Đặt tại website qhubherbal.com được mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop và Shopee: mua 3 tặng 1.
+Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ 5 phút; muốn uống lạnh thì pha đậm hơn rồi thêm đá. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói. Đặt tại website qhubherbal.com được mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop và Shopee: mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

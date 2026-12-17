@@ -156,7 +156,7 @@ Theo quan niệm phương Đông, dù công thức đã cân bằng theo Quân �
 
 Nếu bạn không thuộc các nhóm cần thận trọng, hoặc đã hỏi bác sĩ và được đồng ý, đây là những gì có trong hộp trà. **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị theo Quân – Thần – Tá – Sứ: **hoa hồng, kỷ tử** là Quân; **táo đỏ, đông trùng hạ thảo** (*Cordyceps militaris* nuôi trồng) là Thần; **hoa nhài, tía tô, lá sen, hoa cúc** là Tá; **cỏ ngọt** là Sứ. Nước trà màu hổ phách nhạt, hương hồng và nhài lên trước, hậu vị ngọt dịu của táo đỏ, kỷ tử và cỏ ngọt. Trà không thêm đường, không có lá trà nên không chứa caffeine – một thức uống hương hoa cho khoảng nghỉ giữa buổi, thay cho ly trà sữa nhiều đường.
 
-Hộp 30 túi lọc × 3 g, sản phẩm là thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), không phải thuốc và không phải thực phẩm chức năng. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 túi lọc × 3 g, sản phẩm là thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), không phải thuốc và không phải thực phẩm chức năng. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

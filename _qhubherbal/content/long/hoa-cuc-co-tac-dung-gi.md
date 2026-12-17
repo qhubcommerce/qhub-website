@@ -146,7 +146,7 @@ Hoa cúc góp mặt trong hai dòng trà túi lọc của QHUB HERBAL, đúng nh
 
 Các vị trong công thức được phối theo quan niệm phương Đông về từng vị thảo mộc; những công năng truyền thống của cúc hoa nói ở trên là của vị thảo mộc, không phải tuyên bố về tác dụng của trà. Với người uống, Trà Dưỡng Tâm An đơn giản là một thức uống ấm, thơm, không caffeine, không thêm đường cho khoảng nghỉ buổi chiều hoặc buổi tối – tiện hơn việc tự cân hoa, tráng hoa mỗi lần pha.
 
-Cách dùng: 1 túi lọc với khoảng 200 ml nước sôi, ủ chừng 5 phút, uống ấm, 1–2 tách mỗi ngày. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Cách dùng: 1 túi lọc với khoảng 200 ml nước sôi, ủ chừng 5 phút, uống ấm, 1–2 tách mỗi ngày. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

@@ -160,7 +160,7 @@ Bác sĩ có thể chỉ định xét nghiệm công thức máu, sắt, chức 
 
 Trà Dưỡng Tâm An là trà thảo mộc túi lọc gồm **lạc tiên, tâm sen, đinh lăng và hoa cúc**, không thêm đường, không caffeine. Công thức phối các vị mà theo quan niệm phương Đông thường dùng để thanh tâm; khi uống, bạn cảm nhận hương hoa cúc dịu, vị thanh và hậu đắng nhẹ của tâm sen. Một tách trà ấm sau giờ làm hoặc sau bữa tối là nghi thức thư giãn nhẹ nhàng để khép lại một ngày; nó không phải thuốc ngủ và không có tác dụng gây ngủ. Cách pha: 1 túi 3 g với 150–200 ml nước sôi, ủ 5–7 phút.
 
-Giá bán 105.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
+Giá bán 99.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

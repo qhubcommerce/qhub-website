@@ -147,7 +147,7 @@ Trong lịch tuần của anh Trung, sau bữa tối ở nhà, anh thay ly nư�
 
 Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Một tách sau bữa ăn là thức uống thanh mát cho thói quen hằng ngày, thay cho nước ngọt có ga hay trà sữa nhiều đường. Cần nói rõ: trà không có tác dụng giải rượu, không làm giảm nồng độ cồn, không thay thế nước lọc, giấc ngủ, khẩu phần hợp lý hay việc đi khám khi có triệu chứng.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:la-oi-mix-la-sen]]
 

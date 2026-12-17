@@ -173,7 +173,7 @@ Nếu bạn không muốn tự cân, tự sao, tự phối mỗi tối, trà tú
 
 Cách pha: một túi lọc với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, có thể pha thêm lần hai. Một tách ấm lúc chiều tối, trước giờ ngủ khoảng một giờ, là một nghi thức nghỉ ngơi đơn giản sau ngày dài.
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

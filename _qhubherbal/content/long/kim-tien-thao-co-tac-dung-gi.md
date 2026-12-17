@@ -141,7 +141,7 @@ Kim tiền thảo **có trong công thức** Trà Nam Vương của QHUB HERBAL,
 
 Cần nói rõ: lượng kim tiền thảo trong một gói 3 g chỉ là một phần của hỗn hợp nhiều vị, khác hoàn toàn với viên tổng flavon chuẩn hóa trong thử nghiệm lâm sàng. Trà Nam Vương là thức uống thảo mộc thông thường, không làm tan sỏi và không thay thế việc khám, theo dõi sỏi tiết niệu. Mỗi gói pha với khoảng 200 ml nước sôi, ủ 5 phút, cho nước màu hổ phách, vị ngọt ấm, không thêm đường – một lựa chọn thay ly nước ngọt trong giờ nghỉ.
 
-Giá bán 105.000đ/hộp 30 gói (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp 30 gói (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1, được chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

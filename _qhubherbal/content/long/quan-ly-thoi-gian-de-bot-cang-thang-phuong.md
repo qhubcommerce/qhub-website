@@ -167,7 +167,7 @@ Quãng nghỉ dài sau 4 khối Pomodoro là lúc hợp để rời bàn, đun n
 
 Vì không có caffeine, đây là lựa chọn cho buổi chiều thay cho cốc cà phê thứ ba, hoặc cho buổi tối khi bạn muốn một thức uống ấm sau ngày làm việc. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Khi đặt tại website, bạn được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Khi đặt tại website, bạn được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

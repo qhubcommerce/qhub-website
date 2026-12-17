@@ -137,7 +137,7 @@ Cách nhìn này gặp khoa học hiện đại ở một điểm: giấc ngủ 
 
 Với những ai đang cùng chuyên gia xây dựng lại nếp sinh hoạt buổi tối, một thức uống ấm không caffeine có thể là một phần nhỏ của nghi thức thư giãn – như tắt đèn sớm, cất điện thoại, viết vài dòng nhật ký. **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là dòng trà buổi tối gồm **xấu hổ tím 30%, tâm sen 10%**, cùng lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt, không chứa caffeine, không thêm đường; nước trà thanh, hơi đắng nhẹ, thoảng hương cúc.
 
-Xin nói rõ: trà chỉ là một thức uống cho khoảnh khắc thư thái buổi tối. **Trà không thay thế việc thăm khám, không thay thế liệu pháp tâm lý, CBT-I hay thuốc mà bác sĩ đã kê cho trầm cảm hoặc mất ngủ.** Hộp 30 túi lọc 3 g, giá 105.000đ (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Xin nói rõ: trà chỉ là một thức uống cho khoảnh khắc thư thái buổi tối. **Trà không thay thế việc thăm khám, không thay thế liệu pháp tâm lý, CBT-I hay thuốc mà bác sĩ đã kê cho trầm cảm hoặc mất ngủ.** Hộp 30 túi lọc 3 g, giá 99.000đ (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

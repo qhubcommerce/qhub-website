@@ -163,7 +163,7 @@ Nếu bạn tìm đến trà buổi tối vì khó ngủ kéo dài nhiều tuầ
 
 Cách pha gợi ý: 1 gói với 150–250 ml nước vừa sôi, đậy nắp hãm 5–7 phút, 1–2 gói mỗi ngày. Xem thành phần và thông tin chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

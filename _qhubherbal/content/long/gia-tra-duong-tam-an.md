@@ -1,8 +1,8 @@
 +++
 title: Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?
-desc: Giá Trà Dưỡng Tâm An 105.000đ/hộp 30 túi (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi ngày, cách nhận biết chính hãng, giao hàng, đổi trả, bảo quản.
-- Trà Dưỡng Tâm An giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 105.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.500đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (210.000đ nhận 3 hộp) thì khoảng 2.333đ mỗi túi.
-- Mua Trà Dưỡng Tâm An trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (315.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
+desc: Giá Trà Dưỡng Tâm An 99.000đ/hộp 30 túi (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi ngày, cách nhận biết chính hãng, giao hàng, đổi trả, bảo quản.
+- Trà Dưỡng Tâm An giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
+- Mua Trà Dưỡng Tâm An trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
 - Làm sao biết Trà Dưỡng Tâm An là hàng chính hãng? :: Đọc nhãn: tổ chức chịu trách nhiệm là CÔNG TY TNHH QHUB COMMERCE, thành phần đủ 4 vị lạc tiên, tâm sen, đinh lăng, hoa cúc; quy cách 30 túi × 3 g; số tự công bố 36/ANH KHOI/2026; mã vạch 8936244311577; số lô, ngày sản xuất, hạn sử dụng in rõ ở đáy hộp. Mua qua website hoặc gian hàng mà website dẫn tới.
 - Trà Dưỡng Tâm An có caffeine, có đường không? :: Không. Công thức chỉ gồm lạc tiên, tâm sen, đinh lăng và hoa cúc, không có lá chè, cà phê hay nguyên liệu chứa caffeine, và không thêm đường. Vị thanh, hậu đắng nhẹ của tâm sen.
 - Ai nên hỏi bác sĩ trước khi mua Trà Dưỡng Tâm An? :: Phụ nữ có thai, cho con bú, trẻ em, người dị ứng cây họ Cúc, người đang dùng thuốc ngủ, thuốc chống lo âu, thuốc chống trầm cảm hoặc thuốc dài ngày cho bệnh mạn tính. Đây là thực phẩm thông thường, không phải thuốc.
@@ -13,7 +13,7 @@ Nhưng Oanh từng "dính" một lần: mua hũ kem dưỡng qua một buổi ph
 
 ## Giá Trà Dưỡng Tâm An bao nhiêu?
 
-**Trà Dưỡng Tâm An của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 105.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.500đ.**
+**Trà Dưỡng Tâm An của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
 
 | Thông tin | Chi tiết |
 |---|---|
@@ -21,9 +21,9 @@ Nhưng Oanh từng "dính" một lần: mua hũ kem dưỡng qua một buổi ph
 | Thành phần đúng nhãn | Lạc tiên, tâm sen, đinh lăng, hoa cúc (hoa cúc vàng) |
 | Đường, caffeine | Không thêm đường, không caffeine |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 105.000đ/hộp, cùng giá ở mọi kênh |
-| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
-| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 315.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
+| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
+| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
 | Pháp lý | Thực phẩm thông thường, tự công bố số 36/ANH KHOI/2026, mã vạch 8936244311577 |
 
@@ -36,28 +36,28 @@ Cách dễ nhất để so là chia số tiền trả cho tổng số túi nhậ
 | Kênh và cách mua | Trả | Nhận | Số túi | Chi phí mỗi túi |
 |---|---|---|---|---|
 | Theo giá niêm yết (để so sánh) | 140.000đ | 1 hộp | 30 | Khoảng 4.667đ |
-| Mua lẻ 1 hộp, mọi kênh | 105.000đ | 1 hộp | 30 | 3.500đ |
-| Website: mua 2 tặng 1 | 210.000đ | 3 hộp | 90 | Khoảng 2.333đ |
-| Website: mua 4 tặng 2 | 420.000đ | 6 hộp | 180 | Khoảng 2.333đ |
-| TikTok Shop, Shopee: mua 3 tặng 1 | 315.000đ | 4 hộp | 120 | 2.625đ |
+| Mua lẻ 1 hộp, mọi kênh | 99.000đ | 1 hộp | 30 | 3.300đ |
+| Website: mua 2 tặng 1 | 198.000đ | 3 hộp | 90 | Khoảng 2.200đ |
+| Website: mua 4 tặng 2 | 420.000đ | 6 hộp | 180 | Khoảng 2.200đ |
+| TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 hộp | 120 | 2.475đ |
 
 Ba điều cần biết trước khi đặt:
 
-1. **Ưu đãi website đã sát trần khuyến mại.** Ba hộp có tổng giá niêm yết 420.000đ, bạn trả 210.000đ, tức phần ưu đãi đúng 50%. Vì vậy ưu đãi này không dùng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
+1. **Ưu đãi website đã là giá tốt.** Ba hộp có tổng giá niêm yết 420.000đ, bạn trả 198.000đ, tức chỉ khoảng 66.000đ mỗi hộp. Ưu đãi này không dùng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
 2. **Hộp tặng được chọn khác vị.** Nếu chỉ cần một hộp Dưỡng Tâm An cho mình, bạn có thể đặt 2 hộp Dưỡng Tâm An và chọn hộp tặng là một vị khác của QHUB HERBAL cho người nhà, hoặc ngược lại.
 3. **Đừng mua dư chỉ vì tính ra rẻ.** Trà có hạn dùng 24 tháng kể từ ngày sản xuất; chỉ mua lượng bạn chắc dùng hết khi trà còn thơm.
 
 ## Chi phí mỗi ngày so với các đồ uống quen thuộc
 
-Nếu uống 1 túi mỗi ngày, chi phí mỗi ngày bằng chi phí mỗi túi: **3.500đ khi mua lẻ, khoảng 2.333đ theo ưu đãi website, 2.625đ theo ưu đãi trên sàn**. Uống 2 túi mỗi ngày thì nhân đôi.
+Nếu uống 1 túi mỗi ngày, chi phí mỗi ngày bằng chi phí mỗi túi: **3.300đ khi mua lẻ, khoảng 2.200đ theo ưu đãi website, 2.475đ theo ưu đãi trên sàn**. Uống 2 túi mỗi ngày thì nhân đôi.
 
 Giá đồ uống ngoài quán mỗi nơi một khác, nên thay vì đưa ra con số chung, bảng dưới đây để bạn tự điền giá ly quen của mình. Ví dụ minh họa dùng giả định một ly đồ uống ở quán giá 25.000đ.
 
 | Thói quen buổi chiều | Chi phí mỗi ly/tách | 22 ngày làm việc mỗi tháng | Caffeine | Đường |
 |---|---|---|---|---|
 | Ly đồ uống ở quán (giả định 25.000đ) | 25.000đ | 550.000đ | Tùy loại, cà phê và trà sữa thường có | Thường có, nhiều khi khá nhiều |
-| Trà Dưỡng Tâm An, mua lẻ | 3.500đ | 77.000đ | Không | Không thêm |
-| Trà Dưỡng Tâm An, ưu đãi website | Khoảng 2.333đ | Khoảng 51.300đ | Không | Không thêm |
+| Trà Dưỡng Tâm An, mua lẻ | 3.300đ | 77.000đ | Không | Không thêm |
+| Trà Dưỡng Tâm An, ưu đãi website | Khoảng 2.200đ | Khoảng 51.300đ | Không | Không thêm |
 
 Con số chênh lệch không phải là lý do chính để đổi. Với Oanh, điều chị cần là một thức uống ấm không caffeine cho khoảng lặng ba giờ chiều, thay cho ly cà phê sữa mà bác sĩ dặn bớt. Tiền tiết kiệm được chỉ là phần thưởng thêm. Nếu bạn vẫn thích cà phê buổi sáng, hoàn toàn có thể giữ ly cà phê ấy và chỉ đổi ly buổi chiều.
 
@@ -96,7 +96,7 @@ Theo Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (được sửa đổi,
 
 Bộ Y tế nhiều lần cảnh báo tình trạng giả mạo bác sĩ tư vấn và quảng cáo sai sự thật trên mạng xã hội. Với trà thảo mộc, những dấu hiệu nên khiến bạn dừng lại:
 
-- **Giá thấp hơn hẳn 105.000đ/hộp** mà không phải ưu đãi chính thức đã nêu (website mua 2 tặng 1, sàn mua 3 tặng 1).
+- **Giá thấp hơn hẳn 99.000đ/hộp** mà không phải ưu đãi chính thức đã nêu (website mua 2 tặng 1, sàn mua 3 tặng 1).
 - **Chỉ bán qua tin nhắn, đòi chuyển khoản trước, không cho kiểm hàng** khi nhận.
 - **Dùng hình ảnh người mặc áo blouse trắng "khuyên dùng"**, hoặc hứa trà làm hết mất ngủ, hết lo âu, thay thuốc. QHUB HERBAL không dùng hình ảnh nhân viên y tế để quảng cáo và không hứa hẹn công dụng như thuốc.
 - **Hộp móp méo, tem nhãn dán lại**, túi trà ẩm, vón, có mùi lạ.
@@ -160,7 +160,7 @@ Một tách trà buổi chiều là một thói quen dễ chịu, không phải 
 
 ## Trà Dưỡng Tâm An: tóm tắt trước khi đặt
 
-[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 36/ANH KHOI/2026, mã vạch 8936244311577), gồm lạc tiên, tâm sen, đinh lăng và hoa cúc vàng, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Đặt qua form trên website hoặc Zalo 0941 255 055.
+[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 36/ANH KHOI/2026, mã vạch 8936244311577), gồm lạc tiên, tâm sen, đinh lăng và hoa cúc vàng, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Đặt qua form trên website hoặc Zalo 0941 255 055.
 
 Đây là một thức uống hương hoa cúc thanh nhẹ cho khoảng lặng giữa ngày, một nghi thức năm phút cho riêng mình.
 
@@ -170,7 +170,7 @@ Một tách trà buổi chiều là một thói quen dễ chịu, không phải 
 
 ## Lời kết
 
-Tối hôm ấy, Oanh ngồi tính trên tờ giấy nháp ở tiệm: mua lẻ 3.500đ một túi, website khoảng 2.333đ, sàn 2.625đ. Chị đặt trên website 2 hộp Trà Dưỡng Tâm An và chọn hộp tặng Trà Lá Ổi Mix Lá Sen cho mẹ chồng hay uống trà sau bữa cơm, thanh toán khi nhận hàng. Lúc nhận, chị lật đáy hộp, đối chiếu số tự công bố, mã vạch, hạn dùng đúng như bảng ở trên, rồi mới trả tiền.
+Tối hôm ấy, Oanh ngồi tính trên tờ giấy nháp ở tiệm: mua lẻ 3.300đ một túi, website khoảng 2.200đ, sàn 2.475đ. Chị đặt trên website 2 hộp Trà Dưỡng Tâm An và chọn hộp tặng Trà Lá Ổi Mix Lá Sen cho mẹ chồng hay uống trà sau bữa cơm, thanh toán khi nhận hàng. Lúc nhận, chị lật đáy hộp, đối chiếu số tự công bố, mã vạch, hạn dùng đúng như bảng ở trên, rồi mới trả tiền.
 
 Cốc trà ba giờ chiều giờ là một túi Dưỡng Tâm An pha trong cốc sứ, chị vẫn ngồi bên cửa sổ như cũ. Còn lời dặn của bác sĩ, chị làm theo bằng những việc cụ thể hơn: bớt hẳn ly cà phê sữa buổi chiều, đi bộ ven sông sau bữa tối và hẹn tái khám đúng lịch. Hộp trà là một thói quen nhỏ dễ chịu; sức khỏe thì vẫn nằm ở những thay đổi ấy.
 

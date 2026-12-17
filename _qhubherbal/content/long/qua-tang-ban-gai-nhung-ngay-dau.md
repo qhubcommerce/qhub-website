@@ -171,7 +171,7 @@ Nếu bạn chọn món quà là một hộp trà, **Trà Ngày Dâu Về** củ
 
 **Cách pha:** 1 túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp 5–7 phút.
 
-**Giá và ưu đãi:** hộp 30 túi lọc × 3 g, giá bán 105.000đ (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không áp dụng thêm mã giảm giá). Trên Shopee, TikTok Shop: mua 3 tặng 1. Được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Xem chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+**Giá và ưu đãi:** hộp 30 túi lọc × 3 g, giá bán 99.000đ (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng thêm mã giảm giá). Trên Shopee, TikTok Shop: mua 3 tặng 1. Được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Xem chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

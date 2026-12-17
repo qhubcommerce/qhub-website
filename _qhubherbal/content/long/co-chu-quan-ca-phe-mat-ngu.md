@@ -132,7 +132,7 @@ Sau giờ giới nghiêm caffeine, người quen cầm một ly gì đó trong t
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Cả hai là thực phẩm thông thường, hộp 30 túi lọc × 3 g, không caffeine. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop: mua 3 tặng 1; ở mọi kênh được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Cả hai là thực phẩm thông thường, hộp 30 túi lọc × 3 g, không caffeine. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop: mua 3 tặng 1; ở mọi kênh được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em; phụ nữ có thai, cho con bú cần hỏi bác sĩ, không tự dùng. Người dị ứng họ Cúc không nên dùng. Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc huyết áp hoặc tim mạch, người huyết áp thấp cần hỏi ý kiến bác sĩ trước khi dùng. Lạc tiên có thể gây buồn ngủ ở người nhạy cảm: lần đầu uống không lái xe ngay sau đó, không uống cùng rượu bia. Vận động viên thi đấu không dùng vì tâm sen có higenamine.
 

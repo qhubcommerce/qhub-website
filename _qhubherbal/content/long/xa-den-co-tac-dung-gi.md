@@ -159,7 +159,7 @@ Xạ đen là một trong sáu vị của **Trà Cà Gai – Diệp Hạ Châu**
 
 Cần nói rõ: **các nghiên cứu ống nghiệm về xạ đen nêu ở trên không phải là nghiên cứu về sản phẩm, và Trà Cà Gai – Diệp Hạ Châu không có tác dụng phòng ngừa hay hỗ trợ đối với ung thư hay bất kỳ bệnh nào.** Đây là một thức uống thảo mộc cho thói quen hằng ngày.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp. Khi đặt tại website: **mua 2 tặng 1**; trên TikTok Shop, Shopee: mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp. Khi đặt tại website: **mua 2 tặng 1**; trên TikTok Shop, Shopee: mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

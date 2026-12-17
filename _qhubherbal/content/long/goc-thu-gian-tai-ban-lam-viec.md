@@ -156,7 +156,7 @@ Trong lịch mẫu ở trên, khoảng nghỉ 15:30 có "một tách đồ uốn
 
 Nếu bạn thích một lựa chọn có hương vị, **Trà Dưỡng Tâm An** của QHUB HERBAL là trà thảo mộc túi lọc gồm **lạc tiên, tâm sen, đinh lăng và hoa cúc**, không thêm đường, không caffeine. Theo quan niệm phương Đông, đây là các vị thường được dùng để thanh tâm; khi uống, bạn cảm nhận hương hoa cúc dịu, vị thanh và hậu đắng nhẹ của tâm sen. Đây là dòng trà buổi chiều tối của QHUB HERBAL, hợp với khoảng nghỉ cuối giờ làm khi bạn muốn bớt một ly cà phê. Cách pha: 1 túi 3 g với 150–200 ml nước sôi, ủ 5–7 phút.
 
-Giá bán 105.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
+Giá bán 99.000đ/hộp 30 gói × 3 g (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
 [[buy:duong-tam-an]]
 

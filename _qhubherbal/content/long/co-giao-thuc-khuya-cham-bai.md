@@ -132,7 +132,7 @@ Trong lịch mới, cô Hạnh giữ một thói quen nhỏ: lúc bắt đầu c
 - **Thành phần đúng nhãn:** cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt.
 - **Về từng vị, theo quan niệm phương Đông:** cà gai leo vị hơi đắng, tính ấm, là vị chính của công thức; diệp hạ châu vị đắng, tính mát, thường xếp vào nhóm vị thanh nhiệt; xạ đen vị đắng chát, được người dân vùng núi phía Bắc nấu nước uống; an xoa là cây vùng Tây Bắc, dân gian dùng cành lá nấu nước; giảo cổ lam vị đắng, hậu ngọt, tính mát theo kinh nghiệm dân gian; cỏ ngọt tạo vị ngọt dịu thay đường. Đó là tính vị truyền thống của từng vị thảo mộc, không phải tác dụng của sản phẩm.
 - **Cách pha:** mỗi gói 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút. Khoảng 1–2 gói mỗi ngày là vừa.
-- **Quy cách và giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; các kênh đều được chọn hộp tặng khác vị.
+- **Quy cách và giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; các kênh đều được chọn hộp tặng khác vị.
 
 Trà Cà Gai – Diệp Hạ Châu không làm mát gan, không giải độc, không bảo vệ gan, không giúp tỉnh táo và không thay được giấc ngủ. Đây là thực phẩm thông thường đã tự công bố, chỉ là một thức uống thảo mộc ấm cho giờ làm việc buổi tối.
 

@@ -143,7 +143,7 @@ Ngày ăn ít nên rơi vào những ngày không lái xe đường dài, không
 
 Trong 14–16 tiếng không ăn, nhiều người thấy khó nhất là khoảng cuối chiều và tối. Có một đồ uống ấm không đường để cầm trên tay thường dễ chịu hơn uống nước lọc mãi. Các lựa chọn hợp lý: nước lọc, nước ấm, trà xanh hoặc cà phê đen không đường (trước buổi chiều nếu nhạy cảm với caffeine), trà thảo mộc không đường.
 
-Nếu bạn thích vị đắng nhẹ, hậu ngọt, có thể cân nhắc **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL. Thành phần đúng nhãn gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt, không thêm đường, không caffeine. Mỗi gói 3 g pha với khoảng 200 ml nước sôi, ủ 5 phút; 1–2 gói mỗi ngày là đủ. Hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1.
+Nếu bạn thích vị đắng nhẹ, hậu ngọt, có thể cân nhắc **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL. Thành phần đúng nhãn gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt, không thêm đường, không caffeine. Mỗi gói 3 g pha với khoảng 200 ml nước sôi, ủ 5 phút; 1–2 gói mỗi ngày là đủ. Hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 Cần nói rõ: đây là thực phẩm thông thường, không phải thuốc. Nó không có tác dụng lên gan nhiễm mỡ, không thay thế chế độ ăn, vận động hay việc tái khám.
 

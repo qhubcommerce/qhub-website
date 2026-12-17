@@ -159,7 +159,7 @@ Cần nói rõ: Trà Ngày Dâu Về là thực phẩm thông thường, không 
 
 Nước trà có hương gừng ấm nhẹ, vị ngọt dịu của táo đỏ và cam thảo, không thêm đường, không có lá chè nên không chứa caffeine. Pha 1 túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống khi còn ấm.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng cùng mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng cùng mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ngay-dau-ve]]
 

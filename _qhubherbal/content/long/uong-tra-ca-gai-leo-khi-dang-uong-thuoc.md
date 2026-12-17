@@ -147,7 +147,7 @@ Khi đi khám, hãy kể đầy đủ mọi thứ đã uống, kể cả trà th
 
 Đây là thức uống, không phải thuốc. Trà không bảo vệ gan, không làm thay đổi chỉ số đường huyết, huyết áp và không thay thế bất kỳ thuốc nào bạn đang dùng. Công thức có diệp hạ châu và giảo cổ lam là hai vị có dữ liệu cần lưu ý, và toàn bộ công thức chưa được nghiên cứu tương tác với thuốc tây. Vì vậy, **nếu bạn đang dùng thuốc hằng ngày, hãy mang hộp trà theo khi đi khám hoặc ra quầy thuốc để hỏi trước khi uống đều đặn**.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

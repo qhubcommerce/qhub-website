@@ -162,7 +162,7 @@ Với nhiều người, "ly sữa" đáng cân nhắc nhất trong ngày lại l
 
 [Trà Dưỡng Nhan](/san-pham/duong-nhan/) của QHUB HERBAL là trà túi lọc hương hoa, không thêm đường, không caffeine, không chứa sữa. Công thức gồm 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt, phối theo Quân – Thần – Tá – Sứ: hoa hồng và kỷ tử làm Quân; táo đỏ và đông trùng hạ thảo làm Thần; hoa nhài, tía tô, lá sen, hoa cúc làm Tá; cỏ ngọt làm Sứ, cho vị ngọt nhẹ tự nhiên. Đây là thức uống cho thói quen tự chăm sóc mỗi ngày, không phải sản phẩm chăm sóc da và không thay thế các bước chăm sóc mụn hay phác đồ của bác sĩ da liễu.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website được ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website được ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-nhan]]
 

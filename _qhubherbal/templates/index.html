@@ -110,6 +110,28 @@
 
 {{ promo_strip('Chọn 3 hộp hợp với bạn – QHUB tặng thêm 1 hộp' if site.flash else 'Chọn 2 hộp hợp với bạn – QHUB tặng thêm 1 hộp', site) }}
 
+<section class="sec power" aria-labelledby="herb-title">
+  <div class="wrap">
+    <div class="sec__head center">
+      <p class="eyebrow">Thảo mộc thật · công dụng thật</p>
+      <h2 id="herb-title">Mỗi vị thảo mộc trong trà QHUB <em>đều có lý do của nó</em></h2>
+      <p>Những vị cây cỏ người Việt tin dùng qua bao thế hệ – được chọn đúng vị, đúng tỷ lệ cho từng công thức.</p>
+    </div>
+    <div class="power__grid">
+      {% for key, slug in [('ca-gai-leo','ca-gai-diep-ha-chau'),('ba-kich','nam-vuong'),('xau-ho-tim','xau-ho-tim-tam-sen'),('ich-mau','ngay-dau-ve'),('la-oi','la-oi-mix-la-sen'),('lac-tien','duong-tam-an'),('ky-tu','duong-nhan'),('tam-sen','xau-ho-tim-tam-sen')] %}
+      {% set u = herb_uses[key] %}{% set pp = products|selectattr('slug','equalto',slug)|first %}
+      <a class="power__card" href="/san-pham/{{ slug }}/" style="--c: {{ pp.color }}; text-decoration:none">
+        <img src="{{ herb_img(key) }}" alt="{{ u[0] }} – ảnh minh họa" width="132" height="132" loading="lazy">
+        <h3>{{ (pp.ings|selectattr(0,'equalto',key)|first)[1] }}</h3>
+        <p class="power__k">{{ u[0] }}</p>
+        <p>{{ u[1] }}</p>
+        <span class="power__in">Có trong {{ pp.name }} →</span>
+      </a>
+      {% endfor %}
+    </div>
+    <p class="fineprint center">Công dụng nêu trên là của từng vị thảo mộc theo kinh nghiệm dân gian và quan niệm phương Đông. Sản phẩm là thực phẩm (trà thảo mộc túi lọc), không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+  </div>
+</section>
 <section class="sec" aria-labelledby="why-title">
   <img class="leafblur" src="/assets/img/leaf-p-ca-gai-diep-ha-chau-2.webp" alt="" aria-hidden="true" style="right:-150px;top:30px;width:360px" loading="lazy">
   <div class="wrap split">

@@ -169,7 +169,7 @@ Nước trà có hương hoa cúc dịu, vị thanh và hậu đắng nhẹ củ
 
 Xin nói rõ: đây là thức uống cho thói quen thư giãn của cha mẹ. **Không nên cho trẻ uống trà thảo mộc như một cách giải quyết căng thẳng**; điều con cần là giấc ngủ, sự lắng nghe và hỗ trợ chuyên môn khi cần.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-tam-an]]
 

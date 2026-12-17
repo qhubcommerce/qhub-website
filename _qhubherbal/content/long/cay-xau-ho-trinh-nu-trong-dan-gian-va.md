@@ -156,7 +156,7 @@ Tối hôm ấy, khi Bin đã ngủ, chị Duyên ngồi với mẹ ở hiên, m
 
 **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL dùng xấu hổ tím 30%, tâm sen 10%, phối cùng lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt, đúng theo nhãn. Trà có hương hoa cúc thoang thoảng, vị thanh, đắng nhẹ của tâm sen và hậu ngọt dịu của cỏ ngọt, không cần thêm đường, không chứa caffeine. Xấu hổ và tâm sen là những vị theo quan niệm phương Đông thường được phối với nhau với ý "thanh tâm"; đó là cách nhìn truyền thống về từng vị thảo mộc. Cần nói rõ: các nghiên cứu nhắc trong bài là nghiên cứu trên cây xấu hổ hoặc dịch chiết của nó, chủ yếu ở động vật và ống nghiệm, **không phải kết quả thử nghiệm của sản phẩm trà**.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm sau bữa tối. Hộp 30 gói × 3 g, giá bán 105.000đ (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị (TikTok Shop, Shopee: mua 3 tặng 1). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày. Xem chi tiết tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/) và bài [ai không nên uống trà xấu hổ tím tâm sen](/kien-thuc/ai-khong-nen-uong-tra-xau-ho-tim-tam-sen/).
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm sau bữa tối. Hộp 30 gói × 3 g, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị (TikTok Shop, Shopee: mua 3 tặng 1). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày. Xem chi tiết tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/) và bài [ai không nên uống trà xấu hổ tím tâm sen](/kien-thuc/ai-khong-nen-uong-tra-xau-ho-tim-tam-sen/).
 
 [[buy:xau-ho-tim-tam-sen]]
 

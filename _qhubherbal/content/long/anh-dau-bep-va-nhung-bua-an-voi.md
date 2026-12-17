@@ -153,7 +153,7 @@ Một thay đổi nhỏ anh Khánh thích nhất là đổi chai nước ngọt 
 
 Cách pha cho người đứng bếp: hãm 1 túi lọc 3 g với 200 ml nước sôi trong 5 phút; hoặc pha 2–3 túi vào bình giữ nhiệt 700 ml đầu ca, uống ấm từng ngụm, xen kẽ với nước lọc. Trà chỉ là một thức uống, không thay nước lọc, không thay bữa ăn đều giờ hay việc khám khi có triệu chứng. Bạn có thể đọc thêm [nên uống trà lá ổi trước hay sau bữa ăn](/kien-thuc/tra-la-oi-mix-la-sen-uong-truoc-hay/).
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** và được chọn hộp tặng khác vị; trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

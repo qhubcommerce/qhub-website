@@ -194,7 +194,7 @@ Nhiều cơn đau đầu do căng thẳng bắt đầu ở cùng một chỗ: gi
 
 **Trà Dưỡng Tâm An** của QHUB HERBAL được làm cho năm phút bình yên ấy. Công thức gồm bốn vị theo Quân – Thần – Tá – Sứ: **lạc tiên** (Quân), **tâm sen** (Thần), **đinh lăng** (Tá) và **hoa cúc vàng** (Sứ). Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường dùng với công năng dưỡng tâm, thanh tâm; đinh lăng được xem là vị bồi bổ khí huyết; hoa cúc thanh nhiệt, bình Can và cho hương thơm. Đó là công năng truyền thống của từng vị thảo mộc, không phải tác dụng của tách trà.
 
-Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen; không có lá trà nên không chứa caffeine – một lựa chọn để thay ly cà phê thứ ba của buổi chiều. Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng giảm đau đầu và không thay thế việc đi khám khi đau đầu thường xuyên. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen; không có lá trà nên không chứa caffeine – một lựa chọn để thay ly cà phê thứ ba của buổi chiều. Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng giảm đau đầu và không thay thế việc đi khám khi đau đầu thường xuyên. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

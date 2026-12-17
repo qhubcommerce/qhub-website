@@ -1,10 +1,10 @@
 +++
 seo_title: Giá Trà Ngày Dâu Về: 1 hộp dùng bao lâu?
-desc: Giá Trà Ngày Dâu Về 105.000đ/hộp 30 túi (niêm yết 140.000đ); website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi túi, một hộp dùng được mấy kỳ, bảo quản, mua chính hãng.
-- Trà Ngày Dâu Về giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 105.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.500đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (210.000đ nhận 3 hộp) thì khoảng 2.333đ mỗi túi.
+desc: Giá Trà Ngày Dâu Về 99.000đ/hộp 30 túi (niêm yết 140.000đ); website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi túi, một hộp dùng được mấy kỳ, bảo quản, mua chính hãng.
+- Trà Ngày Dâu Về giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
 - Một hộp Trà Ngày Dâu Về dùng được bao lâu? :: Hộp có 30 túi. Nếu uống 1 túi mỗi ngày liên tục thì đủ khoảng 1 tháng; nếu chỉ uống quanh kỳ kinh khoảng 7 ngày, 1–2 túi mỗi ngày, thì một hộp đủ cho khoảng 2–4 kỳ kinh. Đây là cách tính theo thói quen, không phải liệu trình.
-- Mua Trà Ngày Dâu Về trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau ở mọi kênh, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
-- Ưu đãi trên website có dùng thêm mã giảm giá được không? :: Không. Mua 2 tặng 1 trên website đã tương đương 50% so với tổng giá niêm yết của 3 hộp, sát mức trần khuyến mại, nên không áp dụng chồng thêm mã giảm giá hay voucher.
+- Mua Trà Ngày Dâu Về trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau ở mọi kênh, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- Ưu đãi trên website có dùng thêm mã giảm giá được không? :: Không. Mua 2 tặng 1 trên website là mức ưu đãi trọn gói, không cộng dồn thêm mã giảm giá khác.
 - Ai không nên mua Trà Ngày Dâu Về? :: Phụ nữ mang thai, nghi có thai, đang cho con bú không dùng. Người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi bác sĩ trước; công thức có cam thảo nên người tăng huyết áp, bệnh tim, bệnh thận cũng cần hỏi ý kiến bác sĩ.
 +++
 Lê Quốc Bảo, 28 tuổi, kỹ sư phần mềm ở Quận 7, TP.HCM, có một thói quen mà bạn bè hay trêu: mua gì cũng lập bảng tính. Tháng trước, bạn gái anh là Thủy, nhân viên kế toán, than mấy ngày đến tháng cứ lạnh tay chân, chỉ muốn ôm cốc gì đó thật ấm. Bảo muốn mua cho Thủy một hộp trà thảo mộc để cô pha ở văn phòng, và anh tìm thấy Trà Ngày Dâu Về.
@@ -13,16 +13,16 @@ Nhưng trước khi bấm đặt, Bảo muốn có đủ số liệu: giá thậ
 
 ## Giá Trà Ngày Dâu Về bao nhiêu?
 
-**Trà Ngày Dâu Về của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 105.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.500đ.**
+**Trà Ngày Dâu Về của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
 
 | Thông tin | Chi tiết |
 |---|---|
 | Quy cách | Hộp 30 túi lọc × 3 g (90 g trà) |
 | Thành phần đúng nhãn | Ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 105.000đ/hộp, cùng giá ở mọi kênh |
-| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
-| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 315.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
+| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
+| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
 | Pháp lý | Thực phẩm thông thường, tự công bố số 32/ANH KHOI/2026, mã vạch 8936244311560 |
 
@@ -35,17 +35,17 @@ Bảo tính lại từ đầu cho chắc. Cách dễ nhất là chia số tiền
 | Cách mua | Trả | Nhận | Số túi | Chi phí mỗi túi |
 |---|---|---|---|---|
 | Theo giá niêm yết (để so sánh) | 140.000đ | 1 hộp | 30 | Khoảng 4.667đ |
-| Mua lẻ, mọi kênh | 105.000đ | 1 hộp | 30 | 3.500đ |
-| Website: mua 2 tặng 1 | 210.000đ | 3 hộp | 90 | Khoảng 2.333đ |
-| TikTok Shop, Shopee: mua 3 tặng 1 | 315.000đ | 4 hộp | 120 | 2.625đ |
+| Mua lẻ, mọi kênh | 99.000đ | 1 hộp | 30 | 3.300đ |
+| Website: mua 2 tặng 1 | 198.000đ | 3 hộp | 90 | Khoảng 2.200đ |
+| TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 hộp | 120 | 2.475đ |
 
 Vài điều rút ra:
 
-1. **Đặt 2 hộp hay 3 hộp trên website đều trả 210.000đ.** Khi chọn 2 hộp, bạn được tặng thêm 1 hộp; vì vậy nếu định mua 2, hãy chọn luôn vị cho hộp thứ ba. Hộp tặng có thể là Trà Ngày Dâu Về hoặc một vị khác của QHUB HERBAL.
-2. **Ưu đãi website đã sát trần khuyến mại.** 3 hộp có tổng giá niêm yết 420.000đ, bạn trả 210.000đ, tức phần ưu đãi đúng 50%. Vì thế ưu đãi này không áp dụng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
-3. **Sàn hợp với người quen mua trong ứng dụng.** Mua 3 tặng 1 trên TikTok Shop, Shopee cho chi phí 2.625đ mỗi túi; tổng giá niêm yết 4 hộp là 560.000đ, bạn trả 315.000đ.
+1. **Đặt 2 hộp hay 3 hộp trên website đều trả 198.000đ.** Khi chọn 2 hộp, bạn được tặng thêm 1 hộp; vì vậy nếu định mua 2, hãy chọn luôn vị cho hộp thứ ba. Hộp tặng có thể là Trà Ngày Dâu Về hoặc một vị khác của QHUB HERBAL.
+2. **Ưu đãi website đã là giá tốt.** 3 hộp có tổng giá niêm yết 420.000đ, bạn trả 198.000đ, tức chỉ khoảng 66.000đ mỗi hộp. Ưu đãi này không áp dụng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
+3. **Sàn hợp với người quen mua trong ứng dụng.** Mua 3 tặng 1 trên TikTok Shop, Shopee cho chi phí 2.475đ mỗi túi; tổng giá niêm yết 4 hộp là 560.000đ, bạn trả 297.000đ.
 
-Nếu uống 1 túi mỗi ngày, chi phí mỗi ngày đúng bằng chi phí mỗi túi: 3.500đ khi mua lẻ, khoảng 2.333đ khi mua theo ưu đãi website. Uống 2 túi mỗi ngày thì nhân đôi: 7.000đ và khoảng 4.667đ.
+Nếu uống 1 túi mỗi ngày, chi phí mỗi ngày đúng bằng chi phí mỗi túi: 3.300đ khi mua lẻ, khoảng 2.200đ khi mua theo ưu đãi website. Uống 2 túi mỗi ngày thì nhân đôi: 6.600đ và khoảng 4.667đ.
 
 ## Một hộp Trà Ngày Dâu Về dùng được bao lâu?
 
@@ -56,8 +56,8 @@ Nếu uống 1 túi mỗi ngày, chi phí mỗi ngày đúng bằng chi phí m�
 | 1 túi/ngày, 7 ngày quanh kỳ kinh | 7 | Khoảng 4 kỳ (dư 2 túi) | 24.500đ | Khoảng 16.300đ |
 | 2 túi/ngày, 7 ngày quanh kỳ kinh | 14 | Khoảng 2 kỳ (dư 2 túi) | 49.000đ | Khoảng 32.700đ |
 | 1 túi/ngày, 10 ngày quanh kỳ kinh | 10 | 3 kỳ | 35.000đ | Khoảng 23.300đ |
-| 2 túi/ngày, 10 ngày quanh kỳ kinh | 20 | 1 kỳ (dư 10 túi) | 70.000đ | Khoảng 46.700đ |
-| 1 túi/ngày, uống hằng ngày | Khoảng 30/tháng | Khoảng 1 tháng | 105.000đ/tháng | Khoảng 70.000đ/tháng |
+| 2 túi/ngày, 10 ngày quanh kỳ kinh | 20 | 1 kỳ (dư 10 túi) | 66.000đ | Khoảng 46.700đ |
+| 1 túi/ngày, uống hằng ngày | Khoảng 30/tháng | Khoảng 1 tháng | 99.000đ/tháng | Khoảng 66.000đ/tháng |
 
 Với combo 3 hộp (90 túi) từ website, nếu dùng 1 túi mỗi ngày trong 7 ngày quanh kỳ kinh, lượng trà đủ cho khoảng 12 kỳ. Tuy vậy, đừng mua dư chỉ vì tính ra rẻ: hãy xem hạn sử dụng in trên hộp và chỉ mua lượng bạn chắc chắn dùng hết trước hạn. Hộp tặng khác vị là cách hợp lý để không phải trữ quá nhiều một loại.
 
@@ -108,7 +108,7 @@ Theo Nghị định 43/2017/NĐ-CP về nhãn hàng hóa, nhãn thực phẩm ph
 
 **Về chữ "tự công bố".** Theo Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm, thực phẩm thông thường như trà thảo mộc túi lọc được lưu hành theo diện tự công bố: doanh nghiệp có kết quả kiểm nghiệm chỉ tiêu an toàn, tự công bố và tự chịu trách nhiệm về sản phẩm. Tự công bố không phải giấy chứng nhận công dụng. Một hộp trà tự nhận "được cấp phép như thuốc" mới là điều bất thường.
 
-**Cảnh giác giá rẻ bất thường.** Ưu đãi chính thức đã nêu rõ ở trên. Nơi bán "xả kho" thấp hơn hẳn 105.000đ/hộp, chỉ bán qua tin nhắn, đòi chuyển khoản trước, không cho kiểm hàng, hay dùng hình người mặc áo blouse "khuyên dùng" đều là dấu hiệu nên dừng lại. Lỡ mua phải hàng nghi giả, hãy giữ hộp, hóa đơn, ảnh trang bán và gọi hotline để đối chiếu.
+**Cảnh giác giá rẻ bất thường.** Ưu đãi chính thức đã nêu rõ ở trên. Nơi bán "xả kho" thấp hơn hẳn 99.000đ/hộp, chỉ bán qua tin nhắn, đòi chuyển khoản trước, không cho kiểm hàng, hay dùng hình người mặc áo blouse "khuyên dùng" đều là dấu hiệu nên dừng lại. Lỡ mua phải hàng nghi giả, hãy giữ hộp, hóa đơn, ảnh trang bán và gọi hotline để đối chiếu.
 
 ## Giao hàng, đổi trả và thanh toán
 
@@ -150,7 +150,7 @@ Lạnh tay chân, mệt mỏi những ngày ấy thường là chuyện thườn
 
 ## Trà Ngày Dâu Về: tóm tắt trước khi đặt
 
-**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố, gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
+**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố, gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
 
 Trà Ngày Dâu Về không phải thuốc giảm đau bụng kinh, không thay cho việc khám khi kỳ kinh bất thường. Đây là một thức uống ấm cho những ngày ấy, một cách nói "anh lo cho em" bằng hành động nhỏ.
 
@@ -160,7 +160,7 @@ Trà Ngày Dâu Về không phải thuốc giảm đau bụng kinh, không thay 
 
 ## Lời kết
 
-Bảng tính cuối cùng của Bảo có ba dòng: mua lẻ 3.500đ một túi, website khoảng 2.333đ, sàn 2.625đ. Anh đặt trên website, 2 hộp Trà Ngày Dâu Về và một hộp tặng vị khác cho mẹ Thủy, chọn thanh toán khi nhận hàng. Trước đó anh gửi Thủy ảnh phần lưu ý; cô xác nhận mình không dùng thuốc gì, kinh đều và lượng vừa phải.
+Bảng tính cuối cùng của Bảo có ba dòng: mua lẻ 3.300đ một túi, website khoảng 2.200đ, sàn 2.475đ. Anh đặt trên website, 2 hộp Trà Ngày Dâu Về và một hộp tặng vị khác cho mẹ Thủy, chọn thanh toán khi nhận hàng. Trước đó anh gửi Thủy ảnh phần lưu ý; cô xác nhận mình không dùng thuốc gì, kinh đều và lượng vừa phải.
 
 Thủy để một hộp ở văn phòng, pha một cốc sau bữa trưa những ngày ấy. Còn chuyện tay chân lạnh, hai người thống nhất mua thêm đôi tất len, cùng nhau đi bộ buổi tối và đặt lịch khám sức khỏe định kỳ mà Thủy đã hoãn từ đầu năm. Hộp trà chỉ là một lời quan tâm; chăm sóc sức khỏe thật sự vẫn là những thói quen ấy và buổi khám đúng hẹn.
 

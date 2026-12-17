@@ -1,9 +1,9 @@
 +++
 seo_title: Giá Trà Dưỡng Nhan: bảng giá, mua chính hãng
-desc: Giá Trà Dưỡng Nhan 105.000đ/hộp 30 gói (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Bảng tính tiền, cách nhận biết chính hãng, giao hàng, đổi trả, COD.
-- Giá Trà Dưỡng Nhan bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 105.000đ cho hộp 30 gói × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.500đ mỗi gói; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 thì còn khoảng 2.333đ mỗi gói.
-- Mua Trà Dưỡng Nhan ở đâu để được ưu đãi? :: Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.
-- Làm sao biết Trà Dưỡng Nhan là hàng chính hãng? :: Mua qua website qhubherbal.com hoặc gian hàng chính thức mà website dẫn tới, rồi đọc nhãn: tên CÔNG TY TNHH QHUB COMMERCE, đủ 9 vị đúng thành phần, quy cách 30 gói × 3 g, số tự công bố 39/ANH KHOI/2026, ngày sản xuất và hạn sử dụng in rõ. Cảnh giác nơi bán rẻ hơn hẳn 105.000đ hoặc quảng cáo trà "làm trắng da, mờ nám".
+desc: Giá Trà Dưỡng Nhan 99.000đ/hộp 30 gói (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Bảng tính tiền, cách nhận biết chính hãng, giao hàng, đổi trả, COD.
+- Giá Trà Dưỡng Nhan bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 gói × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi gói; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 thì còn khoảng 2.200đ mỗi gói.
+- Mua Trà Dưỡng Nhan ở đâu để được ưu đãi? :: Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.
+- Làm sao biết Trà Dưỡng Nhan là hàng chính hãng? :: Mua qua website qhubherbal.com hoặc gian hàng chính thức mà website dẫn tới, rồi đọc nhãn: tên CÔNG TY TNHH QHUB COMMERCE, đủ 9 vị đúng thành phần, quy cách 30 gói × 3 g, số tự công bố 39/ANH KHOI/2026, ngày sản xuất và hạn sử dụng in rõ. Cảnh giác nơi bán rẻ hơn hẳn 99.000đ hoặc quảng cáo trà "làm trắng da, mờ nám".
 - Trà Dưỡng Nhan có được Bộ Y tế cấp phép không? :: Không có "giấy phép công dụng" nào cho loại trà này. Đây là thực phẩm thông thường mà doanh nghiệp tự công bố (số 39/ANH KHOI/2026) và tự chịu trách nhiệm về an toàn, không phải thuốc, không phải thực phẩm chức năng.
 - Ai nên hỏi bác sĩ trước khi mua Trà Dưỡng Nhan? :: Phụ nữ có thai, cho con bú, trẻ em, người đang dùng thuốc (nhất là thuốc chống đông như warfarin, vì kỷ tử có báo cáo tương tác) và người dị ứng phấn hoa hoặc cây họ Cúc. Công thức có hoa cúc và cỏ ngọt, cả hai đều thuộc họ Cúc.
 +++
@@ -13,7 +13,7 @@ Một đồng nghiệp gợi ý Trà Dưỡng Nhan. Vân là người cẩn th�
 
 ## Giá Trà Dưỡng Nhan bao nhiêu?
 
-**Trà Dưỡng Nhan của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 105.000đ cho một hộp 30 gói × 3 g (90 g trà), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.**
+**Trà Dưỡng Nhan của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 gói × 3 g (90 g trà), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.**
 
 Bảng dưới đây gom các con số cần biết:
 
@@ -22,10 +22,10 @@ Bảng dưới đây gom các con số cần biết:
 | Quy cách | Hộp 30 gói lọc × 3 g, tổng 90 g |
 | Thành phần đúng nhãn | Lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), cỏ ngọt |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 105.000đ/hộp, cùng giá ở mọi kênh |
-| Giá mỗi gói khi mua lẻ | 3.500đ |
-| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 210.000đ nhận 3 hộp |
-| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 315.000đ nhận 4 hộp |
+| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Giá mỗi gói khi mua lẻ | 3.300đ |
+| Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp |
+| Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
 | Pháp lý | Thực phẩm thông thường, tự công bố số 39/ANH KHOI/2026 |
 
@@ -37,15 +37,15 @@ Trà không thêm đường và không có lá chè nên không chứa caffeine.
 
 | Bạn muốn có | Số hộp trả tiền | Số tiền trả | Tổng theo giá niêm yết | Giá thực mỗi gói | Đủ dùng (1 gói/ngày) |
 |---|---|---|---|---|---|
-| 1 hộp | 1 | 105.000đ | 140.000đ | 3.500đ | Khoảng 1 tháng |
-| 2 hộp | 2 (được tặng thêm 1, thành 3 hộp) | 210.000đ | 420.000đ (cho 3 hộp) | Khoảng 2.333đ | Khoảng 3 tháng |
-| 3 hộp | 2 + 1 hộp tặng | 210.000đ | 420.000đ | Khoảng 2.333đ | Khoảng 3 tháng |
-| 6 hộp | 4 + 2 hộp tặng | 420.000đ | 840.000đ | Khoảng 2.333đ | Khoảng 6 tháng |
+| 1 hộp | 1 | 99.000đ | 140.000đ | 3.300đ | Khoảng 1 tháng |
+| 2 hộp | 2 (được tặng thêm 1, thành 3 hộp) | 198.000đ | 420.000đ (cho 3 hộp) | Khoảng 2.200đ | Khoảng 3 tháng |
+| 3 hộp | 2 + 1 hộp tặng | 198.000đ | 420.000đ | Khoảng 2.200đ | Khoảng 3 tháng |
+| 6 hộp | 4 + 2 hộp tặng | 420.000đ | 840.000đ | Khoảng 2.200đ | Khoảng 6 tháng |
 
 Hai điều Vân rút ra từ bảng này:
 
 1. **Đặt 2 hộp và đặt 3 hộp tốn cùng một số tiền.** Khi bạn chọn 2 hộp, hệ thống tặng thêm 1 hộp; vì vậy nếu định mua 2, hãy chọn luôn vị cho hộp thứ ba.
-2. **Ưu đãi đã ở mức sát trần khuyến mại.** Trả 210.000đ cho 3 hộp có tổng giá niêm yết 420.000đ nghĩa là phần ưu đãi đúng 50%. Vì đã sát mức trần theo quy định, ưu đãi trên website không áp dụng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
+2. **Ưu đãi đã ở mức đã là mức ưu đãi trọn gói.** Trả 198.000đ cho 3 hộp có tổng giá niêm yết 420.000đ, tính ra chỉ khoảng 66.000đ mỗi hộp. Ưu đãi trên website không áp dụng chồng thêm mã giảm giá hay voucher, và không kèm quà khác.
 
 Uống thử thì 1 hộp là đủ; đã quen vị thì 3 hộp cho khoảng ba tháng là hợp lý. Đừng mua 6 hộp chỉ vì thấy rẻ: trà có hạn sử dụng, mua vừa đủ mới là tiết kiệm thật.
 
@@ -55,15 +55,15 @@ Giá bán mỗi hộp như nhau ở mọi kênh, nhưng ưu đãi tặng hộp k
 
 | Kênh | Ưu đãi | Trả | Nhận | Giá thực mỗi gói |
 |---|---|---|---|---|
-| Website qhubherbal.com | Mua 2 tặng 1 | 210.000đ | 3 hộp (90 gói) | Khoảng 2.333đ |
-| TikTok Shop, Shopee | Mua 3 tặng 1 | 315.000đ | 4 hộp (120 gói) | 2.625đ |
-| Mọi kênh, mua lẻ | Không | 105.000đ | 1 hộp (30 gói) | 3.500đ |
+| Website qhubherbal.com | Mua 2 tặng 1 | 198.000đ | 3 hộp (90 gói) | Khoảng 2.200đ |
+| TikTok Shop, Shopee | Mua 3 tặng 1 | 297.000đ | 4 hộp (120 gói) | 2.475đ |
+| Mọi kênh, mua lẻ | Không | 99.000đ | 1 hộp (30 gói) | 3.300đ |
 
 Sàn hợp với người quen theo dõi đơn trong ứng dụng; website có chi phí mỗi gói thấp hơn và có cuộc gọi xác nhận đơn. Để vào đúng gian hàng chính thức trên sàn, hãy đi từ website qhubherbal.com sang, đừng bấm vào tài khoản lạ trong bình luận hay tin nhắn.
 
 ## So với ly trà sữa: chi phí và lượng đường
 
-Với Vân, phép so sánh quan trọng là: một ly trà sữa gần cơ quan giá 35.000–45.000đ, còn một gói trà khoảng 2.333–3.500đ. Nhưng tiền chỉ là một nửa câu chuyện. Nửa còn lại là đường.
+Với Vân, phép so sánh quan trọng là: một ly trà sữa gần cơ quan giá 35.000–45.000đ, còn một gói trà khoảng 2.333–3.300đ. Nhưng tiền chỉ là một nửa câu chuyện. Nửa còn lại là đường.
 
 **Tổ chức Y tế Thế giới (WHO), trong hướng dẫn về lượng đường cho người lớn và trẻ em công bố năm 2015, khuyến nghị đường tự do nên dưới 10% tổng năng lượng mỗi ngày, và tốt hơn nữa là dưới 5%, tương đương khoảng 25 g (khoảng 6 thìa cà phê) với một người trưởng thành.** "Đường tự do" gồm đường mà nhà sản xuất, quán hay chính người uống thêm vào, cộng với đường có sẵn trong mật ong, siro và nước ép trái cây. Đường tự nhiên nằm trong trái cây tươi nguyên quả và trong sữa không thuộc nhóm này.
 
@@ -112,7 +112,7 @@ Bộ Công Thương và lực lượng quản lý thị trường nhiều lần 
 
 Vài tình huống nên dừng lại trước khi đặt:
 
-- **Giá thấp hơn hẳn 105.000đ/hộp mà không phải ưu đãi chính thức.** Ưu đãi chính thức đã được nói rõ ở trên: website mua 2 tặng 1, sàn mua 3 tặng 1. Một nơi bán "xả kho 50.000đ/hộp" cần được nghi ngờ.
+- **Giá thấp hơn hẳn 99.000đ/hộp mà không phải ưu đãi chính thức.** Ưu đãi chính thức đã được nói rõ ở trên: website mua 2 tặng 1, sàn mua 3 tặng 1. Một nơi bán "xả kho 50.000đ/hộp" cần được nghi ngờ.
 - **Quảng cáo gán công dụng làm đẹp.** Bao bì và các kênh chính thức của QHUB không nói trà làm trắng da, mờ nám hay chống lão hóa. Nơi nào quảng cáo như vậy dưới tên Trà Dưỡng Nhan thì đó không phải thông tin từ nhà sản xuất.
 - **Chỉ bán qua tin nhắn, yêu cầu chuyển khoản trước, không cho kiểm hàng.**
 - **Hình ảnh người mặc áo blouse "khuyên dùng"**, tài khoản mới lập, tên gần giống, ảnh chụp lại từ trang khác.
@@ -167,7 +167,7 @@ Khi đi khám, hãy mang theo danh sách thuốc, thực phẩm bổ sung và tr
 
 ## Trà Dưỡng Nhan: thông tin đầy đủ trước khi đặt
 
-**Trà Dưỡng Nhan** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
+**Trà Dưỡng Nhan** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
 
 Trà Dưỡng Nhan không có tác dụng làm trắng da, đẹp da hay chống lão hóa, và không thay cho việc khám khi cơ thể có dấu hiệu bất thường. Đây đơn giản là một thức uống hương hoa không đường cho khoảng nghỉ của bạn, một lựa chọn thay cho ly trà sữa.
 
@@ -177,7 +177,7 @@ Trà Dưỡng Nhan không có tác dụng làm trắng da, đẹp da hay chống
 
 ## Lời kết
 
-Tối hôm đó, Vân mở sổ ghi chép, kẻ ba cột như khi làm đối chiếu công nợ: mua lẻ 3.500đ một gói, website mua 2 tặng 1 khoảng 2.333đ, sàn mua 3 tặng 1 là 2.625đ. Cô đặt trên website, chọn 2 hộp Trà Dưỡng Nhan và một hộp tặng khác vị cho mẹ, thanh toán khi nhận hàng. Trước khi đặt, cô chụp ảnh nhãn gửi cho mẹ, vì mẹ đang uống thuốc tiểu đường, kèm lời nhắn "mẹ hỏi bác sĩ trước rồi hãy uống nhé".
+Tối hôm đó, Vân mở sổ ghi chép, kẻ ba cột như khi làm đối chiếu công nợ: mua lẻ 3.300đ một gói, website mua 2 tặng 1 khoảng 2.200đ, sàn mua 3 tặng 1 là 2.475đ. Cô đặt trên website, chọn 2 hộp Trà Dưỡng Nhan và một hộp tặng khác vị cho mẹ, thanh toán khi nhận hàng. Trước khi đặt, cô chụp ảnh nhãn gửi cho mẹ, vì mẹ đang uống thuốc tiểu đường, kèm lời nhắn "mẹ hỏi bác sĩ trước rồi hãy uống nhé".
 
 Khi hộp trà đến, cô kiểm tra số tự công bố, hạn sử dụng, mở một gói ngửi mùi hoa. Ba rưỡi chiều hôm sau, cô vẫn rời bàn năm phút như cũ, chỉ khác là trong tay là cốc trà ấm thay cho ly trà sữa. Cô không trông chờ cái tên trên hộp làm gì cho làn da mình. Điều cô thấy rõ sau một tháng nằm ở cuối sổ chi tiêu, cùng với việc cô đã chịu đi ngủ sớm hơn và đặt lịch khám sức khỏe định kỳ mà mình hoãn từ đầu năm.
 

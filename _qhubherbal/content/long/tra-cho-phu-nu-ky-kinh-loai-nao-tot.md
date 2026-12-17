@@ -141,7 +141,7 @@ Nếu sau khi đọc các tiêu chí trên bạn muốn tìm hiểu một loại
 
 Đối chiếu với các tiêu chí ở trên, bạn nên lưu ý rằng công thức có ích mẫu, ngải cứu và cam thảo, vì vậy phần lưu ý đối tượng cần đọc kỹ. Trà Ngày Dâu Về không phải là thuốc và không có tác dụng thay cho việc thăm khám hay thuốc giảm đau khi bạn cần. Cách pha gợi ý: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, uống 1–2 túi mỗi ngày khi còn ấm. Thông tin chi tiết có tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

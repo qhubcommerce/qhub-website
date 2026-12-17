@@ -149,7 +149,7 @@ Hãy nhớ chăm sóc cả bản thân bạn: đồng hành với người đang
 
 Nếu bạn chọn món quà trong nhóm "dưới 200.000đ", một hộp trà thảo mộc không caffeine là lựa chọn gọn nhẹ, dễ gửi qua bưu điện cho người ở xa. Trà Dưỡng Tâm An của QHUB HERBAL gồm lạc tiên, tâm sen, đinh lăng và hoa cúc – các vị mà theo quan niệm phương Đông thường dùng để thanh tâm. Trà không thêm đường, không caffeine, hương hoa cúc dịu và hậu vị hơi đắng của tâm sen; mỗi hộp 30 gói × 3 g. Với người hay làm việc đến tối, đây là một thức uống buổi tối để thay ly cà phê muộn, và một tách trà ấm sau giờ làm có thể là nghi thức nhỏ để rời bàn làm việc.
 
-Giá bán 105.000đ/hộp (niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị – tiện nếu bạn muốn tặng cả nhóm đồng nghiệp hoặc giữ một hộp cho mình. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị – tiện nếu bạn muốn tặng cả nhóm đồng nghiệp hoặc giữ một hộp cho mình. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

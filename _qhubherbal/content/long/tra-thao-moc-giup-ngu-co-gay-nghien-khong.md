@@ -133,7 +133,7 @@ Hãy đi khám nếu:
 
 ## Trà Xấu Hổ Tím – Tâm Sen: một thức uống buổi tối, không phải thuốc
 
-Nếu bạn muốn một tách trà ấm không caffeine cho nghi thức buổi tối, Trà Xấu Hổ Tím – Tâm Sen của QHUB HERBAL là một lựa chọn. Thành phần đúng nhãn gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không có lá chè, không caffeine, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 105.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1 và chọn được hộp tặng khác vị.
+Nếu bạn muốn một tách trà ấm không caffeine cho nghi thức buổi tối, Trà Xấu Hổ Tím – Tâm Sen của QHUB HERBAL là một lựa chọn. Thành phần đúng nhãn gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không có lá chè, không caffeine, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1 và chọn được hộp tặng khác vị.
 
 Theo quan niệm phương Đông, xấu hổ (trinh nữ) và lạc tiên là những vị dân gian quen dùng buổi tối, tâm sen vị đắng, tính hàn thường dùng với ý thanh tâm, đinh lăng vị ngọt tính bình, hoa cúc vàng cho hương thơm dịu, cỏ ngọt tạo vị ngọt nhẹ. Đó là cách thảo mộc truyền thống nhìn từng vị, không phải tuyên bố về tác dụng của trà. Trà không có tác dụng gây ngủ, không thay thuốc ngủ và không thay liệu pháp cho người mất ngủ; nó chỉ là một tách nước ấm thơm hương hoa cho khoảng nghỉ cuối ngày. Thông tin chi tiết có tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
 

@@ -161,7 +161,7 @@ Trà Nam Vương là trà thảo mộc túi lọc gồm bảy vị: ba kích, nh
 
 Ở công trường, cách dùng hợp lý là một tách sau bữa tối, trước cuộc gọi về nhà, hoặc một ấm nhỏ mời anh em thay cho chầu rượu. Nên uống xong trước giờ ngủ khoảng 2 tiếng để đêm không phải dậy đi tiểu. Ban ngày dưới nắng, nước lọc và nước điện giải vẫn là thức uống chính. Xem thành phần và cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, có thể gửi thẳng đến địa chỉ công trường, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, có thể gửi thẳng đến địa chỉ công trường, nhận hàng mới trả tiền.
 
 [[buy:nam-vuong]]
 

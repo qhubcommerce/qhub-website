@@ -157,7 +157,7 @@ Nếu muốn một thức uống có hương thơm cho giờ nghỉ, **Trà Dư�
 
 Trà **không thêm đường, không có lá trà nên không chứa caffeine**. Đây là thức uống, không phải bữa phụ, nên hãy dùng kèm một món trong danh sách ở trên. Trà không có tác dụng làm đẹp da hay thay đổi vóc dáng; giá trị của nó nằm ở hương vị và một khoảng nghỉ nhỏ có chủ đích.
 
-Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, ủ 5 phút, có thể để nguội mang theo trong bình. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, ủ 5 phút, có thể để nguội mang theo trong bình. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

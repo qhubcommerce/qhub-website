@@ -5,7 +5,7 @@ desc: Trà Dưỡng Tâm An và Trà Xấu Hổ Tím – Tâm Sen chọn loại 
 - Người không thích vị ngọt của cỏ ngọt nên chọn loại nào? :: Nên chọn Trà Dưỡng Tâm An, vì công thức bốn vị không có cỏ ngọt. Một số người cảm nhận cỏ ngọt có hậu hơi đắng hoặc "lợ"; nếu bạn thuộc nhóm này, Dưỡng Tâm An thường dễ uống hơn.
 - Bà bầu có uống được hai loại trà này không? :: Không nên tự dùng. Cả hai đều có lạc tiên, tâm sen, đinh lăng; Xấu Hổ Tím – Tâm Sen còn có xấu hổ tím (Mimosa pudica) – những vị chưa có dữ liệu an toàn đủ tin cậy cho thai kỳ. Phụ nữ mang thai, đang cho con bú hãy hỏi bác sĩ sản khoa.
 - Đang uống thuốc ngủ hoặc thuốc an thần có uống thêm trà được không? :: Hãy hỏi bác sĩ trước. Lạc tiên (họ Passiflora) được các chuyên khảo thảo dược lưu ý có thể cộng thêm cảm giác buồn ngủ khi dùng cùng thuốc an thần, rượu bia; không tự giảm hay ngưng thuốc đang được kê.
-- Mua 2 tặng 1 trên website có chọn mỗi hộp một vị được không? :: Được. Khi đặt tại qhubherbal.com bạn trả 210.000đ cho 3 hộp và có thể chọn hộp tặng khác vị, chẳng hạn hai hộp Dưỡng Tâm An và một hộp Xấu Hổ Tím – Tâm Sen để tự nếm và so sánh.
+- Mua 2 tặng 1 trên website có chọn mỗi hộp một vị được không? :: Được. Khi đặt tại qhubherbal.com bạn trả 198.000đ cho 3 hộp và có thể chọn hộp tặng khác vị, chẳng hạn hai hộp Dưỡng Tâm An và một hộp Xấu Hổ Tím – Tâm Sen để tự nếm và so sánh.
 +++
 Chín giờ tối, chị Đỗ Thu Trang, 41 tuổi, kế toán trưởng một công ty vận tải ở Hải Phòng, mở hai thẻ trình duyệt cạnh nhau trên điện thoại: một trang Trà Dưỡng Tâm An, một trang Trà Xấu Hổ Tím – Tâm Sen. Chị định đặt một lần cho cả nhà: một hộp cho mình để thay ly trà sữa ba giờ chiều, một hộp cho mẹ chồng 68 tuổi đang uống thuốc huyết áp và thỉnh thoảng dùng thuốc ngủ bác sĩ kê, và một hộp biếu cô em dâu vừa báo tin có em bé. Đọc tới đọc lui, chị thấy hai trà đều có tâm sen, lạc tiên, đinh lăng, hoa cúc. "Vậy khác nhau ở đâu, và ai trong nhà nên uống loại nào?"
 
@@ -157,7 +157,7 @@ Với mất ngủ mạn tính, Hiệp hội Bác sĩ Hoa Kỳ (ACP, 2016) và Vi
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Cả hai cùng quy cách hộp 30 túi lọc × 3 g, giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 210.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh bạn đều được chọn hộp tặng khác vị – tiện cho người muốn nếm cả hai. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Cả hai cùng quy cách hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh bạn đều được chọn hộp tặng khác vị – tiện cho người muốn nếm cả hai. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em; phụ nữ có thai, đang cho con bú nên hỏi bác sĩ, không tự dùng. Người dị ứng họ Cúc không nên dùng. Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc huyết áp hoặc tim mạch, người huyết áp thấp, người có bệnh mạn tính cần hỏi ý kiến bác sĩ trước khi dùng. Vận động viên thi đấu không dùng vì tâm sen có higenamine. Không uống cùng rượu bia; lần đầu uống không lái xe ngay sau đó. Ngưng dùng nếu có biểu hiện bất thường.
 

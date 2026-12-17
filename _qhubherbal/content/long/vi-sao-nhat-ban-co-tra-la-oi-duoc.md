@@ -157,7 +157,7 @@ Nếu bạn thích hương vị lá ổi và muốn có một thức uống pha 
 
 Cần nói rõ: Trà Lá Ổi Mix Lá Sen **không phải sản phẩm FOSHU**, không chứa chiết xuất lá ổi chuẩn hóa như sản phẩm trong các nghiên cứu ở Nhật, và chưa từng được nghiên cứu trên người. Đây là thực phẩm thông thường đã tự công bố tại Việt Nam, không phải thuốc và không phải thực phẩm bảo vệ sức khỏe. Hãy xem nó đơn giản là một tách trà thảo mộc không đường để thay ly nước ngọt.
 
-Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

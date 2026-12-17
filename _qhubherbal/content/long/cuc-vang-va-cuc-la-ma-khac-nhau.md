@@ -165,7 +165,7 @@ Trong công thức, hoa cúc vàng góp phần chính vào **hương thơm dịu
 
 Cách pha: 1 túi (3 g) với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm vào khoảng lặng buổi chiều hoặc đầu buổi tối. Sản phẩm đã tự công bố số 36/ANH KHOI/2026, hộp 30 túi lọc. Thông tin từng vị có tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
 
 [[buy:duong-tam-an]]
 

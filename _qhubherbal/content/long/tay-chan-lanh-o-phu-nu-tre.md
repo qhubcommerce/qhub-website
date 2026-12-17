@@ -145,7 +145,7 @@ Bác sĩ thường hỏi bệnh, khám và chỉ định xét nghiệm công th�
 
 Nếu bạn thích có một cốc đồ uống ấm trên bàn làm việc giữa buổi chiều điều hòa, **Trà Dưỡng Nhan** của QHUB HERBAL là một lựa chọn hương hoa không đường. Trà phối từ chín vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (Cordyceps militaris nuôi trồng) và cỏ ngọt. Nước trà thơm hương hoa hồng, hoa nhài, vị ngọt dịu từ táo đỏ và cỏ ngọt, không thêm đường, không caffeine. Mỗi hộp 30 túi lọc 3 g; một túi với khoảng 200 ml nước sôi, ủ 5–7 phút.
 
-Cần nói rõ: Trà Dưỡng Nhan không làm ấm tay chân và không có tác dụng với thiếu máu, suy giáp hay Raynaud. Đó chỉ là một thức uống ấm, dễ chịu, có thể thay ly trà sữa nhiều đường buổi chiều. Nếu bạn đang thiếu sắt, nên uống trà cách bữa ăn khoảng một giờ. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị, còn trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cần nói rõ: Trà Dưỡng Nhan không làm ấm tay chân và không có tác dụng với thiếu máu, suy giáp hay Raynaud. Đó chỉ là một thức uống ấm, dễ chịu, có thể thay ly trà sữa nhiều đường buổi chiều. Nếu bạn đang thiếu sắt, nên uống trà cách bữa ăn khoảng một giờ. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị, còn trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

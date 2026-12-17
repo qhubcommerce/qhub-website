@@ -202,7 +202,7 @@ Nhiều chị em như chị Lan Anh muốn thay cốc trà sữa buổi tối b�
 
 Pha một túi với khoảng 200 ml nước sôi, đậy nắp 5 phút; vị gừng ấm nhẹ, hậu ngọt của táo đỏ và cam thảo, không thêm đường, không caffeine nên hợp với buổi tối. Một tách ấm cạnh hộp sữa chua và nắm hạt bí có thể là "nghi thức" nhỏ thay cho cốc trà sữa nhiều đường.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

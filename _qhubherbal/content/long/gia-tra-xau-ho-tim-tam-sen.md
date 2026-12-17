@@ -1,21 +1,21 @@
 +++
 seo_title: Giá Trà Xấu Hổ Tím – Tâm Sen, mua ở đâu chính hãng
-desc: Giá Trà Xấu Hổ Tím – Tâm Sen: 105.000đ/hộp 30 gói (niêm yết 140.000đ), tính ra 3.500đ/gói. Ưu đãi từng kênh, cách đọc nhãn nhận biết hàng chính hãng, bảo quản và pha đúng.
-- Giá Trà Xấu Hổ Tím – Tâm Sen hiện nay là bao nhiêu? :: Giá niêm yết là 140.000đ, giá bán là 105.000đ cho một hộp 30 gói × 3 g, áp dụng như nhau ở website, TikTok Shop và Shopee. Tính ra khoảng 3.500đ cho mỗi gói, tức mỗi tách trà.
-- Mua ở website và mua trên sàn khác nhau thế nào? :: Giá mỗi hộp giống nhau, chỉ ưu đãi tặng hộp khác nhau theo kênh. Website qhubherbal.com áp dụng mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), còn TikTok Shop và Shopee áp dụng mua 3 tặng 1 (trả 315.000đ nhận 4 hộp); kênh nào cũng được chọn hộp tặng khác vị.
-- Làm sao biết hộp trà mình mua là hàng chính hãng? :: Hãy mua qua website qhubherbal.com hoặc gian hàng chính thức mà website dẫn tới, rồi đọc nhãn: tên CÔNG TY TNHH QHUB COMMERCE, thành phần đúng (xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt), ngày sản xuất, hạn sử dụng. Cảnh giác với nơi bán rẻ bất thường so với giá 105.000đ.
+desc: Giá Trà Xấu Hổ Tím – Tâm Sen: 99.000đ/hộp 30 gói (niêm yết 140.000đ), tính ra 3.300đ/gói. Ưu đãi từng kênh, cách đọc nhãn nhận biết hàng chính hãng, bảo quản và pha đúng.
+- Giá Trà Xấu Hổ Tím – Tâm Sen hiện nay là bao nhiêu? :: Giá niêm yết là 140.000đ, giá bán là 99.000đ cho một hộp 30 gói × 3 g, áp dụng như nhau ở website, TikTok Shop và Shopee. Tính ra khoảng 3.300đ cho mỗi gói, tức mỗi tách trà.
+- Mua ở website và mua trên sàn khác nhau thế nào? :: Giá mỗi hộp giống nhau, chỉ ưu đãi tặng hộp khác nhau theo kênh. Website qhubherbal.com áp dụng mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), còn TikTok Shop và Shopee áp dụng mua 3 tặng 1 (trả 297.000đ nhận 4 hộp); kênh nào cũng được chọn hộp tặng khác vị.
+- Làm sao biết hộp trà mình mua là hàng chính hãng? :: Hãy mua qua website qhubherbal.com hoặc gian hàng chính thức mà website dẫn tới, rồi đọc nhãn: tên CÔNG TY TNHH QHUB COMMERCE, thành phần đúng (xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt), ngày sản xuất, hạn sử dụng. Cảnh giác với nơi bán rẻ bất thường so với giá 99.000đ.
 - Đặt hàng có mất phí giao hàng không, có được kiểm tra rồi mới trả tiền không? :: Đơn hàng được miễn phí giao hàng toàn quốc và có thể thanh toán khi nhận hàng (COD). Bạn được đổi trả trong 7 ngày; nên giữ lại hộp, hóa đơn hoặc ảnh chụp đơn hàng.
 - Ai nên hỏi bác sĩ trước khi dùng trà này? :: Phụ nữ có thai, đang cho con bú, trẻ em, người dị ứng cây họ Cúc và người đang dùng thuốc ngủ hoặc thuốc an thần nên hỏi bác sĩ trước. Trà là thực phẩm thông thường, không phải thuốc và không thay thế thuốc.
 +++
-Chị Lê Thu Hà, 38 tuổi, kế toán một công ty may ở Biên Hòa, Đồng Nai, có thói quen pha một tách trà thảo mộc ấm mỗi tối sau khi hai đứa con đã lên giường. Hộp trà ở nhà sắp hết, chị mở điện thoại tìm mua lại và bối rối thật sự: chỗ ghi 140.000đ, chỗ ghi 105.000đ, có tài khoản trên mạng xã hội rao "thanh lý 55.000đ một hộp, còn date". Chị nhắn hỏi chồng: "Cùng một loại trà sao giá mỗi nơi một kiểu? Mua chỗ rẻ nhất có sao không?"
+Chị Lê Thu Hà, 38 tuổi, kế toán một công ty may ở Biên Hòa, Đồng Nai, có thói quen pha một tách trà thảo mộc ấm mỗi tối sau khi hai đứa con đã lên giường. Hộp trà ở nhà sắp hết, chị mở điện thoại tìm mua lại và bối rối thật sự: chỗ ghi 140.000đ, chỗ ghi 99.000đ, có tài khoản trên mạng xã hội rao "thanh lý 55.000đ một hộp, còn date". Chị nhắn hỏi chồng: "Cùng một loại trà sao giá mỗi nơi một kiểu? Mua chỗ rẻ nhất có sao không?"
 
 Câu hỏi của chị Hà là câu hỏi rất thường gặp khi mua hàng trực tuyến. Bài viết này trả lời cụ thể **giá Trà Xấu Hổ Tím – Tâm Sen** ở từng kênh, cách tính chi phí cho mỗi gói, ưu đãi đang áp dụng, cách đọc nhãn để nhận biết hàng chính hãng, và những kiến thức người tiêu dùng nên biết trước khi bấm nút đặt hàng.
 
 ## Giá Trà Xấu Hổ Tím – Tâm Sen bao nhiêu? Câu trả lời ngắn
 
-**Giá Trà Xấu Hổ Tím – Tâm Sen là 105.000đ một hộp 30 gói × 3 g (giá niêm yết 140.000đ), như nhau ở website qhubherbal.com, TikTok Shop và Shopee.** Điểm khác nhau giữa các kênh chỉ nằm ở ưu đãi tặng hộp: đặt tại website được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1. Mọi đơn được miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày và thanh toán khi nhận hàng (COD).
+**Giá Trà Xấu Hổ Tím – Tâm Sen là 99.000đ một hộp 30 gói × 3 g (giá niêm yết 140.000đ), như nhau ở website qhubherbal.com, TikTok Shop và Shopee.** Điểm khác nhau giữa các kênh chỉ nằm ở ưu đãi tặng hộp: đặt tại website được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1. Mọi đơn được miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày và thanh toán khi nhận hàng (COD).
 
-Nói cách khác: **cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh.** Mức 140.000đ là giá niêm yết in trên bảng giá; 105.000đ là giá bán thực tế bạn trả cho một hộp. Nếu thấy nơi nào bán thấp hơn nhiều so với 105.000đ, đó là dấu hiệu cần kiểm tra kỹ nguồn hàng, như phần sau sẽ phân tích.
+Nói cách khác: **cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh.** Mức 140.000đ là giá niêm yết in trên bảng giá; 99.000đ là giá bán thực tế bạn trả cho một hộp. Nếu thấy nơi nào bán thấp hơn nhiều so với 99.000đ, đó là dấu hiệu cần kiểm tra kỹ nguồn hàng, như phần sau sẽ phân tích.
 
 ## Bảng giá và chi phí cho mỗi gói trà
 
@@ -23,11 +23,11 @@ Một hộp có 30 gói, mỗi gói pha được một tách khoảng 150–200 
 
 | Hình thức mua | Số tiền trả | Số hộp nhận | Tổng số gói | Chi phí mỗi gói (mỗi tách) |
 |---|---|---|---|---|
-| Mua lẻ 1 hộp (mọi kênh) | 105.000đ | 1 | 30 | 3.500đ |
-| Website qhubherbal.com: mua 2 tặng 1 | 210.000đ | 3 | 90 | khoảng 2.333đ |
-| TikTok Shop, Shopee: mua 3 tặng 1 | 315.000đ | 4 | 120 | 2.625đ |
+| Mua lẻ 1 hộp (mọi kênh) | 99.000đ | 1 | 30 | 3.300đ |
+| Website qhubherbal.com: mua 2 tặng 1 | 198.000đ | 3 | 90 | khoảng 2.200đ |
+| TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 | 120 | 2.475đ |
 
-Cách tính rất đơn giản: lấy số tiền trả chia cho tổng số gói. Với mua lẻ, 105.000đ chia 30 gói bằng 3.500đ. Với ưu đãi website, 210.000đ chia 90 gói ra khoảng 2.333đ. Với ưu đãi trên sàn, 315.000đ chia 120 gói bằng đúng 2.625đ.
+Cách tính rất đơn giản: lấy số tiền trả chia cho tổng số gói. Với mua lẻ, 99.000đ chia 30 gói bằng 3.300đ. Với ưu đãi website, 198.000đ chia 90 gói ra khoảng 2.200đ. Với ưu đãi trên sàn, 297.000đ chia 120 gói bằng đúng 2.475đ.
 
 Vài điểm nên biết để chọn cho hợp:
 
@@ -36,7 +36,7 @@ Vài điểm nên biết để chọn cho hợp:
 - **Mua nhiều không phải lúc nào cũng hợp lý.** Trà có hạn sử dụng; nếu cả nhà chỉ một người uống và uống không đều, hãy cân nhắc mua vừa đủ để luôn dùng hàng còn hạn dài.
 - **Hộp tặng được chọn khác vị** ở mọi kênh. Bạn có thể nhận thêm một vị khác trong các dòng trà của QHUB HERBAL để đổi vị trong tuần, thay vì nhận cùng một loại.
 
-Ưu đãi mua 2 tặng 1 tại website đã sát mức trần khuyến mại, nên không áp dụng chồng thêm mã giảm giá hay voucher, và cũng không kèm thêm quà tặng khác. Bạn chỉ cần chọn đúng số hộp, chọn vị hộp tặng và điền thông tin nhận hàng.
+Ưu đãi mua 2 tặng 1 tại website đã là mức ưu đãi trọn gói, nên không áp dụng chồng thêm mã giảm giá hay voucher, và cũng không kèm thêm quà tặng khác. Bạn chỉ cần chọn đúng số hộp, chọn vị hộp tặng và điền thông tin nhận hàng.
 
 ## Mua ở đâu chính hãng?
 
@@ -59,7 +59,7 @@ Một hộp trà thảo mộc trông thì đơn giản, nhưng những gì bên 
 - **Hàng giả, hàng nhái bao bì** – thành phần bên trong không rõ nguồn gốc.
 - **Không có ai chịu trách nhiệm** khi có vấn đề, không đổi trả được.
 
-Quy tắc dễ nhớ: **giá bán 105.000đ là giá chung ở các kênh chính thức.** Một lời rao rẻ hơn một nửa, không có hóa đơn, không rõ người bán là ai, là lời rao bạn nên bỏ qua.
+Quy tắc dễ nhớ: **giá bán 99.000đ là giá chung ở các kênh chính thức.** Một lời rao rẻ hơn một nửa, không có hóa đơn, không rõ người bán là ai, là lời rao bạn nên bỏ qua.
 
 ## Cách đọc nhãn để nhận biết hàng chính hãng
 
@@ -155,7 +155,7 @@ Nhiều người tìm mua trà thảo mộc buổi tối vì đang khó ngủ. M
 
 **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là trà thảo mộc túi lọc, thực phẩm thông thường đã tự công bố, hộp 30 gói × 3 g. Thành phần: xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt – không caffeine, không thêm đường. Đây là dòng trà buổi tối của QHUB, hợp với những ai thích một thức uống ấm hương hoa cúc, vị đắng dịu hậu ngọt trong nghi thức thư giãn cuối ngày.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

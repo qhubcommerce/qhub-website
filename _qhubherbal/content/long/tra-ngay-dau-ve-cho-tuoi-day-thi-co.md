@@ -129,7 +129,7 @@ Bài [Kinh ra nhiều: khi nào nên lo](/kien-thuc/kinh-ra-nhieu-khi-nao-lo/) g
 
 **Trà Ngày Dâu Về** của QHUB HERBAL là trà thảo mộc túi lọc được phối cho phụ nữ trưởng thành, gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo. Theo cách phối Quân – Thần – Tá – Sứ của thảo mộc truyền thống, ích mẫu và ngải cứu là Quân, cỏ máu và gừng là Thần, mâm xôi, táo đỏ, thiên niên kiện là Tá, cam thảo là Sứ. Nước trà có vị ấm của gừng, ngọt dịu của táo đỏ và cam thảo, không thêm đường, không có lá chè nên không caffeine. Mỗi lần pha một túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp 5–7 phút.
 
-Nếu chị Hà – hay chính bạn – là người mẹ đang có những ngày "đến tháng" của riêng mình, một tách trà ấm buổi tối có thể là khoảng lặng nhỏ cho bản thân, trong khi con gái có cốc nước ấm, túi chườm và sự chăm sóc phù hợp với tuổi. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ngay-dau-ve/).
+Nếu chị Hà – hay chính bạn – là người mẹ đang có những ngày "đến tháng" của riêng mình, một tách trà ấm buổi tối có thể là khoảng lặng nhỏ cho bản thân, trong khi con gái có cốc nước ấm, túi chườm và sự chăm sóc phù hợp với tuổi. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Khi đặt tại website, bạn được **mua 2 tặng 1** (trên TikTok Shop và Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

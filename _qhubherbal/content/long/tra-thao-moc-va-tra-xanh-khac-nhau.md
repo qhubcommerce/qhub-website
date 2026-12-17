@@ -133,7 +133,7 @@ Trà thảo mộc trong thảo mộc truyền thống thì được chọn theo 
 
 ## Một lựa chọn trà thảo mộc không caffeine cho buổi tối
 
-Nếu bạn đang tìm một tách trà thảo mộc cho buổi tối, Trà Xấu Hổ Tím – Tâm Sen của QHUB HERBAL là một lựa chọn trong nhóm không caffeine. Thành phần đúng nhãn gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không có lá chè, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 105.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, chọn được hộp tặng khác vị.
+Nếu bạn đang tìm một tách trà thảo mộc cho buổi tối, Trà Xấu Hổ Tím – Tâm Sen của QHUB HERBAL là một lựa chọn trong nhóm không caffeine. Thành phần đúng nhãn gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không có lá chè, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, chọn được hộp tặng khác vị.
 
 Theo quan niệm phương Đông, tâm sen vị đắng, tính hàn, thường dùng với ý thanh tâm; xấu hổ (trinh nữ) và lạc tiên được dân gian quen dùng buổi tối; hoa cúc vàng cho hương thơm dịu; cỏ ngọt tạo vị ngọt nhẹ mà không cần đường. Đó là cách thảo mộc truyền thống nhìn từng vị, không phải tuyên bố về tác dụng của trà. Trà không có tác dụng gây ngủ; nó là một thức uống ấm, không caffeine, cho nghi thức thư giãn sau một ngày làm việc. Xem thêm tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 

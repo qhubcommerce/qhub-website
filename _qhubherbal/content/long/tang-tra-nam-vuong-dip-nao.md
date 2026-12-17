@@ -5,7 +5,7 @@ desc: Tặng Trà Nam Vương dịp nào hợp: Tết, Ngày của Cha, sinh nh�
 - Quà gì cho bố ý nghĩa mà không quá đắt? :: Một hộp trà thảo mộc không đường kèm thiệp viết tay, một đôi giày đi bộ, máy đo huyết áp hoặc một buổi đưa bố đi khám sức khỏe đều là quà thiết thực. Điều bố nhớ lâu thường là lời nhắn và thời gian con cái dành cho bố, hơn là giá trị món quà.
 - Tặng trà cho đối tác nên viết lời nhắn gì? :: Ngắn gọn, chân thành, nhắc tới sự đồng hành và lời chúc cho năm mới, ví dụ: "Cảm ơn anh vì một năm hợp tác trọn vẹn. Mong những buổi trà sắp tới của chúng ta vẫn nhiều câu chuyện hay." Tránh lời lẽ gợi ý công dụng sức khỏe của món quà.
 - Người đang uống thuốc huyết áp, tiểu đường có nhận quà trà thảo mộc được không? :: Vẫn nhận được, nhưng nên hỏi bác sĩ trước khi uống, vì thảo mộc có thể tương tác với thuốc. Khi tặng, bạn nên nói rõ thành phần và dặn người nhận hỏi bác sĩ nếu đang điều trị bệnh mạn tính.
-- Mua Trà Nam Vương làm quà ở đâu, có ưu đãi không? :: Giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, đủ tặng ba người; trên TikTok Shop, Shopee là mua 3 tặng 1.
+- Mua Trà Nam Vương làm quà ở đâu, có ưu đãi không? :: Giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, đủ tặng ba người; trên TikTok Shop, Shopee là mua 3 tặng 1.
 +++
 Nguyễn Thu Trang, 34 tuổi, nhân viên kinh doanh của một công ty thiết bị điện ở Đà Nẵng, mở danh sách quà cuối năm trên điện thoại: bố đẻ 62 tuổi, bố chồng 66 tuổi sắp mừng thọ, chồng, và hai anh đối tác thân thiết. Năm ngoái, chị tặng ai cũng một chai rượu ngoại. Rồi bố chị ngã xe sau một bữa liên hoan, bố chồng được bác sĩ dặn bớt rượu, chồng đang cố bỏ bia. Năm nay, Trang muốn một món quà khác: không phải rượu, không phải hộp bánh ngập đường, đủ trang trọng mà vẫn ấm áp.
 
@@ -137,9 +137,9 @@ Người xưa coi trọng sự hài hòa âm dương trong ăn uống, và mùa 
 
 ## Giá và cách mua để tặng nhiều người
 
-- **Giá bán:** 105.000đ/hộp 30 túi lọc 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh.
-- **Đặt tại website qhubherbal.com: mua 2 tặng 1.** Trả 210.000đ nhận 3 hộp, tức tặng được ba người với 210.000đ, hộp tặng được chọn vị khác. Ví dụ: hai hộp Trà Nam Vương cho bố đẻ và bố chồng, hộp thứ ba chọn một vị trà khác cho mẹ.
-- **Trên TikTok Shop, Shopee:** mua 3 tặng 1 (trả 315.000đ nhận 4 hộp). Ưu đãi tặng hộp khác nhau theo kênh; trên website không áp dụng thêm mã giảm giá.
+- **Giá bán:** 99.000đ/hộp 30 túi lọc 3 g (giá niêm yết 140.000đ), cùng giá ở mọi kênh.
+- **Đặt tại website qhubherbal.com: mua 2 tặng 1.** Trả 198.000đ nhận 3 hộp, tức tặng được ba người với 198.000đ, hộp tặng được chọn vị khác. Ví dụ: hai hộp Trà Nam Vương cho bố đẻ và bố chồng, hộp thứ ba chọn một vị trà khác cho mẹ.
+- **Trên TikTok Shop, Shopee:** mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ưu đãi tặng hộp khác nhau theo kênh; trên website không áp dụng thêm mã giảm giá.
 - **Miễn phí giao hàng toàn quốc**, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 - **Mua số lượng lớn cho đối tác:** ghi chú số lượng khi đặt qua form trên website, QHUB gọi lại xác nhận đơn.
 
@@ -165,7 +165,7 @@ Một hộp trà kèm lời hẹn "con đặt lịch khám cho bố rồi, sáng
 
 **Trà Nam Vương** của QHUB HERBAL gồm bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ núi rừng; không có lá chè nên không chứa caffeine, không thêm đường. Hộp giấy cứng 30 túi lọc 3 g, gọn gàng, dễ gói quà. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng thay thế thuốc chữa bệnh; khi tặng, bạn tặng một thức uống và một lời quan tâm.
 
-Xem thông tin đầy đủ tại [trang Trà Nam Vương](/san-pham/nam-vuong/). Đặt tại website được mua 2 tặng 1: 210.000đ cho 3 hộp, đủ tặng ba người.
+Xem thông tin đầy đủ tại [trang Trà Nam Vương](/san-pham/nam-vuong/). Đặt tại website được mua 2 tặng 1: 198.000đ cho 3 hộp, đủ tặng ba người.
 
 [[buy:nam-vuong]]
 

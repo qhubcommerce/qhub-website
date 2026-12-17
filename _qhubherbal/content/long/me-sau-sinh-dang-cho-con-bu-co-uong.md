@@ -166,7 +166,7 @@ Những câu nên hỏi bác sĩ khi đi tái khám:
 
 Cách pha khi đã phù hợp để dùng: một túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút; 1–2 túi mỗi ngày là mức hợp lý cho người trưởng thành.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 **Lưu ý:** phụ nữ có thai, **mẹ đang cho con bú**, trẻ em, người đang dùng thuốc – nhất là **thuốc chống đông như warfarin** (kỷ tử có báo cáo tương tác) – người có bệnh tự miễn, bệnh mạn tính, người dị ứng phấn hoa hoặc cây họ Cúc nên hỏi ý kiến bác sĩ trước khi dùng. Ngưng dùng nếu thấy biểu hiện bất thường ở mẹ hoặc bé.
 

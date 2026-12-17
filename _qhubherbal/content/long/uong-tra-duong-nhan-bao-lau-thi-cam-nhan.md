@@ -145,7 +145,7 @@ Hãy gặp bác sĩ da liễu nếu bạn có:
 
 Điều chúng tôi muốn nói rõ: Trà Dưỡng Nhan không làm trắng da, không làm đẹp da và không có tác dụng chống lão hóa. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nếu bạn tìm một thức uống thơm, không đường để thay ly trà sữa và tạo một khoảng nghỉ nhỏ trong ngày, trà phù hợp với mục đích đó.
 
-Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, ủ khoảng 5 phút. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 gói × 3 g; mỗi gói pha với khoảng 200 ml nước sôi, ủ khoảng 5 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

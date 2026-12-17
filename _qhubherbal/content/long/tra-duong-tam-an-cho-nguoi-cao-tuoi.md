@@ -161,7 +161,7 @@ Trà Dưỡng Tâm An của QHUB HERBAL là trà thảo mộc túi lọc gồm b
 
 Với người cao tuổi, cách dùng phù hợp là coi đây là **một thức uống ấm cho khoảng lặng buổi chiều hoặc đầu buổi tối**: 1 túi mỗi ngày, pha nhạt, chia tách nhỏ, uống sớm và ngừng nước khoảng 2 giờ trước giờ ngủ. Đó là một cái cớ để ông bà ngồi xuống, trò chuyện với con cháu, rời tivi một lúc.
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Hỏi thêm qua điện thoại hoặc Zalo 0941 255 055.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày. Hỏi thêm qua điện thoại hoặc Zalo 0941 255 055.
 
 [[buy:duong-tam-an]]
 

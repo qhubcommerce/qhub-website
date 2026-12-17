@@ -138,7 +138,7 @@ Vì chưa có nghiên cứu an toàn đầy đủ trên người, cần thận t
 
 Với người muốn thưởng thức hương vị các vị rễ củ núi rừng mà không dùng rượu ngâm, **Trà Nam Vương** của QHUB HERBAL là một lựa chọn để tham khảo. Công thức gồm ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Theo cách phối Quân – Thần – Tá – Sứ, ba kích và nhục thung dung là vị Quân; nấm ngọc cẩu và mú từn là vị Thần; kim tiền thảo, dứa dại là vị Tá mang tính mát; cỏ ngọt là vị Sứ cho hậu ngọt dịu mà không cần thêm đường.
 
-Trà dạng túi lọc, hộp 30 gói × 3 g. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút: nước nâu hổ phách, vị ngọt ấm, chát nhẹ đặc trưng của rễ củ, không cồn, không caffeine – một tách trà ấm cho buổi sáng hoặc đầu giờ chiều. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Trà dạng túi lọc, hộp 30 gói × 3 g. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút: nước nâu hổ phách, vị ngọt ấm, chát nhẹ đặc trưng của rễ củ, không cồn, không caffeine – một tách trà ấm cho buổi sáng hoặc đầu giờ chiều. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

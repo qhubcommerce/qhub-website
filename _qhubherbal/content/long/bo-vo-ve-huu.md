@@ -139,7 +139,7 @@ Tháng thứ hai, tôi gửi về cho ông mấy hộp **Trà Nam Vương** củ
 
 Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ, không thêm đường, không chứa caffeine. Mỗi hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Trà là một thức uống cho nghi thức buổi sáng, không phải giải pháp tâm lý hay thuốc, và không thay được việc vận động, gặp gỡ, đi khám. Thông tin đầy đủ có tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1.
 
 [[buy:nam-vuong]]
 

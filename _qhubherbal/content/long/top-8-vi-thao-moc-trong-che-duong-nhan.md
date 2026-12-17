@@ -210,7 +210,7 @@ Tên gần giống nhau nhưng đây là hai thứ khác hẳn. Chè dưỡng nh
 
 Trà không thêm đường, không caffeine, hương hoa hồng – hoa nhài thoang thoảng, hậu ngọt nhẹ từ cỏ ngọt và táo đỏ. Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút. Với những ai thích hương vị táo đỏ, kỷ tử nhưng muốn một ly đồ uống ấm không đường cho giờ nghỉ – thay cho ly trà sữa hay bát chè ngọt mỗi ngày – đây là một lựa chọn tiện lợi. Bài [Trà Dưỡng Nhan vị thế nào](/kien-thuc/tra-duong-nhan-vi-the-nao/) mô tả kỹ hơn hương vị và cách thưởng thức.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

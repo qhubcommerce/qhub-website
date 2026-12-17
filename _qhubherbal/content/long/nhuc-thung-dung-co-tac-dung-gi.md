@@ -148,7 +148,7 @@ Nhiều người tìm đến nhục thung dung vì mỏi lưng, táo bón, mệt
 
 Nếu bạn thích hương vị ấm của các vị rễ, thân núi rừng nhưng không muốn sắc thuốc hay ngâm rượu, **Trà Nam Vương** của QHUB HERBAL là một thức uống để tham khảo. Công thức gồm ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Theo cách phối Quân – Thần – Tá – Sứ, ba kích và nhục thung dung là hai vị Quân; nấm ngọc cẩu và mú từn là vị Thần; kim tiền thảo, dứa dại là vị Tá mang tính mát; cỏ ngọt là vị Sứ cho hậu ngọt dịu mà không cần thêm đường. Các công năng nhắc trong bài là công năng truyền thống của từng vị thảo mộc theo quan niệm phương Đông, không phải tuyên bố về tác dụng của trà.
 
-Mỗi hộp 30 gói × 3 g, thành phần in rõ trên bao bì. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút: nước màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ, không chứa caffeine – hợp làm tách trà buổi sáng hoặc đầu giờ chiều. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 gói × 3 g, thành phần in rõ trên bao bì. Pha một gói với khoảng 200 ml nước sôi, ủ 5–7 phút: nước màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ, không chứa caffeine – hợp làm tách trà buổi sáng hoặc đầu giờ chiều. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

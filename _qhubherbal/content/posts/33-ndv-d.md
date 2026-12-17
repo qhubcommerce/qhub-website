@@ -22,7 +22,7 @@ products: ngay-dau-ve
 
 ## Trà Ngày Dâu Về
 
-8 vị: ích mẫu, ngải cứu, cỏ máu, gừng, mâm xôi, táo đỏ, thiên niên kiện, cam thảo. Số tự công bố 32/ANH KHOI/2026. 105.000đ/hộp 30 túi.
+8 vị: ích mẫu, ngải cứu, cỏ máu, gừng, mâm xôi, táo đỏ, thiên niên kiện, cam thảo. Số tự công bố 32/ANH KHOI/2026. 99.000đ/hộp 30 túi.
 
 [[buy:ngay-dau-ve]]
 
@@ -58,11 +58,11 @@ Giữ ấm bụng, chân; nghỉ ngơi; hạn chế đồ lạnh.
 +++
 slug: gia-tra-ngay-dau-ve
 title: Giá Trà Ngày Dâu Về bao nhiêu? Một hộp dùng được bao lâu?
-desc: Trà Ngày Dâu Về QHUB HERBAL giá 105.000đ/hộp 30 túi. Một hộp dùng được mấy kỳ kinh, chi phí mỗi ngày và cách đặt mua chính hãng.
+desc: Trà Ngày Dâu Về QHUB HERBAL giá 99.000đ/hộp 30 túi. Một hộp dùng được mấy kỳ kinh, chi phí mỗi ngày và cách đặt mua chính hãng.
 cat: san-pham
 products: ngay-dau-ve
 +++
-**Giá: 105.000đ/hộp** (niêm yết 140.000đ).
+**Giá: 99.000đ/hộp** (niêm yết 140.000đ).
 
 ## Một hộp dùng được bao lâu?
 

@@ -155,7 +155,7 @@ Bác sĩ có thể đánh giá giấc ngủ, tìm các rối loạn đi kèm và
 
 Nếu bạn muốn có sẵn một loại trà thảo mộc không caffeine cho giờ cuối ca hoặc trước giấc ngủ bù, bên cạnh các lựa chọn tự pha như hoa cúc, gạo lứt rang hay nước gừng, **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là một lựa chọn trong nhóm này. Đây là dòng trà buổi tối của QHUB, **không caffeine, không thêm đường**, thành phần đúng nhãn: xấu hổ tím 30% (vị Quân), tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt. Hương vị là mùi hoa cúc thanh nhẹ, vị đắng dịu của tâm sen và hậu ngọt tự nhiên. Theo quan niệm phương Đông, xấu hổ tím và tâm sen là các vị thường dùng để thanh tâm – đó là công năng truyền thống của từng vị, không phải tác dụng của sản phẩm. Túi lọc gọn nhẹ, dễ mang vào ca: một túi pha với 150–200 ml nước sôi, ủ 5 phút, làm một nghi thức thư giãn nhỏ trước khi về nhà ngủ.
 
-Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ; mua 2 tặng 1 khi đặt tại website (TikTok Shop, Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng. Chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
+Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ; mua 2 tặng 1 khi đặt tại website (TikTok Shop, Shopee là mua 3 tặng 1), được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng. Chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
 
 [[buy:xau-ho-tim-tam-sen]]
 

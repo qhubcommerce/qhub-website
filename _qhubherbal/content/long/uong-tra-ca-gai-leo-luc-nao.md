@@ -176,7 +176,7 @@ Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL là trà túi lọc phối 
 
 [[buy:ca-gai-diep-ha-chau]]
 
-Giá bán 105.000đ/hộp, cùng giá ở mọi kênh; khi đặt tại website qhubherbal.com áp dụng mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp, cùng giá ở mọi kênh; khi đặt tại website qhubherbal.com áp dụng mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng.
 
 **Lưu ý:** phụ nữ có thai, cho con bú, trẻ em và người đang dùng thuốc – nhất là người bệnh gan đang dùng thuốc kháng virus, người dùng thuốc hạ đường huyết, thuốc huyết áp – cần hỏi bác sĩ trước khi dùng. Ngưng dùng nếu có bất kỳ biểu hiện bất thường nào.
 

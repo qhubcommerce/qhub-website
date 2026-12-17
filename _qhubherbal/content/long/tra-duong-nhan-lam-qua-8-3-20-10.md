@@ -5,7 +5,7 @@ desc: Trà Dưỡng Nhan làm quà 8/3, 20/10: chọn quà theo người nhận 
 - Tặng trà thảo mộc dịp 8/3, 20/10 có hợp không? :: Hợp nếu người nhận thích uống trà, thích đồ uống ấm không đường và không thuộc nhóm cần thận trọng. Một hộp trà nên đi kèm lời chúc viết tay hoặc một món nhỏ như chiếc cốc, cành hoa để món quà mang dấu ấn riêng.
 - Trà Dưỡng Nhan có làm đẹp da hay chống lão hóa không? :: Không. Trà Dưỡng Nhan là thực phẩm thông thường, không có tác dụng làm đẹp da, làm trắng da hay chống lão hóa. Đây là thức uống hương hoa không thêm đường, không caffeine, hợp để thay ly trà sữa trong thói quen tự chăm sóc hằng ngày.
 - Ai không nên nhận quà là trà thảo mộc? :: Phụ nữ có thai, đang cho con bú, trẻ em, người đang dùng thuốc (nhất là thuốc chống đông như warfarin, vì kỷ tử có báo cáo tương tác), người dị ứng phấn hoa hoặc cây họ Cúc nên hỏi bác sĩ trước khi dùng. Với những người này, hãy chọn một món quà khác như sách, khăn len, hoa hay một bữa ăn cùng nhau.
-- Mua trà làm quà cho nhiều người thế nào cho tiết kiệm? :: Khi đặt tại website qhubherbal.com, bạn được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp) và được chọn hộp tặng khác vị, nên mua theo bội số 3 sẽ có lợi. Với đơn cho cả công ty, nên đặt sớm 7–10 ngày để kịp giao.
+- Mua trà làm quà cho nhiều người thế nào cho tiết kiệm? :: Khi đặt tại website qhubherbal.com, bạn được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp) và được chọn hộp tặng khác vị, nên mua theo bội số 3 sẽ có lợi. Với đơn cho cả công ty, nên đặt sớm 7–10 ngày để kịp giao.
 +++
 Nguyễn Minh Thư, 31 tuổi, phụ trách hành chính – nhân sự ở một công ty phần mềm tại quận Cầu Giấy, Hà Nội. Cứ đầu tháng Hai là Thư bắt đầu "đau đầu dễ chịu": công đoàn giao cô lo quà 8/3 cho 18 chị em trong công ty, ngân sách 150.000đ mỗi người. Cùng lúc, cô còn phải nghĩ quà cho mẹ ở Thái Bình, mẹ chồng ở Long Biên và cô giáo chủ nhiệm cũ của cậu con trai đang học lớp hai.
 
@@ -123,16 +123,16 @@ Với quà tập thể, Thư thêm vào phiếu khảo sát cuối tháng Một 
 
 ### Ưu đãi trên website
 
-Khi đặt tại website qhubherbal.com, bạn được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, và được chọn hộp tặng khác vị. Vì vậy mua theo bội số 3 là có lợi nhất. Ví dụ với 18 phần quà như trường hợp của Thư:
+Khi đặt tại website qhubherbal.com, bạn được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, và được chọn hộp tặng khác vị. Vì vậy mua theo bội số 3 là có lợi nhất. Ví dụ với 18 phần quà như trường hợp của Thư:
 
 | Số hộp cần | Số hộp phải trả | Thành tiền | Bình quân mỗi hộp |
 |---|---|---|---|
-| 3 | 2 | 210.000đ | 70.000đ |
-| 6 | 4 | 420.000đ | 70.000đ |
-| 9 | 6 | 630.000đ | 70.000đ |
-| 18 | 12 | 1.260.000đ | 70.000đ |
+| 3 | 2 | 198.000đ | 66.000đ |
+| 6 | 4 | 420.000đ | 66.000đ |
+| 9 | 6 | 630.000đ | 66.000đ |
+| 18 | 12 | 1.260.000đ | 66.000đ |
 
-Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1; giá bán mỗi hộp vẫn là 105.000đ ở mọi kênh (giá niêm yết 140.000đ). Đơn hàng được miễn phí giao toàn quốc, thanh toán khi nhận hàng và đổi trả trong 7 ngày.
+Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1; giá bán mỗi hộp vẫn là 99.000đ ở mọi kênh (giá niêm yết 140.000đ). Đơn hàng được miễn phí giao toàn quốc, thanh toán khi nhận hàng và đổi trả trong 7 ngày.
 
 Vì được chọn hộp tặng khác vị, bạn có thể phối vị theo thói quen từng nhóm người nhận, nhớ đọc kỹ lưu ý của từng loại trên trang sản phẩm.
 
@@ -166,7 +166,7 @@ Bài [quà tặng sức khỏe cho bố, cho chồng](/kien-thuc/qua-tang-suc-kh
 
 **Trà Dưỡng Nhan** của QHUB HERBAL được phối từ chín vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (Cordyceps militaris nuôi trồng) và cỏ ngọt. Công thức sắp xếp theo Quân – Thần – Tá – Sứ: hoa hồng và kỷ tử làm Quân; táo đỏ và đông trùng hạ thảo làm Thần; hoa nhài, tía tô, lá sen, hoa cúc làm Tá; cỏ ngọt làm Sứ. Nước trà có hương hoa hồng, hoa nhài thoang thoảng, vị ngọt dịu từ táo đỏ và cỏ ngọt; trà không thêm đường và không chứa caffeine. Mỗi hộp 30 túi lọc 3 g, sản phẩm đã tự công bố (số 39/ANH KHOI/2026). Muốn hiểu từng vị, bạn có thể đọc bài [9 vị trong Trà Dưỡng Nhan](/kien-thuc/9-vi-trong-tra-duong-nhan/).
 
-Đây là thực phẩm thông thường, không phải thuốc, không có tác dụng làm đẹp da hay chống lão hóa. Hãy giới thiệu nó với người nhận như một thức uống hương hoa cho những phút nghỉ ngơi, một lựa chọn không đường để thay ly trà sữa buổi chiều. Thông tin chi tiết có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Đây là thực phẩm thông thường, không phải thuốc, không có tác dụng làm đẹp da hay chống lão hóa. Hãy giới thiệu nó với người nhận như một thức uống hương hoa cho những phút nghỉ ngơi, một lựa chọn không đường để thay ly trà sữa buổi chiều. Thông tin chi tiết có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

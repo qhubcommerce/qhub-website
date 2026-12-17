@@ -157,7 +157,7 @@ Chọn đúng sản phẩm vệ sinh là một nửa câu chuyện; nửa còn l
 
 **Trà Ngày Dâu Về** của QHUB HERBAL là một lựa chọn thức uống ấm cho những ngày ấy. Công thức gồm tám vị: **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo** – phần lớn là những vị mà theo quan niệm phương Đông có tính ấm, quen thuộc với phụ nữ Á Đông. Trà có vị cay ấm nhẹ của gừng, hậu ngọt của táo đỏ và cam thảo, không thêm đường, không caffeine. Trà Ngày Dâu Về là thực phẩm, không phải thuốc, không có tác dụng thay cho việc đi khám khi kinh nguyệt có vấn đề; đây chỉ là một tách ấm để bạn ngồi xuống, nghỉ ngơi một chút.
 
-Hộp 30 túi lọc × 3 g, giá bán 105.000đ/hộp, cùng giá ở mọi kênh; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1 (ưu đãi tặng hộp khác nhau theo kênh). Pha 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm.
+Hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1 (ưu đãi tặng hộp khác nhau theo kênh). Pha 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm.
 
 [[buy:ngay-dau-ve]]
 

@@ -137,7 +137,7 @@ Sau bữa tối, bà Tư thường pha một bình **Trà Lá Ổi Mix Lá Sen**
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt.
 - **Về từng vị, theo quan niệm phương Đông:** lá ổi vị chát, tính bình, là vị chủ (Quân) trong công thức; lá sen vị đắng, tính bình, theo kinh nghiệm dân gian thường dùng để thanh nhiệt; giảo cổ lam vị đắng, hậu ngọt; gạo lứt rang cho hương ngũ cốc, tính ấm; cỏ ngọt tạo vị ngọt dịu thay đường. Đó là tính vị truyền thống của từng vị thảo mộc, không phải tác dụng của sản phẩm.
 - **Cách pha một bình cho cả nhà:** 2–3 túi lọc cho khoảng 600–800 ml nước sôi, hãm 5–7 phút. Bài [cách pha bình trà lá ổi cho cả nhà](/kien-thuc/pha-binh-tra-la-oi-cho-ca-nha/) có hướng dẫn chi tiết. Lá ổi có tanin, nên pha bình khoảng một giờ sau bữa ăn sẽ hợp lý hơn uống ngay trong bữa, nhất là với người cần chú ý chuyện hấp thu sắt.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 và được chọn hộp tặng khác vị; trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 Trà Lá Ổi Mix Lá Sen là thực phẩm thông thường đã tự công bố, không làm thay việc ăn nhạt, ăn đủ rau hay uống thuốc theo đơn. Với nhà bà Tư, bình trà chỉ là cái cớ để cả nhà ngồi lại với nhau lâu hơn sau bữa cơm.
 

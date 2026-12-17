@@ -149,7 +149,7 @@ Bác sĩ sẽ thăm khám, làm xét nghiệm và đưa ra phương pháp điề
 
 Trên nhãn **Trà Ngày Dâu Về** của QHUB HERBAL có vị **"cỏ máu"**, cùng với **ích mẫu, ngải cứu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo**. Bài viết này chỉ nêu đúng tên vị như trên nhãn, không đưa ra khẳng định nào về loài thực vật cụ thể. Trong cách phối Quân – Thần – Tá – Sứ, cỏ máu đứng cùng gừng ở nhóm Thần; theo quan niệm phương Đông, đây là các vị tính ấm. Tách trà có hương gừng ấm nồng, hậu ngọt dịu của táo đỏ và cam thảo, không thêm đường, không caffeine, hộp 30 túi lọc × 3 g.
 
-Cần nói rõ: những nghiên cứu về *Spatholobus suberectus* nêu ở trên là nghiên cứu về một loài thực vật trong phòng thí nghiệm, **không phải kết quả của sản phẩm**. Trà Ngày Dâu Về là thức uống thảo mộc cho những ngày muốn có một tách gì đó ấm áp, không phải sản phẩm "bổ máu" hay có tác dụng lên kinh nguyệt. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá bán 105.000đ/hộp (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
+Cần nói rõ: những nghiên cứu về *Spatholobus suberectus* nêu ở trên là nghiên cứu về một loài thực vật trong phòng thí nghiệm, **không phải kết quả của sản phẩm**. Trà Ngày Dâu Về là thức uống thảo mộc cho những ngày muốn có một tách gì đó ấm áp, không phải sản phẩm "bổ máu" hay có tác dụng lên kinh nguyệt. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá bán 99.000đ/hộp (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 [[buy:ngay-dau-ve]]
 

@@ -146,7 +146,7 @@ Không phải ai cũng muốn ngâm rượu hay tự sắc thuốc rừng. **Tr�
 
 Cách pha: mỗi gói 3 g, rót khoảng 200 ml nước sôi, ủ chừng 5 phút. Nước trà màu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ núi rừng – một thức uống ấm không cồn cho buổi sáng hay đầu giờ chiều, thay cho chén rượu ngâm. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:nam-vuong]]
 

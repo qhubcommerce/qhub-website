@@ -216,7 +216,7 @@ def lineup(base, cx, base_y, h_center, spread, order=ORDER, hero='nam-vuong'):
 
 
 def price_block(base, x, y, s=1.0, center=False):
-    """59.000đ /hộp + 105.000đ gạch + -44%."""
+    """59.000đ /hộp + 99.000đ gạch + -44%."""
     fp = font(700, int(150 * s))
     txt = vnd(PRICE)
     w, h, bb = text_size(fp, txt)

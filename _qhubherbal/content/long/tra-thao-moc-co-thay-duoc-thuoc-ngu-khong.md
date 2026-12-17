@@ -145,7 +145,7 @@ Hãy gặp bác sĩ nếu bạn có một trong các tình huống sau:
 
 Cần nói rõ: trà không thay thế thuốc ngủ và không thay thế việc đi khám. **Người đang dùng thuốc ngủ hoặc thuốc an thần cần hỏi bác sĩ trước khi dùng,** và tuyệt đối không tự ngưng thuốc để chuyển sang uống trà.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị được; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị được; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

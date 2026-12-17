@@ -150,7 +150,7 @@ Nếu mẹ cũng đang trong những ngày "đến tháng" của mình, **Trà N
 
 [[buy:ngay-dau-ve]]
 
-**Lưu ý quan trọng:** Trà Ngày Dâu Về **dành cho phụ nữ trưởng thành, không dành cho trẻ em**. Với con gái tuổi thiếu niên, cha mẹ **nên hỏi bác sĩ trước**, không tự cho con dùng; nếu con đau bụng kinh nhiều hay kinh nguyệt bất thường, hãy đưa con đi khám. Với người lớn: không dùng khi mang thai, nghi có thai hoặc đang cho con bú; người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi bác sĩ trước khi dùng. Trà là thực phẩm, không phải là thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp 30 túi; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+**Lưu ý quan trọng:** Trà Ngày Dâu Về **dành cho phụ nữ trưởng thành, không dành cho trẻ em**. Với con gái tuổi thiếu niên, cha mẹ **nên hỏi bác sĩ trước**, không tự cho con dùng; nếu con đau bụng kinh nhiều hay kinh nguyệt bất thường, hãy đưa con đi khám. Với người lớn: không dùng khi mang thai, nghi có thai hoặc đang cho con bú; người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi bác sĩ trước khi dùng. Trà là thực phẩm, không phải là thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp 30 túi; đặt tại website được mua 2 tặng 1, miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

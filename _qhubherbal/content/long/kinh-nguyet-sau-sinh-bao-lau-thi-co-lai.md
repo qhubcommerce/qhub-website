@@ -147,7 +147,7 @@ Tuy vậy, cần thận trọng với **các vị thảo mộc dạng thuốc** 
 
 Nhiều mẹ hỏi liệu có thể uống các loại trà thảo mộc dành cho "những ngày ấy" khi kinh vừa quay lại. Với **Trà Ngày Dâu Về** của QHUB HERBAL, câu trả lời rõ ràng: **không dùng khi đang mang thai và không dùng khi đang cho con bú.** Công thức theo nhãn gồm **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo** – trong đó có những vị không phù hợp cho giai đoạn cho con bú.
 
-Khi bạn **đã ngưng cho con bú hoàn toàn**, chu kỳ đã ổn định dần và đã hỏi ý kiến bác sĩ, Trà Ngày Dâu Về có thể là một thức uống ấm cho những ngày đến tháng: hương gừng ấm nồng, hậu ngọt dịu của táo đỏ và cam thảo, không thêm đường, không caffeine, pha từ túi lọc 3 g với khoảng 200 ml nước sôi. Đây là thực phẩm, không có tác dụng lên chu kỳ kinh hay thay thế cho việc thăm khám. Giá bán 105.000đ/hộp 30 gói (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
+Khi bạn **đã ngưng cho con bú hoàn toàn**, chu kỳ đã ổn định dần và đã hỏi ý kiến bác sĩ, Trà Ngày Dâu Về có thể là một thức uống ấm cho những ngày đến tháng: hương gừng ấm nồng, hậu ngọt dịu của táo đỏ và cam thảo, không thêm đường, không caffeine, pha từ túi lọc 3 g với khoảng 200 ml nước sôi. Đây là thực phẩm, không có tác dụng lên chu kỳ kinh hay thay thế cho việc thăm khám. Giá bán 99.000đ/hộp 30 gói (niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 [[buy:ngay-dau-ve]]
 

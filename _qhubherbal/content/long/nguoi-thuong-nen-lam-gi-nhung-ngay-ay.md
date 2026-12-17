@@ -136,7 +136,7 @@ Một vài cách giúp buổi khám thuận lợi: đặt lịch giúp cô ấy,
 
 Nếu anh muốn có một món quà nhỏ đi kèm những việc làm kể trên, một hộp trà thảo mộc đặt trên bàn làm việc của cô ấy, kèm mẩu giấy viết tay "Những ngày này nhớ uống nước ấm nhé", là cách nói "anh nhớ" rất nhẹ nhàng. **Trà Ngày Dâu Về** của QHUB HERBAL là trà túi lọc phối tám vị: ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo – những vị quen thuộc trong bếp và trong kinh nghiệm dân gian của phụ nữ Việt. Nước trà màu hổ phách, hương gừng ấm, hậu vị ngọt dịu của táo đỏ và cam thảo, hợp để pha một tách trong buổi tối chậm rãi.
 
-Cần nói rõ: đây là thức uống, một phần của nghi thức chăm mình, không thay thuốc giảm đau và không thay việc đi khám khi có dấu hiệu bất thường. Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Cần nói rõ: đây là thức uống, một phần của nghi thức chăm mình, không thay thuốc giảm đau và không thay việc đi khám khi có dấu hiệu bất thường. Hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

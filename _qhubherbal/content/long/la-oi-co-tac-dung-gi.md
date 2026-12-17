@@ -135,7 +135,7 @@ Nếu bạn quý vị chát dịu của lá ổi nhưng ngại công hái, rửa
 
 Cần nói rõ: những nghiên cứu về lá ổi kể trên là nghiên cứu về chiết xuất, ở liều và điều kiện xác định, không phải kết quả của sản phẩm này. Trà Lá Ổi Mix Lá Sen là thực phẩm thông thường, không có tác dụng hạ đường huyết, giảm mỡ hay xử lý tiêu chảy; nó đơn giản là một thức uống thảo mộc không đường để thay ly nước ngọt.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống nóng hoặc để nguội thêm đá. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1.
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống nóng hoặc để nguội thêm đá. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

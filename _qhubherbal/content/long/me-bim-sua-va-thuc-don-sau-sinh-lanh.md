@@ -137,7 +137,7 @@ Thực đơn tốt không thay được việc khám sau sinh. Hãy đi khám s�
 
 ## Một tách trà sau bữa cơm cho cả nhà
 
-Bữa cơm ở cữ thường có cả ông bà, người chồng, người thân đến phụ giúp. Sau bữa, nhiều gia đình có thói quen pha một ấm trà cho cả nhà ngồi lại. Với những người trưởng thành khỏe mạnh trong nhà, [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) của QHUB HERBAL là một lựa chọn thức uống thanh mát sau bữa cơm: công thức gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt, hương gạo rang thơm, hậu chát nhẹ của lá ổi, vị ngọt dịu từ cỏ ngọt, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 105.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị), miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
+Bữa cơm ở cữ thường có cả ông bà, người chồng, người thân đến phụ giúp. Sau bữa, nhiều gia đình có thói quen pha một ấm trà cho cả nhà ngồi lại. Với những người trưởng thành khỏe mạnh trong nhà, [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) của QHUB HERBAL là một lựa chọn thức uống thanh mát sau bữa cơm: công thức gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt, hương gạo rang thơm, hậu chát nhẹ của lá ổi, vị ngọt dịu từ cỏ ngọt, không thêm đường. Hộp 30 túi lọc × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị), miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
 
 [[buy:la-oi-mix-la-sen]]
 

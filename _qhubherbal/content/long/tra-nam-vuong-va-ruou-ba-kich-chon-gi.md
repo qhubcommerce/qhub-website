@@ -136,7 +136,7 @@ Nếu sau khi cân nhắc, gia đình chọn một thức uống không cồn đ
 
 **Cách dùng gợi ý cho người lớn tuổi:** hãm 1 túi 3 g với khoảng 200 ml nước sôi trong 5 phút, uống ấm vào buổi sáng hoặc đầu giờ chiều; hạn chế uống sát giờ ngủ để bớt dậy đêm. Một ấm 2–3 túi đủ cho ông mời bạn già buổi chiều. Trà không phải là thuốc, không thay cho thuốc ông bà đang dùng và không có tác dụng bổ thận. Xem thành phần, số tự công bố tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-**Giá:** niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+**Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được); trên Shopee, TikTok Shop là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

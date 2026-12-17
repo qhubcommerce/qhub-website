@@ -154,7 +154,7 @@ Trà không caffeine, không thêm đường; hương hoa cúc thanh nhẹ, vị
 
 Lượng lạc tiên trong một túi trà phối sáu vị khác xa liều chiết xuất trong các thử nghiệm kể trên; các kết quả nghiên cứu về *Passiflora incarnata* không phải là kết quả của sản phẩm.
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên Shopee và TikTok Shop ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền.
 
 [[buy:xau-ho-tim-tam-sen]]
 

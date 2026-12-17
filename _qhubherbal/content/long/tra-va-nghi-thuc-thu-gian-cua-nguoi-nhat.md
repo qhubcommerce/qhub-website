@@ -144,7 +144,7 @@ Nếu bạn muốn giữ nghi thức trà vào chiều muộn hoặc buổi tố
 
 Cách pha: một túi 3 g, khoảng 200 ml nước sôi, đậy nắp 5–7 phút – vừa đúng khoảng thời gian chờ trong bảng hướng dẫn ở trên. Trà là thực phẩm thông thường, không phải thuốc; điều làm nên sự thư giãn là khoảng dừng bạn dành cho mình.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

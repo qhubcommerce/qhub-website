@@ -144,7 +144,7 @@ Sâm Bố Chính không có trong công thức Trà Nam Vương. Nếu bạn mu�
 
 Theo quan niệm phương Đông, ba kích và nhục thung dung là những vị tính ấm, quy kinh Can, Thận; kim tiền thảo và dứa dại có tính mát, dùng để hòa lại tính ấm của nhóm vị ôn. Đây là mô tả về từng vị thảo mộc theo kinh nghiệm truyền thống, không phải tuyên bố về tác dụng của trà. Bạn có thể đọc thêm về vị Quân trong bài [ba kích là gì](/kien-thuc/ba-kich-la-gi/).
 
-Trà đóng hộp 30 túi lọc × 3 g, gọn trong ba lô, chỉ cần nước sôi là có một tách trà vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt mà không cần thêm đường. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 105.000đ/hộp, cùng giá ở mọi kênh; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
+Trà đóng hộp 30 túi lọc × 3 g, gọn trong ba lô, chỉ cần nước sôi là có một tách trà vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt mà không cần thêm đường. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 99.000đ/hộp, cùng giá ở mọi kênh; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:nam-vuong]]
 

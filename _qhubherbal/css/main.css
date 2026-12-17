@@ -1391,3 +1391,20 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 .pd__cdline b{font-variant-numeric:tabular-nums;background:#d2321f;color:#fff;padding:2px 8px;border-radius:6px;margin-left:4px}
 .pd__cdline b{white-space:nowrap;display:inline-block}
 @media (max-width:560px){.pd__buy .pd__cta{flex-wrap:wrap}.pd__buy .pd__cta .btn{flex:1 1 100%}.tier__x{display:none}}
+
+/* ===== Công dụng thảo mộc (17/12/2026) ===== */
+.power{background:radial-gradient(900px 420px at 50% 0,color-mix(in srgb,var(--t,#eef6e8) 70%,#fff) 0,rgba(255,255,255,0) 70%),linear-gradient(180deg,#fbfdfb,#f3f8f3)}
+.power__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:8px}
+.power__card{background:rgba(255,255,255,.9);border:1px solid rgba(23,63,53,.08);border-radius:22px;padding:22px 20px 20px;text-align:center;box-shadow:0 18px 36px -26px rgba(23,63,53,.45);backdrop-filter:blur(4px)}
+.power__card img{width:112px;height:112px;border-radius:50%;object-fit:cover;margin:0 auto 12px;display:block;box-shadow:0 0 0 6px #fff,0 0 0 7px color-mix(in srgb,var(--c,#2f6b45) 35%,transparent),0 14px 26px -12px rgba(23,63,53,.45)}
+.power__card h3{font-size:17.5px;line-height:1.35;margin:0 0 8px;color:color-mix(in srgb,var(--c,#2f6b45) 80%,#000)}
+.power__card p{font-size:14.5px;line-height:1.6;color:#4a5a51;margin:0}
+.power .fineprint{max-width:760px;margin:14px auto 0}
+.ing__use{margin:2px 0 8px;font-size:15px;line-height:1.6;color:#2f3d35}
+.ing__use b{display:block;color:color-mix(in srgb,var(--c,#2f6b45) 80%,#000);font-size:15.5px;margin-bottom:2px}
+@media (max-width:980px){.power__grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.power__grid{gap:12px}.power__card{padding:16px 12px}.power__card img{width:84px;height:84px}.power__card h3{font-size:15px}.power__card p{font-size:13.5px}}
+.power__k{font-weight:700;color:#a87a2e!important;font-size:14px!important;margin:0 0 6px!important}
+.power__in{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:color-mix(in srgb,var(--c,#2f6b45) 85%,#000)}
+a.power__card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -26px rgba(23,63,53,.55)}
+a.power__card{transition:transform .2s,box-shadow .2s}

@@ -151,7 +151,7 @@ Sau lần đi khám, chị Lan muốn chồng bỏ hai lon nước tăng lực m
 
 Trà **không giúp hết mỏi lưng, không thay được nước lọc** hay những quãng nghỉ giữa cuốc. Nó chỉ là thức uống mang theo bình thay cho nước ngọt. Pha một túi 3 g với khoảng 200 ml nước vừa sôi, ủ 5–7 phút rồi nhấc túi ra trước khi đổ vào bình để vị không quá chát. Thông tin thành phần có tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 túi lọc × 3 g, là thực phẩm thông thường đã tự công bố, không phải thuốc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

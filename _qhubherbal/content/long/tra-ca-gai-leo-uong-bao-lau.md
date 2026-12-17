@@ -153,7 +153,7 @@ Nếu bạn đang tìm một đồ uống thảo mộc không đường để th
 
 - **Thành phần đúng nhãn:** cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam, cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** đắng nhẹ, thanh, hậu ngọt dịu; uống ấm hoặc để nguội mang theo.
-- **Quy cách, giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách, giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Xin nhắc lại: đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng hạ men gan hay thay thế việc khám và theo dõi gan.
 

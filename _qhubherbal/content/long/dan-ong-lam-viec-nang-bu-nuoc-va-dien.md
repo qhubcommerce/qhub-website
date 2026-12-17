@@ -155,7 +155,7 @@ Nước lọc, bữa ăn có muối, đồ uống điện giải khi ra mồ hô
 
 Trà gồm bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt, phối theo nguyên tắc Quân – Thần – Tá – Sứ. Theo quan niệm phương Đông, ba kích và nhục thung dung được xếp vào nhóm vị tính ấm, còn kim tiền thảo và dứa dại là những vị tính mát; đây là cách người xưa nhìn từng vị thảo mộc, không phải lời hứa về tác dụng của trà. Nước trà màu nâu hổ phách, vị ngọt ấm của rễ củ núi rừng, hậu ngọt dịu từ cỏ ngọt. Trà không có lá chè nên không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g; mỗi ngày 1–2 túi, pha với khoảng 200 ml nước vừa sôi, ủ 5–7 phút.
 
-Trà Nam Vương là thực phẩm thông thường đã tự công bố, không phải thuốc, không thay thế nước lọc, oresol hay việc cấp cứu khi có dấu hiệu sốc nhiệt. Bạn có thể xem thành phần, cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/). Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Trà Nam Vương là thực phẩm thông thường đã tự công bố, không phải thuốc, không thay thế nước lọc, oresol hay việc cấp cứu khi có dấu hiệu sốc nhiệt. Bạn có thể xem thành phần, cách pha tại [trang Trà Nam Vương](/san-pham/nam-vuong/). Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

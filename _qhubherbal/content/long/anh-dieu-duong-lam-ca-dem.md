@@ -176,7 +176,7 @@ Trong nghi thức trước giấc chính, anh Dũng có thêm một thói quen n
 
 Trà Xấu Hổ Tím – Tâm Sen là trà thảo mộc túi lọc gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt; không thêm đường, không caffeine. Nước trà có vị thanh, thoảng đắng nhẹ của tâm sen, hương hoa cúc dịu và hậu ngọt nhẹ của cỏ ngọt. Cách pha: 1 túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút. Người làm ca đêm nếu muốn uống trước giấc chính nên uống sớm hơn giờ ngủ khoảng 30–60 phút để không phải dậy đi vệ sinh giữa chừng. Đây là thực phẩm thông thường, không phải thuốc, không thay cho việc điều chỉnh lịch ngủ hay đi khám khi giấc ngủ có vấn đề.
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
 [[buy:xau-ho-tim-tam-sen]]
 

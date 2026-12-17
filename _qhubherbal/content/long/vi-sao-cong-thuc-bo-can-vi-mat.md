@@ -171,7 +171,7 @@ Bài [Kim tiền thảo trong dân gian và lưu ý](/kien-thuc/kim-tien-thao-tr
 
 Nước trà màu hổ phách, vị ngọt ấm, chát nhẹ ở cuối, hậu ngọt dịu của cỏ ngọt; không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Với những ai đang muốn bớt chén rượu ngâm buổi tối, một tách trà ấm có thể là thức uống thay thế cho nghi thức ngồi nghỉ cuối ngày. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn khác vị được), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn khác vị được), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

@@ -158,7 +158,7 @@ Nếu như Linh, bạn đang muốn bỏ ly trà sữa trong những buổi chi�
 
 Cần nói rõ: đây là một thức uống cho thói quen tự chăm sóc, **không phải nguồn kẽm và không phải sản phẩm chăm sóc da**. Kẽm cho cả ngày vẫn nên đến từ bữa ăn đa dạng.
 
-Mọi kênh cùng giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; ưu đãi tặng hộp khác nhau theo kênh. Khi đặt tại website qhubherbal.com: mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Mọi kênh cùng giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; ưu đãi tặng hộp khác nhau theo kênh. Khi đặt tại website qhubherbal.com: mua 2 tặng 1 (được chọn hộp tặng khác vị); trên TikTok Shop, Shopee: mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

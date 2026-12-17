@@ -168,7 +168,7 @@ Rụng tóc do căng thẳng không có lối tắt: tóc cần thời gian, cơ
 
 **Trà Dưỡng Tâm An** của QHUB HERBAL được làm cho khoảnh khắc ấy: năm phút bình yên giữa buổi chiều nhiều việc. Công thức có bốn vị phối theo Quân – Thần – Tá – Sứ: **lạc tiên** là vị Quân, **tâm sen** là vị Thần, **đinh lăng** là vị Tá, **hoa cúc vàng** là vị Sứ. Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường được nhắc đến với công năng dưỡng tâm, thanh tâm; đinh lăng được xem là vị bồi bổ khí huyết; hoa cúc thanh nhiệt, bình Can. Đây là công năng truyền thống của từng vị thảo mộc, không phải tác dụng của tách trà.
 
-Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên và hậu đắng nhẹ của tâm sen – thanh mà không gắt. Trà không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Sản phẩm là thực phẩm thông thường, không phải thuốc, không làm tóc mọc lại và không thay thế việc khám da liễu hay xét nghiệm. Giá bán 105.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên và hậu đắng nhẹ của tâm sen – thanh mà không gắt. Trà không có lá trà nên không chứa caffeine. Hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút. Sản phẩm là thực phẩm thông thường, không phải thuốc, không làm tóc mọc lại và không thay thế việc khám da liễu hay xét nghiệm. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và có thể chọn hộp tặng khác vị, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

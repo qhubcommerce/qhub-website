@@ -155,7 +155,7 @@ Ly trà sữa ba giờ chiều thường là thói quen khó bỏ nhất, vì n�
 
 Công thức gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Nước trà có vị thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm mát, mùi gạo lứt rang ấm và hậu ngọt nhẹ từ cỏ ngọt thay cho đường. Theo quan niệm phương Đông, lá sen là vị quen thuộc trong thức uống mùa nóng, còn gạo lứt rang thường được rang thơm để pha nước uống hằng ngày; đây là mô tả truyền thống về từng vị, không phải tác dụng của trà. Trà không "xóa" được lượng đường đã ăn và không thay bữa chính – nó chỉ là một thức uống không đường để đặt vào đúng chỗ của ly trà sữa.
 
-Cách pha mang đến trường: tối hôm trước pha 2–3 túi lọc với khoảng 700 ml nước sôi, ủ 5 phút, để nguội rồi cất tủ lạnh, sáng rót vào bình giữ nhiệt mang theo; hoặc pha 1 túi 3 g với 200 ml nước sôi tại phòng giáo viên. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
+Cách pha mang đến trường: tối hôm trước pha 2–3 túi lọc với khoảng 700 ml nước sôi, ủ 5 phút, để nguội rồi cất tủ lạnh, sáng rót vào bình giữ nhiệt mang theo; hoặc pha 1 túi 3 g với 200 ml nước sôi tại phòng giáo viên. Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1 và chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

@@ -169,7 +169,7 @@ Với những ai thích vị đắng thanh của diệp hạ châu nhưng muốn
 
 Mỗi lần pha một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, nước màu hổ phách nhạt, vị đắng nhẹ, hậu ngọt từ cỏ ngọt, không thêm đường, không chứa caffeine. Uống ấm sau bữa ăn, 1–2 túi mỗi ngày là đủ; không cần pha đặc hay uống thay nước. Các nghiên cứu nhắc trong bài là nghiên cứu về chi *Phyllanthus* và chiết xuất của nó, không phải nghiên cứu về sản phẩm.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

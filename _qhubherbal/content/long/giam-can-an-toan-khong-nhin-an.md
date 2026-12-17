@@ -130,7 +130,7 @@ Nếu bạn cần một thức uống như thế cho giờ nghỉ chiều, **Tr�
 
 [[buy:la-oi-mix-la-sen]]
 
-**Lưu ý khi dùng:** lá ổi giàu tanin, có tính làm se – **người đang táo bón nên tạm ngưng**. Phụ nữ có thai, cho con bú, người đang dùng thuốc (đặc biệt thuốc tiểu đường, thuốc mỡ máu) nên hỏi ý kiến bác sĩ trước khi dùng. Không dùng thay bữa ăn, không dùng thay nước lọc cả ngày. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+**Lưu ý khi dùng:** lá ổi giàu tanin, có tính làm se – **người đang táo bón nên tạm ngưng**. Phụ nữ có thai, cho con bú, người đang dùng thuốc (đặc biệt thuốc tiểu đường, thuốc mỡ máu) nên hỏi ý kiến bác sĩ trước khi dùng. Không dùng thay bữa ăn, không dùng thay nước lọc cả ngày. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

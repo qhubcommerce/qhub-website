@@ -150,7 +150,7 @@ Một trong những thói quen nhỏ dễ bắt đầu là gắn quãng nghỉ g
 
 [[buy:duong-tam-an]]
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 khi đặt tại website (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 khi đặt tại website (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 **Lưu ý:** phụ nữ có thai, cho con bú, trẻ em, người đang dùng thuốc an thần, thuốc ngủ, thuốc chống trầm cảm hoặc thuốc huyết áp, người dị ứng với cây họ Cúc nên hỏi ý kiến bác sĩ trước khi dùng. Tâm sen có chứa higenamine – chất nằm trong danh mục cấm của Cơ quan Phòng chống Doping Thế giới (WADA) – nên vận động viên thi đấu cần lưu ý.
 

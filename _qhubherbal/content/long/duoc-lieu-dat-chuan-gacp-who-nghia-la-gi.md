@@ -148,7 +148,7 @@ Hãy đi khám sớm nếu sau khi dùng thảo mộc bạn thấy: vàng da, v�
 
 Thành phần đúng nhãn gồm **cà gai leo 40%** (vị Quân), **diệp hạ châu 15%** (vị Thần), cùng **xạ đen, an xoa, giảo cổ lam** (vị Tá) và **cỏ ngọt** (vị Sứ), phối theo nguyên tắc Quân – Thần – Tá – Sứ của thảo mộc truyền thống. Nước trà có vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt, không thêm đường. Mỗi hộp 30 gói × 3 g, hãm một gói với nước sôi khoảng 5–7 phút; nhiều người chọn một tách ấm buổi sáng hoặc sau bữa ăn nhiều dầu mỡ như một thức uống thanh mát.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ mỗi hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: khi đặt tại website là **mua 2 tặng 1**, còn trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh bạn đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Bạn có thể đọc thêm câu trả lời khách quan cho câu hỏi [QHUB HERBAL có tốt không](/kien-thuc/qhub-herbal-co-tot-khong/) trước khi quyết định.
+Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: khi đặt tại website là **mua 2 tặng 1**, còn trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh bạn đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Bạn có thể đọc thêm câu trả lời khách quan cho câu hỏi [QHUB HERBAL có tốt không](/kien-thuc/qhub-herbal-co-tot-khong/) trước khi quyết định.
 
 [[buy:ca-gai-diep-ha-chau]]
 

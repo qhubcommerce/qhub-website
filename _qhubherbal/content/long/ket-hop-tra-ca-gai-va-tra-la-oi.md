@@ -187,7 +187,7 @@ Có thể thấy, khi uống cả hai loại trong cùng ngày, **các vị mát
 
 ## Đặt hai vị trong một đơn: ưu đãi chọn hộp tặng khác vị
 
-Cả hai sản phẩm đều là trà túi lọc **không caffeine, không thêm đường**, hộp 30 gói × 3 g, cùng giá niêm yết 140.000đ và giá bán 105.000đ/hộp.
+Cả hai sản phẩm đều là trà túi lọc **không caffeine, không thêm đường**, hộp 30 gói × 3 g, cùng giá niêm yết 140.000đ và giá bán 99.000đ/hộp.
 
 **Trà Cà Gai – Diệp Hạ Châu** gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam, cỏ ngọt; vị đắng nhẹ, thanh, hậu ngọt dịu. Theo quan niệm phương Đông, cà gai leo tính ấm nhẹ, diệp hạ châu tính mát – hai vị thường được dân gian dùng cùng nhau. Xem chi tiết tại [trang sản phẩm Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 

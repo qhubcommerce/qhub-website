@@ -161,7 +161,7 @@ Kỷ tử là thực phẩm, không thay được việc khám mắt hay khám b
 
 Nếu bạn thích vị ngọt dịu của kỷ tử hãm cùng hoa nhưng ngại khâu chuẩn bị, một lựa chọn là trà túi lọc phối sẵn. **Trà Dưỡng Nhan** của QHUB HERBAL có kỷ tử là một trong hai vị Quân cùng hoa hồng; vị Thần là táo đỏ và đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng); vị Tá là hoa nhài, tía tô, lá sen, hoa cúc; vị Sứ là cỏ ngọt. Trà không thêm đường, không caffeine, hương hoa hồng – hoa nhài thoang thoảng, hậu ngọt nhẹ. Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút. Đây đơn giản là một thức uống hương hoa không đường cho những giờ nghỉ, có thể thay cho ly trà sữa hay nước ngọt; lượng kỷ tử trong một túi trà phối nhiều vị khác xa lượng kỷ tử ăn trực tiếp hay dùng trong các nghiên cứu.
 
-Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

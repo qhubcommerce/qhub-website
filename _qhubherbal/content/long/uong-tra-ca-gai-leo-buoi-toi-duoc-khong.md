@@ -148,7 +148,7 @@ Người đang được theo dõi bệnh gan nên tái khám đúng hẹn và l�
 
 Nếu bạn muốn một tách ấm thật sự dành cho buổi tối, dòng trà buổi tối của QHUB là [Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/), phối các vị mà theo quan niệm phương Đông thường dùng để thanh tâm; quy tắc lượng nước trước giờ ngủ vẫn áp dụng như trên.
 
-Giá bán 105.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

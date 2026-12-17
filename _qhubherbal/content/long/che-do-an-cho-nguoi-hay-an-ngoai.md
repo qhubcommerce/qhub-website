@@ -167,7 +167,7 @@ Nguyên tắc 6 sẽ dễ thực hiện hơn khi bạn luôn có sẵn một th�
 
 Trà không làm thay đổi lượng muối, dầu mỡ hay rượu bia bạn đã ăn uống; những nguyên tắc ở trên mới là phần chính. Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm sau bữa ăn 15–30 phút; hoặc pha 3–4 túi vào bình 1 lít mang theo trong ngày.
 
-Hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị; trên TikTok Shop, Shopee ưu đãi là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

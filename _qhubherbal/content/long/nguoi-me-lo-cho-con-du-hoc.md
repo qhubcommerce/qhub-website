@@ -143,7 +143,7 @@ Cuộc gọi 20 giờ nhà cô Hạnh có một "nghi thức" nhỏ: cô pha m�
 
 Nếu bạn cũng muốn một thức uống buổi tối không caffeine cho nghi thức ấy, **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là trà thảo mộc túi lọc gồm xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt, đúng theo nhãn. Hương thoảng hoa cúc, vị thanh, đắng nhẹ của tâm sen, hậu ngọt dịu từ cỏ ngọt, không cần thêm đường. Theo quan niệm phương Đông, tâm sen và lạc tiên là những vị thường được dùng với ý thanh tâm; đó là tính vị truyền thống của từng vị thảo mộc, không phải công dụng của trà. Trà không thay thế cho việc đi khám khi mất ngủ, lo âu kéo dài.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm sau bữa tối, cách giờ ngủ khoảng một tiếng. Hộp 30 gói × 3 g giá bán 105.000đ (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị (TikTok Shop, Shopee: mua 3 tặng 1). Xem thêm tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm sau bữa tối, cách giờ ngủ khoảng một tiếng. Hộp 30 gói × 3 g giá bán 99.000đ (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, chọn hộp tặng khác vị (TikTok Shop, Shopee: mua 3 tặng 1). Xem thêm tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
 [[buy:xau-ho-tim-tam-sen]]
 

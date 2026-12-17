@@ -136,7 +136,7 @@ Dòng thứ chín trong "luật nhà" của Mai và Tuấn là một tách đồ
 
 Thành phần đúng nhãn của Trà Ngày Dâu Về gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo; không thêm đường, không có lá chè nên không caffeine. Theo cách phối Quân – Thần – Tá – Sứ của thảo mộc truyền thống, ích mẫu và ngải cứu là Quân, cỏ máu và gừng là Thần, mâm xôi, táo đỏ, thiên niên kiện là Tá, cam thảo là Sứ. Cách pha: một túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp 5–7 phút. Điều Tuấn thích ở nó rất đời thường: túi lọc tiện, pha nhanh, anh không phải đun nấu cầu kỳ sau giờ làm.
 
-Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1; được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ngay-dau-ve/). Nếu bạn đang tìm thêm ý tưởng quan tâm vợ những ngày này, bài [Quà tặng bạn gái những ngày đèn đỏ](/kien-thuc/qua-tang-ban-gai-nhung-ngay-dau/) có chín gợi ý cụ thể.
+Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1; được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm](/san-pham/ngay-dau-ve/). Nếu bạn đang tìm thêm ý tưởng quan tâm vợ những ngày này, bài [Quà tặng bạn gái những ngày đèn đỏ](/kien-thuc/qua-tang-ban-gai-nhung-ngay-dau/) có chín gợi ý cụ thể.
 
 [[buy:ngay-dau-ve]]
 

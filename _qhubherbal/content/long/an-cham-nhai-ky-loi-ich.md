@@ -139,7 +139,7 @@ Theo quan niệm phương Đông, tỳ vị là "gốc của hậu thiên" – n
 
 Một bữa ăn chậm cần một cái kết thong thả. Thay vì đứng dậy ngay hay với lấy lon nước ngọt, nhiều gia đình pha một ấm trà ấm, không đường, ngồi lại thêm vài phút trò chuyện. **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL là một lựa chọn cho khoảnh khắc ấy: **lá ổi 50% (Quân), lá sen 20% (Thần), giảo cổ lam và gạo lứt rang (Tá), cỏ ngọt (Sứ)**. Vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo lứt rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt; không thêm đường, không caffeine. Theo kinh nghiệm dân gian, lá ổi có vị chát, tính săn se; lá sen vị hơi đắng, được dùng để thanh nhiệt – đó là tính vị truyền thống của từng vị thảo mộc, còn với tách trà, hãy xem đây đơn giản là một thức uống thanh mát sau bữa ăn.
 
-Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống ấm sau bữa ăn 15–30 phút. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
+Cách pha: 1 gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống ấm sau bữa ăn 15–30 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói; đặt tại website qhubherbal.com được mua 2 tặng 1 (được chọn hộp tặng khác vị), miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD). Trên TikTok Shop, Shopee: mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

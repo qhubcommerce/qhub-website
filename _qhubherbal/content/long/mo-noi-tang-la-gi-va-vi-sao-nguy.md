@@ -155,7 +155,7 @@ Trong những thay đổi kể trên, thay đồ uống có đường là bướ
 
 Cần nói rõ: đây là thực phẩm thông thường, không phải thuốc. Trà không có tác dụng giảm mỡ, tiêu mỡ, giảm vòng eo hay hạ đường huyết; vòng eo chỉ thay đổi nhờ vận động, ăn uống, giấc ngủ và theo dõi của bác sĩ. Những nghiên cứu về lá ổi, lá sen mà bạn có thể đọc thấy là nghiên cứu về từng vị (thường trên chiết xuất, động vật), không phải kết quả của sản phẩm.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:la-oi-mix-la-sen]]
 

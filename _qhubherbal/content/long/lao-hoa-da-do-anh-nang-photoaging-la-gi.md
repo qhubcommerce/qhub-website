@@ -138,7 +138,7 @@ Ngoài ABCDE, nên đi khám da liễu khi có:
 
 Sau một ngày nắng, có người thích ngồi xuống với một thức uống mát không đường thay cho ly trà sữa. Nếu bạn là người như vậy, **Trà Dưỡng Nhan** của QHUB HERBAL là tách trà hương hoa không thêm đường, không chứa caffeine vì không có lá trà, có thể uống nóng hoặc để mát. Công thức gồm 9 vị phối theo Quân – Thần – Tá – Sứ: **hoa hồng, kỷ tử** là Quân; **táo đỏ, đông trùng hạ thảo** (*Cordyceps militaris* nuôi trồng) là Thần; **hoa nhài, tía tô, lá sen, hoa cúc** là Tá; **cỏ ngọt** là Sứ.
 
-Cần nói thật rõ: Trà Dưỡng Nhan không có tác dụng chống nắng, không bảo vệ da khỏi tia UV và không làm chậm lão hóa da. Nó chỉ là một thức uống hương hoa cho thói quen tự chăm sóc. Hộp 30 túi lọc × 3 g, thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026). Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, trên Shopee và TikTok Shop là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
+Cần nói thật rõ: Trà Dưỡng Nhan không có tác dụng chống nắng, không bảo vệ da khỏi tia UV và không làm chậm lão hóa da. Nó chỉ là một thức uống hương hoa cho thói quen tự chăm sóc. Hộp 30 túi lọc × 3 g, thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026). Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1, trên Shopee và TikTok Shop là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
 [[buy:duong-nhan]]
 

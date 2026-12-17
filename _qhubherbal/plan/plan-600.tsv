@@ -606,37 +606,37 @@ night	product	kind	cat	slug	title	status
 34	ca-gai-diep-ha-chau	viet-lai	top	tra-thao-moc-va-thuc-pham-chuc-nang	Trà thảo mộc, thực phẩm chức năng và thuốc khác nhau thế nào?	done 2026-12-17 01:41
 34	nam-vuong	viet-lai	top	top-do-uong-cho-tai-xe-duong-dai	Top 5 đồ uống cho tài xế đường dài (an toàn trên hết)	done 2026-12-08
 35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tang-can-moi-lien-he-khoa	Thiếu ngủ và tăng cân: mối liên hệ khoa học	done 2026-12-17 01:41
-35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-he-mien-dich	Thiếu ngủ và hệ miễn dịch	todo
-35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tai-nan-giao-thong	Thiếu ngủ và tai nạn giao thông	todo
-35	ngay-dau-ve	viet-lai	cau-chuyen	van-dong-vien-nu-va-ngay-thi-dau	Nữ vận động viên và ngày thi đấu trùng kỳ kinh	todo
-35	ngay-dau-ve	moi	cam-nang	ban-trai-nen-lam-gi-khi-nguoi-yeu-den	Bạn trai nên làm gì khi người yêu đến tháng	todo
-35	ngay-dau-ve	viet-lai	cau-chuyen	chi-dong-nghiep-va-ngan-keo-van-phong	"Ngăn kéo ""cứu hộ"" của chị đồng nghiệp tốt bụng"	todo
-35	la-oi-mix-la-sen	viet-lai	cam-nang	xoa-bung-giam-day-hoi	Xoa bụng giảm đầy hơi: cách làm đúng trong 3 phút	todo
-35	la-oi-mix-la-sen	viet-lai	cam-nang	thuc-don-7-ngay-nhe-bung	Thực đơn 7 ngày nhẹ bụng cho người hay đầy hơi	todo
-35	la-oi-mix-la-sen	viet-lai	cam-nang	song-cham-trong-bua-an	"""Mindful eating"" – ăn chánh niệm cho người bận rộn"	todo
-35	duong-tam-an	moi	cau-chuyen	hai-chi-em-cung-tap-tho-moi-toi	Hai chị em cùng tập thở mỗi tối	todo
-35	duong-tam-an	viet-lai	cau-chuyen	anh-giam-doc-tre-va-chiec-dong-ho-thong-minh	"Anh giám đốc trẻ và chiếc đồng hồ báo ""căng thẳng cao"""	todo
-35	ca-gai-diep-ha-chau	moi	cam-nang	uong-tra-thay-nuoc-loc-ca-ngay-co-tot	Uống trà thay nước lọc cả ngày có tốt không	todo
-35	ca-gai-diep-ha-chau	viet-lai	top	10-sai-lam-khi-uong-tra-thao-moc	10 sai lầm thường gặp khi uống trà thảo mộc	todo
+35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-he-mien-dich	Thiếu ngủ và hệ miễn dịch	done 2026-12-18
+35	xau-ho-tim-tam-sen	moi	cam-nang	thieu-ngu-va-tai-nan-giao-thong	Thiếu ngủ và tai nạn giao thông	done 2026-12-18
+35	ngay-dau-ve	viet-lai	cau-chuyen	van-dong-vien-nu-va-ngay-thi-dau	Nữ vận động viên và ngày thi đấu trùng kỳ kinh	done 2026-12-18
+35	ngay-dau-ve	moi	cam-nang	ban-trai-nen-lam-gi-khi-nguoi-yeu-den	Bạn trai nên làm gì khi người yêu đến tháng	done 2026-12-18
+35	ngay-dau-ve	viet-lai	cau-chuyen	chi-dong-nghiep-va-ngan-keo-van-phong	"Ngăn kéo ""cứu hộ"" của chị đồng nghiệp tốt bụng"	done 2026-12-18
+35	la-oi-mix-la-sen	viet-lai	cam-nang	xoa-bung-giam-day-hoi	Xoa bụng giảm đầy hơi: cách làm đúng trong 3 phút	done 2026-12-18
+35	la-oi-mix-la-sen	viet-lai	cam-nang	thuc-don-7-ngay-nhe-bung	Thực đơn 7 ngày nhẹ bụng cho người hay đầy hơi	done 2026-12-18
+35	la-oi-mix-la-sen	viet-lai	cam-nang	song-cham-trong-bua-an	"""Mindful eating"" – ăn chánh niệm cho người bận rộn"	done 2026-12-18
+35	duong-tam-an	moi	cau-chuyen	hai-chi-em-cung-tap-tho-moi-toi	Hai chị em cùng tập thở mỗi tối	done 2026-12-18
+35	duong-tam-an	viet-lai	cau-chuyen	anh-giam-doc-tre-va-chiec-dong-ho-thong-minh	"Anh giám đốc trẻ và chiếc đồng hồ báo ""căng thẳng cao"""	done 2026-12-18
+35	ca-gai-diep-ha-chau	moi	cam-nang	uong-tra-thay-nuoc-loc-ca-ngay-co-tot	Uống trà thay nước lọc cả ngày có tốt không	done 2026-12-18
+35	ca-gai-diep-ha-chau	viet-lai	top	10-sai-lam-khi-uong-tra-thao-moc	10 sai lầm thường gặp khi uống trà thảo mộc	done 2026-12-18
 35	nam-vuong	moi	cam-nang	qua-cho-doi-tac-nam-lich-su-va-tinh	Quà cho đối tác nam: lịch sự và tinh tế	done 2026-12-08
 35	nam-vuong	viet-lai	top	top-tra-cho-nguoi-tap-gym	Người tập gym, chạy bộ nên uống trà thảo mộc nào?	done 2026-12-08
-35	ca-gai-diep-ha-chau	moi	cam-nang	hanh-trinh-mot-tui-tra-ca-gai-diep-ha	Hành trình một túi trà Cà Gai – Diệp Hạ Châu từ vùng trồng đến tách trà	todo
-35	la-oi-mix-la-sen	viet-lai	cam-nang	nhat-ky-an-uong	"Viết nhật ký ăn uống: cách đơn giản tìm ra ""thủ phạm"" đầy bụng"	todo
+35	ca-gai-diep-ha-chau	moi	cam-nang	hanh-trinh-mot-tui-tra-ca-gai-diep-ha	Hành trình một túi trà Cà Gai – Diệp Hạ Châu từ vùng trồng đến tách trà	done 2026-12-18
+35	la-oi-mix-la-sen	viet-lai	cam-nang	nhat-ky-an-uong	"Viết nhật ký ăn uống: cách đơn giản tìm ra ""thủ phạm"" đầy bụng"	done 2026-12-18
 35	nam-vuong	moi	cam-nang	vung-nui-tay-bac-va-nhung-vi-duoc-lieu	Vùng núi Tây Bắc và những vị dược liệu quý	done 2026-12-08
-36	ngay-dau-ve	moi	cau-chuyen	nu-sinh-va-tiet-the-duc-ngay-dau-ky	Nữ sinh và tiết thể dục ngày đầu kỳ kinh	todo
+36	ngay-dau-ve	moi	cau-chuyen	nu-sinh-va-tiet-the-duc-ngay-dau-ky	Nữ sinh và tiết thể dục ngày đầu kỳ kinh	done 2026-12-18
 36	ngay-dau-ve	viet-lai	cam-nang	yoga-giam-dau-bung-kinh	6 tư thế yoga nhẹ nhàng giúp dễ chịu khi đau bụng kinh	todo
 36	ngay-dau-ve	moi	cau-chuyen	co-ke-toan-va-mua-quyet-toan-trung-ngay	Cô kế toán và mùa quyết toán trùng ngày đèn đỏ	todo
 36	la-oi-mix-la-sen	viet-lai	cam-nang	an-sang-dung-cach-cho-bung-de-chiu	Ăn sáng đúng cách để bụng dạ dễ chịu cả ngày	todo
 36	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-la-sen-cho-nguoi-cao-tuoi	Người cao tuổi uống trà lá ổi lá sen có được không?	todo
 36	la-oi-mix-la-sen	viet-lai	top	top-tra-thao-moc-cho-nguoi-cao-tuoi	Top 6 loại trà thảo mộc dịu nhẹ cho người cao tuổi	todo
-36	duong-tam-an	moi	cam-nang	chuyen-di-mot-minh-de-chua-lanh	Chuyến đi một mình để tìm lại bình yên	todo
+36	duong-tam-an	moi	cam-nang	chuyen-di-mot-minh-de-chua-lanh	Chuyến đi một mình để tìm lại bình yên	done 2026-12-18
 36	duong-tam-an	viet-lai	cau-chuyen	co-y-ta-va-ca-truc-cang-thang	Cô y tá và những ca trực căng thẳng	todo
 36	duong-tam-an	viet-lai	cau-chuyen	me-va-con-gai-tuoi-day-thi-cang-thang	Mẹ và cô con gái tuổi thi chuyển cấp	todo
-36	ca-gai-diep-ha-chau	viet-lai	top	cau-hoi-thuong-gap-ve-tra-thao-moc	20 câu hỏi thường gặp về trà thảo mộc túi lọc	todo
+36	ca-gai-diep-ha-chau	viet-lai	top	cau-hoi-thuong-gap-ve-tra-thao-moc	20 câu hỏi thường gặp về trà thảo mộc túi lọc	done 2026-12-18
 36	ca-gai-diep-ha-chau	viet-lai	top	thoi-diem-uong-tra-trong-ngay	Lịch uống trà trong ngày: loại nào sáng, loại nào tối?	todo
 36	nam-vuong	viet-lai	top	top-duoc-lieu-nui-rung-viet-nam	Top 8 dược liệu núi rừng Việt Nam được nhiều người tìm kiếm	done 2026-12-08
 36	nam-vuong	moi	cam-nang	cach-bao-quan-tra-thao-moc-tui-loc-dung	Cách bảo quản trà thảo mộc túi lọc đúng cách	done 2026-12-08
-36	xau-ho-tim-tam-sen	moi	cam-nang	giac-ngu-cua-bac-si-y-ta-truc-dem	Giấc ngủ của bác sĩ, y tá trực đêm	todo
+36	xau-ho-tim-tam-sen	moi	cam-nang	giac-ngu-cua-bac-si-y-ta-truc-dem	Giấc ngủ của bác sĩ, y tá trực đêm	done 2026-12-18
 36	xau-ho-tim-tam-sen	moi	cau-chuyen	chuyen-cua-chi-ban-hang-cho-dem	Chuyện của chị bán hàng chợ đêm	todo
 36	ca-gai-diep-ha-chau	viet-lai	top	tieu-chi-danh-gia-tra-thao-moc-tot	Bảng tiêu chí đánh giá một hộp trà thảo mộc tốt (tự chấm điểm)	todo
 36	xau-ho-tim-tam-sen	moi	cau-chuyen	co-sinh-vien-nam-cuoi-va-luan-van	Cô sinh viên năm cuối và luận văn	todo

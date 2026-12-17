@@ -4605,3 +4605,111 @@ products: xau-ho-tim-tam-sen
 Thiếu ngủ và tăng cân: mối liên hệ khoa học.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: thieu-ngu-va-he-mien-dich
+title: Thiếu ngủ và hệ miễn dịch: ngủ ít ảnh hưởng thế nào
+desc: Thiếu ngủ và hệ miễn dịch liên quan ra sao: nghiên cứu về cảm lạnh, đáp ứng vắc-xin, viêm mạn, ngủ bao nhiêu là đủ và khi nào mất ngủ cần đi khám.
+cat: cam-nang
+date: 2026-12-18
+products: xau-ho-tim-tam-sen
++++
+Thiếu ngủ và hệ miễn dịch: ngủ ít ảnh hưởng thế nào.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: thieu-ngu-va-tai-nan-giao-thong
+title: Thiếu ngủ và tai nạn giao thông: nguy hiểm khi lái xe buồn ngủ
+desc: Thiếu ngủ và tai nạn giao thông: buồn ngủ khi lái xe nguy hiểm thế nào, dấu hiệu cảnh báo, ngủ gật vi thể, cách phòng tránh cho tài xế và người đi xe máy.
+cat: cam-nang
+date: 2026-12-18
+products: xau-ho-tim-tam-sen
++++
+Thiếu ngủ và tai nạn giao thông: nguy hiểm khi lái xe buồn ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: ban-trai-nen-lam-gi-khi-nguoi-yeu-den
+title: Bạn trai nên làm gì khi người yêu đến tháng
+desc: Bạn trai nên làm gì khi người yêu đến tháng: hiểu chu kỳ kinh, những việc nên và không nên nói, cách chăm sóc tinh tế và dấu hiệu cần khuyên bạn gái đi khám.
+cat: cam-nang
+date: 2026-12-18
+products: ngay-dau-ve
++++
+Bạn trai nên làm gì khi người yêu đến tháng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: hai-chi-em-cung-tap-tho-moi-toi
+title: Hai chị em cùng tập thở mỗi tối trước giờ ngủ
+desc: Hai chị em cùng tập thở mỗi tối: câu chuyện về bài tập thở chậm, thở hộp, thở 4-7-8, nghiên cứu khoa học, cách tập đúng và khi nào căng thẳng cần đi khám.
+cat: cau-chuyen
+date: 2026-12-18
+products: duong-tam-an
++++
+Hai chị em cùng tập thở mỗi tối trước giờ ngủ.
+
+[[buy:duong-tam-an]]
+
++++
+slug: uong-tra-thay-nuoc-loc-ca-ngay-co-tot
+title: Uống trà thay nước lọc cả ngày có tốt không?
+desc: Uống trà thay nước lọc cả ngày có tốt không: nhu cầu nước mỗi ngày, caffeine, tanin, sắt, trà thảo mộc, cách chia lượng nước hợp lý và ai cần thận trọng.
+cat: cam-nang
+date: 2026-12-18
+products: ca-gai-diep-ha-chau
++++
+Uống trà thay nước lọc cả ngày có tốt không?.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: hanh-trinh-mot-tui-tra-ca-gai-diep-ha
+title: Hành trình một túi trà Cà Gai – Diệp Hạ Châu đến tách trà
+desc: Hành trình một túi trà Cà Gai – Diệp Hạ Châu: từ cây thảo mộc, thu hái, sơ chế, sấy, phối trộn, đóng túi lọc đến cách pha một tách trà đúng vị tại nhà.
+cat: cam-nang
+date: 2026-12-18
+products: ca-gai-diep-ha-chau
++++
+Hành trình một túi trà Cà Gai – Diệp Hạ Châu đến tách trà.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nu-sinh-va-tiet-the-duc-ngay-dau-ky
+title: Nữ sinh và tiết thể dục ngày đầu kỳ kinh
+desc: Nữ sinh và tiết thể dục ngày đầu kỳ kinh: có nên vận động, cách chuẩn bị, xin phép giáo viên, chăm sóc bản thân và dấu hiệu đau bụng kinh cần đi khám.
+cat: cau-chuyen
+date: 2026-12-18
+products: ngay-dau-ve
++++
+Nữ sinh và tiết thể dục ngày đầu kỳ kinh.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: chuyen-di-mot-minh-de-chua-lanh
+title: Chuyến đi một mình để tìm lại bình yên
+desc: Chuyến đi một mình để tìm lại bình yên: câu chuyện về nghỉ ngơi, thiên nhiên và căng thẳng, nghiên cứu về kỳ nghỉ, cách lên kế hoạch an toàn và khi nào cần hỗ trợ.
+cat: cam-nang
+date: 2026-12-18
+products: duong-tam-an
++++
+Chuyến đi một mình để tìm lại bình yên.
+
+[[buy:duong-tam-an]]
+
++++
+slug: giac-ngu-cua-bac-si-y-ta-truc-dem
+title: Giấc ngủ của bác sĩ, y tá trực đêm: ngủ bù thế nào
+desc: Giấc ngủ của bác sĩ, y tá trực đêm: rối loạn nhịp sinh học, giấc ngủ ngắn chiến lược, ngủ bù sau ca trực, ánh sáng, caffeine và dấu hiệu rối loạn giấc ngủ ca làm việc.
+cat: cam-nang
+date: 2026-12-18
+products: xau-ho-tim-tam-sen
++++
+Giấc ngủ của bác sĩ, y tá trực đêm: ngủ bù thế nào.
+
+[[buy:xau-ho-tim-tam-sen]]

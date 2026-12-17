@@ -6976,3 +6976,245 @@ NEW_RULES36.append(('n36_thieu_ngu_va_tang_can_moi_lien_he_khoa', ['leptin', 'gh
 
 
 RULES[:0] = NEW_RULES36
+
+
+# Đêm 37 (18/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES37 = []
+
+# --- 10-sai-lam-khi-uong-tra-thao-moc ---
+SRC['n37_10_sai_lam_khi_uong_tra_thao_moc'] = [
+    ('BfR (2005) – Boiling water a must for herbal teas – pha trà thảo mộc bằng nước sôi sau đợt Salmonella Agona liên quan hạt hồi', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('IARC (2016), Monographs Vol. 116 – Drinking very hot beverages (trên 65°C) xếp nhóm 2A, có thể gây ung thư thực quản', 'https://www.iarc.who.int/wp-content/uploads/2018/07/pr244_E.pdf'),
+    ('Navarro VJ và cộng sự (2014), Hepatology – Liver injury from herbals and dietary supplements in the U.S. DILIN: tỷ lệ tăng từ ~7% lên ~20%', 'https://pubmed.ncbi.nlm.nih.gov/25043597/'),
+    ("NCCIH – Herb-Drug Interactions: What the Science Says – St. John's wort giảm hiệu quả nhiều thuốc", 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ('FDA (2003) – FDA warns consumers about star anise teas – phản ứng thần kinh ở trẻ sơ sinh, nghi lẫn hồi Nhật Bản', 'https://pubmed.ncbi.nlm.nih.gov/14983806'),
+    ('WHO (2015) – Guideline: sugars intake for adults and children – đường tự do dưới 10%, tốt hơn dưới 5% năng lượng (~25 g)', 'https://www.who.int/publications/i/Item/9789241549028'),
+    ('Hurrell RF, Reddy M, Cook JD (1999), British Journal of Nutrition – Inhibition of non-haem iron absorption by polyphenolic-containing beverages (trà đen 79–94%, trà thảo mộc cũng giảm)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Chính phủ (2017) – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – nội dung bắt buộc trên nhãn thực phẩm', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+]
+# kwcount: bai nay = 44 | bai khac cao nhat = 19 (uong-nhieu-tra-thao-moc-co-hai-gan-khong) -> nguong 32
+NEW_RULES37.append(('n37_10_sai_lam_khi_uong_tra_thao_moc', ['sai lầm khi uống trà thảo mộc', 'cô lan', 'nồi nước lá', 'chợ đông ba', 'hồi nhật bản', "st. john's wort", 'tổn thương gan', 'nước sôi', 'không nhãn', 'cách làm đúng'], 32))
+
+# --- anh-giam-doc-tre-va-chiec-dong-ho-thong-minh ---
+SRC['n37_anh_giam_doc_tre_va_chiec_dong_ho_thong_minh'] = [
+    ('Hernando D và cộng sự (2018) – Sensors – Validation of the Apple Watch for Heart Rate Variability Measurements during Relax and Mental Stress in Healthy Subjects: HRV từ đồng hồ sát thiết bị đối chiếu khi ngồi yên, ghi nhận thay đổi khi căng thẳng', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6111985/'),
+    ('A comprehensive accuracy assessment of Samsung smartwatch heart rate and heart rate variability (2022): chính xác khi nghỉ, sai số tăng khi vận động', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9731465/'),
+    ('The Future of Stress Management: Integration of Smartwatches and HRV Technology (2023) – Sensors: tiềm năng và giới hạn của HRV/điểm căng thẳng trên thiết bị đeo', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10490434/'),
+    ('Baron KG và cộng sự (2017) – Journal of Clinical Sleep Medicine – Orthosomnia: Are Some Patients Taking the Quantified Self Too Far?: ám ảnh dữ liệu theo dõi giấc ngủ làm mất ngủ nặng hơn', 'https://pubmed.ncbi.nlm.nih.gov/27855740/'),
+    ('Cleveland Clinic – Heart Rate Variability (HRV) và Normal heart rate: HRV do hệ thần kinh tự chủ điều khiển, khác nhau giữa người với người; nhịp tim nghỉ người trưởng thành 60–100 nhịp/phút', 'https://my.clevelandclinic.org/health/symptoms/21773-heart-rate-variability-hrv'),
+    ('Stanford Medicine (2019) – Apple Heart Study (Perez và cộng sự, NEJM): hơn 400.000 người tham gia, khoảng 0,5% nhận cảnh báo nhịp không đều', 'https://med.stanford.edu/news/all-news/2019/11/through-apple-heart-study--stanford-medicine-researchers-show-we.html'),
+    ('American Heart Association – FAQ About AFib: rung nhĩ làm tăng nguy cơ đột quỵ khoảng 5 lần', 'https://heart.org/-/media/Files/Health-Topics/Atrial-Fibrillation/FAQ-About-AFib.pdf'),
+]
+# kwcount: bai nay = 75 | bai khac cao nhat = 4 (hit-tho-hop-box-breathing-huong-dan-chi-tiet) -> nguong 40
+NEW_RULES37.append(('n37_anh_giam_doc_tre_va_chiec_dong_ho_thong_minh', ['đồng hồ thông minh', 'điểm "căng thẳng"', 'nhịp tim nghỉ', 'hrv', 'orthosomnia', 'mức nền', 'anh phúc', 'cảnh báo nhịp', 'thông báo "căng thẳng"', 'thiết bị đeo'], 40))
+
+# --- ban-trai-nen-lam-gi-khi-nguoi-yeu-den ---
+SRC['n37_ban_trai_nen_lam_gi_khi_nguoi_yeu_den'] = [
+    ('Mayo Clinic – Premenstrual syndrome (PMS): Symptoms & causes – ước tính khoảng 3 trong 4 phụ nữ có kinh từng trải qua một dạng PMS', 'https://www.mayoclinic.org/diseases-conditions/premenstrual-syndrome/symptoms-causes/syc-20376780'),
+    ("Office on Women's Health (womenshealth.gov) – Premenstrual syndrome (PMS) và Premenstrual dysphoric disorder (PMDD) – triệu chứng PMS, PMDD là dạng nặng ảnh hưởng công việc, quan hệ", 'https://www.womenshealth.gov/menstrual-cycle/premenstrual-syndrome'),
+    ('AAFP (2025), American Family Physician – Premenstrual Syndrome and Premenstrual Dysphoric Disorder: Common Questions and Answers – tổng quan triệu chứng PMS/PMDD', 'https://www.aafp.org/pubs/afp/issues/2025/0400/premenstrual-syndrome-premenstrual-dysphoric-disorder.html'),
+    ('Ussher & Perz (2017), PLoS ONE – Evaluation of the relative efficacy of a couple CBT for Premenstrual Disorders: a randomized controlled trial – vai trò của bạn đời khi đương đầu khó chịu tiền kinh nguyệt', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5395168/'),
+    ('Scientific Reports (2018) – Heat therapy for primary dysmenorrhea: A systematic review and meta-analysis of its effects on pain relief and quality of life – chườm ấm làm dịu đau bụng kinh', 'https://www.nature.com/articles/s41598-018-34303-z'),
+    ('CDC – About Heavy Menstrual Bleeding – dấu hiệu ra kinh nhiều, liên quan rối loạn đông máu', 'https://www.cdc.gov/female-blood-disorders/about/heavy-menstrual-bleeding.html'),
+    ('Norton Healthcare – Heavy periods, or menorrhagia, affect 1 in 5 women – tỷ lệ ra kinh nhiều', 'https://nortonhealthcare.com/news/heavy-periods-or-menorrhagia-affect-1-in-5-women-but-there-is-treatment'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 30 (chang-trai-chon-qua-20-10-cho-me-va) -> nguong 41
+NEW_RULES37.append(('n37_ban_trai_nen_lam_gi_khi_nguoi_yeu_den', ['bạn trai', 'người yêu', 'khoa', 'lại đến tháng', 'pmdd', 'hủy hẹn', 'em cần anh làm gì', 'ranh giới', 'bảng ghi nhớ', 'quan tâm'], 41))
+
+# --- cau-hoi-thuong-gap-ve-tra-thao-moc ---
+SRC['n37_cau_hoi_thuong_gap_ve_tra_thao_moc'] = [
+    ('BfR – Boiling water a must for herbal teas – pha trà thảo mộc bằng nước sôi, không ngâm lạnh', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('NCCIH (NIH) – Herb-Drug Interactions: What the Science Says – thảo dược có thể tương tác với thuốc', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+    ("Poison Control (Hoa Kỳ) – Don't Give Herbal Supplements to Infants – không cho trẻ sơ sinh dùng thảo dược", 'https://www.poison.org/articles/2011-oct/dont-give-herbal-supplements-to-infants'),
+    ('NHS – Foods to avoid in pregnancy – lưu ý trà thảo mộc khi mang thai, dữ liệu an toàn còn ít', 'https://www.nhs.uk/pregnancy/keeping-well/foods-to-avoid/'),
+    ('Hernandez và cộng sự (2019), Environmental Science & Technology – Plastic Teabags Release Billions of Microparticles and Nanoparticles into Tea (~11,6 tỷ hạt; BfR lặp lại đếm 5.800–20.400 hạt >1 µm)', 'https://pubs.acs.org/doi/10.1021/acs.est.9b02540'),
+    ('Đại học Tự trị Barcelona (2024) – Teabag-derived micro/nanoplastics (true-to-life MNPLs) – túi trà thương mại giải phóng hàng triệu hạt, vào tế bào ruột trong thí nghiệm', 'https://pubmed.ncbi.nlm.nih.gov/39542373/'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – tự công bố sản phẩm', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+]
+# kwcount: bai nay = 26 | bai khac cao nhat = 19 (tra-la-sen-tui-loc-loai-nao-tot) -> nguong 23
+NEW_RULES37.append(('n37_cau_hoi_thuong_gap_ve_tra_thao_moc', ['20 câu hỏi', '20 câu', 'phòng giáo viên', 'vi nhựa', 'tự công bố', 'qua đêm', 'vũ thị lan', 'nam định', 'ngữ văn'], 23))
+
+# --- chi-dong-nghiep-va-ngan-keo-van-phong ---
+SRC['n37_chi_dong_nghiep_va_ngan_keo_van_phong'] = [
+    ('Schoep và cộng sự (2019) – BMJ Open – Productivity loss due to menstruation-related symptoms: khảo sát 32.748 phụ nữ', 'https://pubmed.ncbi.nlm.nih.gov/31248919/'),
+    ('BMJ (2019) – Menstrual symptoms linked to nearly 9 days of lost productivity through presenteeism every year', 'https://www.bmj.com/company/newsroom/menstrual-symptoms-linked-to-nearly-9-days-of-lost-productivity-through-presenteeism-every-year/'),
+    ('AAFP (2021) – Dysmenorrhea: tổng quan chẩn đoán và xử trí, NSAID là lựa chọn đầu tay cho đau nguyên phát', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('MedlinePlus – Painful menstrual periods: thuốc giảm đau không kê đơn, chườm ấm, khi nào cần đi khám', 'https://medlineplus.gov/ency/article/003150.htm'),
+    ('Nghị định 145/2020/NĐ-CP – lao động nữ được nghỉ 30 phút mỗi ngày trong thời gian hành kinh, hưởng đủ lương', 'https://lawnet.vn/thong-tin-phap-luat/en/chinh-sach-moi/vietnam-female-employees-are-entitled-to-a-daily-break-of-30-minutes-during-menstruation-period-109812.html'),
+    ('LuatVietnam – Lao động nữ không nghỉ ngày hành kinh được nhận thêm tiền lương', 'https://luatvietnam.vn/tin-van-ban-moi/khong-nghi-ngay-hanh-kinh-duoc-nhan-them-tien-186-28096-article.html'),
+    ('CIPD – Menstruation support at work: hướng dẫn hỗ trợ sức khỏe kinh nguyệt nơi làm việc', 'https://www.cipd.org/uk/knowledge/reports/menstruation-support-at-work/'),
+]
+# kwcount: bai nay = 48 | bai khac cao nhat = 12 (chi-lan-ke-toan-mua-quyet-toan) -> nguong 31
+NEW_RULES37.append(('n37_chi_dong_nghiep_va_ngan_keo_van_phong', ['chị lan', 'ngăn kéo cứu hộ', 'ngăn kéo', 'schoep', 'presenteeism', 'năng suất', 'nghị định 145', 'công sở', 'đau bụng kinh nơi công sở', 'gần 9 ngày'], 31))
+
+# --- chuyen-di-mot-minh-de-chua-lanh ---
+SRC['n37_chuyen_di_mot_minh_de_chua_lanh'] = [
+    ('de Bloom J và cộng sự (2009) – Journal of Occupational Health – Do we recover from vacation? Meta-analysis of vacation effects on health and well-being: hiệu ứng tích cực nhỏ, phai nhanh sau khi đi làm lại', 'https://pubmed.ncbi.nlm.nih.gov/19096200/'),
+    ('de Bloom J và cộng sự (2010) – Effects of vacation from work on health and well-being: Lots of fun, quickly gone: cải thiện khi nghỉ, trở về gần mức cũ trong khoảng tuần đầu đi làm', 'https://research.rug.nl/en/publications/effects-of-vacation-from-work-on-health-and-well-being-lots-of-fu/'),
+    ('White MP và cộng sự (2019) – Scientific Reports – Đại học Exeter: khoảng 20.000 người, từ 120 phút/tuần trong thiên nhiên liên quan sức khỏe và hài lòng cuộc sống tốt hơn', 'https://www.sciencedaily.com/releases/2019/06/190613095227.htm'),
+    ('Bratman GN và cộng sự (2015) – PNAS – Nature experience reduces rumination and subgenual prefrontal cortex activation: đi bộ 90 phút trong thiên nhiên giảm nghiền ngẫm', 'https://pubmed.ncbi.nlm.nih.gov/26124129'),
+    ('Hunt MG và cộng sự (2018) – Đại học Pennsylvania: giới hạn mạng xã hội khoảng 30 phút/ngày trong 3 tuần giảm cô đơn và triệu chứng trầm cảm', 'https://techcrunch.com/2018/11/09/limiting-social-media-use-reduced-loneliness-and-depression-in-new-experiment/'),
+    ("CDC Travelers' Health – Before You Travel / Plan ahead: tìm hiểu điểm đến, chuẩn bị thuốc, gặp bác sĩ trước chuyến đi", 'https://wwwnc.cdc.gov/travel/page/plan-ahead'),
+    ('WHO – Depressive disorder (depression) fact sheet: trầm cảm phổ biến, có phương pháp điều trị hiệu quả', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+]
+# kwcount: bai nay = 54 | bai khac cao nhat = 37 (nghi-phep-dung-cach) -> nguong 46
+NEW_RULES37.append(('n37_chuyen_di_mot_minh_de_chua_lanh', ['du lịch một mình', 'đi một mình', 'de bloom', 'kỳ nghỉ', '120 phút', 'detox mạng xã hội', '120 phút mỗi tuần', 'đà lạt', 'lots of fun', 'phai'], 46))
+
+# --- giac-ngu-cua-bac-si-y-ta-truc-dem ---
+SRC['n37_giac_ngu_cua_bac_si_y_ta_truc_dem'] = [
+    ('IARC (2019), Monographs Volume 124 – Night Shift Work: xếp làm ca đêm nhóm 2A (có thể gây ung thư ở người)', 'https://www.iarc.who.int/wp-content/uploads/2019/07/QA_Monographs_Volume124.pdf'),
+    ('AASM / sleepeducation.org – Shift Work (rối loạn giấc ngủ do làm ca)', 'https://sleepeducation.org/sleep-disorders/shift-work/'),
+    ('Cleveland Clinic – Shift Work Sleep Disorder – mất ngủ khi cần ngủ, buồn ngủ quá mức khi cần thức', 'https://my.clevelandclinic.org/health/diseases/12146-shift-work-sleep-disorder'),
+    ('NIOSH/CDC – NIOSH Training for Nurses on Shift Work and Long Work Hours', 'https://cdc.gov/niosh/publications/hcp/numbered/2015-115.html'),
+    ('High risk of near-crash driving events following night-shift work (có tác giả Đại học Monash) – lái xe sau ca đêm', 'https://research.monash.edu/en/publications/high-risk-of-near-crash-driving-events-following-night-shift-work/'),
+    ('Napping on night-shifts among nursing staff: A mixed-methods systematic review – chợp mắt trong ca đêm ở điều dưỡng', 'https://pubmed.ncbi.nlm.nih.gov/30229998/'),
+    ('Bright light exposure at night and light attenuation in the morning improve adaptation of night shift workers – ánh sáng mạnh trong ca, giảm sáng buổi sáng', 'https://pubmed.ncbi.nlm.nih.gov/12003167/'),
+    ('AASM (2013) – Late afternoon and early evening caffeine can disrupt sleep at night – thời điểm dùng caffeine', 'https://aasm.org/late-afternoon-and-early-evening-caffeine-can-disrupt-sleep-at-night/'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 56 (lich-ngu-cho-nguoi-lam-ca-ba-ca) -> nguong 66
+NEW_RULES37.append(('n37_giac_ngu_cua_bac_si_y_ta_truc_dem', ['chị lan', 'trực đêm', 'ca đêm', 'rối loạn giấc ngủ do làm ca', 'chợp mắt', 'ngủ bù', 'iarc', 'kính râm', 'điều dưỡng', 'giấc ngủ chính'], 66))
+
+# --- hai-chi-em-cung-tap-tho-moi-toi ---
+SRC['n37_hai_chi_em_cung_tap_tho_moi_toi'] = [
+    ('Balban MY, Huberman AD, Spiegel D và cộng sự (2023) – Cell Reports Medicine – Brief structured respiration practices enhance mood and reduce physiological arousal: thở dài theo chu kỳ 5 phút/ngày trong 1 tháng tăng cảm xúc tích cực nhiều hơn thiền chánh niệm, giảm nhịp thở lúc nghỉ', 'https://pubmed.ncbi.nlm.nih.gov/36630953/'),
+    ('Stanford Medicine (2023) – Cyclic sighing can help breathe away anxiety: giải thích kỹ thuật thở dài theo chu kỳ', 'https://med.stanford.edu/news/insights/2023/02/cyclic-sighing-can-help-breathe-away-anxiety.html'),
+    ('Zaccaro A và cộng sự (2018) – Frontiers in Human Neuroscience – How Breath-Control Can Change Your Life: tổng quan hệ thống, thở chậm liên quan tăng HRV, thư giãn, giảm lo âu', 'https://pubmed.ncbi.nlm.nih.gov/30245619/'),
+    ('Laborde S và cộng sự (2022) – Effects of voluntary slow breathing on heart rate and heart rate variability: tổng quan hệ thống và phân tích gộp, thở chậm tăng HRV liên quan dây thần kinh phế vị', 'https://eprints.bournemouth.ac.uk/38169/'),
+    ('Cleveland Clinic – 4-7-8 Breathing: cách tập hít 4, giữ 7, thở ra 8', 'https://health.clevelandclinic.org/4-7-8-breathing'),
+    ('Cleveland Clinic – Box Breathing: cách tập thở hộp 4-4-4-4 và lợi ích', 'https://health.clevelandclinic.org/box-breathing-benefits'),
+    ('Cleveland Clinic – Hyperventilation: tăng thông khí gây chóng mặt, tê tay, ngứa ran quanh miệng', 'https://my.clevelandclinic.org/health/symptoms/hyperventilation'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 25 (hit-tho-hop-box-breathing-huong-dan-chi-tiet) -> nguong 37
+NEW_RULES37.append(('n37_hai_chi_em_cung_tap_tho_moi_toi', ['thở dài theo chu kỳ', 'hai chị em', 'balban', 'tập thở trước khi ngủ', 'thở hộp', 'thở 4-7-8', 'laborde', 'ai bỏ thì rửa bát', 'nhánh phó giao cảm', 'zaccaro'], 37))
+
+# --- hanh-trinh-mot-tui-tra-ca-gai-diep-ha ---
+SRC['n37_hanh_trinh_mot_tui_tra_ca_gai_diep_ha'] = [
+    ('WHO (2003) – WHO guidelines on good agricultural and collection practices (GACP) for medicinal plants – nguyên tắc đúng loài, đúng bộ phận, thu hái sạch, ghi chép truy xuất', 'https://www.who.int/publications/i/item/9241546271'),
+    ('Microbiological and toxicological quality of dried herbs (2011, PubMed) – thảo mộc khô có thể nhiễm vi sinh, độc tố nấm mốc nếu ẩm', 'https://pubmed.ncbi.nlm.nih.gov/21375549/'),
+    ('BfR (2013) – Levels of pyrrolizidine alkaloids in herbal teas and teas are too high – cỏ dại lẫn khi thu hoạch', 'https://www.bfr.bund.de/en/press-release/levels-of-pyrrolizidine-alkaloids-in-herbal-teas-and-teas-are-too-high/'),
+    ('BfR – Boiling water a must for herbal teas – pha trà thảo mộc bằng nước sôi', 'https://www.bfr.bund.de/en/press-release/boiling-water-a-must-for-herbal-teas/'),
+    ('Hernandez và cộng sự (2019), Environmental Science & Technology – Plastic Teabags Release Billions of Microparticles and Nanoparticles into Tea (~11,6 tỷ hạt vi nhựa; BfR lặp lại đếm được ít hơn nhiều)', 'https://pubs.acs.org/doi/10.1021/acs.est.9b02540'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm – tự công bố sản phẩm, phiếu kiểm nghiệm', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Chính phủ (2017, sửa đổi 2021) – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa (sửa bởi Nghị định 111/2021/NĐ-CP) – nội dung bắt buộc trên nhãn thực phẩm', 'https://thuvienphapluat.vn/van-ban/thuong-mai/Nghi-dinh-111-2021-ND-CP-sua-doi-Nghi-dinh-43-2017-ND-CP-497099.aspx'),
+]
+# kwcount: bai nay = 55 | bai khac cao nhat = 40 (chon-nu-hong-say-the-nao) -> nguong 48
+NEW_RULES37.append(('n37_hanh_trinh_mot_tui_tra_ca_gai_diep_ha', ['anh khoa', 'hành trình', 'thu hái', 'độ ẩm', 'nấm mốc', 'phối trộn', 'sấy', 'đóng túi', 'chặng'], 48))
+
+# --- nhat-ky-an-uong ---
+SRC['n37_nhat_ky_an_uong'] = [
+    ('NIDDK – Diagnosis of Gas in the Digestive Tract – Bác sĩ có thể đề nghị ghi nhật ký thức ăn, đồ uống và triệu chứng', 'https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/diagnosis'),
+    ('IFFGD (2021) – Daily Diary for GI symptoms – Mẫu nhật ký triệu chứng tiêu hóa hằng ngày', 'https://iffgd.org/wp-content/uploads/421-Daily-Diary-ALL-GI-IFFGD-2021.pdf'),
+    ('Monash University – Starting the low FODMAP diet / IBS affects 1 in 7 people – Chế độ ăn ít FODMAP 3 bước, giảm tạm thời rồi đưa thực phẩm trở lại', 'https://www.monashfodmap.com/ibs-central/i-have-ibs/starting-the-low-fodmap-diet/'),
+    ('NIDDK – Lactose Intolerance – Triệu chứng đầy hơi, chướng bụng, tiêu chảy sau sữa và chế phẩm sữa', 'https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance'),
+    ('Storhaug và cộng sự (2017) – The Lancet Gastroenterology & Hepatology – Ước tính tỷ lệ kém hấp thu lactose ở người trưởng thành theo quốc gia, khu vực, toàn cầu', 'https://pubmed.ncbi.nlm.nih.gov/28690131/'),
+    ('NIH (bowelcontrol.nih.gov) – Bristol Stool Form Scale – Thang phân 7 loại', 'https://webarchive.library.unt.edu/web/20120916193529/http://bowelcontrol.nih.gov/Bristol_Stool_Form_Scale_508.pdf'),
+    ('American Family Physician (2005) – Which Patients with Dyspepsia Should Have Urgent Endoscopy? – Dấu hiệu báo động cần khám sớm', 'https://www.aafp.org/afp/2005/0615/p2362.html'),
+]
+# kwcount: bai nay = 50 | bai khac cao nhat = 15 (hoi-chung-ruot-kich-thich-che-do-an) -> nguong 33
+NEW_RULES37.append(('n37_nhat_ky_an_uong', ['nhật ký ăn uống', 'nhật ký', 'khoanh đỏ', 'kém hấp thu lactose', 'bệnh tòng khẩu nhập', 'anh khang', 'bristol', 'bình dương', 'trưởng ca', '0–10'], 33))
+
+# --- nu-sinh-va-tiet-the-duc-ngay-dau-ky ---
+SRC['n37_nu_sinh_va_tiet_the_duc_ngay_dau_ky'] = [
+    ('Harvard T.H. Chan School of Public Health (2024) – Menstrual periods are arriving earlier for younger generations: tuổi có kinh trung bình giảm từ khoảng 12,5 xuống 11,9 tuổi', 'https://www.hsph.harvard.edu/news/press-releases/menstrual-periods-are-arriving-earlier-for-younger-generations-especially-among-racial-minority-and-lower-income-individuals/'),
+    ('ACOG Committee Opinion No. 651 – Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign', 'https://pubmed.ncbi.nlm.nih.gov/26595586/'),
+    ('ACOG Committee Opinion No. 760 – Dysmenorrhea and Endometriosis in the Adolescent: đau dữ dội không đáp ứng cần được đánh giá', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('Armour và cộng sự (2019) – Cochrane: Exercise for dysmenorrhoea – tập luyện đều đặn có thể giảm cường độ đau, bằng chứng còn hạn chế', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('WHO (2024) – Global report reveals major gaps in menstrual health and hygiene in schools (báo cáo JMP WASH in schools 2015–2023)', 'https://www.who.int/news/item/28-05-2024-global-report-reveals-major-gaps-in-menstrual-health-and-hygiene-in-schools'),
+    ("Women's Agenda (2024) – Less than a third of schools globally have sanitary bins in girls' toilets", 'https://womensagenda.com.au/life/health/less-than-a-third-of-schools-worldwide-have-sanitary-bins-in-girls-toilets-new-report-shows/'),
+    ('Michigan Medicine – Menstruation: Not Having a Period by Age 15 (mốc 15 tuổi chưa có kinh nên đi khám)', 'https://uofmhealth.org/health-library/tv8492'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 12 (tuoi-day-thi-me-noi-gi-voi-con-gai) -> nguong 26
+NEW_RULES37.append(('n37_nu_sinh_va_tiet_the_duc_ngay_dau_ky', ['nữ sinh', 'tiết thể dục', 'cô mai', 'chị hồng', 'chạy bền', 'xin phép thầy cô', 'kiểm tra bù', 'quần thể dục', 'giáo viên thể dục', 'kỳ kinh đầu'], 26))
+
+# --- song-cham-trong-bua-an ---
+SRC['n37_song_cham_trong_bua_an'] = [
+    ('Warren, Smith & Ashwell (2017) – Nutrition Research Reviews – Tổng quan có cấu trúc về chánh niệm, ăn chánh niệm, ăn trực giác và thay đổi hành vi ăn uống: tín hiệu hứa hẹn, bằng chứng chưa đồng đều', 'https://pubmed.ncbi.nlm.nih.gov/28718396/'),
+    ('Robinson và cộng sự (2013) – American Journal of Clinical Nutrition – Eating attentively: phân tâm khi ăn liên quan với ăn nhiều hơn trong bữa và bữa sau', 'https://pubmed.ncbi.nlm.nih.gov/23446890/'),
+    ('Đại học Bristol – Oldham-Cooper và cộng sự (2011) – Chơi game trên máy tính trong bữa trưa: kém no, nhớ bữa kém, ăn vặt nhiều hơn về sau', 'https://www.bristol.ac.uk/news/2010/7390.html'),
+    ('Andrade và cộng sự (2008) – Journal of the American Dietetic Association – Ăn chậm làm giảm năng lượng nạp vào trong bữa ở phụ nữ khỏe mạnh', 'https://pubmed.ncbi.nlm.nih.gov/18589027/'),
+    ('Zhu & Hollis (2014) – Tăng số lần nhai trước khi nuốt làm khẩu phần bữa ăn nhỏ lại ở người cân nặng bình thường, thừa cân, béo phì', 'https://www.Ncbi.Nlm.Nih.Gov/pubmed/24215801'),
+    ('NIDDK – Symptoms & Causes of Gas in the Digestive Tract – Nuốt không khí (ăn uống nhanh, kẹo cao su, đồ uống có ga, hút thuốc) và khí do vi khuẩn', 'https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes'),
+    ('American Family Physician (2005) – Which Patients with Dyspepsia Should Have Urgent Endoscopy? – Dấu hiệu báo động ở người khó tiêu', 'https://www.aafp.org/afp/2005/0615/p2362.html'),
+]
+# kwcount: bai nay = 24 | bai khac cao nhat = 2 (an-cham-nhai-ky-loi-ich) -> nguong 14
+NEW_RULES37.append(('n37_song_cham_trong_bua_an', ['ăn chánh niệm', 'mindful eating', 'trần minh thư', 'ăn trước màn hình', 'nuốt không khí', 'thang đói', 'oldham-cooper', 'thực bất ngữ', 'bữa trưa bên laptop', 'phân tâm khi ăn'], 14))
+
+# --- thieu-ngu-va-he-mien-dich ---
+SRC['n37_thieu_ngu_va_he_mien_dich'] = [
+    ('Prather và cộng sự (2015), SLEEP – Behaviorally Assessed Sleep and Susceptibility to the Common Cold – người ngủ ngắn có nguy cơ cảm lạnh cao gấp khoảng 4 lần', 'https://pubmed.ncbi.nlm.nih.gov/26118561/'),
+    ('UCSF News (2015) – Short Sleepers Are Four Times More Likely to Catch a Cold', 'https://www.ucsf.edu/news/2015/08/131411/short-sleepers-are-four-times-more-likely-catch-cold'),
+    ('Spiegel, Sheridan, Van Cauter (2002), JAMA – Effect of sleep deprivation on response to immunization – thiếu ngủ và kháng thể sau vắc-xin cúm', 'https://pubmed.ncbi.nlm.nih.gov/12243633/'),
+    ('Prather và cộng sự (2012), SLEEP – Sleep and Antibody Response to Hepatitis B Vaccination – ngủ ngắn liên quan đáp ứng kháng thể thấp hơn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3397805'),
+    ('Current Biology (2023) – A meta-analysis of the associations between insufficient sleep duration and antibody response to vaccination', 'https://www.cell.com/current-biology/fulltext/S0960-9822(23)00156-2'),
+    ('Irwin, Olmstead, Carroll (2016), Biological Psychiatry – Sleep Disturbance, Sleep Duration, and Inflammation: systematic review and meta-analysis – ngủ kém và dấu ấn viêm', 'https://pubmed.ncbi.nlm.nih.gov/26140821/'),
+    ('AASM – Adult Sleep Duration Health Advisory / đồng thuận AASM-SRS 2015: người trưởng thành ngủ từ 7 giờ trở lên', 'https://aasm.org/advocacy/position-statements/adult-sleep-duration-health-advisory/'),
+    ('Mayo Clinic – Lack of sleep: Can it make you sick? – cytokine và giấc ngủ', 'https://www.mayoclinic.org/diseases-conditions/insomnia/expert-answers/lack-of-sleep/faq-20057757'),
+]
+# kwcount: bai nay = 66 | bai khac cao nhat = 45 (viem-gan-b-c-nhung-dieu-can-biet-va) -> nguong 56
+NEW_RULES37.append(('n37_thieu_ngu_va_he_mien_dich', ['anh khoa', 'hệ miễn dịch', 'cảm lạnh', 'vắc-xin', 'kháng thể', 'prather', 'spiegel', 'cytokine', 'vệ khí', 'viêm gan b'], 56))
+
+# --- thieu-ngu-va-tai-nan-giao-thong ---
+SRC['n37_thieu_ngu_va_tai_nan_giao_thong'] = [
+    ('AAA Foundation for Traffic Safety (2016) – Acute Sleep Deprivation and Risk of Motor Vehicle Crash Involvement – ngủ dưới 4 giờ: tỷ lệ va chạm gấp 11,5 lần; thiếu 1–2 giờ gần gấp đôi', 'https://aaafoundation.org/research/acute-sleep-deprivation-risk-motor-vehicle-crash-involvement/'),
+    ('AAA Newsroom (2016) – Missing 1–2 hours of sleep doubles crash risk', 'https://newsroom.aaa.com/2016/12/missing-1-2-hours-sleep-doubles-crash-risk/'),
+    ('CDC MMWR – Drowsy Driving — 19 States and the District of Columbia, 2009–2010 – khoảng 1/25 người lái trưởng thành từng ngủ gật khi lái', 'https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6151a1.htm'),
+    ('NHTSA – Drowsy Driving: Avoid Falling Asleep Behind the Wheel – dấu hiệu cảnh báo, cách phòng tránh', 'https://www.nhtsa.gov/risky-driving/drowsy-driving'),
+    ('Williamson & Feyer (2000) – Moderate sleep deprivation produces impairments in cognitive and motor performance equivalent to legally prescribed levels of alcohol intoxication', 'https://www.semanticscholar.org/paper/Moderate-sleep-deprivation-produces-impairments-in-Williamson-Feyer/09a56255f24d50186f4c478623b3068f12d091f5'),
+    ('Tregear và cộng sự (2009), Journal of Clinical Sleep Medicine – Obstructive Sleep Apnea and Risk of Motor Vehicle Crash: Systematic Review and Meta-Analysis', 'https://link.springer.com/article/10.5664/jcsm.27662'),
+    ('Sleep Foundation – Microsleep – ngủ gật vi thể vài giây khi lái xe', 'https://www.sleepfoundation.org/sleep-deprivation/microsleep'),
+]
+# kwcount: bai nay = 40 | bai khac cao nhat = 7 (bac-tai-xe-duong-dai) -> nguong 24
+NEW_RULES37.append(('n37_thieu_ngu_va_tai_nan_giao_thong', ['anh toàn', 'lái xe buồn ngủ', 'ngủ gật vi thể', 'aaa foundation', '11,5 lần', 'williamson', 'tai nạn giao thông', 'dừng xe', 'xe máy', 'tregear'], 24))
+
+# --- thuc-don-7-ngay-nhe-bung ---
+SRC['n37_thuc_don_7_ngay_nhe_bung'] = [
+    ('Monash University – The 3 steps of the FODMAP diet: giảm FODMAP 2–6 tuần, đưa lại từng nhóm, cá nhân hóa', 'https://monashfodmap.com/blog/3-phases-low-fodmap-diet/'),
+    ('Monash University – Where FODMAPs are found in foods: các nhóm FODMAP và thực phẩm thay thế', 'https://www.monashfodmap.com/about-fodmap-and-ibs/high-and-low-fodmap-foods'),
+    ('Halmos E.P. và cộng sự (2014), Gastroenterology – A diet low in FODMAPs reduces symptoms of irritable bowel syndrome', 'https://www.doi.org/10.1053/j.gastro.2013.09.046'),
+    ('Monash University – All about onion, garlic and infused oils on the low FODMAP diet (dầu phi tỏi)', 'https://monashfodmap.com/blog/all-about-onion-garlic-and-infused-oils-on-the-low-fodmap-diet'),
+    ("Monash University (2020) – The FODMAP diet is everywhere, but researchers warn it's not for weight loss: chỉ ngắn hạn, cần hướng dẫn", 'https://www.monash.edu/medicine/news/latest/2020-articles/the-fodmap-diet-is-everywhere,-but-researchers-warn-its-not-for-weight-loss'),
+    ('healthdirect (Chính phủ Úc) – Low FODMAP diets: nên làm cùng chuyên gia dinh dưỡng', 'https://www.healthdirect.gov.au/low-fodmap-diets'),
+    ('NIDDK – Eating, Diet, & Nutrition for Gas in the Digestive Tract', 'https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/eating-diet-nutrition'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 34 (nhat-ky-an-uong) -> nguong 41
+NEW_RULES37.append(('n37_thuc_don_7_ngay_nhe_bung', ['thực đơn 7 ngày', 'anh thịnh', 'fodmap', 'low-fodmap', 'đại học monash', 'ít fodmap', 'dầu phi tỏi', 'đậu phụ cứng', 'ăn no bảy phần', 'nhật ký'], 41))
+
+# --- uong-tra-thay-nuoc-loc-ca-ngay-co-tot ---
+SRC['n37_uong_tra_thay_nuoc_loc_ca_ngay_co_tot'] = [
+    ('EFSA – Dietary Reference Values for nutrients (Summary report) – mức nhu cầu đủ tổng nước khoảng 2,0 lít/ngày (nữ), 2,5 lít/ngày (nam), tính cả nước từ thức ăn', 'https://efsa.europa.eu/en/supporting/pub/e15121'),
+    ('Mayo Clinic – Water: How much should you drink every day? – tổng dịch khoảng 15,5 cốc (3,7 l) nam, 11,5 cốc (2,7 l) nữ, ~20% từ thức ăn; đồ uống có caffeine vẫn góp vào lượng nước', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/water/art-20044256'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more – trà đen pha ~47 mg, trà xanh ~28 mg, cà phê ~96 mg mỗi 8 oz', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? – khoảng 400 mg caffeine/ngày thường không gây hại ở người trưởng thành khỏe mạnh', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Ruxton CHS, Hart VA (2011), British Journal of Nutrition – Black tea is not significantly different from water in the maintenance of normal hydration (21 nam, 4–6 cốc/ngày)', 'https://pubmed.ncbi.nlm.nih.gov/21450118/'),
+    ('Hurrell RF, Reddy M, Cook JD (1999), British Journal of Nutrition – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (trà đen giảm 79–94%, trà bạc hà ~84%, hoa cúc ~47%)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('ACOG Committee Opinion No. 462 (2010) – Moderate caffeine consumption during pregnancy: dưới 200 mg/ngày', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 23 (uong-tra-la-oi-moi-ngay-co-tot-khong) -> nguong 43
+NEW_RULES37.append(('n37_uong_tra_thay_nuoc_loc_ca_ngay_co_tot', ['uống trà thay nước lọc', 'thay nước lọc', 'chè đặc', 'hai lít', 'anh bảo', 'lít/ngày', 'lê quốc bảo', 'xưởng in', 'sắt không heme', 'nước lọc'], 43))
+
+# --- van-dong-vien-nu-va-ngay-thi-dau ---
+SRC['n37_van_dong_vien_nu_va_ngay_thi_dau'] = [
+    ('McNulty và cộng sự (2020), Sports Medicine – The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women: A Systematic Review and Meta-Analysis – khác biệt thành tích giữa các pha rất nhỏ, bằng chứng yếu, nên cá nhân hóa', 'https://pubmed.ncbi.nlm.nih.gov/32661839/'),
+    ('Mountjoy và cộng sự (2023), British Journal of Sports Medicine – 2023 IOC consensus statement on Relative Energy Deficiency in Sport (REDs) – thiếu năng lượng tương đối, rối loạn kinh nguyệt, sức khỏe xương', 'https://pubmed.ncbi.nlm.nih.gov/37752011/'),
+    ('BMJ (2023) – Thông cáo về đồng thuận REDs: tỷ lệ ước tính 15%–80% tùy môn thể thao', 'https://bmjgroup.com/prolonged-mismatch-between-calories-eaten-and-burned-may-be-putting-many-athletes-at-risk-of-reds/'),
+    ('Bruinvels và cộng sự (2016), PLoS ONE – The Prevalence and Impact of Heavy Menstrual Bleeding (Menorrhagia) in Elite and Non-Elite Athletes – ra kinh nhiều ở VĐV và người chạy London Marathon 2015', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4763330/'),
+    ('Tổng quan (PubMed) – Iron status in athletic females, a shift in perspective on an old paradigm – thiếu sắt phổ biến ở nữ VĐV, nên tầm soát', 'https://pubmed.ncbi.nlm.nih.gov/33583330/'),
+    ('Cornell University – Study: Female athletes with low iron levels face a competitive disadvantage – sắt thấp bất lợi khi thi đấu', 'https://news.cornell.edu/node/271036'),
+]
+# kwcount: bai nay = 25 | bai khac cao nhat = 2 (ong-ngoai-tieu-duong-va-am-tra) -> nguong 14
+NEW_RULES37.append(('n37_van_dong_vien_nu_va_ngay_thi_dau', ['ngày đua', 'mcnulty', 'reds', 'thiếu năng lượng tương đối', 'london marathon', 'chạy giải', 'nhóm chạy', 'đai chạy', 'mục tiêu b', 'vạch xuất phát'], 14))
+
+# --- xoa-bung-giam-day-hoi ---
+SRC['n37_xoa_bung_giam_day_hoi'] = [
+    ('Lämås K. và cộng sự (2009), International Journal of Nursing Studies – Effects of abdominal massage in management of constipation: RCT 60 người, 8 tuần, giảm triệu chứng tiêu hóa, tăng số lần đi tiêu, lượng thuốc nhuận tràng không đổi', 'https://pubmed.ncbi.nlm.nih.gov/19217105/'),
+    ('Tổng quan hệ thống và phân tích gộp (2024) – Effectiveness of abdominal massage on chronic constipation in adults', 'https://pubmed.ncbi.nlm.nih.gov/39531948/'),
+    ('Phân tích gộp (2023) – Analysis of the efficacy of abdominal massage on functional constipation', 'https://pubmed.ncbi.nlm.nih.gov/37496907/'),
+    ('Bezmialem Science (2020) – The Effects of Abdominal Massage on the Management of Constipation: A Systematic Review of Randomised Controlled Trials', 'https://bezmialemscience.org/articles/the-effects-of-abdominal-massage-on-the-management-of-constipation-a-systematic-review-of-randomised-controlled-trials/bas.galenos.2020.2832'),
+    ('Dainese R. và cộng sự (2003), Gut – Effect of body posture on intestinal transit of gas: tư thế thẳng giúp hơi di chuyển tốt hơn nằm ngửa', 'https://gut.bmj.com/content/52/7/971.long'),
+    ('NIDDK – Symptoms & Causes of Gas in the Digestive Tract: nguồn khí, 13–21 lần/ngày, khi nào đi khám', 'https://www.niddk.nih.gov/health-information/digestive-diseases/gas-digestive-tract/symptoms-causes'),
+    ('Cedars-Sinai (2022) – Bloating Common Issue Among Americans: khảo sát gần 89.000 người, khoảng 1/7 bị đầy hơi tuần trước', 'https://www.cedars-sinai.org/newsroom/bloating-common-issue-among-americans-study-reports/'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 11 (qua-tet-tra-thao-moc-cho-ca-gia-dinh) -> nguong 34
+NEW_RULES37.append(('n37_xoa_bung_giam_day_hoi', ['xoa bụng', 'chị trang', 'massage bụng', 'chiều kim đồng hồ', 'khung đại tràng', 'lämås', 'dainese', 'đại tràng xuống', 'hố chậu', 'tư thế thẳng'], 34))
+
+RULES[:0] = NEW_RULES37

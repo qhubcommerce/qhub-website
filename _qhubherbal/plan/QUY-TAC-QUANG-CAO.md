@@ -24,7 +24,7 @@ Nghiên cứu về vị thảo mộc (ống nghiệm, động vật, chiết xu�
 ## R7. Bắt buộc: 2 dòng cuối (không phải là thuốc…; nhân vật minh họa). Không dùng chữ "Đông y" (viết "quan niệm phương Đông"/"thảo mộc truyền thống"). Không dùng: chữa, trị, điều trị (trừ ngữ cảnh "đi khám, điều trị theo bác sĩ"), thần dược, tráng dương, cường dương, ích tinh, giảm cân (trừ khi bác bỏ), "chữa lành".
 
 ## R8. Giá & khuyến mại phải đúng theo kênh (17/11/2026)
-Mọi kênh cùng giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Website: mua 2 tặng 1 (tổng ưu đãi đúng 50% – sát trần khuyến mại, không chồng thêm mã giảm giá/voucher, không hứa thêm quà). TikTok Shop/Shopee: mua 3 tặng 1. Mọi kênh được chọn hộp tặng khác vị. Không viết "một chính sách cho mọi kênh".
+Website qhubherbal.com (anh Quang chốt 17/12/2026): giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp; không chồng thêm mã giảm giá/voucher, không hứa thêm quà; KHÔNG viết "đúng 50%"/"sát trần khuyến mại"). TikTok Shop/Shopee: mua 3 tặng 1, giá trên sàn có thể khác website – không nêu con số giá sàn, chỉ nói "giá theo giỏ hàng trên sàn". Mọi kênh được chọn hộp tặng khác vị. Không viết "một chính sách cho mọi kênh".
 
 ## Tự kiểm tra trước khi đăng (bắt buộc với mọi bài mới)
 1. `python3 checklong.py`: dòng `ADS …` không được có ở bài mới (cảnh báo câu nhắc tên sản phẩm kèm công dụng sức khỏe, từ tuyệt đối, "trà an thần", nhân viên y tế/Bộ Y tế bảo chứng); danh sách từ cấm phía trên cũng phải sạch ở bài mới.

@@ -624,30 +624,30 @@ night	product	kind	cat	slug	title	status
 35	la-oi-mix-la-sen	viet-lai	cam-nang	nhat-ky-an-uong	"Viết nhật ký ăn uống: cách đơn giản tìm ra ""thủ phạm"" đầy bụng"	done 2026-12-18
 35	nam-vuong	moi	cam-nang	vung-nui-tay-bac-va-nhung-vi-duoc-lieu	Vùng núi Tây Bắc và những vị dược liệu quý	done 2026-12-08
 36	ngay-dau-ve	moi	cau-chuyen	nu-sinh-va-tiet-the-duc-ngay-dau-ky	Nữ sinh và tiết thể dục ngày đầu kỳ kinh	done 2026-12-18
-36	ngay-dau-ve	viet-lai	cam-nang	yoga-giam-dau-bung-kinh	6 tư thế yoga nhẹ nhàng giúp dễ chịu khi đau bụng kinh	todo
-36	ngay-dau-ve	moi	cau-chuyen	co-ke-toan-va-mua-quyet-toan-trung-ngay	Cô kế toán và mùa quyết toán trùng ngày đèn đỏ	todo
-36	la-oi-mix-la-sen	viet-lai	cam-nang	an-sang-dung-cach-cho-bung-de-chiu	Ăn sáng đúng cách để bụng dạ dễ chịu cả ngày	todo
-36	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-la-sen-cho-nguoi-cao-tuoi	Người cao tuổi uống trà lá ổi lá sen có được không?	todo
-36	la-oi-mix-la-sen	viet-lai	top	top-tra-thao-moc-cho-nguoi-cao-tuoi	Top 6 loại trà thảo mộc dịu nhẹ cho người cao tuổi	todo
+36	ngay-dau-ve	viet-lai	cam-nang	yoga-giam-dau-bung-kinh	6 tư thế yoga nhẹ nhàng giúp dễ chịu khi đau bụng kinh	done 2026-12-19
+36	ngay-dau-ve	moi	cau-chuyen	co-ke-toan-va-mua-quyet-toan-trung-ngay	Cô kế toán và mùa quyết toán trùng ngày đèn đỏ	done 2026-12-19
+36	la-oi-mix-la-sen	viet-lai	cam-nang	an-sang-dung-cach-cho-bung-de-chiu	Ăn sáng đúng cách để bụng dạ dễ chịu cả ngày	done 2026-12-19
+36	la-oi-mix-la-sen	viet-lai	san-pham	tra-la-oi-la-sen-cho-nguoi-cao-tuoi	Người cao tuổi uống trà lá ổi lá sen có được không?	done 2026-12-19
+36	la-oi-mix-la-sen	viet-lai	top	top-tra-thao-moc-cho-nguoi-cao-tuoi	Top 6 loại trà thảo mộc dịu nhẹ cho người cao tuổi	done 2026-12-19
 36	duong-tam-an	moi	cam-nang	chuyen-di-mot-minh-de-chua-lanh	Chuyến đi một mình để tìm lại bình yên	done 2026-12-18
-36	duong-tam-an	viet-lai	cau-chuyen	co-y-ta-va-ca-truc-cang-thang	Cô y tá và những ca trực căng thẳng	todo
-36	duong-tam-an	viet-lai	cau-chuyen	me-va-con-gai-tuoi-day-thi-cang-thang	Mẹ và cô con gái tuổi thi chuyển cấp	todo
+36	duong-tam-an	viet-lai	cau-chuyen	co-y-ta-va-ca-truc-cang-thang	Cô y tá và những ca trực căng thẳng	done 2026-12-19
+36	duong-tam-an	viet-lai	cau-chuyen	me-va-con-gai-tuoi-day-thi-cang-thang	Mẹ và cô con gái tuổi thi chuyển cấp	done 2026-12-19
 36	ca-gai-diep-ha-chau	viet-lai	top	cau-hoi-thuong-gap-ve-tra-thao-moc	20 câu hỏi thường gặp về trà thảo mộc túi lọc	done 2026-12-18
-36	ca-gai-diep-ha-chau	viet-lai	top	thoi-diem-uong-tra-trong-ngay	Lịch uống trà trong ngày: loại nào sáng, loại nào tối?	todo
+36	ca-gai-diep-ha-chau	viet-lai	top	thoi-diem-uong-tra-trong-ngay	Lịch uống trà trong ngày: loại nào sáng, loại nào tối?	done 2026-12-19
 36	nam-vuong	viet-lai	top	top-duoc-lieu-nui-rung-viet-nam	Top 8 dược liệu núi rừng Việt Nam được nhiều người tìm kiếm	done 2026-12-08
 36	nam-vuong	moi	cam-nang	cach-bao-quan-tra-thao-moc-tui-loc-dung	Cách bảo quản trà thảo mộc túi lọc đúng cách	done 2026-12-08
 36	xau-ho-tim-tam-sen	moi	cam-nang	giac-ngu-cua-bac-si-y-ta-truc-dem	Giấc ngủ của bác sĩ, y tá trực đêm	done 2026-12-18
-36	xau-ho-tim-tam-sen	moi	cau-chuyen	chuyen-cua-chi-ban-hang-cho-dem	Chuyện của chị bán hàng chợ đêm	todo
-36	ca-gai-diep-ha-chau	viet-lai	top	tieu-chi-danh-gia-tra-thao-moc-tot	Bảng tiêu chí đánh giá một hộp trà thảo mộc tốt (tự chấm điểm)	todo
-36	xau-ho-tim-tam-sen	moi	cau-chuyen	co-sinh-vien-nam-cuoi-va-luan-van	Cô sinh viên năm cuối và luận văn	todo
+36	xau-ho-tim-tam-sen	moi	cau-chuyen	chuyen-cua-chi-ban-hang-cho-dem	Chuyện của chị bán hàng chợ đêm	done 2026-12-19
+36	ca-gai-diep-ha-chau	viet-lai	top	tieu-chi-danh-gia-tra-thao-moc-tot	Bảng tiêu chí đánh giá một hộp trà thảo mộc tốt (tự chấm điểm)	done 2026-12-19
+36	xau-ho-tim-tam-sen	moi	cau-chuyen	co-sinh-vien-nam-cuoi-va-luan-van	Cô sinh viên năm cuối và luận văn	done 2026-12-19
 36	nam-vuong	moi	cam-nang	dan-ong-va-tach-tra-buoi-sang-thay-dieu	Đàn ông và tách trà buổi sáng thay điếu thuốc	done 2026-12-09
-37	la-oi-mix-la-sen	viet-lai	top	top-tra-giai-nhiet-mua-he	Top 8 thức uống giải nhiệt mùa hè từ thảo mộc Việt	todo
-37	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-nguoi-an-chay	Trà thảo mộc cho người ăn chay: chọn loại nào phù hợp?	todo
-37	la-oi-mix-la-sen	viet-lai	top	top-thao-moc-giau-polyphenol	Top 8 thảo mộc giàu polyphenol quen thuộc với người Việt	todo
-37	duong-tam-an	viet-lai	cau-chuyen	chang-trai-gen-z-va-ap-luc-mang-xa-hoi	Chàng trai Gen Z và áp lực từ mạng xã hội	todo
-37	duong-tam-an	viet-lai	cau-chuyen	hai-vo-chong-va-khoang-lang-buoi-toi	"Hai vợ chồng và ""khoảng lặng"" 20 phút mỗi tối"	todo
-37	duong-tam-an	viet-lai	cau-chuyen	co-giao-yoga-va-tach-tra-sau-buoi-tap	Cô giáo yoga và tách trà sau buổi tập	todo
-37	ca-gai-diep-ha-chau	viet-lai	top	top-tra-uong-buoi-sang-thay-ca-phe	Top 5 thức uống buổi sáng thay cà phê cho người muốn bớt caffeine	todo
+37	la-oi-mix-la-sen	viet-lai	top	top-tra-giai-nhiet-mua-he	Top 8 thức uống giải nhiệt mùa hè từ thảo mộc Việt	done 2026-12-19
+37	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-nguoi-an-chay	Trà thảo mộc cho người ăn chay: chọn loại nào phù hợp?	done 2026-12-19
+37	la-oi-mix-la-sen	viet-lai	top	top-thao-moc-giau-polyphenol	Top 8 thảo mộc giàu polyphenol quen thuộc với người Việt	done 2026-12-19
+37	duong-tam-an	viet-lai	cau-chuyen	chang-trai-gen-z-va-ap-luc-mang-xa-hoi	Chàng trai Gen Z và áp lực từ mạng xã hội	done 2026-12-19
+37	duong-tam-an	viet-lai	cau-chuyen	hai-vo-chong-va-khoang-lang-buoi-toi	"Hai vợ chồng và ""khoảng lặng"" 20 phút mỗi tối"	done 2026-12-19
+37	duong-tam-an	viet-lai	cau-chuyen	co-giao-yoga-va-tach-tra-sau-buoi-tap	Cô giáo yoga và tách trà sau buổi tập	done 2026-12-19
+37	ca-gai-diep-ha-chau	viet-lai	top	top-tra-uong-buoi-sang-thay-ca-phe	Top 5 thức uống buổi sáng thay cà phê cho người muốn bớt caffeine	done 2026-12-19
 37	ca-gai-diep-ha-chau	viet-lai	top	qhub-herbal-la-thuong-hieu-cua-ai	QHUB HERBAL là thương hiệu của ai? Thông tin doanh nghiệp, nhà máy, liên hệ	todo
 37	ca-gai-diep-ha-chau	viet-lai	top	tra-thao-moc-viet-nam-hay-nhap-khau	Trà thảo mộc Việt Nam hay nhập khẩu: nên chọn loại nào?	todo
 37	nam-vuong	moi	cau-chuyen	bo-toi-bo-thuoc-la-o-tuoi-55	Bố tôi bỏ thuốc lá ở tuổi 55	done 2026-12-09

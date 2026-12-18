@@ -151,16 +151,16 @@ products: duong-tam-an,la-oi-mix-la-sen,nam-vuong
 +++
 slug: top-tra-thao-moc-cho-nguoi-cao-tuoi
 title: Top 6 loại trà thảo mộc dịu nhẹ cho người cao tuổi
-desc: Gợi ý 6 loại trà thảo mộc dịu nhẹ, không caffeine phù hợp người cao tuổi: gạo lứt rang, hoa cúc, táo đỏ, lá sen loãng, lạc tiên, đinh lăng – kèm lưu ý khi đang dùng thuốc.
+desc: Top 6 trà thảo mộc dịu nhẹ, không caffeine cho người cao tuổi: gừng loãng, hoa cúc, lúa mạch rang, rooibos, táo đỏ, lá ổi lá sen – tiêu chí chọn và lưu ý khi đang dùng thuốc.
 cat: top
 products: la-oi-mix-la-sen,xau-ho-tim-tam-sen
 +++
-1. **Gạo lứt rang** – bùi thơm, nhẹ bụng.
+1. **Gạo lứt rang** – bùi thơm.
 2. **Hoa cúc** – thanh mát, sáng mắt.
 3. **Táo đỏ** – ngọt dịu.
 4. **Lá sen (pha loãng)** – sau bữa ăn.
-5. **Lạc tiên** – dễ ngủ hơn.
-6. **Đinh lăng (lượng nhỏ)** – bồi bổ.
+5. **Lạc tiên** – vị dịu, dùng buổi tối theo kinh nghiệm dân gian.
+6. **Đinh lăng (lượng nhỏ)** – theo quan niệm phương Đông là vị bồi bổ.
 
 ## Nguyên tắc
 
@@ -204,11 +204,11 @@ Toàn bộ 7 dòng trà QHUB HERBAL đều **không caffeine**.
 +++
 slug: top-tra-giai-nhiet-mua-he
 title: Top 8 thức uống giải nhiệt mùa hè từ thảo mộc Việt
-desc: 8 thức uống thảo mộc giải nhiệt mùa hè quen thuộc của người Việt: lá sen, rau má, râu ngô, atiso, sắn dây, lá ổi, hoa cúc, giảo cổ lam – cách pha bình để lạnh.
+desc: 8 thức uống giải nhiệt mùa hè từ thảo mộc Việt: nước sâm, rau má, đậu xanh, lá vối, atiso, sắn dây, nước mía, trà lá sen – cách chọn ít đường, an toàn.
 cat: top
 products: la-oi-mix-la-sen,ca-gai-diep-ha-chau
 +++
-1. **Trà lá sen** – thanh nhiệt, giải thử.
+1. **Trà lá sen** – theo quan niệm dân gian dùng để thanh nhiệt, giải thử.
 2. **Nước rau má.**
 3. **Nước râu ngô.**
 4. **Trà atiso.**

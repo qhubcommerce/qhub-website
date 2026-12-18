@@ -150,7 +150,7 @@ Dược liệu quý dễ bị làm giả, nhuộm màu, trộn lẫn. Chọn s�
 +++
 slug: top-tra-uong-buoi-sang-thay-ca-phe
 title: Top 5 thức uống buổi sáng thay cà phê cho người muốn bớt caffeine
-desc: Muốn giảm cà phê buổi sáng? 5 thức uống thay thế giúp tỉnh táo nhẹ nhàng: nước ấm chanh, trà gừng, trà thảo mộc, matcha nhẹ, sữa nghệ.
+desc: Top 5 thức uống buổi sáng thay cà phê cho người muốn bớt caffeine: trà xanh, rooibos, trà lúa mạch rang, nước ấm chanh gừng, trà thảo mộc không caffeine – kèm cách giảm dần.
 cat: top
 products: ca-gai-diep-ha-chau,nam-vuong
 +++

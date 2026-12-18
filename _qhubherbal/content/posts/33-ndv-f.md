@@ -122,7 +122,7 @@ Từ ngăn kéo nhỏ ấy, công ty còn:
 +++
 slug: yoga-giam-dau-bung-kinh
 title: 6 tư thế yoga nhẹ nhàng giúp dễ chịu khi đau bụng kinh
-desc: Các tư thế yoga đơn giản giúp thư giãn bụng dưới, giảm co thắt trong kỳ kinh: em bé, con mèo – bò, con bướm, nằm vặn mình, chân dựa tường, xác chết.
+desc: 6 tư thế yoga nhẹ nhàng khi đau bụng kinh: em bé, mèo – bò, con bướm, nằm vặn mình, ôm gối, xác chết – cách thở, ai không nên tập, khi nào đi khám.
 cat: cam-nang
 products: ngay-dau-ve
 +++

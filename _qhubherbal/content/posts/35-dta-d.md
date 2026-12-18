@@ -275,7 +275,7 @@ Chị Lan đề nghị: "Mỗi tối, sau khi con ngủ, mình dành 20 phút ch
 +++
 slug: co-giao-yoga-va-tach-tra-sau-buoi-tap
 title: Cô giáo yoga và tách trà sau buổi tập
-desc: Câu chuyện minh họa về cô Hằng – giáo viên yoga – và nghi thức tách trà hoa cúc sau mỗi buổi tập để học viên mang sự bình yên về nhà.
+desc: Câu chuyện minh họa về cô Hằng – giáo viên yoga – và 10 phút ngồi lại sau buổi tập: bù nước, savasana, chấn thương thường gặp và khi nào cần đi khám.
 cat: cau-chuyen
 products: duong-tam-an
 +++
@@ -283,7 +283,7 @@ products: duong-tam-an
 
 Lớp yoga của cô Hằng có một nghi thức đặc biệt: sau 60 phút tập, mọi người ngồi lại 10 phút, uống một tách trà thảo mộc ấm.
 
-"Yoga không kết thúc ở tấm thảm," cô nói. "Tách trà giúp mọi người chậm lại thêm một chút trước khi quay về với cuộc sống bận rộn."
+"Yoga không kết thúc ở tấm thảm," cô nói. "Mười phút ngồi lại bên tách trà là lúc mọi người chậm lại thêm một chút trước khi quay về với cuộc sống bận rộn."
 
 Nhiều học viên kể, họ bắt đầu pha trà ở nhà mỗi chiều – như một cách mang lớp yoga theo mình.
 

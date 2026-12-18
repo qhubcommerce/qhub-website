@@ -163,7 +163,7 @@ Tránh nước tăng lực, cà phê sau 14h.
 +++
 slug: top-tra-cho-nguoi-an-chay
 title: Trà thảo mộc cho người ăn chay: chọn loại nào phù hợp?
-desc: Người ăn chay có thể dùng trà thảo mộc nào? Gợi ý theo nhu cầu: bổ sung vị ấm, dưỡng huyết, nhẹ bụng – và những điều người ăn chay cần lưu ý về sắt, B12.
+desc: Người ăn chay nên uống trà thảo mộc nào, uống lúc nào? Tanin và hấp thu sắt không heme, uống trà cách bữa 1 giờ, vitamin C, B12 và canxi cho người ăn chay.
 cat: top
 products: la-oi-mix-la-sen,ngay-dau-ve
 +++
@@ -171,9 +171,9 @@ Trà thảo mộc từ thực vật – phù hợp người ăn chay.
 
 ## Gợi ý
 
-- **Dưỡng huyết, ấm**: táo đỏ, gừng, kỷ tử (người ăn chay dễ thiếu sắt).
-- **Nhẹ bụng**: lá ổi, gạo lứt rang.
-- **Thư giãn**: hoa cúc, lạc tiên.
+- **Vị ấm**: táo đỏ, gừng, kỷ tử.
+- **Thanh mát sau bữa ăn**: lá ổi, gạo lứt rang.
+- **Buổi tối**: hoa cúc, lạc tiên.
 
 ## Lưu ý
 
@@ -186,7 +186,7 @@ Người ăn chay nên uống trà **cách xa bữa ăn giàu sắt** 1 giờ (t
 +++
 slug: top-thao-moc-giau-polyphenol
 title: Top 8 thảo mộc giàu polyphenol quen thuộc với người Việt
-desc: Polyphenol là gì? 8 thảo mộc quen thuộc giàu polyphenol: lá ổi, giảo cổ lam, lá sen, hoa cúc, xạ đen, cà gai leo, gừng, mâm xôi – kèm lưu ý đọc đúng nghiên cứu.
+desc: Polyphenol là gì? 8 thảo mộc quen thuộc giàu polyphenol: trà xanh, lá ổi, lá sen, đinh hương, bạc hà, gừng, nghệ, ca cao – số liệu Phenol-Explorer và cách đọc đúng nghiên cứu.
 cat: top
 products: la-oi-mix-la-sen,ca-gai-diep-ha-chau
 +++
@@ -196,8 +196,8 @@ Polyphenol là nhóm hợp chất tự nhiên trong thực vật, được nghi�
 2. Giảo cổ lam – gypenoside, flavonoid.
 3. Lá sen – flavonoid.
 4. Hoa cúc – luteolin, apigenin.
-5. Xạ đen – flavonoid.
-6. Cà gai leo – flavonoid.
+5. Đinh hương – eugenol, tanin.
+6. Bạc hà – acid rosmarinic.
 7. Gừng – gingerol.
 8. Mâm xôi – anthocyanin.
 
@@ -229,16 +229,16 @@ products: duong-tam-an
 +++
 slug: thoi-diem-uong-tra-trong-ngay
 title: Lịch uống trà trong ngày: loại nào sáng, loại nào tối?
-desc: Gợi ý lịch uống trà thảo mộc theo đồng hồ sinh học: buổi sáng thanh mát, sau ăn nhẹ bụng, chiều thư giãn, tối thư thái – tổng lượng hợp lý mỗi ngày.
+desc: Lịch uống trà trong ngày theo nhịp sinh học: trà có caffeine nên dừng lúc nào, uống trà cách bữa bao lâu để bớt ảnh hưởng hấp thu sắt, buổi tối chọn gì để hạn chế tiểu đêm.
 cat: top
 products: ca-gai-diep-ha-chau,la-oi-mix-la-sen,duong-tam-an,xau-ho-tim-tam-sen
 +++
-| Giờ | Mục đích | Gợi ý |
+| Giờ | Dịp | Gợi ý |
 |---|---|---|
 | 7–9h | Khởi đầu thanh mát | Cà Gai – Diệp Hạ Châu / Nam Vương |
-| Sau ăn trưa | Nhẹ bụng | Lá Ổi Mix Lá Sen |
+| Sau ăn trưa | Thức uống thanh mát sau bữa | Lá Ổi Mix Lá Sen |
 | 15–17h | Khoảng lặng | Dưỡng Tâm An |
-| 20–21h | Chuẩn bị ngủ | Xấu Hổ Tím – Tâm Sen |
+| 20–21h | Nghi thức buổi tối | Xấu Hổ Tím – Tâm Sen |
 
 Chọn 2–3 khung giờ phù hợp, không cần uống đủ cả 4.
 

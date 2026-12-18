@@ -1,7 +1,7 @@
 +++
 slug: an-sang-dung-cach-cho-bung-de-chiu
 title: Ăn sáng đúng cách để bụng dạ dễ chịu cả ngày
-desc: Vì sao không nên bỏ bữa sáng, ăn sáng thế nào cho đủ chất mà nhẹ bụng, những món sáng nên hạn chế và thời điểm uống trà, cà phê hợp lý.
+desc: Ăn sáng đúng cách để bụng dạ dễ chịu cả ngày: chất xơ, đạm, cà phê lúc đói, trào ngược, thực đơn mẫu 7 ngày kiểu Việt và khi nào cần khám tiêu hóa.
 cat: cam-nang
 products: la-oi-mix-la-sen,ca-gai-diep-ha-chau
 +++
@@ -32,7 +32,7 @@ Một cốc nước ấm → bữa sáng → 30 phút sau một tách trà hoặ
 +++
 slug: tra-la-oi-la-sen-cho-nguoi-cao-tuoi
 title: Người cao tuổi uống trà lá ổi lá sen có được không?
-desc: Người cao tuổi có nên uống trà lá ổi, lá sen sau bữa ăn? Lợi ích, lượng dùng phù hợp và những lưu ý cho người đang dùng thuốc, hay táo bón, huyết áp thấp.
+desc: Người cao tuổi uống trà lá ổi lá sen được không? Trà không phải thuốc; lưu ý khi dùng nhiều thuốc, táo bón, thiếu sắt, tiểu đêm và cách pha nhạt.
 cat: san-pham
 products: la-oi-mix-la-sen
 +++

@@ -336,7 +336,7 @@ Mua QHUB HERBAL: qhubherbal.com · Zalo 0941 255 055. Giá như nhau ở mọi k
 +++
 slug: bang-chon-tra-theo-nhu-cau
 title: Bảng chọn trà thảo mộc theo nhu cầu trong 30 giây
-desc: Bảng tra nhanh: bạn đang gặp vấn đề gì – nóng trong, khó ngủ, đầy bụng, căng thẳng, những ngày ấy, mỏi lưng – thì nên chọn thảo mộc và loại trà nào.
+desc: Bảng chọn trà thảo mộc theo nhu cầu: chọn theo khẩu vị, thời điểm uống, dịp biếu tặng hay tiếp khách, có caffeine hay không, kèm công thức đúng nhãn và lưu ý đối tượng.
 cat: top
 products: ca-gai-diep-ha-chau,nam-vuong,xau-ho-tim-tam-sen,ngay-dau-ve,la-oi-mix-la-sen,duong-tam-an
 +++

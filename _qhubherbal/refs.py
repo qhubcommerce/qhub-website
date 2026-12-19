@@ -7455,3 +7455,218 @@ SRC['n38_top_tra_uong_buoi_sang_thay_ca_phe'] = [
 NEW_RULES38.append(('n38_top_tra_uong_buoi_sang_thay_ca_phe', ['thay cà phê', 'quang huy', 'cai caffeine', 'juliano', 'rooibos', 'lúa mạch rang', 'chanh gừng', 'nước tăng lực', 'efsa', 'khử caffeine'], 34))
 
 RULES[:0] = NEW_RULES38
+
+
+# Đêm 39 (20/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES39 = []
+
+# --- qhub-herbal-la-thuong-hieu-cua-ai ---
+SRC['n39_qhub_herbal_la_thuong_hieu_cua_ai'] = [
+    ('ISO (Tổ chức Tiêu chuẩn hóa Quốc tế) – ISO 22000 Food safety management – tiêu chuẩn quốc tế về hệ thống quản lý an toàn thực phẩm cho mọi tổ chức trong chuỗi thực phẩm', 'https://www.iso.org/iso-22000-food-safety-management.html'),
+    ('Chính phủ (2018) – Nghị định 15/2018/NĐ-CP quy định chi tiết thi hành một số điều của Luật An toàn thực phẩm – thủ tục tự công bố sản phẩm', 'https://thuvienphapluat.vn/van-ban/the-thao-y-te/nghi-dinh-15-2018-nd-cp-huong-dan-luat-an-toan-thuc-pham-341254.aspx'),
+    ('Báo Sài Gòn Giải Phóng – Quản lý thực phẩm theo Nghị định 15/2018/NĐ-CP: Chuyển từ tiền kiểm sang hậu kiểm', 'https://www.sggp.org.vn/quan-ly-thuc-pham-theo-nghi-dinh-152018nd-cp-chuyen-tu-tien-kiem-sang-hau-kiem-post479541.html'),
+    ('Thư Viện Pháp Luật – Hướng dẫn 04 cách tra cứu thông tin doanh nghiệp qua mã số thuế', 'https://thuvienphapluat.vn/banan/tin-tuc/huong-dan-04-cach-tra-cuu-thong-tin-doanh-nghiep-qua-ma-so-thue-16487.html'),
+    ('Thư Viện Pháp Luật – Hướng dẫn cách đọc mã số, mã vạch sản phẩm (mã vạch không tự chứng minh hàng thật hay giả)', 'https://thuvienphapluat.vn/banan/tin-tuc/huong-dan-cach-doc-ma-so-ma-vach-san-pham-de-nhan-biet-hang-that-hay-gia-8664.html'),
+    ('FDA (Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ) – Avoiding Products Contaminated with Hidden Ingredients – cảnh báo sản phẩm bán trên mạng chứa thành phần thuốc không khai báo', 'https://www.fda.gov/drugs/medication-health-fraud/avoiding-products-contaminated-hidden-ingredients'),
+]
+# kwcount: bai nay = 20 | bai khac cao nhat = 6 (tra-ca-gai-diep-ha-chau-lam-qua-bieu) -> nguong 13
+NEW_RULES39.append(('n39_qhub_herbal_la_thuong_hieu_cua_ai', ['chị hằng', 'globalcert', 'gl 0561/2025-fsms', 'mã số doanh nghiệp', 'cổng thông tin quốc gia về đăng ký doanh nghiệp', 'hậu kiểm', 'người đại diện theo pháp luật', '13/04/2026', 'nguyễn văn quang', 'tự chấm'], 13))
+
+# --- tra-thao-moc-viet-nam-hay-nhap-khau ---
+SRC['n39_tra_thao_moc_viet_nam_hay_nhap_khau'] = [
+    ('Chính phủ (2017) – Nghị định 43/2017/NĐ-CP về nhãn hàng hóa – hàng nhập khẩu phải có nhãn phụ tiếng Việt khi nhãn gốc chưa đủ nội dung bắt buộc', 'https://thuvienphapluat.vn/van-ban/thuong-mai/nghi-dinh-43-2017-nd-cp-nhan-hang-hoa-346310.aspx'),
+    ('Bộ Y tế (2016) – Thông tư 50/2016/TT-BYT quy định giới hạn tối đa dư lượng thuốc bảo vệ thực vật trong thực phẩm', 'https://luatvietnam.vn/y-te/thong-tu-50-2016-tt-byt-bo-y-te-111845-d1.html'),
+    ('Bộ Y tế (2011) – QCVN 8-2:2011/BYT Quy chuẩn kỹ thuật quốc gia về giới hạn ô nhiễm kim loại nặng trong thực phẩm', 'https://caselaw.vn/van-ban-phap-luat/251790-quy-chuan-ky-thuat-quoc-gia-qcvn-8-2-2011-byt-ve-gioi-han-o-nhiem-kim-loai-nang-trong-thuc-pham-nam-2011'),
+    ('WHO (2007) – WHO guidelines for assessing quality of herbal medicines with reference to contaminants and residues – dư lượng thuốc BVTV, kim loại nặng, độc tố nấm mốc, vi sinh vật trong nguyên liệu thảo mộc', 'https://www.who.int/publications/i/item/9789241594448'),
+    ('EFSA (2017) – Pyrrolizidine alkaloids in tea, herbal infusions and food supplements – độc tố tự nhiên từ cỏ dại lẫn khi thu hái; người dùng thường xuyên lượng lớn là nhóm đáng quan tâm', 'https://www.efsa.europa.eu/en/press/news/170727'),
+    ('Tufts Now – Selena Ahmed (Đại học Tufts) trả lời: trà có mất lợi ích khi bảo quản lâu không – hương thơm, polyphenol giảm dần khi tiếp xúc không khí, ánh sáng, nhiệt, ẩm', 'https://now.tufts.edu/articles/tea-health-benefits-storage-time'),
+]
+# kwcount: bai nay = 55 | bai khac cao nhat = 13 (tra-thu-gian-loai-nao-tot) -> nguong 34
+NEW_RULES39.append(('n39_tra_thao_moc_viet_nam_hay_nhap_khau', ['anh bảo', 'nhập khẩu', 'nhãn phụ', 'xách tay', 'rooibos', 'hoa cúc la mã', 'pyrrolizidine', 'efsa', 'selena ahmed', 'thổ sản'], 34))
+
+# --- nen-mua-tra-thao-moc-o-dau ---
+SRC['n39_nen_mua_tra_thao_moc_o_dau'] = [
+    ('Quốc hội (2023) – Luật Bảo vệ quyền lợi người tiêu dùng số 19/2023/QH15 – quy định về giao dịch từ xa, bán hàng qua mạng', 'https://luatvietnam.vn/thuong-mai/luat-bao-ve-quyen-loi-nguoi-tieu-dung-2023-so-19-2023-qh15-259732-d1.html'),
+    ('Bộ Y tế (qua Cổng TTĐT tỉnh Hà Tĩnh) – Bộ Y tế cảnh báo vấn nạn người nổi tiếng quảng cáo sai sự thật', 'https://hatinh.gov.vn/vi/bai-viet/bo-y-te-canh-bao-van-nan-nguoi-noi-tieng-quang-cao-sai-su-that'),
+    ('FDA (Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ) – Avoiding Products Contaminated with Hidden Ingredients – sản phẩm bán trên mạng chứa thành phần thuốc không khai báo', 'https://www.fda.gov/drugs/medication-health-fraud/avoiding-products-contaminated-hidden-ingredients'),
+    ('Bộ Y tế (2016) – Thông tư 50/2016/TT-BYT quy định giới hạn tối đa dư lượng thuốc bảo vệ thực vật trong thực phẩm', 'https://luatvietnam.vn/y-te/thong-tu-50-2016-tt-byt-bo-y-te-111845-d1.html'),
+    ('VnBusiness – Ngỡ ngàng mua hàng trên Shopee Mall, "official store" cũng dính hàng nhái – gian hàng chính hãng không phải bảo đảm tuyệt đối', 'https://vnbusiness.vn/ngo-ngang-mua-hang-tren-shopee-mall-official-store-cung-dinh-hang-nhai.html'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 9 (mua-tra-ca-gai-leo-o-dau) -> nguong 19
+NEW_RULES39.append(('n39_nen_mua_tra_thao_moc_o_dau', ['chị thanh', 'livestream', 'tiệm thuốc bắc', 'gian hàng chính hãng', 'mall', 'trôi nổi', 'giao dịch từ xa', '19/2023/qh15', 'phòng giáo viên', 'chị tổ trưởng'], 19))
+
+# --- bang-chon-tra-theo-nhu-cau ---
+SRC['n39_bang_chon_tra_theo_nhu_cau'] = [
+    ('FDA (Cục Quản lý Thực phẩm và Dược phẩm Hoa Kỳ) – Spilling the Beans: How Much Caffeine is Too Much? – khoảng 400 mg caffeine/ngày thường không liên quan tác dụng có hại ở người trưởng thành khỏe mạnh, mức nhạy cảm khác nhau', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Mayo Clinic – Caffeine: How much is too much? – caffeine có thể gây khó ngủ, bồn chồn, tim đập nhanh ở người nhạy cảm', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20045678'),
+    ('Memorial Sloan Kettering Cancer Center – Lycium (Goji) – About Herbs (Kỷ tử: tương tác với warfarin, tăng INR)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lycium'),
+]
+# kwcount: bai nay = 30 | bai khac cao nhat = 9 (tra-thao-moc-cho-dan-van-phong) -> nguong 20
+NEW_RULES39.append(('n39_bang_chon_tra_theo_nhu_cau', ['minh thư', 'bảng chọn', 'pantry', 'khẩu vị', 'lưu ý đối tượng', 'bảng tổng hợp', '400 mg', 'tisane', 'bạn muốn', '30 giây'], 20))
+
+# --- actiso-la-gi ---
+SRC['n39_actiso_la_gi'] = [
+    ('Wider B và cộng sự (2013), Cochrane Database of Systematic Reviews – Artichoke leaf extract for treating hypercholesterolaemia – chiết xuất lá atiso cho người tăng cholesterol: ít thử nghiệm, bằng chứng chưa đủ thuyết phục', 'https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003335.pub3/full'),
+    ('Kamel AM và cộng sự (2022) – Therapeutic Potential of Artichoke in the Treatment of Fatty Liver: A Systematic Review and Meta-Analysis – tổng quan các thử nghiệm dùng chế phẩm atiso ở người gan nhiễm mỡ', 'https://pubmed.ncbi.nlm.nih.gov/35763310/'),
+    ('Phân tích gộp (2021) – The effects of Cynara scolymus L. supplementation on liver enzymes: A systematic review and meta-analysis – viên bổ sung atiso và men gan', 'https://pubmed.ncbi.nlm.nih.gov/34383355/'),
+    ('Tổng quan (2015) – Pharmacological Studies of Artichoke Leaf Extract and Their Health Benefits – hoạt tính của chiết xuất lá atiso, chủ yếu nghiên cứu tế bào, động vật', 'https://pubmed.ncbi.nlm.nih.gov/26310198/'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children – đường tự do dưới 10% năng lượng, tốt hơn dưới 5% (khoảng 25 g/ngày)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('DermNet – Artichoke allergy – viêm da tiếp xúc dị ứng do atiso (họ Cúc, sesquiterpene lactone)', 'https://dermnetnz.org/topics/artichoke'),
+]
+# kwcount: bai nay = 102 | bai khac cao nhat = 20 (top-7-loai-tra-hoa-pho-bien-o-viet) -> nguong 61
+NEW_RULES39.append(('n39_actiso_la_gi', ['atiso', 'actiso', 'cynarin', 'đình khang', 'cynara', 'wider', 'kamel', 'cardoon', 'đóng chai', 'đà lạt'], 61))
+
+# --- bo-cong-anh-la-gi ---
+SRC['n39_bo_cong_anh_la_gi'] = [
+    ('NCCIH (Viện Y tế Quốc gia Hoa Kỳ) – Dandelion – chưa có bằng chứng thuyết phục để dùng bồ công anh cho tình trạng sức khỏe nào; có thể gây dị ứng ở người dị ứng họ Cúc', 'https://www.nccih.nih.gov/health/dandelion'),
+    ('Clare BA và cộng sự (2009), Journal of Alternative and Complementary Medicine – The diuretic effect in human subjects of an extract of Taraxacum officinale folium over a single day – thử nghiệm thí điểm nhỏ về tác dụng lợi tiểu của chiết xuất lá', 'https://pubmed.ncbi.nlm.nih.gov/19678785/'),
+    ('Tổng quan (2023), Molecules – Dandelion (Taraxacum Genus): A Review of Chemical Constituents and Pharmacological Effects – thành phần hóa học và hoạt tính, phần lớn nghiên cứu tiền lâm sàng', 'https://pubmed.ncbi.nlm.nih.gov/37446683/'),
+    ('Effects of Taraxacum mongolicum on the bioavailability and disposition of ciprofloxacin in rats – nghiên cứu trên chuột về ảnh hưởng của bồ công anh lên kháng sinh ciprofloxacin (quinolon)', 'https://scilit.com/publications/a34e6a4b50130bb344c137c343d795f5'),
+    ('Mount Sinai Health Library – Dandelion – lưu ý tương tác với thuốc lợi tiểu, lithium, kháng sinh quinolon và người có bệnh túi mật', 'https://mountsinai.org/health-library/herb/dandelion'),
+    ('Đỗ Tất Lợi – Những cây thuốc và vị thuốc Việt Nam – Cây bồ công anh (Lactuca indica)', 'https://vnras.com/cay-bo-cong-anh/'),
+]
+# kwcount: bai nay = 95 | bai khac cao nhat = 12 (hoang-ky-la-gi) -> nguong 54
+NEW_RULES39.append(('n39_bo_cong_anh_la_gi', ['bồ công anh', 'diếp dại', 'taraxacum', 'lactuca', 'dandelion', 'cô liên', 'ciprofloxacin', 'lithium', 'clare', 'nccih'], 54))
+
+# --- anh-lap-trinh-vien-lam-viec-xuyen-mui-gio ---
+SRC['n39_anh_lap_trinh_vien_lam_viec_xuyen_mui_gio'] = [
+    ('Wittmann M, Dinich J, Merrow M, Roenneberg T (2006), Chronobiology International – Social jetlag: misalignment of biological and social time – định nghĩa lệch múi giờ xã hội giữa ngày làm việc và ngày nghỉ', 'https://pubmed.ncbi.nlm.nih.gov/16687322/'),
+    ('Roenneberg T và cộng sự (2012), Current Biology – Social jetlag and obesity – social jetlag phổ biến và liên quan với chỉ số khối cơ thể cao hơn', 'https://pubmed.ncbi.nlm.nih.gov/22578422/'),
+    ('Khalsa SB và cộng sự (2003), The Journal of Physiology – A phase response curve to single bright light pulses in human subjects – ánh sáng buổi tối làm đồng hồ lùi muộn, ánh sáng buổi sáng làm đồng hồ tiến sớm', 'https://pubmed.ncbi.nlm.nih.gov/12717008/'),
+    ('Drake C và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed – caffeine uống 6 giờ trước khi ngủ vẫn làm giấc ngủ ngắn đi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Watson NF và cộng sự (2015), AASM & SRS, Journal of Clinical Sleep Medicine – Recommended amount of sleep for a healthy adult – người trưởng thành nên ngủ từ 7 giờ trở lên mỗi đêm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('Cleveland Clinic – Circadian Rhythm Disorders – rối loạn nhịp sinh học giấc ngủ: triệu chứng, chẩn đoán và khi nào cần đi khám', 'https://my.clevelandclinic.org/health/diseases/12115-circadian-rhythm-disorders'),
+]
+# kwcount: bai nay = 52 | bai khac cao nhat = 10 (ngu-nuong-cuoi-tuan-co-bu-duoc-thieu-ngu) -> nguong 31
+NEW_RULES39.append(('n39_anh_lap_trinh_vien_lam_viec_xuyen_mui_gio', ['khôi', 'social jetlag', 'giấc neo', 'xuyên múi giờ', 'wittmann', 'roenneberg', 'khalsa', 'họp đêm', 'bờ tây', 'xoay vòng giờ họp'], 31))
+
+# --- ba-noi-75-tuoi-va-giac-ngu-trua ---
+SRC['n39_ba_noi_75_tuoi_va_giac_ngu_trua'] = [
+    ('Li J và cộng sự (2017), Journal of the American Geriatrics Society – Afternoon napping and cognition in Chinese older adults (CHARLS) – giấc trưa vừa phải 30–90 phút liên quan nhận thức tốt hơn giấc trưa kéo dài', 'https://pubmed.ncbi.nlm.nih.gov/27995615/'),
+    ('Li P, Leng Y và cộng sự (2022), Alzheimer\'s & Dementia – Daytime napping and Alzheimer\'s dementia – ngủ ngày hơn 1 giờ liên quan nguy cơ Alzheimer cao hơn khoảng 40% (UCSF tóm tắt)', 'https://www.ucsf.edu/news/2022/03/422446/extended-napping-seniors-may-signal-dementia'),
+    ('American Geriatrics Society (2023), Journal of the American Geriatrics Society – AGS Beers Criteria 2023 – người cao tuổi nên tránh benzodiazepine và nhóm Z-drug vì tăng nguy cơ té ngã, suy giảm nhận thức', 'https://pubmed.ncbi.nlm.nih.gov/37139824/'),
+    ('CDC – Older Adult Falls: Facts and Stats – hơn 1 trong 4 người từ 65 tuổi bị ngã mỗi năm; té ngã là nguyên nhân hàng đầu gây chấn thương ở người cao tuổi', 'https://www.cdc.gov/falls/data-research/facts-stats'),
+    ('AASM – Sleep Education: Sleep and growing older – giấc ngủ nông hơn, thức giấc nhiều hơn và đồng hồ sinh học dịch sớm khi về già', 'https://sleepeducation.org/sleep-growing-older/'),
+]
+# kwcount: bai nay = 48 | bai khac cao nhat = 34 (ngu-trua-bao-lau-la-tot) -> nguong 41
+NEW_RULES39.append(('n39_ba_noi_75_tuoi_va_giac_ngu_trua', ['bà nhàn', 'giấc trưa', 'ghế tựa', 'alzheimer', 'charls', 'cửu ngọa', 'ngưỡng cửa', 'đèn cảm biến', 'ngủ ngày', 'beers'], 41))
+
+# --- nguoi-me-co-con-nho-hay-quay-dem ---
+SRC['n39_nguoi_me_co_con_nho_hay_quay_dem'] = [
+    ('Finan PH, Quartana PJ, Smith MT (2015), Sleep – The Effects of Sleep Continuity Disruption on Positive Mood and Sleep Architecture in Healthy Adults – bị đánh thức nhiều lần làm giảm tâm trạng tích cực hơn ngủ muộn nhưng liền mạch', 'https://pubmed.ncbi.nlm.nih.gov/26085289/'),
+    ('NIMH (Viện Sức khỏe Tâm thần Quốc gia Hoa Kỳ) – Perinatal Depression – dấu hiệu trầm cảm chu sinh và khi nào cần tìm hỗ trợ', 'https://www.nimh.nih.gov/health/publications/perinatal-depression'),
+    ('NAMI – Postpartum depression affects 1 in 7 mothers – trầm cảm sau sinh ảnh hưởng khoảng 1 trong 7 người mẹ', 'https://www.nami.org/nami-news/postpartum-depression-affects-1-in-7-mothers-bipolar-rate-strikingly-high-study-finds/'),
+    ('AAP (2022), Pediatrics – Sleep-Related Infant Deaths: Updated 2022 Recommendations – ngủ ngửa, chung phòng không chung giường, tránh ngủ thiếp đi cùng bé trên sofa', 'https://pubmed.ncbi.nlm.nih.gov/35726558/'),
+    ('HealthyChildren.org (AAP) – Fever and Your Baby – trẻ dưới 3 tháng sốt từ 38°C cần liên hệ bác sĩ ngay', 'https://www.healthychildren.org/English/health-issues/conditions/fever/Pages/Fever-and-Your-Baby.aspx'),
+    ('Mayo Clinic – Colic: Symptoms and causes – khóc dạ đề ở trẻ khỏe mạnh: khóc từ 3 giờ/ngày, 3 ngày/tuần, kéo dài 3 tuần trở lên', 'https://www.mayoclinic.org/diseases-conditions/colic/symptoms-causes/syc-20371074'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 15 (tra-ngay-dau-ve-cho-nguoi-dat-vong-tranh) -> nguong 33
+NEW_RULES39.append(('n39_nguoi_me_co_con_nho_hay_quay_dem', ['bé bơ', 'trang', 'cắt vụn', 'finan', 'chia ca', 'khối ngủ', 'baby blues', 'colic', 'sữa vắt sẵn', 'nút bịt tai'], 33))
+
+# --- anh-bao-ve-ca-dem-va-giac-ngu-ban ---
+SRC['n39_anh_bao_ve_ca_dem_va_giac_ngu_ban'] = [
+    ('Pallesen và cộng sự (2021), Frontiers in Psychology – Prevalence of Shift Work Disorder: A Systematic Review and Meta-Analysis – rối loạn giấc ngủ do làm ca không hiếm gặp ở người làm ca', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8021760'),
+    ('AASM – Sleep Education: Shift work – rối loạn giấc ngủ do làm ca: mất ngủ khi cần ngủ, buồn ngủ quá mức khi cần thức', 'https://sleepeducation.org/sleep-disorders/shift-work/'),
+    ('IARC/WHO (2019), IARC Monographs Volume 124 – Hỏi đáp: làm ca đêm được xếp nhóm 2A, có thể gây ung thư ở người', 'https://www.iarc.who.int/wp-content/uploads/2019/07/QA_Monographs_Volume124.pdf'),
+    ('NIOSH/CDC (2015) – NIOSH Training for Nurses on Shift Work and Long Work Hours – chợp mắt trước ca, caffeine có tính toán, an toàn khi lái xe về', 'https://cdc.gov/niosh/publications/hcp/numbered/2015-115.html'),
+    ('Chellappa và cộng sự (2022), PNAS – Daytime eating prevents mood vulnerability in night work – ăn vào ban ngày giúp tâm trạng ổn định hơn khi làm đêm mô phỏng', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9499546/'),
+    ('Lee và cộng sự (2016), PNAS – High risk of near-crash driving events following night-shift work – tăng tình huống suýt va chạm khi lái xe sau ca đêm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4711869'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 8 (lam-ca-dem-ngu-the-nao) -> nguong 18
+NEW_RULES39.append(('n39_anh_bao_ve_ca_dem_va_giac_ngu_ban', ['anh lực', 'bảo vệ ca đêm', 'chòi gác', 'rèm cản sáng', 'chellappa', 'pallesen', 'iarc', 'near-crash', 'camera', 'đang ngủ'], 18))
+
+# --- hai-ban-cung-phong-ky-tuc-xa ---
+SRC['n39_hai_ban_cung_phong_ky_tuc_xa'] = [
+    ('Roenneberg và cộng sự (2004), Current Biology – A marker for the end of adolescence – giờ ngủ lùi muộn ở tuổi thiếu niên, sớm dần trở lại khoảng tuổi 20', 'https://www.nature.com/news/2004/041229/full/news041229-5.html'),
+    ('Hershner & Chervin (2014), Nature and Science of Sleep – Causes and consequences of sleepiness among college students – nguyên nhân và hậu quả buồn ngủ ở sinh viên', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4075951'),
+    ('Lund và cộng sự (2010), Journal of Adolescent Health – Sleep patterns and predictors of disturbed sleep in a large population of college students – phần lớn sinh viên ngủ kém', 'https://pubmed.ncbi.nlm.nih.gov/20113918/'),
+    ('Chang và cộng sự (2015), PNAS – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness – màn hình buổi tối làm lùi nhịp sinh học', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? – khoảng 400 mg caffeine/ngày với người trưởng thành khỏe mạnh', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('University of Wisconsin–Madison Housing – Roommate agreements – mẫu thỏa thuận bạn cùng phòng ký túc xá', 'https://www.housing.wisc.edu/roommate-agreements/'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 22 (tra-thao-moc-va-thuc-pham-chuc-nang) -> nguong 48
+NEW_RULES39.append(('n39_hai_ban_cung_phong_ky_tuc_xa', ['bảo', 'thịnh', 'hợp đồng phòng', 'ký túc xá', 'roenneberg', 'hershner', 'chim sớm', 'cú đêm', 'giường tầng', 'rèm giường'], 48))
+
+# --- thuc-don-3-ngay-ky-kinh ---
+SRC['n39_thuc_don_3_ngay_ky_kinh'] = [
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Consumers – nhu cầu sắt: phụ nữ 19–50 tuổi khoảng 18 mg/ngày, nam 8 mg; mức tối đa 45 mg', 'https://ods.od.nih.gov/factsheets/Iron-Consumer/'),
+    ('Cook JD, Reddy MB (2001), American Journal of Clinical Nutrition – Effect of ascorbic acid intake on nonheme-iron absorption from a complete diet – vitamin C tăng hấp thu sắt không heme, nhưng tác động trên cả khẩu phần nhỏ hơn thí nghiệm từng bữa', 'https://pubmed.ncbi.nlm.nih.gov/11124756/'),
+    ('Hurrell RF, Reddy M, Cook JD (1999), British Journal of Nutrition – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages – trà, cà phê, ca cao và trà thảo mộc uống cùng bữa làm giảm hấp thu sắt', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Bajalan Z, Alimoradi Z, Moafi F (2019), Gynecologic and Obstetric Investigation – Nutrition as a Potential Factor of Primary Dysmenorrhea: A Systematic Review of Observational Studies – thói quen ăn uống liên quan với mức đau bụng kinh (bằng chứng quan sát)', 'https://pubmed.ncbi.nlm.nih.gov/30630172/'),
+    ('Rahbar N và cộng sự (2012), International Journal of Gynecology & Obstetrics – Effect of omega-3 fatty acids on intensity of primary dysmenorrhea – viên omega-3 so với giả dược', 'https://pubmed.ncbi.nlm.nih.gov/22261128/'),
+    ('Pattanittum P và cộng sự (2016), Cochrane – Dietary supplements for dysmenorrhoea – chưa có bằng chứng chất lượng cao cho thực phẩm bổ sung nào', 'https://pubmed.ncbi.nlm.nih.gov/27000311/'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 17 (sat-va-ky-kinh-bo-sung-the-nao-cho) -> nguong 25
+NEW_RULES39.append(('n39_thuc_don_3_ngay_ky_kinh', ['trúc', 'cháo thịt bò', 'sắt heme', 'sắt không heme', 'hurrell', 'cook và reddy', 'bajalan', 'rahbar', 'hạt bí', 'nghêu'], 25))
+
+# --- theo-doi-chu-ky-kinh-nguyet ---
+SRC['n39_theo_doi_chu_ky_kinh_nguyet'] = [
+    ('NICHD (Viện Sức khỏe Trẻ em và Phát triển Con người Quốc gia Hoa Kỳ) – Menstruation and Menstrual Problems – chu kỳ kinh nguyệt bình thường và các rối loạn kinh nguyệt', 'https://www.nichd.nih.gov/health/topics/factsheets/menstruation'),
+    ('Văn phòng Sức khỏe Phụ nữ Hoa Kỳ (womenshealth.gov) – Your menstrual cycle – chu kỳ trung bình 28 ngày, dao động 21–35 ngày ở người trưởng thành, hành kinh 2–7 ngày', 'https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle'),
+    ('ACOG (2015) – Committee Opinion No. 651: Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign – coi chu kỳ kinh nguyệt như một dấu hiệu sinh tồn', 'https://pubmed.ncbi.nlm.nih.gov/26595586/'),
+    ('ACOG – Heavy Menstrual Bleeding – dấu hiệu ra kinh nhiều: thấm băng mỗi giờ, cục máu đông lớn, kinh trên 7 ngày', 'https://www.acog.org/womens-health/faqs/heavy-menstrual-bleeding'),
+    ('Bull JR và cộng sự (2019), npj Digital Medicine – Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles – độ dài chu kỳ và ngày rụng trứng dao động lớn', 'https://pubmed.ncbi.nlm.nih.gov/31482137/'),
+    ('FTC (2021) – Developer of popular women\'s fertility-tracking app settles FTC allegations that it misled consumers about the disclosure of their health data – vụ dàn xếp với ứng dụng Flo về chia sẻ dữ liệu sức khỏe', 'https://www.ftc.gov/news-events/news/press-releases/2021/01/developer-popular-womens-fertility-tracking-app-settles-ftc-allegations-it-misled-consumers-about'),
+]
+# kwcount: bai nay = 28 | bai khac cao nhat = 11 (nu-tiep-vien-hang-khong-va-chu-ky) -> nguong 20
+NEW_RULES39.append(('n39_theo_doi_chu_ky_kinh_nguyet', ['ngọc diệp', 'diệp nói', 'nguyệt tín', 'bảng ghi', 'ftc', 'figo', 'ngày bắt đầu', 'quyền riêng tư', 'bull và cộng sự', 'ghi chép'], 20))
+
+# --- chi-bac-si-tre-va-ca-truc-ngay-dau ---
+SRC['n39_chi_bac_si_tre_va_ca_truc_ngay_dau'] = [
+    ('ACOG (2018), Obstetrics & Gynecology – Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent – phân biệt đau bụng kinh nguyên phát, thứ phát; đau không đáp ứng điều trị thông thường cần nghĩ tới lạc nội mạc tử cung', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('McKenna KA, Fogleman CD (2021), American Family Physician – Dysmenorrhea – cơ chế prostaglandin, dấu hiệu gợi ý đau bụng kinh thứ phát', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+    ('Tổ chức Y tế Thế giới (WHO) – Endometriosis (fact sheet) – lạc nội mạc tử cung gặp ở khoảng 10% phụ nữ trong độ tuổi sinh sản, thường chẩn đoán muộn', 'https://who.int/news-room/fact-sheets/detail/endometriosis'),
+    ('Jo J, Lee SH (2018), Scientific Reports – Heat therapy for primary dysmenorrhea: a systematic review and meta-analysis – liệu pháp nhiệt có thể giảm đau bụng kinh nguyên phát', 'https://www.nature.com/articles/s41598-018-34303-z'),
+    ('Armour M và cộng sự (2019), Cochrane Database of Systematic Reviews – Exercise for dysmenorrhoea – tập luyện có thể giảm cường độ đau bụng kinh, bằng chứng chất lượng thấp', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('Szymczak JE và cộng sự (2015), JAMA Pediatrics – Reasons Why Physicians and Advanced Practice Clinicians Work While Sick – phần lớn nhân viên lâm sàng từng đi làm khi đang ốm', 'https://psnet.ahrq.gov/issue/reasons-why-physicians-and-advanced-practice-clinicians-work-while-sick-mixed-methods'),
+]
+# kwcount: bai nay = 18 | bai khac cao nhat = 6 (lich-ngu-cho-nguoi-lam-ca-ba-ca) -> nguong 12
+NEW_RULES39.append(('n39_chi_bac_si_tre_va_ca_truc_ngay_dau', ['bảo ngọc', 'ca trực 24 giờ', 'szymczak', 'tủ trực', 'phòng trực', 'work while sick', 'nội trú', 'đi buồng', 'thống tắc bất thông', 'đổi ca'], 12))
+
+# --- hai-me-con-va-cuoc-tro-chuyen-ve-ky ---
+SRC['n39_hai_me_con_va_cuoc_tro_chuyen_ve_ky'] = [
+    ('ACOG (2015), Obstetrics & Gynecology – Committee Opinion No. 651: Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign – tuổi có kinh lần đầu, chu kỳ 21–45 ngày ở tuổi vị thành niên, khi nào cần khám', 'https://pubmed.ncbi.nlm.nih.gov/26595586/'),
+    ('Trường Y tế Công cộng Harvard T.H. Chan (2024) – Menstrual periods are arriving earlier for younger generations – tuổi có kinh trung bình giảm từ khoảng 12,5 xuống 11,9 tuổi', 'https://hsph.harvard.edu/news/menstrual-periods-are-arriving-earlier-for-younger-generations-especially-among-racial-minority-and-lower-income-individuals'),
+    ('Healio (2024) – Age at menarche falling with longer time to cycle regularity: Apple Women\'s Health Study – thời gian để chu kỳ đều đặn dài hơn ở thế hệ trẻ', 'https://www.healio.com/news/womens-health-ob-gyn/20240529/age-at-menarche-falling-with-longer-time-to-cycle-regularity-apple-womens-health-study'),
+    ('UNICEF – Talking about periods at home – hướng dẫn cha mẹ nói chuyện với con về kinh nguyệt sớm, bình thường, nhiều lần', 'https://www.unicef.org/parenting/health/talking-about-periods-at-home'),
+    ('ACOG (2018), Obstetrics & Gynecology – Committee Opinion No. 760: Dysmenorrhea and Endometriosis in the Adolescent – đau bụng kinh ở tuổi vị thành niên và khi nào cần khám', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+]
+# kwcount: bai nay = 36 | bai khac cao nhat = 14 (nguoi-me-noi-tro-va-nhung-ngay-khong-ten) -> nguong 25
+NEW_RULES39.append(('n39_hai_me_con_va_cuoc_tro_chuyen_ve_ky', ['minh châu', 'châu tự', 'chị hương', 'tiệm may', 'máy may', 'talking about periods', 'giữ mình', 'dán thử', 'ủy ban số 651', 'hai mẹ con'], 25))
+
+# --- nguoi-cha-ve-huu-va-noi-lo-con-chau ---
+SRC['n39_nguoi_cha_ve_huu_va_noi_lo_con_chau'] = [
+    ('WHO (2025) – Social connection linked to improved health and reduced risk of early death – báo cáo Ủy ban Kết nối xã hội: khoảng 1/6 người bị ảnh hưởng bởi cô đơn, khoảng 871.000 ca tử vong mỗi năm', 'https://www.who.int/news/item/30-06-2025-social-connection-linked-to-improved-heath-and-reduced-risk-of-early-death'),
+    ('WHO – Mental health of older adults (fact sheet) – trầm cảm, lo âu thường gặp ở người cao tuổi và hay bị bỏ sót', 'https://www.who.int/news-room/fact-sheets/detail/mental-health-of-older-adults'),
+    ('Odone A. và cộng sự (2021), Epidemiology and Psychiatric Sciences – Does retirement trigger depressive symptoms? A systematic review and meta-analysis – về hưu không tự động dẫn tới trầm cảm, phụ thuộc hoàn cảnh', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8679838/'),
+    ('Healthcare (2020) – Prevalence of Depression in Retirees: A Meta-Analysis – tỷ lệ trầm cảm ở người đã nghỉ hưu', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7551681/'),
+    ('Jenkinson C.E. và cộng sự (2013), BMC Public Health – Is volunteering a public health intervention? – tình nguyện liên quan ít trầm cảm hơn, hài lòng cuộc sống hơn trong nghiên cứu theo dõi', 'https://www.biomedcentral.com/1471-2458/13/773'),
+    ('Bull F.C. và cộng sự (2020), British Journal of Sports Medicine – Hướng dẫn của WHO về hoạt động thể lực và hành vi tĩnh tại – khuyến nghị cho người từ 65 tuổi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7719906/'),
+]
+# kwcount: bai nay = 32 | bai khac cao nhat = 9 (chi-van-va-nhung-bua-com-khach) -> nguong 21
+NEW_RULES39.append(('n39_nguoi_cha_ve_huu_va_noi_lo_con_chau', ['ông sơn', 'anh tùng', 'bà hạnh', 'khủng hoảng sau nghỉ hưu', 'odone', 'jenkinson', 'tình nguyện', 'bàn cờ', 'kế toán trưởng', 'mất vai trò'], 21))
+
+# --- chi-chu-shop-online-va-don-hang-dem ---
+SRC['n39_chi_chu_shop_online_va_don_hang_dem'] = [
+    ('Barber L.K., Santuzzi A.M. (2015), Journal of Occupational Health Psychology – Please respond ASAP: workplace telepressure and employee recovery – áp lực phải trả lời tin nhắn công việc gắn với ngủ kém, kiệt sức', 'https://pubmed.ncbi.nlm.nih.gov/25365629/'),
+    ('Chang A.M. và cộng sự (2015), PNAS – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness – thiết bị phát sáng buổi tối làm chậm vào giấc, lệch nhịp sinh học', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+    ('Watson N.F. và cộng sự (2015), Sleep – Recommended amount of sleep for a healthy adult (đồng thuận AASM và SRS) – người trưởng thành nên ngủ từ 7 giờ mỗi đêm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4434546/'),
+    ('Albulescu P. và cộng sự (2022), PLOS ONE – "Give me a break!" Phân tích gộp về nghỉ giải lao ngắn (micro-break) – tăng sảng khoái, giảm mệt mỏi', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/'),
+    ('WHO (2019) – Burn-out an "occupational phenomenon": International Classification of Diseases – burnout là hiện tượng nghề nghiệp trong ICD-11', 'https://www.who.int/news-room/detail/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases'),
+    ('Qaseem A. và cộng sự (2016), Annals of Internal Medicine – Management of Chronic Insomnia Disorder in Adults: hướng dẫn của Hội Bác sĩ Hoa Kỳ (ACP) – CBT-I là lựa chọn ban đầu cho mất ngủ mạn tính', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+]
+# kwcount: bai nay = 31 | bai khac cao nhat = 9 (nen-mua-tra-thao-moc-o-dau) -> nguong 20
+NEW_RULES39.append(('n39_chi_chu_shop_online_va_don_hang_dem', ['lê thị nga', 'chủ shop', 'telepressure', 'santuzzi', 'tin nhắn tự động', 'chốt đơn', 'livestream', 'albulescu', 'máy shop', 'đóng cửa shop'], 20))
+
+# --- tho-cham-5-phut-giua-gio-lam ---
+SRC['n39_tho_cham_5_phut_giua_gio_lam'] = [
+    ('Zaccaro A. và cộng sự (2018), Frontiers in Human Neuroscience – How Breath-Control Can Change Your Life: tổng quan hệ thống về thở chậm – tăng HRV, sóng alpha, cảm giác thư giãn', 'https://pubmed.ncbi.nlm.nih.gov/30245619/'),
+    ('Laborde S. và cộng sự (2022), Neuroscience & Biobehavioral Reviews – Effects of voluntary slow breathing on heart rate and heart rate variability: tổng quan hệ thống và phân tích gộp – thở chậm làm tăng HRV', 'https://fis.dshs-koeln.de/de/publications/effects-of-voluntary-slow-breathing-on-heart-rate-and-heart-rate-/'),
+    ('Lehrer P.M., Gevirtz R. (2014), Frontiers in Psychology – Heart rate variability biofeedback: how and why does it work? – tần số cộng hưởng khoảng 6 nhịp thở/phút', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4104929/'),
+    ('Fincham G.W. và cộng sự (2023), Scientific Reports – Effect of breathwork on stress and mental health: phân tích gộp thử nghiệm ngẫu nhiên – giảm căng thẳng tự đánh giá mức nhỏ đến vừa', 'https://www.nature.com/articles/s41598-023-49279-8.pdf'),
+    ('Balban M.Y. và cộng sự (2023), Cell Reports Medicine – Brief structured respiration practices enhance mood and reduce physiological arousal – 5 phút thở mỗi ngày, thở dài theo chu kỳ cải thiện tâm trạng', 'https://pubmed.ncbi.nlm.nih.gov/36630953/'),
+]
+# kwcount: bai nay = 27 | bai khac cao nhat = 8 (am-nhac-va-thu-gian-khoa-hoc-noi-gi) -> nguong 18
+NEW_RULES39.append(('n39_tho_cham_5_phut_giua_gio_lam', ['hoàng thị lan', 'tổng đài', '6 nhịp', 'laborde', 'zaccaro', 'fincham', 'lehrer', 'cộng hưởng', 'tai nghe', 'thở chậm 5 phút'], 18))
+
+RULES[:0] = NEW_RULES39

@@ -7887,3 +7887,229 @@ SRC['n40_di_dao_thien_nhien_giam_stress'] = [
 NEW_RULES40.append(('n40_di_dao_thien_nhien_giam_stress', ['đi dạo giữa thiên nhiên', 'đi dạo', 'hunter', 'bratman', 'vn_aqi', 'nghiền ngẫm', 'anh bảo', 'công viên', 'hàng cây'], 31))
 
 RULES[:0] = NEW_RULES40
+
+# Đêm 41 (23/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES41 = []
+
+# Đề xuất nguồn cho 2 bài nguyên liệu (sản phẩm xau-ho-tim-tam-sen) – URL lấy từ kết quả WebSearch, không mở bằng WebFetch.
+
+# --- cu-binh-voi-la-gi ---
+SRC['n41_cu_binh_voi_la_gi'] = [
+    ('CDC MMWR (1993) – Jin Bu Huan toxicity in children, Colorado: trẻ nhỏ ngộ độc do nuốt nhầm chế phẩm chứa L-tetrahydropalmatine', 'https://pubmed.ncbi.nlm.nih.gov/8350855'),
+    ('CDC MMWR (1993) – Jin Bu Huan toxicity in adults, Los Angeles: độc tính ở người lớn', 'https://pubmed.ncbi.nlm.nih.gov/8232178/'),
+    ('Woolf và cộng sự (1994), Annals of Internal Medicine – Viêm gan cấp liên quan đến chế phẩm thảo dược Jin Bu Huan', 'https://pubmed.ncbi.nlm.nih.gov/7944049/'),
+    ('LiverTox – NIH: mục Jin Bu Huan, tổn thương gan do chế phẩm chứa L-tetrahydropalmatine', 'https://www.ncbi.nlm.nih.gov/books/NBK548147/'),
+    ('Frontiers in Pharmacology (2022) – Tổng quan về hóa học, dược lý, dược động học và độc tính của tetrahydropalmatine', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.890078/full'),
+    ('Journal of Ethnopharmacology (2014) – Dân tộc thực vật học, hóa thực vật và dược lý của Stephania rotunda Lour.', 'https://pubmed.ncbi.nlm.nih.gov/24768769/'),
+]
+# kwcount: bai nay = 107 | bai khac cao nhat = 8 (content/long/dong-trung-ha-thao-la-gi.md) -> nguong 58
+NEW_RULES41.append(('n41_cu_binh_voi_la_gi', ['bình vôi', 'rotundin', 'tetrahydropalmatine', 'l-thp', 'jin bu huan', 'stephania', 'livertox', 'menispermaceae', 'vàng seo dũng'], 58))
+
+# --- tao-nhan-la-gi ---
+SRC['n41_tao_nhan_la_gi'] = [
+    ('Xie và cộng sự (2013), BMC Complementary and Alternative Medicine – Tổng quan hệ thống về Toan táo nhân thang cho mất ngủ nguyên phát', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3554563/'),
+    ('Yang và cộng sự (2023), Integrative Cancer Therapies – Tổng quan hệ thống và phân tích gộp về toan táo nhân và chất lượng giấc ngủ', 'https://journals.sagepub.com/doi/10.1177/15347354231162080'),
+    ('Sleep (2022) – Thử nghiệm ngẫu nhiên mù đôi có đối chứng giả dược về viên nang Táo nhân an thần (Zao Ren An Shen)', 'https://pubmed.ncbi.nlm.nih.gov/34788454/'),
+    ('Phytomedicine (2017) – Ziziphus spinosa seeds for insomnia: tổng quan hóa học và tâm thần dược học của hạt táo chua', 'https://www.researchgate.net/publication/318198835_Ziziphus_spinosa_seeds_for_insomnia_A_review_of_chemistry_and_psychopharmacology'),
+    ('Pharmacognosy Magazine (2023) – Phân biệt toan táo nhân với hạt giả mạo bằng kỹ thuật RAPD', 'https://journals.sagepub.com/doi/full/10.1177/09731296231171216'),
+    ('Nghiên cứu (2025) – Chiết xuất táo nhân giàu jujuboside và jujubogenin trên cá ngựa vằn thiếu ngủ', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12158664/'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 26 (content/long/8-thao-moc-giup-ngu-ngon.md) -> nguong 59
+NEW_RULES41.append(('n41_tao_nhan_la_gi', ['táo nhân', 'ziziphi spinosae', 'jujuboside', 'spinosin', 'suanzaoren', 'var. *spinosa*', 'zao ren an shen', 'minh phương', 'toan táo'], 59))
+
+# --- vien-chi-la-gi ---
+SRC['n41_vien_chi_la_gi'] = [
+    ('Liu M., Wang X., Gao D. (2024), Frontiers in Pharmacology – Tổng quan Polygalae Radix: chất chuyển hóa, hoạt tính dược lý và độc tính', 'https://www.frontiersin.org/articles/10.3389/fphar.2024.1420853/full'),
+    ('Frontiers in Pharmacology (2024) – Các saponin trong Polygala tenuifolia như ứng viên thuốc cho sa sút trí tuệ', 'https://www.frontiersin.org/articles/10.3389/fphar.2024.1431894/full'),
+    ('Wen và cộng sự (2015), BioMed Research International – Tác dụng kích ứng đường tiêu hóa của saponin viễn chí và cơ chế in vitro, in vivo', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4331466/'),
+    ('Lee và cộng sự (2009), Neuroscience Letters – Tác dụng của chiết xuất viễn chí BT-11 lên trí nhớ ở người khỏe mạnh', 'https://pubmed.ncbi.nlm.nih.gov/19429065/'),
+    ('Nghiên cứu (2009) – Chiết xuất BT-11 cải thiện chức năng nhận thức ở người cao tuổi', 'https://pubmed.ncbi.nlm.nih.gov/19699261/'),
+    ('Tổng quan (2024, PMC) – Thực vật học, chất chuyển hóa, dược lý, độc tính và chế biến Polygalae Radix', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11445616/'),
+]
+# kwcount: bai nay = 133 | bai khac cao nhat = 26 (content/long/dinh-lang-la-gi.md) -> nguong 80
+NEW_RULES41.append(('n41_vien_chi_la_gi', ['viễn chí', 'polygala', 'tenuifolia', 'polygalae', 'saponin', 'bt-11', 'onjisaponin', 'yuan zhi', 'kích ứng', 'chị hà'], 80))
+
+# --- ba-tu-nhan-la-gi ---
+SRC['n41_ba_tu_nhan_la_gi'] = [
+    ('Hong Kong Chinese Materia Medica Standards, Tập 8 (CMRO Hồng Kông) – Chuyên luận tiêu chuẩn dược liệu Platycladi Semen (bá tử nhân)', 'https://cmro.gov.hk/hkcmms/vol8/pdf_e/Platycladi_Semen_v8_e.pdf'),
+    ('Đại học Bách khoa Hồng Kông (PolyU) – Cơ sở dữ liệu thảo dược: Chinese arborvitae kernel (bá tử nhân)', 'https://herbaltcm.sn.polyu.edu.hk/herbal/chinese-arborvitae-kernel'),
+    ('Wikipedia – Chi Platycladus (cây trắc bách diệp): phân loại, đặc điểm thực vật', 'https://en.wikipedia.org/wiki/Platycladus'),
+    ('Wikipedia – Thiên vương bổ tâm đan (Tian Wang Bu Xin Dan): thành phần phương cổ có bá tử nhân, viễn chí', 'https://wikipedia.com/wiki/Tian_Wang_Bu_Xin_Dan'),
+    ('Memorial Sloan Kettering Cancer Center – Thông tin thảo dược Tian Wang Bu Xin Dan', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/tian-wang-bu-xin-dan'),
+]
+# kwcount: bai nay = 110 | bai khac cao nhat = 11 (content/long/thao-moc-an-than-trong-y-hoc-phuong-dong.md) -> nguong 61
+NEW_RULES41.append(('n41_ba_tu_nhan_la_gi', ['bá tử nhân', 'trắc bách diệp', 'platycladus', 'platycladi', 'bai zi ren', 'biota', 'nhân hạt', 'ông lộc', 'nhuận tràng', 'dầu béo'], 61))
+
+# --- nguoi-chong-hoc-nau-nuoc-gung-tao-do ---
+SRC['n41_nguoi_chong_hoc_nau_nuoc_gung_tao_do'] = [
+    ('Daily và cộng sự (2015), Pain Medicine – tổng quan hệ thống, phân tích gộp về gừng và đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Ozgoli và cộng sự (2009) – so sánh gừng, axit mefenamic và ibuprofen trên đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/19216660/'),
+    ('Moshfeghinia và cộng sự (2024), Journal of Integrative and Complementary Medicine – phân tích gộp gừng trong đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/38770631/'),
+    ('NCCIH (Viện Y tế Quốc gia Hoa Kỳ) – Gừng: hiệu quả và an toàn', 'https://www.nccih.nih.gov/health/ginger'),
+    ('ACOG Committee Opinion No. 760 – Đau bụng kinh và lạc nội mạc tử cung ở thanh thiếu niên', 'https://pubmed.ncbi.nlm.nih.gov/30461694/'),
+    ('American Family Physician (AAFP, 2021) – Đau bụng kinh: chẩn đoán và xử trí', 'https://www.aafp.org/pubs/afp/issues/2021/0800/p164.html'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 28 (content/long/vo-chong-tre-va-ngay-dau.md) -> nguong 38
+NEW_RULES41.append(('n41_nguoi_chong_hoc_nau_nuoc_gung_tao_do', ['nước gừng táo đỏ', 'nồi nước gừng', 'người chồng', 'tuấn', 'thu hà', 'ozgoli', 'mefenamic', 'yên phong', 'thái bình', 'đỡ việc'], 38))
+
+# --- duong-quy-la-gi ---
+SRC['n41_duong_quy_la_gi'] = [
+    ('Hirata và cộng sự (1997), Fertility and Sterility – thử nghiệm mù đôi có đối chứng giả dược: đương quy và tác dụng giống estrogen ở phụ nữ sau mãn kinh', 'https://pubmed.ncbi.nlm.nih.gov/9418683/'),
+    ('Page và Lawrence (1999), Pharmacotherapy – báo cáo ca bệnh đương quy làm tăng tác dụng của warfarin', 'https://pubmed.ncbi.nlm.nih.gov/10417036'),
+    ('MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ) – Đương quy (dong quai): an toàn, tương tác, chống chỉ định', 'https://medlineplus.gov/druginfo/natural/936.html'),
+    ('Trung tâm Ung thư Memorial Sloan Kettering (MSKCC) – Thông tin thảo dược: đương quy', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/dong-quai'),
+    ('LactMed (NCBI Bookshelf) – Đương quy khi cho con bú', 'https://www.ncbi.nlm.nih.gov/books/NBK501836/'),
+    ('Tổng quan (2016), Journal of Ethnopharmacology – Angelica sinensis ở Trung Quốc: thực vật, dùng truyền thống, hóa học', 'https://pubmed.ncbi.nlm.nih.gov/27211015/'),
+]
+# kwcount: bai nay = 114 | bai khac cao nhat = 19 (content/long/top-duoc-lieu-nui-rung-viet-nam.md) -> nguong 67
+NEW_RULES41.append(('n41_duong_quy_la_gi', ['đương quy', 'angelica sinensis', 'dong quai', 'hirata', 'lawrence', 'ligustilide', 'quy đầu', 'tứ vật thang', 'furocoumarin', 'bà lan'], 67))
+
+# --- top-thao-moc-cho-nhung-ngay-ky-kinh ---
+SRC['n41_top_thao_moc_cho_nhung_ngay_ky_kinh'] = [
+    ('Daily và cộng sự (2015), Pain Medicine – phân tích gộp thử nghiệm ngẫu nhiên về gừng và đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/26177393/'),
+    ('Pattanittum và cộng sự (2016), Cochrane – tổng quan thực phẩm bổ sung cho đau bụng kinh (bằng chứng chất lượng thấp)', 'https://pubmed.ncbi.nlm.nih.gov/27000311/'),
+    ('Jaafarpour và cộng sự (2015), Journal of Clinical and Diagnostic Research – quế, lượng máu kinh và triệu chứng toàn thân ở người đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/26023350/'),
+    ('NCCIH (NIH) – Cinnamon: quế cassia chứa coumarin, lưu ý gan', 'https://nccih.nih.gov/health/cinnamon'),
+    ('Frontiers in Pharmacology (2024) – Leonurine (ích mẫu): tổng quan dược động học, dược lực học và độc tính', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2024.1428406/full'),
+    ('NCCIH (NIH) – Mugwort (ngải cứu): bằng chứng và an toàn', 'https://www.nccih.nih.gov/health/mugwort'),
+]
+# kwcount: bai nay = 34 | bai khac cao nhat = 17 (content/long/doc-hoat-la-gi.md) -> nguong 26
+NEW_RULES41.append(('n41_top_thao_moc_cho_nhung_ngay_ky_kinh', ['hoài an', 'jaafarpour', 'pattanittum', 'zingiber', 'coumarin', 'cinnamomum', 'ziziphus', 'quế cassia', 'mức bằng chứng', 'sóc trăng'], 26))
+
+# --- top-thao-moc-trong-vuon-nha ---
+SRC['n41_top_thao_moc_trong_vuon_nha'] = [
+    ('UF/IFAS Gardening Solutions – Edible Ginger: trồng gừng ở vùng khí hậu ấm, bóng râm một phần', 'https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/ginger/'),
+    ('University of Illinois Extension – Mint: trồng bạc hà, kiểm soát thân ngầm lan mạnh', 'https://extension.illinois.edu/herbs/mint'),
+    ('ASPCA – Lemon Grass: sả có độc với chó, mèo, ngựa', 'https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/lemon-grass'),
+    ('ASPCA – Mint: bạc hà có độc với chó, mèo, ngựa', 'https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/mint'),
+    ('Purdue University – Perilla Mint (Beefsteak Plant): tía tô mọc hoang độc với gia súc', 'https://ag.purdue.edu/department/arge/PACs/sipac/toxic-plants/perilla-mint.html'),
+    ('NCCIH (NIH) – Mugwort (ngải cứu): bằng chứng và an toàn', 'https://www.nccih.nih.gov/health/mugwort'),
+]
+# kwcount: bai nay = 61 | bai khac cao nhat = 17 (content/long/tia-to-la-gi.md) -> nguong 40
+NEW_RULES41.append(('n41_top_thao_moc_trong_vuon_nha', ['thu hà', 'cymbopogon', 'perilla', 'piper sarmentosum', 'polyscias', 'ocimum', 'aspca', 'ban công', 'giâm ngọn', 'mướp'], 40))
+
+# --- tran-bi-la-gi ---
+SRC['n41_tran_bi_la_gi'] = [
+    ('Tổng quan (2024) "Recent Advances in the Health Benefits and Application of Tangerine Peel (Citri Reticulatae Pericarpium): A Review" – tổng hợp hoạt chất và nghiên cứu về vỏ quýt', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11241192/'),
+    ('Shi và cộng sự (2024), Food Science & Nutrition – thành phần hóa học và chất lượng trần bì Tân Hội ở hai thời gian bảo quản (GC–MS, UPLC)', 'https://onlinelibrary.wiley.com/doi/full/10.1002/fsn3.4154'),
+    ('Wang và cộng sự (2018), Evidence-Based Complementary and Alternative Medicine – nấm làm tăng flavonoid trong trần bì (điều kiện thí nghiệm)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6304648/'),
+    ('Đánh giá nguy cơ phơi nhiễm 12 loại độc tố nấm mốc qua trần bì vùng hồ Tam Hiệp, Trung Quốc (2024) – PubMed', 'https://pubmed.ncbi.nlm.nih.gov/38718841'),
+    ('WHO – Fact sheet về độc tố nấm mốc (mycotoxins), aflatoxin bền qua chế biến thực phẩm', 'https://www.who.int/news-room/fact-sheets/detail/mycotoxins'),
+    ('Journal of the Brazilian Chemical Society (2018) – sự hiện diện thuốc bảo vệ thực vật trong trần bì và sản phẩm liên quan', 'https://www.scielo.br/j/jbchs/a/7rkqsHPHRKmnDbg4nxH5H3F/?lang=en'),
+]
+# kwcount: bai nay = 124 | bai khac cao nhat = 15 (content/long/top-tra-cho-nguoi-hay-day-bung.md) -> nguong 70
+NEW_RULES41.append(('n41_tran_bi_la_gi', ['trần bì', 'vỏ quýt', 'hesperidin', 'nobiletin', 'tangeretin', 'chenpi', 'tân hội', 'bà phụng', 'aflatoxin', 'citrus reticulata'], 70))
+
+# --- dau-den-xanh-long-la-gi ---
+SRC['n41_dau_den_xanh_long_la_gi'] = [
+    ('USDA (qua Macronutrients.com) – đậu đen luộc chín: 1 chén 172 g khoảng 227 kcal, 15 g protein', 'https://macronutrients.com/foods/black-beans-macros/'),
+    ('Nghiên cứu (2023) về hàm lượng anthocyanin trong hạt đậu đen Vigna unguiculata và cụm gen MYB tạo màu vỏ – PMC', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10609810/'),
+    ('Tổng quan "A Critical Review on Polyphenols and Health Benefits of Black Soybeans" – anthocyanin vỏ đậu tương đen', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5452185'),
+    ('Tổng quan "Management of Natural and Added Dietary Phosphorus Burden in Kidney Disease" – phốt pho thực vật (phytate) và phụ gia phốt phát ở người bệnh thận', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5797670/'),
+    ('Petry và cộng sự (2010) – polyphenol và acid phytic góp phần làm sinh khả dụng sắt từ đậu thấp ở phụ nữ trẻ (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/20861210/'),
+    ('Choi và cộng sự (2004), New England Journal of Medicine – thực phẩm giàu purin, sữa, đạm và nguy cơ gút ở nam giới', 'https://scholar.google.com/scholar_lookup?doi=10.1056/NEJMoa035700&pmid=15014182'),
+]
+# kwcount: bai nay = 152 | bai khac cao nhat = 41 (content/long/dau-do-la-gi.md) -> nguong 97
+NEW_RULES41.append(('n41_dau_den_xanh_long_la_gi', ['đậu đen', 'xanh lòng', 'nước đậu', 'anh lực', 'chị thủy', 'vigna', 'đậu tương đen', 'anthocyanin', 'rang đậu', 'phytate'], 97))
+
+# --- dau-do-la-gi ---
+SRC['n41_dau_do_la_gi'] = [
+    ('USDA – Thành phần dinh dưỡng đậu adzuki luộc chín không muối (bảng dữ liệu USDA trình bày tại thư viện sức khỏe University Hospitals)', 'https://www.uhhospitals.org/health-information/health-and-wellness-library/article/nutritionfacts-v1/beans-adzuki-mature-seeds-cooked-boiled-without-salt-1-cup'),
+    ('FDA (Bad Bug Book) – Phytohaemagglutinin trong đậu thận đỏ: ngộ độc do đậu nấu chưa chín và cách ngâm, luộc sôi kỹ', 'https://webarchive.library.unt.edu/eot2008/20090512012540/http:/vm.cfsan.fda.gov/~mow/chap43.html'),
+    ('Molecules (2022) – Tổng quan thành phần dinh dưỡng, hoạt tính và chế biến đậu adzuki (Vigna angularis)', 'https://mdpi.com/1420-3049/27/18/6079'),
+    ('Choi HK và cộng sự (2004), New England Journal of Medicine – Thực phẩm giàu purin, sữa, đạm và nguy cơ gout ở nam giới', 'https://pubmed.ncbi.nlm.nih.gov/15014182/'),
+    ('National Kidney Foundation – Các loại đậu trong chế độ ăn của người bệnh thận: kali, phốt pho', 'https://www.kidney.org/kidney-topics/beans'),
+    ('Cleveland Clinic – Đậu và chứng đầy hơi: oligosaccharide và cách giảm khó chịu', 'https://health.clevelandclinic.org/the-musical-fruit-what-you-should-know-about-beans-and-gas/'),
+]
+# kwcount: bai nay = 132 | bai khac cao nhat = 6 (content/long/pha-binh-tra-la-oi-cho-ca-nha.md) -> nguong 70
+NEW_RULES41.append(('n41_dau_do_la_gi', ['đậu đỏ', 'adzuki', 'xích tiểu đậu', 'vigna angularis', 'đậu thận', 'phytohaemagglutinin', 'đậu đỏ rang', 'lợi thủy', 'kidney bean', 'chị hân'], 70))
+
+# --- y-di-la-gi ---
+SRC['n41_y_di_la_gi'] = [
+    ('Frontiers in Nutrition (2022) – "Adlay, an ancient functional plant with nutritional quality, improves human health": tổng quan dinh dưỡng hạt ý dĩ', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9815450/'),
+    ('Molecules (2022) – Cơ chế tác động của các hoạt chất trong ý dĩ (adlay), tổng quan nghiên cứu', 'https://www.mdpi.com/1420-3049/27/15/4808'),
+    ('WebMD – Job\'s tears (ý dĩ): công dụng, an toàn và lưu ý khi mang thai', 'https://www.webmd.com/vitamins/ai/ingredientmono-1164/jobs-tears'),
+    ('Thompson T và cộng sự (2010), Journal of the American Dietetic Association – Nhiễm gluten trong ngũ cốc, hạt và bột tự nhiên không gluten', 'https://pubmed.ncbi.nlm.nih.gov/20497786/'),
+    ('Nghiên cứu trên động vật – Polysaccharide từ hạt ý dĩ, đường huyết và hệ vi sinh đường ruột', 'https://pubmed.ncbi.nlm.nih.gov/31276140/'),
+]
+# kwcount: bai nay = 133 | bai khac cao nhat = 11 (content/long/chi-truong-phong-nhan-su-va-mua-tuyen-dung.md) -> nguong 73
+NEW_RULES41.append(('n41_y_di_la_gi', ['ý dĩ', 'bo bo', 'coix', 'lacryma-jobi', 'adlay', "job's tears", 'yulmu', 'kiện tỳ', 'cườm thảo', 'chị thư'], 73))
+
+# Đề xuất nguồn cho 3 bài viết lại – sản phẩm duong-tam-an (agent A7, 23/12/2026)
+# URL lấy từ kết quả WebSearch (không mở bằng WebFetch).
+
+# --- nhat-ky-cam-xuc ---
+SRC['n41_nhat_ky_cam_xuc'] = [
+    ('Pennebaker & Beall (1986), Journal of Abnormal Psychology – Đối diện sự kiện sang chấn: viết về sự việc và cảm xúc', 'https://pubmed.ncbi.nlm.nih.gov/3745650/'),
+    ('Baikie & Wilhelm (2005), Advances in Psychiatric Treatment – Lợi ích của viết biểu đạt với sức khỏe cảm xúc, thể chất', 'https://www.cambridge.org/core/product/ED2976A61F5DE56B46F07A1CE9EA9F9F/core-reader'),
+    ('Frattaroli (2006), Psychological Bulletin – Phân tích gộp về bộc lộ thực nghiệm và các yếu tố điều tiết', 'https://pubmed.ncbi.nlm.nih.gov/17073523/'),
+    ('Reinhold và cộng sự (2018), Clinical Psychology: Science and Practice – Phân tích gộp viết biểu đạt và triệu chứng trầm cảm', 'https://paul-buerkner.github.io/publications/pdf/2018__Reinhold_et_al__Clinical_Psychology_Science_and_Practice.pdf'),
+    ('Lieberman và cộng sự (2007), Psychological Science – Gọi tên cảm xúc làm giảm hoạt động hạch hạnh nhân', 'https://pubmed.ncbi.nlm.nih.gov/17576282/'),
+    ('Tổ chức Y tế Thế giới (WHO) – Thông tin về trầm cảm', 'https://www.who.int/news-room/fact-sheets/detail/depression'),
+]
+# kwcount: bai nay = 37 | bai khac cao nhat = 5 (content/long/tam-trang-thay-doi-ky-kinh.md) -> nguong 22
+NEW_RULES41.append(('n41_nhat_ky_cam_xuc', ['pennebaker', 'viết biểu đạt', 'expressive writing', 'nhật ký cảm xúc', 'gọi tên cảm xúc', 'thu trang', 'frattaroli', 'smyth', 'lieberman', 'flip-out'], 22))
+
+# --- top-tra-thao-moc-cho-dan-van-phong ---
+SRC['n41_top_tra_thao_moc_cho_dan_van_phong'] = [
+    ('Mayo Clinic – Lượng caffeine trong cà phê, trà, nước ngọt', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA Hoa Kỳ – Bao nhiêu caffeine là quá nhiều (mức 400 mg/ngày)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake và cộng sự (2013), Journal of Clinical Sleep Medicine – Caffeine uống trước giờ ngủ 0, 3, 6 giờ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Serban và cộng sự (2015), Journal of Hypertension – Phân tích gộp trà Hibiscus sabdariffa và huyết áp', 'https://pubmed.ncbi.nlm.nih.gov/25875025/'),
+    ('NCCIH (NIH) – Hoa cúc chamomile: hiệu quả và an toàn, dị ứng họ Cúc', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('Viện Hàn lâm Nhãn khoa Hoa Kỳ (AAO) – Mẹo giảm mỏi mắt khi làm việc với màn hình (quy tắc 20-20-20)', 'https://aao.org/newsroom/news-releases/detail/protect-your-eyes-in-home-office'),
+]
+# kwcount: bai nay = 46 | bai khac cao nhat = 27 (content/long/top-7-loai-tra-hoa-pho-bien-o-viet.md) -> nguong 37
+NEW_RULES41.append(('n41_top_tra_thao_moc_cho_dan_van_phong', ['rooibos', 'atiso đỏ', 'hibiscus', 'aspalathus', 'bụp giấm', '20-20-20', 'đức long', 'mentha', 'tía tô đất', 'dân văn phòng'], 30))
+
+# --- top-tra-cho-nguoi-hay-cang-thang ---
+SRC['n41_top_tra_cho_nguoi_hay_cang_thang'] = [
+    ('Tổ chức Y tế Thế giới (WHO) – Hỏi đáp: căng thẳng (stress) là gì', 'https://www.who.int/news-room/questions-and-answers/item/stress'),
+    ('Mao và cộng sự (2016), Phytomedicine – Thử nghiệm dài hạn chiết xuất chamomile ở người rối loạn lo âu lan tỏa', 'https://pubmed.ncbi.nlm.nih.gov/27912875/'),
+    ('Akhondzadeh và cộng sự (2001), Journal of Clinical Pharmacy and Therapeutics – Thử nghiệm thí điểm Passiflora incarnata và lo âu lan tỏa', 'https://pubmed.ncbi.nlm.nih.gov/11679026/'),
+    ('Kennedy và cộng sự (2004), Psychosomatic Medicine – Chiết xuất tía tô đất (Melissa officinalis) và stress gây ra trong phòng thí nghiệm', 'https://pubmed.ncbi.nlm.nih.gov/15272110/'),
+    ('Hidese và cộng sự (2019), Nutrients – L-theanine và các triệu chứng liên quan căng thẳng ở người khỏe mạnh', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6836118'),
+    ('Tổng quan Plumula Nelumbinis (tâm sen) – Công dụng truyền thống, thành phần, dược lý và an toàn', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+]
+# kwcount: bai nay = 25 | bai khac cao nhat = 7 (content/long/dinh-lang-va-tri-nho-bang-chung-hien-co.md) -> nguong 17
+NEW_RULES41.append(('n41_top_tra_cho_nguoi_hay_cang_thang', ['hồng nhung', 'lavandula', 'akhondzadeh', 'melissa officinalis', 'plumula', 'polyscias', 'người hay căng thẳng', 'bazrafshan', 'biên hòa', 'khoảng dừng'], 17))
+
+# Đề xuất nguồn cho 3 bài mới (A8) – URL lấy từ kết quả WebSearch, chưa mở bằng WebFetch.
+
+# --- mat-nhan-la-gi ---
+SRC['n41_mat_nhan_la_gi'] = [
+    ('Leisegang K. và cs. (2022), Medicina – Phân tích gộp thử nghiệm lâm sàng: chiết xuất Eurycoma longifolia và testosterone toàn phần ở nam giới', 'https://pubmed.ncbi.nlm.nih.gov/36013514/'),
+    ('Tổng quan hệ thống các nghiên cứu lâm sàng về Eurycoma longifolia và sức khỏe nam giới, Chinese Journal of Natural Medicines', 'https://www.pubmed.gov/28259255/'),
+    ('Ang và cs. (2006), Food and Chemical Toxicology – Nhiễm thủy ngân trong chế phẩm tongkat ali hitam tại Malaysia', 'https://pubmed.ncbi.nlm.nih.gov/16567029/'),
+    ('HSA Singapore – Cảnh báo viên nang "XP Tongkat Ali Supreme" chứa chất dược mạnh không khai báo', 'https://www.hsa.gov.sg/announcements/hsa-warns-against-consuming-xp-tongkat-ali-supreme-capsules-found-to-contain-undeclared-potent-substance/'),
+    ('Cureus (2024) – Báo cáo ca tổn thương gan nghi do tongkat ali', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11032125/'),
+    ('Nghiên cứu tương tác: chiết xuất nước Eurycoma longifolia làm thay đổi sinh khả dụng của propranolol', 'https://pubmed.ncbi.nlm.nih.gov/21054461/'),
+]
+# kwcount: bai nay = 103 | bai khac cao nhat = 13 (content/long/nguoi-me-noi-tro-va-nhung-ngay-khong-ten.md) -> nguong 59
+NEW_RULES41.append(('n41_mat_nhan_la_gi', ['mật nhân', 'eurycoma', 'tongkat', 'eurycomanone', 'quassinoid', 'bá bệnh', 'anh tuấn', 'hũ viên', 'propranolol', 'thủy ngân'], 59))
+
+# --- co-man-trau-la-gi ---
+SRC['n41_co_man_trau_la_gi'] = [
+    ('Ettebong E.O., Ubulom P.M.E., Obot D. (2020), Journal of Medicinal Plants Studies – Tổng quan hệ thống về Eleusine indica: từ dân gian đến hoạt tính dược lý', 'https://plantsjournal.com/archives/?ArticleId=1175&issue=4&part=D&vol=8&year=2020'),
+    ('Environmental Health and Preventive Medicine – Eleusine indica có hoạt tính chống oxy hóa, hạn chế tổn thương gan do CCl4 ở chuột (nghiên cứu động vật)', 'https://link.springer.com/article/10.1007/s12199-011-0255-5'),
+    ('Báo cáo đầu tiên về cỏ mần trầu (Eleusine indica) kháng glyphosate tại Malaysia (FAO AGRIS)', 'https://agris.fao.org/search/en/records/65df67bd0f3e94b9e5d83e1d'),
+    ('Weed Science (2021) – Xác định quần thể cỏ mần trầu kháng paraquat tại Alabama, Mỹ', 'https://www.cambridge.org/core/journals/weed-science/article/abs/identification-of-a-paraquatresistant-goosegrass-eleusine-indica-population-from-a-central-alabama-vegetable-production-field/51E4DF26DDC13A4B329DDEEE93A09D2C'),
+    ('AHRI, Đại học Tây Úc – Quần thể Eleusine indica kháng đồng thời glufosinate, glyphosate, paraquat và thuốc ức chế ACCase', 'https://www.ahri.uwa.edu.au/publication/multiple-resistance-across-glufosinate-glyphosate-paraquat-and-accase-inhibiting-herbicides-in-an-eleusine-indica-population/'),
+    ('Ảnh hưởng của khoảng cách tới đường giao thông lên kim loại nặng trong đất và cây ven đường, Nam California (FAO AGRIS)', 'https://agris.fao.org/search/en/records/65dfa7360f3e94b9e5daeca2'),
+]
+# kwcount: bai nay = 102 | bai khac cao nhat = 10 (content/long/hy-thiem-la-gi.md) -> nguong 57
+NEW_RULES41.append(('n41_co_man_trau_la_gi', ['mần trầu', 'eleusine', 'glyphosate', 'paraquat', 'bà hạnh', 'nước sâm', 'kháng thuốc diệt cỏ', 'bờ mương', 'thuốc diệt cỏ', 'ven đường'], 57))
+
+# --- sai-dat-la-gi ---
+SRC['n41_sai_dat_la_gi'] = [
+    ('World Flora Online – Danh pháp Sphagneticola calendulacea (L.) Pruski (đồng danh Wedelia chinensis)', 'https://list.worldfloraonline.org/wfo-0000007967'),
+    ('IUCN – Cơ sở dữ liệu loài xâm lấn toàn cầu (GISD): Sphagneticola trilobata (sài đất ba thùy)', 'https://iucngisd.org/gisd/species.php?sc=44'),
+    ('Báo Mới – Cây sài đất làm thuốc có phải loại mọc đầy công viên, vỉa hè?', 'https://baomoi.com/cay-sai-dat-lam-thuoc-co-phai-loai-moc-day-cong-vien-via-he-c55649224.epi'),
+    ('Nghiên cứu tại Đài Loan – Chiết xuất Wedelia chinensis giảm hoạt tính thụ thể androgen và khối u tuyến tiền liệt ở chuột thiếu miễn dịch (nghiên cứu động vật)', 'https://www.pubmed.gov/19690196/'),
+    ('DermNet – Dị ứng cây họ Cúc (Compositae allergy)', 'https://dermnetnz.org/compositae-allergy'),
+    ('Dị ứng tiếp xúc với cây họ Cúc ở bệnh nhân viêm da cơ địa (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/15503788/'),
+]
+# kwcount: bai nay = 107 | bai khac cao nhat = 17 (content/long/cuc-vang-va-cuc-la-ma-khac-nhau.md) -> nguong 63
+NEW_RULES41.append(('n41_sai_dat_la_gi', ['sài đất', 'sphagneticola', 'wedelia', 'ba thùy', 'rôm sảy', 'wedelolactone', 'chị trang', 'cúc xuyến chi', 'bé bin', 'họ cúc'], 63))
+
+RULES[:0] = NEW_RULES41

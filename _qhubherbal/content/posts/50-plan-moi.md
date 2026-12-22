@@ -4965,3 +4965,159 @@ products: la-oi-mix-la-sen
 Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo.
 
 [[buy:la-oi-mix-la-sen]]
+
++++
+slug: cu-binh-voi-la-gi
+title: Củ bình vôi là gì? Rotundin và vì sao không nên tự dùng lâu dài
+desc: Củ bình vôi là gì, hoạt chất rotundin, kinh nghiệm dân gian, các báo cáo ngộ độc và tổn thương gan, vì sao không nên tự sắc uống lâu dài và khi nào cần hỏi bác sĩ.
+cat: thao-moc
+date: 2026-12-23
+products: xau-ho-tim-tam-sen
++++
+Củ bình vôi là gì? Rotundin và vì sao không nên tự dùng lâu dài.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: nguoi-chong-hoc-nau-nuoc-gung-tao-do
+title: Người chồng học nấu nước gừng táo đỏ
+desc: Câu chuyện người chồng học nấu nước gừng táo đỏ cho vợ những ngày kinh nguyệt: cách nấu, lượng gừng hợp lý, ai cần thận trọng và dấu hiệu đau bụng kinh cần đi khám.
+cat: cau-chuyen
+date: 2026-12-23
+products: ngay-dau-ve
++++
+Người chồng học nấu nước gừng táo đỏ.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tao-nhan-la-gi
+title: Táo nhân là gì? Hạt táo chua trong thảo mộc an thần
+desc: Táo nhân là gì: hạt táo chua Ziziphus jujuba var. spinosa, công năng theo quan niệm phương Đông, nghiên cứu về giấc ngủ còn hạn chế, cách dùng dân gian và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-23
+products: xau-ho-tim-tam-sen
++++
+Táo nhân là gì? Hạt táo chua trong thảo mộc an thần.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: vien-chi-la-gi
+title: Viễn chí là gì? Vị thảo mộc an thần và lưu ý khi dùng
+desc: Viễn chí là gì: rễ Polygala tenuifolia, tính vị theo quan niệm phương Đông, saponin và nghiên cứu về trí nhớ, kích ứng dạ dày, ai không nên dùng và khi nào cần đi khám.
+cat: thao-moc
+date: 2026-12-23
+products: xau-ho-tim-tam-sen
++++
+Viễn chí là gì? Vị thảo mộc an thần và lưu ý khi dùng.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: ba-tu-nhan-la-gi
+title: Bá tử nhân là gì? Hạt trắc bách diệp trong thảo mộc phương Đông
+desc: Bá tử nhân là gì: nhân hạt trắc bách diệp, tính vị theo quan niệm phương Đông, cách dùng dân gian, bằng chứng khoa học còn hạn chế và lưu ý với người hay đi ngoài phân lỏng.
+cat: thao-moc
+date: 2026-12-23
+products: xau-ho-tim-tam-sen
++++
+Bá tử nhân là gì? Hạt trắc bách diệp trong thảo mộc phương Đông.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: duong-quy-la-gi
+title: Đương quy là gì? Vị thảo mộc của phụ nữ và những ai phải tránh
+desc: Đương quy là gì: rễ Angelica sinensis, vị bổ huyết theo quan niệm phương Đông, khoa học nói gì, tương tác với warfarin, ai phải tránh như bà bầu, người ra kinh nhiều.
+cat: thao-moc
+date: 2026-12-23
+products: ngay-dau-ve
++++
+Đương quy là gì? Vị thảo mộc của phụ nữ và những ai phải tránh.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tran-bi-la-gi
+title: Trần bì là gì? Vỏ quýt lâu năm trong căn bếp tiêu thực
+desc: Trần bì là gì: vỏ quýt phơi khô để lâu năm, tính vị theo quan niệm phương Đông, hesperidin và tinh dầu, cách làm, cách dùng trong bếp và lưu ý với người dạ dày yếu.
+cat: thao-moc
+date: 2026-12-23
+products: la-oi-mix-la-sen
++++
+Trần bì là gì? Vỏ quýt lâu năm trong căn bếp tiêu thực.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: dau-den-xanh-long-la-gi
+title: Đậu đen xanh lòng là gì? Nước đậu đen rang uống thế nào cho đúng
+desc: Đậu đen xanh lòng là gì, khác đậu đen thường ra sao, dinh dưỡng, cách rang và nấu nước đậu đen, uống bao nhiêu là hợp lý, ai cần thận trọng như người bệnh thận.
+cat: thao-moc
+date: 2026-12-23
+products: la-oi-mix-la-sen
++++
+Đậu đen xanh lòng là gì? Nước đậu đen rang uống thế nào cho đúng.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: mat-nhan-la-gi
+title: Mật nhân là gì? Cây "bá bệnh" vị đắng và giới hạn của bằng chứng
+desc: Mật nhân (bá bệnh, Eurycoma longifolia) là gì, các nghiên cứu ở người còn nhỏ, rủi ro sản phẩm pha trộn, kim loại nặng, ảnh hưởng gan và ai không nên dùng.
+cat: thao-moc
+date: 2026-12-23
+products: ca-gai-diep-ha-chau
++++
+Mật nhân là gì? Cây "bá bệnh" vị đắng và giới hạn của bằng chứng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: co-man-trau-la-gi
+title: Cỏ mần trầu là gì? Loài cỏ ven đường trong nước mát dân gian
+desc: Cỏ mần trầu (Eleusine indica) là gì, cách nhận biết, kinh nghiệm dân gian nấu nước mát, nghiên cứu còn sơ bộ, nguy cơ tồn dư thuốc diệt cỏ và ai nên thận trọng.
+cat: thao-moc
+date: 2026-12-23
+products: ca-gai-diep-ha-chau
++++
+Cỏ mần trầu là gì? Loài cỏ ven đường trong nước mát dân gian.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: dau-do-la-gi
+title: Đậu đỏ là gì? Nước đậu đỏ rang và chuyện "lợi thủy"
+desc: Đậu đỏ là gì, phân biệt đậu đỏ nhỏ và đậu đỏ to, dinh dưỡng, nước đậu đỏ rang và quan niệm lợi thủy, uống thế nào hợp lý, người bệnh thận cần lưu ý gì.
+cat: thao-moc
+date: 2026-12-23
+products: la-oi-mix-la-sen
++++
+Đậu đỏ là gì? Nước đậu đỏ rang và chuyện "lợi thủy".
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: sai-dat-la-gi
+title: Sài đất là gì? Cây hoa vàng thanh nhiệt và cách dùng
+desc: Sài đất là gì, cách nhận biết và phân biệt với cúc xuyến chi, công năng theo quan niệm phương Đông, cách dùng dân gian, nghiên cứu còn hạn chế và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-23
+products: ca-gai-diep-ha-chau
++++
+Sài đất là gì? Cây hoa vàng thanh nhiệt và cách dùng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: y-di-la-gi
+title: Ý dĩ là gì? Hạt bo bo trong món ăn kiện tỳ
+desc: Ý dĩ (hạt bo bo, Coix lacryma-jobi) là gì, dinh dưỡng, công năng theo quan niệm phương Đông, cách nấu chè, cháo, nước ý dĩ rang và lưu ý với phụ nữ mang thai.
+cat: thao-moc
+date: 2026-12-23
+products: la-oi-mix-la-sen
++++
+Ý dĩ là gì? Hạt bo bo trong món ăn kiện tỳ.
+
+[[buy:la-oi-mix-la-sen]]

@@ -161,7 +161,7 @@ Cần nói rõ ngay: **Trà Cà Gai – Diệp Hạ Châu không có tác dụng
 
 Trà gồm cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt, phối theo nguyên tắc Quân – Thần – Tá – Sứ. Nước trà vàng nâu, vị đắng nhẹ, hậu ngọt dịu từ cỏ ngọt; công thức không có lá chè nên không chứa caffeine và không thêm đường. Pha một túi 3 g với khoảng 200 ml nước vừa sôi, ủ 5–7 phút; muốn uống mát thì để nguội rồi cất ngăn mát, dùng trong ngày.
 
-Mỗi hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Mỗi hộp 30 túi lọc, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng có thể chọn vị khác); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

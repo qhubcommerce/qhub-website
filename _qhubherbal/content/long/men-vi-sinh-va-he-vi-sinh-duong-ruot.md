@@ -143,7 +143,7 @@ Vì bài này nói nhiều về đường ruột, cần nói thẳng: **Trà Lá
 
 Trà Lá Ổi Mix Lá Sen là thực phẩm thông thường, không thay cho men vi sinh khi bạn được bác sĩ khuyên dùng, và không thay cho việc đi khám khi có những dấu hiệu cảnh báo ở trên.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Mỗi hộp 30 túi lọc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Mỗi hộp 30 túi lọc. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

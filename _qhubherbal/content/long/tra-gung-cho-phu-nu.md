@@ -138,7 +138,7 @@ Theo quan niệm phương Đông, gừng và ngải cứu là các vị tính �
 
 Về hương vị, nước trà có mùi gừng ấm nhẹ, quyện vị ngọt dịu của táo đỏ và cam thảo, không cay gắt. Trà không thêm đường, không có lá chè nên không chứa caffeine. Pha 1 túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống khi còn ấm – một nghi thức nhỏ để chậm lại trong những ngày ấy.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng cùng mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng cùng mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ngay-dau-ve]]
 

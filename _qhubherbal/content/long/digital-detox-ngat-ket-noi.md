@@ -156,7 +156,7 @@ Một trong những cách dễ nhất để giữ "giờ không màn hình" là 
 
 Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; có thể pha lần hai.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Khi đặt tại website, bạn được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; ở đâu cũng được chọn hộp tặng khác vị. Đặt tại website được miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, ưu đãi tặng hộp khác nhau theo kênh. Khi đặt tại website, bạn được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; ở đâu cũng được chọn hộp tặng khác vị. Đặt tại website được miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

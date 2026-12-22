@@ -168,7 +168,7 @@ Chăm môi bắt đầu từ son dưỡng và thói quen, nhưng uống đủ n�
 
 Trà Dưỡng Nhan của QHUB HERBAL là thức uống hương hoa gồm 9 vị theo nhãn: hoa hồng, kỷ tử, táo đỏ, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), hoa nhài, tía tô, lá sen, hoa cúc và cỏ ngọt; **không thêm đường, không caffeine**, hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 39/ANH KHOI/2026. Cần nói rõ: **Trà Dưỡng Nhan không làm môi hết khô, không làm đẹp da hay trắng da** – môi nứt cần son dưỡng, che chắn và bỏ thói quen liếm môi như hướng dẫn ở trên. Nếu bạn tò mò liệu uống nước có liên quan đến làn da hay không, bài [uống đủ nước có làm da đẹp hơn không](/kien-thuc/uong-du-nuoc-co-lam-da-dep-hon-khong/) phân tích bằng chứng khá thẳng thắn.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

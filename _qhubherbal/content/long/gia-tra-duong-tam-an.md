@@ -1,7 +1,7 @@
 +++
 title: Giá Trà Dưỡng Tâm An bao nhiêu? Mua ở đâu?
 desc: Giá Trà Dưỡng Tâm An 99.000đ/hộp 30 túi (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi ngày, cách nhận biết chính hãng, giao hàng, đổi trả, bảo quản.
-- Trà Dưỡng Tâm An giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
+- Trà Dưỡng Tâm An giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
 - Mua Trà Dưỡng Tâm An trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
 - Làm sao biết Trà Dưỡng Tâm An là hàng chính hãng? :: Đọc nhãn: tổ chức chịu trách nhiệm là CÔNG TY TNHH QHUB COMMERCE, thành phần đủ 4 vị lạc tiên, tâm sen, đinh lăng, hoa cúc; quy cách 30 túi × 3 g; số tự công bố 36/ANH KHOI/2026; mã vạch 8936244311577; số lô, ngày sản xuất, hạn sử dụng in rõ ở đáy hộp. Mua qua website hoặc gian hàng mà website dẫn tới.
 - Trà Dưỡng Tâm An có caffeine, có đường không? :: Không. Công thức chỉ gồm lạc tiên, tâm sen, đinh lăng và hoa cúc, không có lá chè, cà phê hay nguyên liệu chứa caffeine, và không thêm đường. Vị thanh, hậu đắng nhẹ của tâm sen.
@@ -13,7 +13,7 @@ Nhưng Oanh từng "dính" một lần: mua hũ kem dưỡng qua một buổi ph
 
 ## Giá Trà Dưỡng Tâm An bao nhiêu?
 
-**Trà Dưỡng Tâm An của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
+**Trà Dưỡng Tâm An của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
 
 | Thông tin | Chi tiết |
 |---|---|
@@ -21,7 +21,7 @@ Nhưng Oanh từng "dính" một lần: mua hũ kem dưỡng qua một buổi ph
 | Thành phần đúng nhãn | Lạc tiên, tâm sen, đinh lăng, hoa cúc (hoa cúc vàng) |
 | Đường, caffeine | Không thêm đường, không caffeine |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Giá bán | 99.000đ/hộp |
 | Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
 | Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
@@ -160,7 +160,7 @@ Một tách trà buổi chiều là một thói quen dễ chịu, không phải 
 
 ## Trà Dưỡng Tâm An: tóm tắt trước khi đặt
 
-[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 36/ANH KHOI/2026, mã vạch 8936244311577), gồm lạc tiên, tâm sen, đinh lăng và hoa cúc vàng, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Đặt qua form trên website hoặc Zalo 0941 255 055.
+[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 36/ANH KHOI/2026, mã vạch 8936244311577), gồm lạc tiên, tâm sen, đinh lăng và hoa cúc vàng, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD. Đặt qua form trên website hoặc Zalo 0941 255 055.
 
 Đây là một thức uống hương hoa cúc thanh nhẹ cho khoảng lặng giữa ngày, một nghi thức năm phút cho riêng mình.
 

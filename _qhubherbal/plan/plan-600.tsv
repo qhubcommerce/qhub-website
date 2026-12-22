@@ -672,27 +672,27 @@ night	product	kind	cat	slug	title	status
 38	xau-ho-tim-tam-sen	moi	cau-chuyen	hai-ban-cung-phong-ky-tuc-xa	Hai bạn cùng phòng ký túc xá	done 2026-12-20
 38	ngay-dau-ve	viet-lai	cam-nang	theo-doi-chu-ky-kinh-nguyet	Theo dõi chu kỳ kinh nguyệt: vì sao nên làm và cách làm đơn giản	done 2026-12-20
 38	ngay-dau-ve	moi	cau-chuyen	hai-me-con-va-cuoc-tro-chuyen-ve-ky	Hai mẹ con và cuộc trò chuyện về kỳ kinh đầu tiên	done 2026-12-20
-38	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-mua-tiec-tet	Top 5 loại trà nên có trên bàn tiếp khách ngày Tết	todo
-38	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-nguoi-hay-day-bung	Top 6 loại trà cho người hay đầy bụng, khó tiêu	todo
-38	xau-ho-tim-tam-sen	moi	cau-chuyen	thay-giao-ve-huu-va-thoi-quen-doc-sach	Thầy giáo về hưu và thói quen đọc sách trước ngủ	todo
-38	la-oi-mix-la-sen	viet-lai	top	top-do-uong-thay-tra-sua	Top 7 đồ uống thay trà sữa lành mạnh hơn	todo
-38	ngay-dau-ve	viet-lai	cam-nang	tu-lam-tui-chuom-ngai-cuu-muoi-rang	Tự làm túi chườm ngải cứu muối rang tại nhà	todo
-39	ca-gai-diep-ha-chau	moi	thao-moc	rau-ma-la-gi	Rau má là gì? Món rau mát quen thuộc và những lưu ý khi uống	todo
-39	ca-gai-diep-ha-chau	moi	thao-moc	nhan-tran-la-gi	Nhân trần là gì? Vị thảo mộc mát gan trong nước uống mùa hè	todo
-39	ca-gai-diep-ha-chau	moi	thao-moc	ke-sua-la-gi	Kế sữa là gì? Silymarin và những điều khoa học đã biết	todo
+38	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-mua-tiec-tet	Top 5 loại trà nên có trên bàn tiếp khách ngày Tết	done 2026-12-22 16:05
+38	la-oi-mix-la-sen	viet-lai	top	top-tra-cho-nguoi-hay-day-bung	Top 6 loại trà cho người hay đầy bụng, khó tiêu	done 2026-12-22 16:05
+38	xau-ho-tim-tam-sen	moi	cau-chuyen	thay-giao-ve-huu-va-thoi-quen-doc-sach	Thầy giáo về hưu và thói quen đọc sách trước ngủ	done 2026-12-22 16:05
+38	la-oi-mix-la-sen	viet-lai	top	top-do-uong-thay-tra-sua	Top 7 đồ uống thay trà sữa lành mạnh hơn	done 2026-12-22 16:05
+38	ngay-dau-ve	viet-lai	cam-nang	tu-lam-tui-chuom-ngai-cuu-muoi-rang	Tự làm túi chườm ngải cứu muối rang tại nhà	done 2026-12-22 16:05
+39	ca-gai-diep-ha-chau	moi	thao-moc	rau-ma-la-gi	Rau má là gì? Món rau mát quen thuộc và những lưu ý khi uống	done 2026-12-22 16:05
+39	ca-gai-diep-ha-chau	moi	thao-moc	nhan-tran-la-gi	Nhân trần là gì? Vị thảo mộc thanh nhiệt trong nước uống mùa hè	done 2026-12-22 16:05
+39	ca-gai-diep-ha-chau	moi	thao-moc	ke-sua-la-gi	Kế sữa là gì? Silymarin và những điều khoa học đã biết	done 2026-12-22 16:05
 39	nam-vuong	moi	thao-moc	do-trong-la-gi	Đỗ trọng là gì? Vỏ cây quen thuộc với người hay mỏi lưng	done 2026-12-10
 39	nam-vuong	moi	thao-moc	tuc-doan-la-gi	Tục đoạn là gì? Vị thảo mộc gắn với gân cốt và cách dùng	done 2026-12-10
 39	nam-vuong	moi	thao-moc	cau-tich-la-gi	Cẩu tích là gì? Thân rễ lông vàng và kinh nghiệm dân gian	done 2026-12-10
-39	xau-ho-tim-tam-sen	moi	cau-chuyen	co-dau-moi-va-nhung-dem-lo-lang-truoc	Cô dâu mới và những đêm lo lắng trước ngày cưới	todo
-39	xau-ho-tim-tam-sen	moi	thao-moc	nu-hoa-tam-that-la-gi	Nụ hoa tam thất là gì? Trà nụ hoa và lưu ý huyết áp thấp	todo
-39	xau-ho-tim-tam-sen	moi	thao-moc	la-vong-nem-la-gi	Lá vông nem là gì? Lá cây trước ngõ trong món ăn dễ ngủ	todo
-39	ngay-dau-ve	moi	cau-chuyen	co-huong-dan-vien-du-lich-va-chuyen-di	Cô hướng dẫn viên du lịch và chuyến đi xa	todo
-39	ngay-dau-ve	viet-lai	cam-nang	nghi-ngoi-ky-kinh-o-van-phong	"5 phút thư giãn ở văn phòng cho những ngày ""đèn đỏ"""	todo
-39	la-oi-mix-la-sen	viet-lai	top	top-vi-ngot-tu-nhien-trong-tra	Top 5 vị ngọt tự nhiên trong trà thảo mộc thay cho đường	todo
-39	la-oi-mix-la-sen	viet-lai	top	top-tra-khong-duong	Top lý do nên chọn trà thảo mộc không đường	todo
-39	duong-tam-an	viet-lai	cam-nang	bai-tap-co-vai-gay-3-phut	3 phút giãn cơ cổ vai gáy cho người hay căng thẳng	todo
-39	duong-tam-an	viet-lai	cam-nang	di-dao-thien-nhien-giam-stress	Đi dạo giữa thiên nhiên 20 phút: liều thuốc miễn phí cho tâm trí	todo
-39	la-oi-mix-la-sen	moi	thao-moc	son-tra-la-gi	Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo	todo
+39	xau-ho-tim-tam-sen	moi	cau-chuyen	co-dau-moi-va-nhung-dem-lo-lang-truoc	Cô dâu mới và những đêm lo lắng trước ngày cưới	done 2026-12-22 16:05
+39	xau-ho-tim-tam-sen	moi	thao-moc	nu-hoa-tam-that-la-gi	Nụ hoa tam thất là gì? Trà nụ hoa và lưu ý huyết áp thấp	done 2026-12-22 16:05
+39	xau-ho-tim-tam-sen	moi	thao-moc	la-vong-nem-la-gi	Lá vông nem là gì? Lá cây trước ngõ trong món ăn dễ ngủ	done 2026-12-22 16:05
+39	ngay-dau-ve	moi	cau-chuyen	co-huong-dan-vien-du-lich-va-chuyen-di	Cô hướng dẫn viên du lịch và chuyến đi xa	done 2026-12-22 16:05
+39	ngay-dau-ve	viet-lai	cam-nang	nghi-ngoi-ky-kinh-o-van-phong	"5 phút thư giãn ở văn phòng cho những ngày ""đèn đỏ"""	done 2026-12-22 16:05
+39	la-oi-mix-la-sen	viet-lai	top	top-vi-ngot-tu-nhien-trong-tra	Top 5 vị ngọt tự nhiên trong trà thảo mộc thay cho đường	done 2026-12-22 16:05
+39	la-oi-mix-la-sen	viet-lai	top	top-tra-khong-duong	Top lý do nên chọn trà thảo mộc không đường	done 2026-12-22 16:05
+39	duong-tam-an	viet-lai	cam-nang	bai-tap-co-vai-gay-3-phut	3 phút giãn cơ cổ vai gáy cho người hay căng thẳng	done 2026-12-22 16:05
+39	duong-tam-an	viet-lai	cam-nang	di-dao-thien-nhien-giam-stress	Đi dạo giữa thiên nhiên 20 phút: liều thuốc miễn phí cho tâm trí	done 2026-12-22 16:05
+39	la-oi-mix-la-sen	moi	thao-moc	son-tra-la-gi	Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo	done 2026-12-22 16:05
 39	xau-ho-tim-tam-sen	moi	thao-moc	cu-binh-voi-la-gi	Củ bình vôi là gì? Rotundin và vì sao không nên tự dùng lâu dài	todo
 39	ngay-dau-ve	moi	cau-chuyen	nguoi-chong-hoc-nau-nuoc-gung-tao-do	Người chồng học nấu nước gừng táo đỏ	todo
 40	nam-vuong	moi	thao-moc	cot-toai-bo-la-gi	Cốt toái bổ là gì? Cây tắc kè đá trong vườn thuốc nam	done 2026-12-10

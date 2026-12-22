@@ -159,7 +159,7 @@ Nếu bạn ở nhóm 6 hoặc 7 trong danh sách trên, tức muốn một th�
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em, phụ nữ có thai hoặc cho con bú, người mẫn cảm với bất kỳ thành phần nào. Người có bệnh gan, bệnh thận, bệnh tim mạch, bệnh mạn tính hoặc đang dùng thuốc (huyết áp, tiểu đường, chống đông, thuốc ngủ…) nên hỏi ý kiến bác sĩ trước khi dùng. Người dị ứng họ Cúc thận trọng với trà có hoa cúc. Ngưng dùng nếu thấy biểu hiện bất thường.
 

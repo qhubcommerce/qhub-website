@@ -166,7 +166,7 @@ Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5–7 ph�
 
 [[buy:duong-tam-an]]
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website; trên TikTok Shop và Shopee là mua 3 tặng 1; ở kênh nào cũng được chọn hộp tặng khác vị. Đặt tại website được miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website; trên TikTok Shop và Shopee là mua 3 tặng 1; ở kênh nào cũng được chọn hộp tặng khác vị. Đặt tại website được miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** phụ nữ có thai, đang cho con bú, trẻ em, người đang dùng thuốc ngủ, thuốc chống trầm cảm hoặc thuốc huyết áp, người dị ứng với cây họ Cúc nên hỏi ý kiến bác sĩ trước khi dùng. Tâm sen có chứa higenamine – chất nằm trong danh mục cấm của Cơ quan Phòng chống Doping Thế giới (WADA) – nên vận động viên thi đấu cần lưu ý. Ngưng dùng nếu có biểu hiện bất thường.
 

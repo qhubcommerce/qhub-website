@@ -169,7 +169,7 @@ Tách trà và nghi thức buổi tối không thay thế việc thăm khám. B�
 
 **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là trà thảo mộc túi lọc, thực phẩm thông thường đã tự công bố (số 28/ANH KHOI/2026), hộp 30 túi × 3 g. Thành phần: xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt – không có lá trà nên không caffeine, không thêm đường. Đây là dòng trà buổi tối của QHUB, hợp cho những ai muốn một thức uống ấm, hương hoa cúc, vị đắng dịu hậu ngọt trong nghi thức thư giãn cuối ngày.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp – tức khoảng 3.300đ cho mỗi tối. Khi đặt tại website, bạn được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh, và ở kênh nào bạn cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp – tức khoảng 3.300đ cho mỗi tối. Khi đặt tại website, bạn được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1. Ưu đãi tặng hộp khác nhau theo kênh, và ở kênh nào bạn cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

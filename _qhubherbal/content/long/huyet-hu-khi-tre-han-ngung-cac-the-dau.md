@@ -139,7 +139,7 @@ Nói rõ trước: **Trà Ngày Dâu Về không có tác dụng giảm đau b�
 
 Về các vị thảo mộc trong công thức, theo quan niệm phương Đông: ích mẫu là vị quen thuộc trong các bài thuốc dân gian dành cho phụ nữ; ngải cứu và gừng tính ấm, thường được người xưa dùng khi bụng dưới lạnh; táo đỏ vị ngọt, thường có mặt trong món ăn bồi bổ; cam thảo dùng để điều hòa các vị. Đây là mô tả truyền thống về từng vị, không phải tuyên bố về tác dụng của sản phẩm.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

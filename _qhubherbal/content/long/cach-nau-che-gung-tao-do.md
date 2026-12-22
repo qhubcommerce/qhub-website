@@ -141,7 +141,7 @@ Không phải tuần nào cũng có một buổi tối rảnh để gọt gừng
 
 Trà Ngày Dâu Về của QHUB HERBAL có gừng và táo đỏ trong công thức 8 vị theo nhãn: ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo. Mỗi túi lọc 3 g, chỉ cần nước sôi và khoảng 5 phút là có một tách trà thơm mùi gừng, hậu ngọt của táo và cam thảo. Trà Ngày Dâu Về là thực phẩm, không phải thuốc, không thay cho thuốc giảm đau hay việc thăm khám khi bạn đau nhiều.
 
-Giá bán 99.000đ/hộp 30 gói (giá niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị.
+Giá bán 99.000đ/hộp 30 gói (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị.
 
 [[buy:ngay-dau-ve]]
 

@@ -163,7 +163,7 @@ Gợi ý thực hành từ cả hai góc nhìn: uống **mát** chứ không **b
 
 Không có lá chè, cà phê hay nguyên liệu chứa caffeine, nên có thể uống buổi chiều mà không lo cà phê muộn. Mỗi hộp 30 túi lọc × 3 g; thực phẩm thông thường, tự công bố số 39/ANH KHOI/2026, mã vạch 8936244311836. Hộp chưa mở bảo quản nơi khô ráo, thoáng mát, tránh nắng; sau khi mở, gấp kín miệng túi để giữ hương hoa.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Hộp tặng được chọn khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Hộp tặng được chọn khác vị; miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
 [[buy:duong-nhan]]
 

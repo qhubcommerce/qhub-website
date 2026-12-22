@@ -160,7 +160,7 @@ Cần nói rõ ngay: **Trà Ngày Dâu Về không có tác dụng giảm đau v
 
 Công thức gồm tám vị: ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo. Theo quan niệm phương Đông, gừng và ngải cứu là những vị tính ấm thường được nhắc tới với người hay lạnh bụng, còn táo đỏ, cam thảo cho vị ngọt dịu để cân bằng. Nước trà có mùi gừng ấm, thoang thoảng ngải, hậu ngọt nhẹ. Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống khi còn ấm; có thể dùng 1–2 túi mỗi ngày trong 3–5 ngày trước kỳ và những ngày đầu kỳ. Nếu bạn đang dùng thuốc giảm đau, hãy uống thuốc theo hướng dẫn như bình thường – tách trà chỉ là thức uống đi kèm, không phải để thay viên thuốc.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website được **mua 2 tặng 1** và chọn hộp tặng khác vị; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được **mua 2 tặng 1** và chọn hộp tặng khác vị; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

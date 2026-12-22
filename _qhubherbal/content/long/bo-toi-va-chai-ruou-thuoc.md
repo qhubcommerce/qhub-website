@@ -165,7 +165,7 @@ Nếu gia đình bạn muốn có một thức uống thảo mộc ấm để r�
 
 Trà Cà Gai – Diệp Hạ Châu là thực phẩm thông thường đã tự công bố, không phải thuốc. Trà không có tác dụng mát gan, giải độc gan hay hạ men gan, không làm giảm tác hại của rượu và không thay cho việc khám, xét nghiệm hay làm theo hướng dẫn của bác sĩ. Xem thành phần chi tiết tại [trang sản phẩm Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Mỗi hộp 30 túi lọc × 3 g; mỗi lần 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, mỗi ngày 1–2 túi. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Mỗi hộp 30 túi lọc × 3 g; mỗi lần 1 túi với khoảng 200 ml nước sôi, ủ 5 phút, mỗi ngày 1–2 túi. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

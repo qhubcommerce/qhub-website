@@ -155,7 +155,7 @@ Hãy đi khám sớm, đừng chờ "bồi bổ thêm một thời gian", khi:
 
 Trong công thức sắp theo Quân – Thần – Tá – Sứ, táo đỏ đứng ở nhóm Tá cùng mâm xôi và thiên niên kiện; ích mẫu và ngải cứu là Quân, cỏ máu và gừng là Thần, cam thảo là Sứ. Theo quan niệm phương Đông, táo đỏ vị ngọt, tính ấm; đó là cách thảo mộc truyền thống mô tả vị táo đỏ, không phải tuyên bố về tác dụng của trà. Về hương vị, táo đỏ và cam thảo cho nước trà vị ngọt dịu tự nhiên bên cạnh mùi gừng ấm, nên trà không cần thêm đường và không có caffeine.
 
-Trà Ngày Dâu Về là thực phẩm thông thường đã tự công bố (số 32/ANH KHOI/2026), không phải thuốc, không phải cách xử lý thiếu máu hay kinh nhiều. Pha 1 túi với khoảng 200 ml nước vừa sôi, ủ 5 phút, mỗi ngày 1–2 túi. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp ở mọi kênh; trên website qhubherbal.com mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá), trên TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị. Thông tin chi tiết tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Trà Ngày Dâu Về là thực phẩm thông thường đã tự công bố (số 32/ANH KHOI/2026), không phải thuốc, không phải cách xử lý thiếu máu hay kinh nhiều. Pha 1 túi với khoảng 200 ml nước vừa sôi, ủ 5 phút, mỗi ngày 1–2 túi. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; trên website qhubherbal.com mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá), trên TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị. Thông tin chi tiết tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

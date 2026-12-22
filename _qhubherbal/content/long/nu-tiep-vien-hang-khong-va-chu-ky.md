@@ -151,7 +151,7 @@ Khi đi khám, mang theo bảng ghi chép chu kỳ kèm lịch bay. Bác sĩ có
 
 Trong "túi ngày ấy" của Thu có vài túi **Trà Ngày Dâu Về** – trà thảo mộc túi lọc của QHUB HERBAL, thực phẩm thông thường đã tự công bố, gồm **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo**; không thêm đường, không caffeine. Trà có hương gừng ấm, thoảng mùi ngải cứu và ngọt hậu của táo đỏ, cam thảo. Túi lọc 3 g nhẹ, dễ xếp vào vali; ở khách sạn chỉ cần ấm đun nước để pha 150–200 ml nước sôi, đậy nắp 5–7 phút. Với Thu, đó là một nghi thức nhỏ cho cảm giác "đang ở nhà" giữa một thành phố lạ.
 
-Đây là thực phẩm, không phải thuốc, không thay cho giấc ngủ, bữa ăn hay lịch khám phụ khoa. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ; cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Đây là thực phẩm, không phải thuốc, không thay cho giấc ngủ, bữa ăn hay lịch khám phụ khoa. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

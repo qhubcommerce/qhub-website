@@ -155,7 +155,7 @@ Tự chăm sóc và một tách trà ấm chỉ phù hợp với khó chịu m�
 
 **[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/)** gồm bốn vị: **lạc tiên, tâm sen, đinh lăng, hoa cúc**. Hương hoa cúc dịu, vị thanh, hơi đắng nhẹ của tâm sen ở cuối – hợp với khoảng lặng buổi chiều muộn hay buổi tối.
 
-**Cách pha chung:** 1 túi lọc với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm. Cả hai đều không caffeine, không thêm đường, hộp 30 gói × 3 g. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Khi đặt tại website qhubherbal.com, chương trình mua 2 tặng 1 cho phép chọn hộp tặng khác vị – tiện nếu bạn muốn có cả hai loại trong tủ. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1.
+**Cách pha chung:** 1 túi lọc với khoảng 200 ml nước sôi, ủ 5 phút, uống ấm. Cả hai đều không caffeine, không thêm đường, hộp 30 gói × 3 g. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Khi đặt tại website qhubherbal.com, chương trình mua 2 tặng 1 cho phép chọn hộp tặng khác vị – tiện nếu bạn muốn có cả hai loại trong tủ. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1.
 
 **Lưu ý:** không dùng Trà Ngày Dâu Về khi mang thai, nghi có thai hoặc đang cho con bú. Người ra kinh nhiều, đang dùng thuốc chống đông, người tăng huyết áp cần hỏi bác sĩ trước khi dùng. Người đang dùng thuốc ngủ hoặc thuốc cho bệnh mạn tính nên hỏi bác sĩ trước khi dùng Trà Dưỡng Tâm An. Hai loại trà là thực phẩm, không thay thế việc khám và dùng thuốc theo chỉ định.
 

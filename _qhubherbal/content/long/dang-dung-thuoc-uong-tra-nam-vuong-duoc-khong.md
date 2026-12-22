@@ -136,7 +136,7 @@ Khi đi khám, hãy nói rõ thời điểm bắt đầu uống trà, lượng u
 
 **Trà Nam Vương** của QHUB HERBAL ghi đủ bảy vị trên hộp: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt, cùng khối lượng, cách pha và lưu ý đối tượng, để bạn dễ mang theo khi hỏi bác sĩ, dược sĩ. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ; không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g; mỗi ngày 1–2 túi với người trưởng thành khỏe mạnh, pha với khoảng 200 ml nước vừa sôi, ủ 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng thay thế bất kỳ loại thuốc nào bạn đang dùng. Nếu bạn đang tìm quà cho bố, cho chồng, hãy xem chi tiết thành phần tại [trang Trà Nam Vương](/san-pham/nam-vuong/) và nhắc người nhận hỏi bác sĩ trước khi uống nếu đang dùng thuốc.
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

@@ -132,7 +132,7 @@ Cái tên "Dưỡng Nhan" dễ khiến người ta liên tưởng đến làn da
 
 Nước trà màu hổ phách nhạt, hương hồng và nhài lên trước, hậu vị ngọt dịu của táo đỏ, kỷ tử và cỏ ngọt. Trà không thêm đường, không có lá trà nên không chứa caffeine. Nếu bạn đang muốn bớt ly trà sữa buổi chiều – một nguồn đường đáng kể – thì một tách trà hoa không đường là lựa chọn thay thế dễ chịu cho thói quen tự chăm sóc; tham khảo thêm bài [10 thức uống thay trà sữa ít đường](/kien-thuc/top-10-thuc-uong-thay-tra-sua-it-duong/). Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút.
 
-Hộp 30 túi lọc × 3 g, sản phẩm là thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), không phải thuốc và không phải thực phẩm chức năng. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Hộp 30 túi lọc × 3 g, sản phẩm là thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), không phải thuốc và không phải thực phẩm chức năng. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

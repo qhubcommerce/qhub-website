@@ -145,7 +145,7 @@ Khang không pha cho bà. Trong trà có kỷ tử, và bà đang uống warfari
 
 Trà Dưỡng Nhan là một thức uống hương hoa **không thêm đường, không caffeine**, đóng hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 39/ANH KHOI/2026, phối 9 vị theo Quân – Thần – Tá – Sứ: hoa hồng, kỷ tử (Quân); táo đỏ, đông trùng hạ thảo (Thần); hoa nhài, tía tô, lá sen, hoa cúc (Tá); cỏ ngọt (Sứ). Với gia đình Khang, nó đơn giản là một tách trà để ngồi lại với nhau ngày đầu năm, mang chút hương vị của một ký ức – không phải món "bổ" hay món có tác dụng gì cho sức khỏe. Nếu trong nhà có người tiểu đường muốn thử, bài [người tiểu đường uống Trà Dưỡng Nhan được không](/kien-thuc/nguoi-tieu-duong-uong-tra-duong-nhan-duoc-khong/) có giải thích chi tiết.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

@@ -7670,3 +7670,220 @@ SRC['n39_tho_cham_5_phut_giua_gio_lam'] = [
 NEW_RULES39.append(('n39_tho_cham_5_phut_giua_gio_lam', ['hoàng thị lan', 'tổng đài', '6 nhịp', 'laborde', 'zaccaro', 'fincham', 'lehrer', 'cộng hưởng', 'tai nghe', 'thở chậm 5 phút'], 18))
 
 RULES[:0] = NEW_RULES39
+
+# Đêm 40 (22/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES40 = []
+
+# --- top-tra-cho-mua-tiec-tet ---
+SRC['n40_top_tra_cho_mua_tiec_tet'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more – trà xanh pha khoảng 28 mg, trà đen khoảng 47 mg, cà phê khoảng 96 mg/237 ml', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Chin JM và cs. (2008), Journal of Analytical Toxicology – Caffeine content of brewed teas – trà lá chè khoảng 14–61 mg/phần, trà thảo mộc không phát hiện caffeine', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('FDA Hoa Kỳ – Spilling the Beans: How Much Caffeine is Too Much? – khoảng 400 mg/ngày thường không gây bất lợi ở người lớn khỏe mạnh', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('EFSA (2015), EFSA Journal – Scientific Opinion on the safety of caffeine – liều đơn khoảng 200 mg; phụ nữ mang thai đến 200 mg/ngày', 'https://efsa.europa.eu/en/efsajournal/pub/4102'),
+    ('NCCIH – Chamomile: Usefulness and Safety – lưu ý dị ứng họ Cúc', 'https://www.nccih.nih.gov/health/chamomile'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children – đường tự do dưới 10%, tốt hơn dưới 5% (khoảng 25 g)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 51 | bai khac cao nhat = 23 (top-7-loai-tra-hoa-pho-bien-o-viet) -> nguong 37
+NEW_RULES40.append(('n40_top_tra_cho_mua_tiec_tet', ['tiếp khách ngày tết', 'trà ướp sen', 'trà mạn', 'khay trà', 'bàn tiếp khách', 'trà sen', 'chin và cộng sự', 'phương', 'mời trà', 'ô long'], 37))
+
+# --- top-tra-cho-nguoi-hay-day-bung ---
+SRC['n40_top_tra_cho_nguoi_hay_day_bung'] = [
+    ('NIDDK – Symptoms & Causes of Indigestion (Dyspepsia) – nguyên nhân và dấu hiệu cần đi khám', 'https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes'),
+    ('Hu ML và cs. (2011), World Journal of Gastroenterology – Effect of ginger on gastric motility and symptoms of functional dyspepsia – gừng làm rỗng dạ dày nhanh hơn, triệu chứng không khác biệt rõ', 'https://pubmed.ncbi.nlm.nih.gov/21218090/'),
+    ('Tổng quan hệ thống & phân tích gộp (2019) – A Combination of Peppermint Oil and Caraway Oil for the Treatment of Functional Dyspepsia – viên tinh dầu phối hợp cải thiện triệu chứng so với giả dược', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6885176/'),
+    ('NCCIH – Peppermint Oil – có thể gây ợ nóng ở một số người', 'https://www.nccih.nih.gov/health/peppermint-oil'),
+    ('Díaz-de-Cerio E và cs. (2017), International Journal of Molecular Sciences – Health Effects of Psidium guajava L. Leaves: An Overview of the Last Decade – chủ yếu nghiên cứu tiền lâm sàng', 'https://doi.org/10.3390/ijms18040897'),
+    ('Ahmad Fuzi SF và cs. (2017) – A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption – uống trà cách bữa 1 giờ', 'https://research-portal.uea.ac.uk/en/publications/a-1-h-time-interval-between-a-meal-containing-iron-and-consumptio/'),
+]
+# kwcount: bai nay = 22 | bai khac cao nhat = 15 (an-khong-tieu-buoi-toi) -> nguong 19
+NEW_RULES40.append(('n40_top_tra_cho_nguoi_hay_day_bung', ['trịnh văn khoa', 'khó tiêu chức năng', 'trần bì', 'rome iv', 'tinh dầu bạc hà', 'caraway', 'hu và cộng sự', 'thượng vị', 'quyết toán', 'dấu hiệu báo động'], 19))
+
+# --- top-do-uong-thay-tra-sua ---
+SRC['n40_top_do_uong_thay_tra_sua'] = [
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children – đường tự do dưới 10% năng lượng, tốt hơn dưới 5% (khoảng 25 g, 6 thìa cà phê)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('WHO (2023) – WHO advises not to use non-sugar sweeteners for weight control in newly released guideline – không dùng chất tạo ngọt không đường để kiểm soát cân nặng', 'https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline'),
+    ('Min JE, Green DB, Kim L (2017), Food Science & Nutrition – Calories and sugars in boba milk tea: implications for obesity risk in Asian Pacific Islanders', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5217910/'),
+    ('Khaosod English (2019) – Most Bubble Tea in Thailand Exceeds Daily Sugar Intake: Consumer Foundation – phần lớn mẫu trà sữa vượt mức đường khuyến nghị/ngày', 'https://www.khaosodenglish.com/featured/2019/07/12/most-bubble-tea-in-thailand-exceeds-daily-sugar-intake-consumer-foundation/'),
+    ('Báo Đầu tư – Nước giải khát có đường chính thức chịu thuế tiêu thụ đặc biệt từ 2027 – trên 5 g/100 ml chịu thuế 8% từ 2027', 'https://baodautu.vn/nuoc-giai-khat-co-duong-chinh-thuc-chiu-thue-tieu-thu-dac-biet-tu-2027-d304226.html'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more – cà phê khoảng 96 mg, trà đen khoảng 47 mg/237 ml', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+]
+# kwcount: bai nay = 38 | bai khac cao nhat = 25 (duong-tu-do-la-gi) -> nguong 32
+NEW_RULES40.append(('n40_top_do_uong_thay_tra_sua', ['minh thư', 'trà sữa trân châu', 'đường tự do', 'hạt chia', 'trà ủ lạnh', 'trà sữa tự pha', 'sữa hạt không đường', 'thuế tiêu thụ đặc biệt', 'giải mã cơn thèm', 'nước dừa'], 32))
+
+# --- top-vi-ngot-tu-nhien-trong-tra ---
+SRC['n40_top_vi_ngot_tu_nhien_trong_tra'] = [
+    ('WHO (2015) – Guideline: Sugars intake for adults and children – đường tự do dưới 10% năng lượng, lý tưởng dưới 5%; gồm đường trong mật ong, siro, nước ép', 'https://www.ncbi.nlm.nih.gov/books/NBK285538/'),
+    ('EFSA ANS Panel (2010), EFSA Journal – Safety of steviol glycosides as a food additive – ADI 4 mg/kg cân nặng/ngày tính theo steviol', 'https://efsa.europa.eu/en/efsajournal/pub/1537'),
+    ('FDA – High-Intensity Sweeteners – độ ngọt steviol glycoside và chiết xuất la hán quả so với đường mía; tình trạng GRAS', 'https://www.fda.gov/food/food-additives-petitions/high-intensity-sweeteners'),
+    ('EFSA FAF Panel (2019), EFSA Journal – Safety of use of Monk fruit extract as a food additive – chưa đủ dữ liệu để kết luận an toàn', 'https://pubmed.ncbi.nlm.nih.gov/32626208/'),
+    ('Penninkilampi R. và cộng sự (2017), Journal of Human Hypertension – Ăn cam thảo đều đặn, tăng huyết áp và hạ kali máu: tổng quan hệ thống và phân tích gộp', 'https://pubmed.ncbi.nlm.nih.gov/28660884/'),
+    ('California Department of Public Health – Infant Botulism: For Parents and Families – không cho trẻ dưới 12 tháng ăn mật ong', 'https://www.cdph.ca.gov/Programs/cls/idld/ibtpp/Pages/For-Parents-and-Families.aspx'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 27 (chat-tao-ngot-tu-nhien-va-nhan-tao-khac) -> nguong 51
+NEW_RULES40.append(('n40_top_vi_ngot_tu_nhien_trong_tra', ['anh khoa', 'chị ngân', 'la hán quả', 'mogroside', 'glycyrrhizin', 'mật ong', 'ngộ độc thịt ở trẻ nhũ nhi', 'steviol', 'penninkilampi', 'vị ngọt tự nhiên'], 51))
+
+# --- top-tra-khong-duong ---
+SRC['n40_top_tra_khong_duong'] = [
+    ('WHO (2015) – Guideline: Sugars intake for adults and children – đường tự do dưới 10% tổng năng lượng, khuyến nghị có điều kiện dưới 5%', 'https://www.ncbi.nlm.nih.gov/books/NBK285538/'),
+    ('WHO – Fact sheet: Sugars and dental caries – đường tự do là yếu tố chế độ ăn chính gây sâu răng', 'https://who.int/news-room/fact-sheets/detail/sugars-and-dental-caries'),
+    ('Malik V.S. và cộng sự (2010), Diabetes Care – Đồ uống có đường và nguy cơ hội chứng chuyển hóa, tiểu đường type 2: phân tích gộp – uống 1–2 phần/ngày liên quan nguy cơ cao hơn khoảng 26%', 'https://pubmed.ncbi.nlm.nih.gov/20693348/'),
+    ('WHO (2023) – Khuyến nghị không dùng chất tạo ngọt không đường để kiểm soát cân nặng', 'https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline'),
+    ('Báo Đầu tư (2025) – Nước giải khát có đường chính thức chịu thuế tiêu thụ đặc biệt từ 2027 – Luật Thuế TTĐB sửa đổi 2025', 'https://baodautu.vn/nuoc-giai-khat-co-duong-chinh-thuc-chiu-thue-tieu-thu-dac-biet-tu-2027-d304226.html'),
+]
+# kwcount: bai nay = 60 | bai khac cao nhat = 44 (duong-tu-do-la-gi) -> nguong 52
+NEW_RULES40.append(('n40_top_tra_khong_duong', ['chị hà', 'trà đào', 'đường tự do', 'calo lỏng', 'sâu răng', 'đồ uống có đường', 'đọc nhãn', 'thuế tiêu thụ đặc biệt', 'malik', 'không đường'], 52))
+
+# --- son-tra-la-gi ---
+SRC['n40_son_tra_la_gi'] = [
+    ('Tạp chí Dược học – Nghiên cứu xây dựng tiêu chuẩn chất lượng của dược liệu táo mèo (Fructus Docyniae indicae) – táo mèo là dược liệu riêng ở Việt Nam', 'https://vjol.info.vn/tcdh/article/view/25383'),
+    ('Pittler M.H., Guo R., Ernst E. (2008), Cochrane Database of Systematic Reviews – Hawthorn extract for treating chronic heart failure – chiết xuất táo gai dùng bổ sung cải thiện một số chỉ số triệu chứng', 'https://pubmed.ncbi.nlm.nih.gov/18254076/'),
+    ('Holubarsch C.J. và cộng sự (2008), European Journal of Heart Failure – Thử nghiệm SPICE với chiết xuất WS 1442 – không giảm có ý nghĩa tiêu chí biến cố tim mạch chính', 'https://pubmed.ncbi.nlm.nih.gov/19019730/'),
+    ('Zick S.M. và cộng sự (2009), Journal of Cardiac Failure – Thử nghiệm HERB CHF – chiết xuất táo gai không cải thiện quãng đường đi bộ 6 phút', 'https://pubmed.ncbi.nlm.nih.gov/19789403/'),
+    ('NCCIH – Hawthorn: Usefulness and Safety – lưu ý tương tác với thuốc tim mạch', 'https://www.nccih.nih.gov/health/hawthorn'),
+    ('WHO Europe (2023) – No level of alcohol consumption is safe for our health – không có mức uống rượu nào an toàn', 'https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health'),
+]
+# kwcount: bai nay = 111 | bai khac cao nhat = 8 (anh-tho-dien-va-doi-chan-lanh-mua-dong) -> nguong 60
+NEW_RULES40.append(('n40_son_tra_la_gi', ['sơn tra', 'táo mèo', 'docynia indica', 'crataegus pinnatifida', 'táo gai', 'hawthorn', 'digoxin', 'anh thắng', 'rượu táo mèo', 'mù cang chải'], 60))
+
+# --- thay-giao-ve-huu-va-thoi-quen-doc-sach ---
+SRC['n40_thay_giao_ve_huu_va_thoi_quen_doc_sach'] = [
+    ('Chang AM và cs. (2015), PNAS – Evening use of light-emitting eReaders negatively affects sleep, circadian timing, and next-morning alertness – đọc trên thiết bị phát sáng buổi tối so với sách in: melatonin thấp hơn, vào giấc chậm hơn, nhịp sinh học lệch muộn, sáng sau kém tỉnh táo', 'https://pubmed.ncbi.nlm.nih.gov/25535358/'),
+    ('Gooley JJ và cs. (2011), J Clin Endocrinol Metab – Exposure to room light before bedtime suppresses melatonin onset and shortens melatonin duration in humans – đèn phòng thông thường trước giờ ngủ làm melatonin xuất hiện muộn và ngắn hơn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3047226'),
+    ('National Institute on Aging (NIA) – Sleep and Older Adults – người cao tuổi vẫn cần khoảng 7–9 giờ ngủ; thay đổi giấc ngủ theo tuổi và mẹo ngủ', 'https://www.nia.nih.gov/health/sleep/sleep-and-older-adults'),
+    ('Qaseem A và cs. (2016), Annals of Internal Medicine – Management of Chronic Insomnia Disorder in Adults: ACP Clinical Practice Guideline – khuyến cáo CBT-I là hướng ban đầu cho mất ngủ mạn tính', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('National Eye Institute (NEI) – Presbyopia – lão thị: mắt mất dần khả năng nhìn gần từ tuổi trung niên, cần kính đọc sách phù hợp', 'https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/presbyopia'),
+    ('National Institute of Mental Health (NIMH) – Older Adults and Mental Health – trầm cảm không phải là phần bình thường của tuổi già', 'https://www.nimh.nih.gov/health/topics/older-adults-and-mental-health'),
+]
+# kwcount: bai nay = 45 | bai khac cao nhat = 6 (meo-ngu-ngon-cho-nguoi-song-chung-phong) -> nguong 26
+NEW_RULES40.append(('n40_thay_giao_ve_huu_va_thoi_quen_doc_sach', ['thầy khiêm', 'đọc sách trước khi ngủ', 'sách giấy', 'máy tính bảng', 'kính đọc sách', 'lão thị', 'ghế mây', 'đèn bàn', 'chang', 'gooley'], 26))
+
+# --- co-dau-moi-va-nhung-dem-lo-lang-truoc ---
+SRC['n40_co_dau_moi_va_nhung_dem_lo_lang_truoc'] = [
+    ('Scullin MK và cs. (2018), Journal of Experimental Psychology: General – The effects of bedtime writing on difficulty falling asleep – viết danh sách việc cần làm 5 phút trước khi ngủ giúp vào giấc nhanh hơn so với viết việc đã xong', 'https://pubmed.ncbi.nlm.nih.gov/29058942/'),
+    ('Zaccaro A và cs. (2018), Frontiers in Human Neuroscience – How Breath-Control Can Change Your Life: A Systematic Review on Psycho-Physiological Correlates of Slow Breathing – thở chậm gắn với tăng biến thiên nhịp tim, hoạt động phó giao cảm và cảm giác thư giãn', 'https://pubmed.ncbi.nlm.nih.gov/30245619/'),
+    ('Ebrahim IO và cs. (2013), Alcoholism: Clinical and Experimental Research – Alcohol and sleep I: effects on normal sleep – rượu làm vào giấc nhanh nhưng xáo trộn nửa sau đêm, giảm REM ở liều cao', 'https://pubmed.ncbi.nlm.nih.gov/23347102/'),
+    ('Harvard Medical School, Division of Sleep Medicine – Theories That Explain Insomnia – mô hình 3P của Spielman: yếu tố nền tảng, khởi phát, duy trì', 'https://sleep.hms.harvard.edu/education-training/public-education/sleep-and-health-education-program/sleep-health-education-20'),
+    ('Qaseem A và cs. (2016), Annals of Internal Medicine – Management of Chronic Insomnia Disorder in Adults: ACP Clinical Practice Guideline – CBT-I là hướng ban đầu cho mất ngủ mạn tính', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+]
+# kwcount: bai nay = 24 | bai khac cao nhat = 14 (viet-danh-sach-viec-ngay-mai-giup-ngu-nhanh) -> nguong 19
+NEW_RULES40.append(('n40_co_dau_moi_va_nhung_dem_lo_lang_truoc', ['cô dâu', 'ngày cưới', 'minh thư', 'chia việc', 'bảng phân công', 'giờ lo âu', 'mô hình 3p', 'spielman', 'scullin', 'tiệc chia tay độc thân'], 19))
+
+# --- nu-hoa-tam-that-la-gi ---
+SRC['n40_nu_hoa_tam_that_la_gi'] = [
+    ('BMC Complementary Medicine and Therapies (2023) – Beneficial effects of Panax notoginseng flower saponins in rats with metabolic hypertension by inhibiting the activation of the renin–angiotensin–aldosterone system through complement 3 – saponin hoa tam thất tác động lên huyết áp ở chuột (tiền lâm sàng), cơ sở cho lưu ý người huyết áp thấp', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9847118/'),
+    ('Chinese Herbal Medicines (2015) – Saponin Accumulation in Flower Buds of Panax notoginseng – sự tích lũy saponin trong nụ hoa tam thất theo giai đoạn phát triển', 'https://www.tiprpress.com/chmen/article/abstract/CHM201502013'),
+    ('Nutrients (2024) – Panax notoginseng: Pharmacological Aspects and Toxicological Issues – tổng quan dược lý và vấn đề độc tính của tam thất', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11242943/'),
+    ('Anti-Inflammatory Activity of Panax notoginseng Flower Saponins Quantified Using LC/MS/MS – định lượng saponin hoa tam thất và hoạt tính chống viêm trong phòng thí nghiệm', 'https://doaj.org/article/e68638da396d40d289c2c18d0bf11f62'),
+    ('China Pharmacy (中国药房) – Study on the Residual Characteristics of Pesticide and Heavy Metals in Panax notoginseng – khảo sát tồn dư thuốc bảo vệ thực vật và kim loại nặng ở tam thất', 'https://search.bvsalud.org/gim/resource/fr/wpr-605078'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 29 (tra-la-oi-mix-la-sen-cho-nguoi-huyet) -> nguong 43
+NEW_RULES40.append(('n40_nu_hoa_tam_that_la_gi', ['nụ hoa tam thất', 'nụ tam thất', 'panax notoginseng', 'củ tam thất', 'trần thu hà', 'ginsenoside rb3', 'protopanaxadiol', 'huyết áp thấp', 'sa pa', 'dammarane'], 43))
+
+# --- la-vong-nem-la-gi ---
+SRC['n40_la_vong_nem_la_gi'] = [
+    ('Erythrina variegata Linn: A review on morphology, phytochemistry, and pharmacological aspects (PMC) – tổng quan hình thái, thành phần hóa học (alkaloid, flavonoid) và dược lý của cây vông nem', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3249914/'),
+    ('Frontiers in Pharmacology (2023) – Pharmacology activity, toxicity, and clinical trials of Erythrina genus plants (Fabaceae): an evidence-based review – tổng quan hoạt tính, độc tính và thử nghiệm lâm sàng của chi Erythrina', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10690608/'),
+    ('Effect of Erythrina mulungu on anxiety during extraction of third molars (PMC) – thử nghiệm lâm sàng nhỏ trên loài khác (E. mulungu) về lo âu khi nhổ răng khôn', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4192578/'),
+    ('Effect of acute treatment with a water-alcohol extract of Erythrina mulungu on anxiety-related responses in rats (PubMed) – nghiên cứu tiền lâm sàng về lo âu ở chuột cống, loài E. mulungu', 'https://pubmed.ncbi.nlm.nih.gov/11960198/'),
+    ('Erythrina alkaloids – tổng hợp về nhóm alkaloid erythrina, tác động lên thụ thể nicotinic và hoạt tính kiểu curare', 'https://en.wikipedia.org/wiki/Erythrina_alkaloids'),
+]
+# kwcount: bai nay = 70 | bai khac cao nhat = 15 (8-thao-moc-giup-ngu-ngon) -> nguong 43
+NEW_RULES40.append(('n40_la_vong_nem_la_gi', ['lá vông', 'vông nem', 'erythrina variegata', 'alkaloid erythrina', 'hải đồng bì', 'vông đồng', 'đỗ minh thư', 'bà lụa', 'canh lá vông', 'erythrina mulungu'], 43))
+
+# --- tu-lam-tui-chuom-ngai-cuu-muoi-rang ---
+SRC['n40_tu_lam_tui_chuom_ngai_cuu_muoi_rang'] = [
+    ('Akin MD và cộng sự (2001), Obstetrics & Gynecology – Continuous low-level topical heat in the treatment of dysmenorrhea – nhiệt liên tục mức thấp làm dịu đau bụng kinh tương đương ibuprofen, tốt hơn giả dược', 'https://pubmed.ncbi.nlm.nih.gov/11239634/'),
+    ('Jo J, Lee SH (2018), Scientific Reports – Heat therapy for primary dysmenorrhea: systematic review and meta-analysis – chườm nóng giảm đau bụng kinh nguyên phát, bằng chứng còn hạn chế', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6214933/'),
+    ('Marjoribanks J và cộng sự (2015), Cochrane – Nonsteroidal anti-inflammatory drugs for dysmenorrhoea – NSAID hiệu quả hơn giả dược với đau bụng kinh nguyên phát', 'https://pubmed.ncbi.nlm.nih.gov/26224322/'),
+    ('Tổng quan tích hợp (2020), Wounds – Burns Sustained From Body Heating Devices – bỏng do túi chườm, miếng dán nhiệt, túi hạt quay vi sóng', 'https://pubmed.ncbi.nlm.nih.gov/32804667/'),
+    ('Fire and Rescue NSW – Wheat filled heat packs – cảnh báo túi hạt quay vi sóng quá nhiệt có thể bắt lửa', 'https://www.fire.nsw.gov.au/fire-safety/home-fire-safety/topics/wheat-filled-heat-packs'),
+    ('WHO – Endometriosis fact sheet – lạc nội mạc tử cung ảnh hưởng khoảng 10% phụ nữ độ tuổi sinh sản', 'https://www.who.int/news-room/fact-sheets/detail/endometriosis'),
+]
+# kwcount: bai nay = 44 | bai khac cao nhat = 11 (chuom-am-giam-dau-bung-kinh) -> nguong 28
+NEW_RULES40.append(('n40_tu_lam_tui_chuom_ngai_cuu_muoi_rang', ['muối rang', 'túi muối', 'muối hạt', 'minh thư', 'bà ngoại', 'túi vải', 'thử nhiệt', 'bỏng nhiệt độ thấp', 'rang muối', 'akin'], 28))
+
+# --- nghi-ngoi-ky-kinh-o-van-phong ---
+SRC['n40_nghi_ngoi_ky_kinh_o_van_phong'] = [
+    ('Schoep ME và cộng sự (2019), BMJ Open – Productivity loss due to menstruation-related symptoms (32.748 phụ nữ) – triệu chứng kinh nguyệt gây mất gần 9 ngày năng suất/năm do presenteeism', 'https://pubmed.ncbi.nlm.nih.gov/31248919/'),
+    ('Armour M và cộng sự (2019), Cochrane – Exercise for dysmenorrhoea – tập thể dục có thể giảm mức đau bụng kinh, bằng chứng chất lượng thấp', 'https://pubmed.ncbi.nlm.nih.gov/31538328/'),
+    ('Marjoribanks J và cộng sự (2015), Cochrane – Nonsteroidal anti-inflammatory drugs for dysmenorrhoea – NSAID hiệu quả hơn giả dược, có tác dụng không mong muốn', 'https://pubmed.ncbi.nlm.nih.gov/26224322/'),
+    ('Akin MD và cộng sự (2001), Obstetrics & Gynecology – Continuous low-level topical heat in the treatment of dysmenorrhea – nhiệt mức thấp làm dịu đau bụng kinh', 'https://pubmed.ncbi.nlm.nih.gov/11239634/'),
+    ("Torkan B và cộng sự (2021), BMC Women's Health – The role of water intake in the severity of pain and menstrual distress – uống nhiều nước liên quan mức đau thấp hơn (nghiên cứu nhỏ)", 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7845092/'),
+    ('WHO (2020) – Guidelines on physical activity and sedentary behaviour – mỗi chuyển động đều đáng kể, giảm thời gian ngồi', 'https://www.who.int/news/item/25-11-2020-every-move-counts-towards-better-health-says-who'),
+]
+# kwcount: bai nay = 22 | bai khac cao nhat = 13 (an-vat-lanh-manh-cho-dan-van-phong) -> nguong 18
+NEW_RULES40.append(('n40_nghi_ngoi_ky_kinh_o_van_phong', ['chuỗi 5 phút', 'giãn hông', 'đèn đỏ', 'văn phòng', 'ngọc hân', 'bushehr', 'torkan', 'ngăn kéo dự phòng', 'năng suất', 'armour'], 18))
+
+# --- co-huong-dan-vien-du-lich-va-chuyen-di ---
+SRC['n40_co_huong_dan_vien_du_lich_va_chuyen_di'] = [
+    ('FDA – The Facts on Tampons and How to Use Them Safely – thay tampon mỗi 4–8 giờ, chọn độ thấm thấp nhất, dấu hiệu TSS', 'https://www.fda.gov/consumers/consumer-updates/facts-tampons-and-tampon-safety'),
+    ('FDA – Menstrual cups – làm theo hướng dẫn nhà sản xuất, vệ sinh cốc và rửa tay', 'https://www.fda.gov/medical-devices/menstrual-product-options-facts-and-safe-use/menstrual-cups'),
+    ('van Eijk AM và cộng sự (2019), The Lancet Public Health – Menstrual cup use, leakage, acceptability, safety, and availability – cốc nguyệt san an toàn, rò rỉ tương đương sản phẩm dùng một lần, ít ca TSS', 'https://pubmed.ncbi.nlm.nih.gov/31324419/'),
+    ('CDC – Understanding Your Risk for Blood Clots with Travel – chuyến đi từ 4 giờ tăng nguy cơ huyết khối, nhất là khi dùng estrogen', 'https://www.cdc.gov/blood-clots/risk-factors/travel.html'),
+    ('NIOSH/CDC (2024) – Occupational physical demands and menstrual cycle irregularities in flight attendants and teachers – nghiên cứu chu kỳ không đều ở tiếp viên hàng không', 'https://pubmed.ncbi.nlm.nih.gov/38184367/'),
+    ('Akin MD và cộng sự (2001), Obstetrics & Gynecology – Continuous low-level topical heat in the treatment of dysmenorrhea – nhiệt mức thấp làm dịu đau bụng kinh', 'https://pubmed.ncbi.nlm.nih.gov/11239634/'),
+]
+# kwcount: bai nay = 56 | bai khac cao nhat = 44 (di-boi-di-du-lich-khi-den-thang) -> nguong 50
+NEW_RULES40.append(('n40_co_huong_dan_vien_du_lich_va_chuyen_di', ['hướng dẫn viên', 'bảo ngọc', 'đoàn khách', 'chặng xe', 'lucerne', 'va li', 'tss', 'lệch múi giờ', 'tiếp viên hàng không', 'tampon'], 50))
+
+# --- rau-ma-la-gi ---
+SRC['n40_rau_ma_la_gi'] = [
+    ('LiverTox – NIH/NCBI Bookshelf – Centella asiatica (gotu kola) – mục riêng về rau má trong cơ sở dữ liệu tổn thương gan do thuốc và thảo dược', 'https://www.ncbi.nlm.nih.gov/books/NBK603561/'),
+    ('Jorge OA, Jorge AD (2005), Revista Española de Enfermedades Digestivas – Hepatotoxicity associated with the ingestion of Centella asiatica – báo cáo ca tổn thương gan ở người dùng chế phẩm rau má', 'https://scielo.isciii.es/pdf/diges/v97n2/original5.pdf'),
+    ('Brinkhaus B và cs. (2000), Phytomedicine – Chemical, pharmacological and clinical profile of the East Asian medical plant Centella asiatica – tổng quan hóa học, dược lý rau má', 'https://pubmed.ncbi.nlm.nih.gov/11081995/'),
+    ('Tổng quan (2023), J Cell Mol Med – Therapeutic properties and pharmacological activities of asiaticoside and madecassoside: A review – hoạt tính của asiaticoside, madecassoside chủ yếu trong phòng thí nghiệm', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9983323/'),
+    ('Chong NJ, Aziz Z (2013), Evid Based Complement Alternat Med – A Systematic Review of the Efficacy of Centella asiatica for Improvement of the Signs and Symptoms of Chronic Venous Insufficiency – chiết xuất chuẩn hóa, bằng chứng còn hạn chế', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3594936'),
+    ('Puttarak P và cs. (2017), Scientific Reports – Effects of Centella asiatica on cognitive function and mood related outcomes: systematic review and meta-analysis – bằng chứng về trí nhớ, tâm trạng chưa đủ', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5587720'),
+]
+# kwcount: bai nay = 126 | bai khac cao nhat = 28 (nuoc-mat-dan-gian-viet-nam-rau-ngo-rau) -> nguong 77
+NEW_RULES40.append(('n40_rau_ma_la_gi', ['rau má', 'centella asiatica', 'asiaticoside', 'madecassoside', 'gotu kola', 'tích tuyết thảo', 'chị hân', 'bà sáu', 'livertox', 'nước rau má'], 77))
+
+# --- nhan-tran-la-gi ---
+SRC['n40_nhan_tran_la_gi'] = [
+    ('Đỗ Tất Lợi – Những cây thuốc và vị thuốc Việt Nam – mục Nhân trần (bồ bồ) – mô tả vị nhân trần dùng ở Việt Nam', 'https://vnras.com/nhan-tran-bo-bo-nhung-cay-thuoc-va-vi-thuoc-viet-nam-do-tat-loi/'),
+    ('Trung tâm Thuốc – Nhân trần tía (nhân trần nhiều lá bắc, nhân trần Tây Ninh – Adenosma bracteosum Bonati) – phân biệt các loài nhân trần Việt Nam', 'https://trungtamthuoc.com/duoc-lieu/nhan-tran-tia'),
+    ('Tổng quan (2021) – The Pharmacological Effects and Pharmacokinetics of Active Compounds of Artemisia capillaris – scoparone, capillarisin, chủ yếu dữ liệu tế bào và động vật', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8533588/'),
+    ('Molecules (2020) – Potential Antidiabetic Activity of Extracts and Isolated Compound from Adenosma bracteosum (Bonati) – nghiên cứu phòng thí nghiệm về nhân trần tía', 'https://www.mdpi.com/1420-3049/25/12/2912'),
+    ('PROSEA – Adenosma – thông tin thực vật học chi Adenosma vùng Đông Nam Á', 'https://uses.plantnet-project.org/en/Adenosma_(PROSEA)'),
+    ('BV Tâm Anh – Vàng da nhân não – nguy cơ khi vàng da sơ sinh không được xử lý kịp thời', 'https://tamanhhospital.vn/vang-da-nhan-nao/'),
+]
+# kwcount: bai nay = 117 | bai khac cao nhat = 39 (vang-da-ngua-da-nuoc-tieu-sam-khi-nao) -> nguong 78
+NEW_RULES40.append(('n40_nhan_tran_la_gi', ['nhân trần', 'adenosma', 'artemisia capillaris', 'nhân trần tía', 'bồ bồ', 'scoparone', 'anh tuấn', 'chị hoa', 'vàng da', 'tắc mật'], 78))
+
+# --- ke-sua-la-gi ---
+SRC['n40_ke_sua_la_gi'] = [
+    ('NCCIH (NIH) – Milk Thistle – kết quả nghiên cứu về gan không thống nhất, tác dụng phụ tiêu hóa, dị ứng họ Cúc, có thể giảm đường huyết ở người tiểu đường type 2', 'https://www.nccih.nih.gov/health/milkthistle/ataglance.htm'),
+    ('Rambaldi A, Jacobs BP, Gluud C (2007), Cochrane Database of Systematic Reviews – Milk thistle for alcoholic and/or hepatitis B or C virus liver diseases – chưa có bằng chứng ủng hộ hay bác bỏ', 'https://pubmed.ncbi.nlm.nih.gov/17943794/'),
+    ('Fried MW và cs. (2012), JAMA – Effect of silymarin vs placebo on serum ALT in chronic hepatitis C (RCT) – silymarin liều cao không tốt hơn giả dược', 'https://pubmed.ncbi.nlm.nih.gov/22797645/'),
+    ('Navarro VJ và cs. (2019), PLoS One – Silymarin in non-cirrhotics with non-alcoholic steatohepatitis: a randomized, double-blind, placebo controlled trial – mục tiêu chính không khác biệt rõ', 'https://digitalcommons.wustl.edu/open_access_pubs/8661'),
+    ('LiverTox – NIH/NCBI Bookshelf – Milk Thistle – thông tin an toàn gan của kế sữa', 'https://www.ncbi.nlm.nih.gov/books/NBK548817/'),
+    ('Memorial Sloan Kettering Cancer Center – Milk Thistle – tác dụng phụ và lưu ý tương tác thuốc', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/milk-thistle'),
+]
+# kwcount: bai nay = 85 | bai khac cao nhat = 6 (nam-linh-chi-la-gi) -> nguong 46
+NEW_RULES40.append(('n40_ke_sua_la_gi', ['kế sữa', 'silymarin', 'silybum marianum', 'silybin', 'milk thistle', 'cochrane', 'ông bảo', 'rambaldi', 'flavonolignan', 'cúc gai'], 46))
+
+# --- bai-tap-co-vai-gay-3-phut ---
+SRC['n40_bai_tap_co_vai_gay_3_phut'] = [
+    ('Louw S. và cộng sự (2017), South African Journal of Physiotherapy – Effectiveness of exercise in office workers with neck pain: a systematic review and meta-analysis – tập luyện giúp giảm đau cổ ở nhân viên văn phòng', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6093121'),
+    ('Albulescu P. và cộng sự (2022), PLOS ONE – "Give me a break!" Tổng quan hệ thống và phân tích gộp về micro-break – nghỉ ngắn ≤10 phút giúp tỉnh táo hơn, bớt mệt', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9432722/'),
+    ('OSHA (Cơ quan An toàn và Sức khỏe Nghề nghiệp Hoa Kỳ) – Computer Workstations eTool: Monitors – màn hình cách mắt 50–100 cm, mép trên ngang hoặc thấp hơn tầm mắt', 'https://www.osha.gov/etools/computer-workstations/components/monitors'),
+    ('Hansraj K.K. (2014), Surgical Technology International – Assessment of stresses in the cervical spine caused by posture and position of the head – mô hình tải trọng cột sống cổ theo góc cúi đầu', 'https://pubmed.ncbi.nlm.nih.gov/25393825/'),
+    ('WHO – Migraine and other headache disorders (fact sheet) – đau đầu kiểu căng thẳng phổ biến, liên quan căng thẳng và vấn đề cơ xương vùng cổ', 'https://www.who.int/news-room/fact-sheets/detail/headache-disorders'),
+    ('Mayo Clinic – Neck pain: When to see a doctor – dấu hiệu cần đi khám/cấp cứu: sau chấn thương, tê, yếu tay, đau lan xuống tay, đau đầu', 'https://www.mayoclinic.org/symptoms/neck-pain/basics/when-to-see-doctor/sym-20050882'),
+]
+# kwcount: bai nay = 29 | bai khac cao nhat = 6 (cung-vai-gay-dan-van-phong) -> nguong 18
+NEW_RULES40.append(('n40_bai_tap_co_vai_gay_3_phut', ['giãn cơ cổ vai gáy', 'bài 3 phút', 'thu cằm', 'cuộn vai', 'ép bả vai', 'nghiêng cổ', 'thu trang', 'micro-break', 'hansraj', 'tê tay'], 18))
+
+# --- di-dao-thien-nhien-giam-stress ---
+SRC['n40_di_dao_thien_nhien_giam_stress'] = [
+    ('Hunter M.R. và cộng sự (2019), Frontiers in Psychology – Urban Nature Experiences Reduce Stress in the Context of Daily Life Based on Salivary Biomarkers – 36 người đô thị, 8 tuần; cortisol giảm hiệu quả nhất ở 20–30 phút', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6458297'),
+    ('White M.P. và cộng sự (2019), Scientific Reports – Spending at least 120 minutes a week in nature is associated with good health and wellbeing – gần 20.000 người ở Anh', 'https://www.sciencedaily.com/releases/2019/06/190613095227.htm'),
+    ('Bratman G.N. và cộng sự (2015), PNAS – Nature experience reduces rumination and subgenual prefrontal cortex activation – đi bộ 90 phút nơi xanh giảm nghiền ngẫm', 'https://pubmed.ncbi.nlm.nih.gov/26124129'),
+    ('Tổng cục Môi trường (2019) – Quyết định 1459/QĐ-TCMT hướng dẫn tính chỉ số chất lượng không khí Việt Nam (VN_AQI) – 6 mức và khuyến nghị sức khỏe', 'https://cem.gov.vn/storage/news_file_attach/QD 1459 TCMT ngay 12.11.2019 AQI.pdf'),
+    ('WHO (2020) – Guidelines on physical activity and sedentary behaviour (Bull F.C. và cộng sự, BJSM) – người trưởng thành 150–300 phút vận động vừa/tuần', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/'),
+    ('AirNow (EPA Hoa Kỳ) – Air Quality Index (AQI) Basics – các mức AQI và khuyến nghị hoạt động ngoài trời', 'https://www.airnow.gov/aqi/aqi-basics/'),
+]
+# kwcount: bai nay = 45 | bai khac cao nhat = 16 (thien-nhien-chua-lanh-tam-rung-shinrin-yoku) -> nguong 31
+NEW_RULES40.append(('n40_di_dao_thien_nhien_giam_stress', ['đi dạo giữa thiên nhiên', 'đi dạo', 'hunter', 'bratman', 'vn_aqi', 'nghiền ngẫm', 'anh bảo', 'công viên', 'hàng cây'], 31))
+
+RULES[:0] = NEW_RULES40

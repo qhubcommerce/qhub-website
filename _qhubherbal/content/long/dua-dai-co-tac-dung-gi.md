@@ -143,7 +143,7 @@ Dứa dại là một trong bảy thành phần ghi trên nhãn **Trà Nam Vươ
 
 Cần nói rõ: những gì bài viết trình bày về dứa dại là kiến thức về **vị thảo mộc**, không phải công dụng của trà. Trà Nam Vương là thực phẩm thông thường dạng túi lọc, nước màu hổ phách, vị ngọt ấm, chát nhẹ ở cuối, không caffeine, không thêm đường. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, thưởng thức như một thức uống ấm vào buổi sáng hoặc đầu giờ chiều.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g; ưu đãi tặng hộp khác nhau theo kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

@@ -118,7 +118,7 @@ Trong kế hoạch của Diệp, ly trà sữa buổi chiều được thay bằ
 
 Cần nói thật như cách Diệp đã tự tìm hiểu: đây là thực phẩm thông thường, không phải thuốc, không phải mỹ phẩm. Trà Dưỡng Nhan không làm đẹp da, không làm trắng da và không chống lão hóa; tên gọi "Dưỡng Nhan" lấy cảm hứng từ các vị thảo mộc truyền thống, không phải lời hứa về làn da. Nó chỉ đơn giản là một tách trà thơm cho khoảng nghỉ giữa giờ, thay cho một ly đồ uống nhiều đường. Làn da của bạn vẫn cần kem chống nắng, giấc ngủ và bác sĩ da liễu khi có vấn đề.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; có thể pha túi thứ hai. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; có thể pha túi thứ hai. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, có thể chọn hộp tặng khác vị), không áp dụng chung với mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

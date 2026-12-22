@@ -138,7 +138,7 @@ Nhiều người hỏi QHUB HERBAL về **Trà Cà Gai – Diệp Hạ Châu**, 
 
 Nếu trong nhà có người lớn khác – bố, chồng, ông bà – thích một thức uống thảo mộc, đây có thể là lựa chọn cho họ. Nước trà màu vàng nâu, mùi cây cỏ khô, vị đắng nhẹ rồi ngọt dịu nhờ cỏ ngọt, không thêm đường, không caffeine. Pha một gói 3 g với khoảng 200 ml nước sôi, ủ khoảng 5 phút, uống ấm sau bữa ăn, mỗi ngày một đến hai gói. Trà là thực phẩm thông thường đã tự công bố, không phải thuốc và không thay thế việc khám, theo dõi bệnh.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ca-gai-diep-ha-chau]]
 

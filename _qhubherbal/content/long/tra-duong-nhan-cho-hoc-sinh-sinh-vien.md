@@ -135,7 +135,7 @@ Theo quan niệm phương Đông, tuổi trẻ thường được xem là thể 
 
 **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị: hoa hồng, kỷ tử (Quân); táo đỏ, đông trùng hạ thảo – *Cordyceps militaris* nuôi trồng (Thần); hoa nhài, tía tô, lá sen, hoa cúc (Tá); cỏ ngọt (Sứ). Nước trà màu hổ phách nhạt, hương hồng và nhài lên trước, hậu vị ngọt dịu. Trà không thêm đường, không chứa caffeine, đóng hộp 30 gói × 3 g. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng tăng tập trung hay làm đẹp da.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1 (đều được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1 (đều được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

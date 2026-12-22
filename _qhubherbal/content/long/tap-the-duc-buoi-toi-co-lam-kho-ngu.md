@@ -162,7 +162,7 @@ Sau khi tắm xong, nhiều người muốn có một thức uống ấm để k
 
 Hãy xem tách trà như một phần của nghi thức thư giãn: pha 1 túi với 150–200 ml nước sôi, ủ 5–7 phút, ngồi uống chậm khi đèn đã dịu, khoảng 1–2 giờ trước giờ ngủ để kịp đi vệ sinh trước khi lên giường. Trà là thực phẩm, không thay thế việc sắp xếp lịch tập, giờ ngủ hay việc đi khám khi cần. Cách uống chi tiết có trong bài [Trà Xấu Hổ Tím – Tâm Sen uống lúc nào](/kien-thuc/tra-xau-ho-tim-tam-sen-uong-luc-nao/).
 
-Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

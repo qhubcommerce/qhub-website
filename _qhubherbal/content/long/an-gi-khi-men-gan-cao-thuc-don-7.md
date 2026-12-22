@@ -146,7 +146,7 @@ Phần dễ "vỡ" nhất của thực đơn là đồ uống: nước lọc mã
 - **Thành phần đúng nhãn:** cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt. Pha mỗi gói 3 g với khoảng 200 ml nước sôi, hãm 5 phút; uống ấm hoặc để nguội mang đi làm.
 - **Phân loại:** thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
-- **Quy cách và giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (không áp dụng cùng mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 (không áp dụng cùng mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Cần nói rõ: Trà Cà Gai – Diệp Hạ Châu không làm mát gan, không hạ men gan, không bảo vệ gan và không thay thế thuốc hay việc đi khám. Nó chỉ là một đồ uống thảo mộc không đường để bạn bớt nước ngọt trong thực đơn hằng ngày. Uống lượng vừa phải, khoảng 1–2 gói mỗi ngày, đừng nấu thật đặc hay uống thay nước cả ngày.
 

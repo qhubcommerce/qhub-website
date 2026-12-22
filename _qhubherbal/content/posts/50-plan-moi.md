@@ -4857,3 +4857,111 @@ products: ngay-dau-ve
 Hai mẹ con và cuộc trò chuyện về kỳ kinh đầu tiên.
 
 [[buy:ngay-dau-ve]]
+
++++
+slug: thay-giao-ve-huu-va-thoi-quen-doc-sach
+title: Thầy giáo về hưu và thói quen đọc sách trước ngủ
+desc: Thầy giáo về hưu tập lại thói quen đọc sách giấy trước giờ ngủ: ánh sáng đèn, khoảng cách với màn hình, nhịp ngủ của người cao tuổi và khi nào nên đi khám.
+cat: cau-chuyen
+date: 2026-12-22
+products: xau-ho-tim-tam-sen
++++
+Thầy giáo về hưu và thói quen đọc sách trước ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: co-dau-moi-va-nhung-dem-lo-lang-truoc
+title: Cô dâu mới và những đêm lo lắng trước ngày cưới
+desc: Cô dâu mới thao thức trước ngày cưới: vì sao lo âu làm khó ngủ, cách chia việc, thở chậm, nghi thức buổi tối và dấu hiệu cần tìm hỗ trợ tâm lý.
+cat: cau-chuyen
+date: 2026-12-22
+products: xau-ho-tim-tam-sen
++++
+Cô dâu mới và những đêm lo lắng trước ngày cưới.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: nu-hoa-tam-that-la-gi
+title: Nụ hoa tam thất là gì? Trà nụ hoa và lưu ý huyết áp thấp
+desc: Nụ hoa tam thất là gì, khác củ tam thất thế nào, thành phần saponin, cách pha trà nụ hoa theo dân gian và ai cần tránh: huyết áp thấp, có thai, dùng thuốc chống đông.
+cat: thao-moc
+date: 2026-12-22
+products: xau-ho-tim-tam-sen
++++
+Nụ hoa tam thất là gì? Trà nụ hoa và lưu ý huyết áp thấp.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: la-vong-nem-la-gi
+title: Lá vông nem là gì? Lá cây trước ngõ trong món ăn dễ ngủ
+desc: Lá vông nem là gì, món canh, món luộc dân gian dùng buổi tối, theo quan niệm phương Đông dùng thế nào, độc tính của vỏ và hạt cây vông, ai không nên dùng.
+cat: thao-moc
+date: 2026-12-22
+products: xau-ho-tim-tam-sen
++++
+Lá vông nem là gì? Lá cây trước ngõ trong món ăn dễ ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: co-huong-dan-vien-du-lich-va-chuyen-di
+title: Cô hướng dẫn viên du lịch và chuyến đi xa
+desc: Cô hướng dẫn viên du lịch đến kỳ kinh giữa chuyến đi dài: chuẩn bị đồ dùng, ăn uống, giữ ấm, lệch múi giờ, vệ sinh khi di chuyển và dấu hiệu cần đi khám.
+cat: cau-chuyen
+date: 2026-12-22
+products: ngay-dau-ve
++++
+Cô hướng dẫn viên du lịch và chuyến đi xa.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: rau-ma-la-gi
+title: Rau má là gì? Món rau mát quen thuộc và những lưu ý khi uống
+desc: Rau má là gì, thành phần asiaticoside, nghiên cứu về Centella asiatica, cách làm nước rau má an toàn, lượng uống hợp lý và những người nên thận trọng.
+cat: thao-moc
+date: 2026-12-22
+products: ca-gai-diep-ha-chau
++++
+Rau má là gì? Món rau mát quen thuộc và những lưu ý khi uống.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nhan-tran-la-gi
+title: Nhân trần là gì? Vị thảo mộc thanh nhiệt trong nước uống mùa hè
+desc: Nhân trần là gì, phân biệt nhân trần Việt Nam và nhân trần Trung Quốc, theo quan niệm phương Đông dùng thế nào, bằng chứng khoa học và ai không nên uống.
+cat: thao-moc
+date: 2026-12-22
+products: ca-gai-diep-ha-chau
++++
+Nhân trần là gì? Vị thảo mộc thanh nhiệt trong nước uống mùa hè.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: ke-sua-la-gi
+title: Kế sữa là gì? Silymarin và những điều khoa học đã biết
+desc: Kế sữa là gì, silymarin hoạt động thế nào, các tổng quan nghiên cứu nói gì về gan, tác dụng phụ, tương tác thuốc và vì sao không thể thay thuốc hay đi khám.
+cat: thao-moc
+date: 2026-12-22
+products: ca-gai-diep-ha-chau
++++
+Kế sữa là gì? Silymarin và những điều khoa học đã biết.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: son-tra-la-gi
+title: Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo
+desc: Sơn tra là gì, phân biệt táo mèo Việt Nam và sơn tra Trung Quốc, theo quan niệm phương Đông dùng sau bữa nhiều dầu mỡ, bằng chứng khoa học và lưu ý dạ dày.
+cat: thao-moc
+date: 2026-12-22
+products: la-oi-mix-la-sen
++++
+Sơn tra là gì? Táo mèo và chuyện ăn nhiều đồ béo.
+
+[[buy:la-oi-mix-la-sen]]

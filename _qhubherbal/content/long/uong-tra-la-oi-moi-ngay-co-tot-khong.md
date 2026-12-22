@@ -167,7 +167,7 @@ Chúng tôi nói rõ: các nghiên cứu về chiết xuất lá ổi kể trên
 
 **Lưu ý khi dùng:** Lá ổi giàu tanin – **người đang táo bón nên tạm ngưng**, người hay táo bón nên uống loãng và ít. **Người đang dùng thuốc đái tháo đường, thuốc mỡ máu, phụ nữ có thai và cho con bú** cần hỏi ý kiến bác sĩ trước khi dùng. Không dùng thay nước lọc cả ngày. Ngưng dùng nếu có biểu hiện bất thường.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Ưu đãi tặng hộp khác nhau theo kênh. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 ## Lời kết
 

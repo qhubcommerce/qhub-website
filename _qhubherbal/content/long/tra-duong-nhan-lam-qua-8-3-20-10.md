@@ -132,7 +132,7 @@ Khi đặt tại website qhubherbal.com, bạn được **mua 2 tặng 1**: tr�
 | 9 | 6 | 630.000đ | 66.000đ |
 | 18 | 12 | 1.260.000đ | 66.000đ |
 
-Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1; giá bán mỗi hộp vẫn là 99.000đ ở mọi kênh (giá niêm yết 140.000đ). Đơn hàng được miễn phí giao toàn quốc, thanh toán khi nhận hàng và đổi trả trong 7 ngày.
+Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1; giá trên sàn theo giỏ hàng, còn giá bán tại website là 99.000đ (giá niêm yết 140.000đ). Đơn hàng được miễn phí giao toàn quốc, thanh toán khi nhận hàng và đổi trả trong 7 ngày.
 
 Vì được chọn hộp tặng khác vị, bạn có thể phối vị theo thói quen từng nhóm người nhận, nhớ đọc kỹ lưu ý của từng loại trên trang sản phẩm.
 
@@ -166,7 +166,7 @@ Bài [quà tặng sức khỏe cho bố, cho chồng](/kien-thuc/qua-tang-suc-kh
 
 **Trà Dưỡng Nhan** của QHUB HERBAL được phối từ chín vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (Cordyceps militaris nuôi trồng) và cỏ ngọt. Công thức sắp xếp theo Quân – Thần – Tá – Sứ: hoa hồng và kỷ tử làm Quân; táo đỏ và đông trùng hạ thảo làm Thần; hoa nhài, tía tô, lá sen, hoa cúc làm Tá; cỏ ngọt làm Sứ. Nước trà có hương hoa hồng, hoa nhài thoang thoảng, vị ngọt dịu từ táo đỏ và cỏ ngọt; trà không thêm đường và không chứa caffeine. Mỗi hộp 30 túi lọc 3 g, sản phẩm đã tự công bố (số 39/ANH KHOI/2026). Muốn hiểu từng vị, bạn có thể đọc bài [9 vị trong Trà Dưỡng Nhan](/kien-thuc/9-vi-trong-tra-duong-nhan/).
 
-Đây là thực phẩm thông thường, không phải thuốc, không có tác dụng làm đẹp da hay chống lão hóa. Hãy giới thiệu nó với người nhận như một thức uống hương hoa cho những phút nghỉ ngơi, một lựa chọn không đường để thay ly trà sữa buổi chiều. Thông tin chi tiết có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Đây là thực phẩm thông thường, không phải thuốc, không có tác dụng làm đẹp da hay chống lão hóa. Hãy giới thiệu nó với người nhận như một thức uống hương hoa cho những phút nghỉ ngơi, một lựa chọn không đường để thay ly trà sữa buổi chiều. Thông tin chi tiết có tại [trang Trà Dưỡng Nhan](/san-pham/duong-nhan/). Giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-nhan]]
 

@@ -153,7 +153,7 @@ Ngoài ra, nếu lạnh lưng đi kèm tiểu buốt, tiểu ra máu, sốt rét
 
 **Trà Nam Vương** của QHUB HERBAL phối bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Hai vị đứng đầu công thức là ba kích và nhục thung dung, những vị mà theo quan niệm phương Đông thường được dùng cho người lưng gối lạnh mỏi; kim tiền thảo, dứa dại tính mát được phối thêm để cân bằng tính vị. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ, không có lá chè nên không chứa caffeine và không thêm đường.
 
-Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng làm hết lạnh lưng hay mỏi gối và không thay cho bài tập, tư thế đúng hay việc đi khám. Nếu bạn thích một tách trà nóng giữa buổi sáng làm việc, nó có thể là lời nhắc nhỏ để đứng dậy khỏi ghế, đi pha nước và vươn vai vài phút. Mỗi hộp 30 túi lọc 3 g, giá bán 99.000đ (giá niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác. Xem chi tiết tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
+Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng làm hết lạnh lưng hay mỏi gối và không thay cho bài tập, tư thế đúng hay việc đi khám. Nếu bạn thích một tách trà nóng giữa buổi sáng làm việc, nó có thể là lời nhắc nhỏ để đứng dậy khỏi ghế, đi pha nước và vươn vai vài phút. Mỗi hộp 30 túi lọc 3 g, giá bán 99.000đ (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác. Xem chi tiết tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
 [[buy:nam-vuong]]
 

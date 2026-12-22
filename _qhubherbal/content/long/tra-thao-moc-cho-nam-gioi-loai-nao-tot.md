@@ -132,7 +132,7 @@ Chúng tôi không tự xếp sản phẩm của mình lên đầu danh sách n�
 - **Caffeine và đường:** không có lá trà nên không chứa caffeine; không thêm đường, vị ngọt nhẹ đến từ cỏ ngọt.
 - **Cách dùng:** túi lọc 3 g, hãm với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Nước màu hổ phách, vị ngọt ấm, chát nhẹ ở cuối. Hợp lý nhất là một tách vào buổi sáng hoặc đầu giờ chiều, thay cho ly cà phê hay nước ngọt.
 - **Điều sản phẩm không làm:** Trà Nam Vương là thức uống, không có tác dụng thay đổi hormone hay chức năng tình dục, không thay thế việc đi khám và dùng thuốc theo chỉ định.
-- **Giá:** giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+- **Giá:** giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

@@ -15,7 +15,7 @@ Câu hỏi của chị Hà là câu hỏi rất thường gặp khi mua hàng tr
 
 **Giá Trà Xấu Hổ Tím – Tâm Sen là 99.000đ một hộp 30 gói × 3 g (giá niêm yết 140.000đ), như nhau ở website qhubherbal.com, TikTok Shop và Shopee.** Điểm khác nhau giữa các kênh chỉ nằm ở ưu đãi tặng hộp: đặt tại website được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1. Mọi đơn được miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày và thanh toán khi nhận hàng (COD).
 
-Nói cách khác: **cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh.** Mức 140.000đ là giá niêm yết in trên bảng giá; 99.000đ là giá bán thực tế bạn trả cho một hộp. Nếu thấy nơi nào bán thấp hơn nhiều so với 99.000đ, đó là dấu hiệu cần kiểm tra kỹ nguồn hàng, như phần sau sẽ phân tích.
+Nói cách khác: **ưu đãi tặng hộp khác nhau theo kênh, giá trên sàn theo giỏ hàng.** Mức 140.000đ là giá niêm yết in trên bảng giá; 99.000đ là giá bán thực tế bạn trả cho một hộp. Nếu thấy nơi nào bán thấp hơn nhiều so với 99.000đ, đó là dấu hiệu cần kiểm tra kỹ nguồn hàng, như phần sau sẽ phân tích.
 
 ## Bảng giá và chi phí cho mỗi gói trà
 
@@ -23,7 +23,7 @@ Một hộp có 30 gói, mỗi gói pha được một tách khoảng 150–200 
 
 | Hình thức mua | Số tiền trả | Số hộp nhận | Tổng số gói | Chi phí mỗi gói (mỗi tách) |
 |---|---|---|---|---|
-| Mua lẻ 1 hộp (mọi kênh) | 99.000đ | 1 | 30 | 3.300đ |
+| Mua lẻ 1 hộp (website) | 99.000đ | 1 | 30 | 3.300đ |
 | Website qhubherbal.com: mua 2 tặng 1 | 198.000đ | 3 | 90 | khoảng 2.200đ |
 | TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 | 120 | 2.475đ |
 
@@ -155,7 +155,7 @@ Nhiều người tìm mua trà thảo mộc buổi tối vì đang khó ngủ. M
 
 **Trà Xấu Hổ Tím – Tâm Sen** của QHUB HERBAL là trà thảo mộc túi lọc, thực phẩm thông thường đã tự công bố, hộp 30 gói × 3 g. Thành phần: xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng, cỏ ngọt – không caffeine, không thêm đường. Đây là dòng trà buổi tối của QHUB, hợp với những ai thích một thức uống ấm hương hoa cúc, vị đắng dịu hậu ngọt trong nghi thức thư giãn cuối ngày.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, chọn hộp tặng khác vị được, không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

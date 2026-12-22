@@ -145,7 +145,7 @@ Sau lần khám, bác Thành bỏ thùng nước tăng lực khỏi cabin. Chỗ
 
 Bình trà ấy không làm bác tỉnh táo hơn và không thay được giấc ngủ, chỗ dừng nghỉ hay cuộc hẹn tái khám. Nó chỉ là một thức uống ấm đổi vị cho lon nước ngọt.
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: trên website qhubherbal.com mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); ưu đãi tặng hộp khác nhau theo kênh: trên website qhubherbal.com mua 2 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ca-gai-diep-ha-chau]]
 

@@ -180,7 +180,7 @@ Trà lạnh dễ uống hơn trà nóng, nên cũng dễ uống quá đà. Một
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm mát và mùi gạo lứt rang; bản ủ lạnh dịu và tròn vị hơn bản pha nóng.
 - **Cách dùng gợi ý:** uống ấm sau bữa chính 15–30 phút; mùa hè có thể pha xong để mát. Một cốc: 1 túi với khoảng 200 ml nước sôi, ủ 5 phút. Một bình 1 lít uống lạnh: 3–4 túi. Mỗi người 1–2 túi mỗi ngày.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Đây là một thức uống thanh mát sau bữa ăn và một lựa chọn không đường cho bình nước mùa nóng, thay cho chai nước ngọt. Xem đầy đủ thông tin tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 

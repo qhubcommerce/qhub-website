@@ -133,7 +133,7 @@ Trong nhóm quà trà cho người đàn ông lớn tuổi thích uống trà bu
 
 Đây là thực phẩm thông thường, không phải thuốc; bạn tặng một thức uống và một lời quan tâm, không phải một món "bồi bổ". Xem thông tin đầy đủ tại [trang Trà Nam Vương](/san-pham/nam-vuong/), và bài [tặng Trà Nam Vương dịp nào](/kien-thuc/tang-tra-nam-vuong-dip-nao/) có thêm lời nhắn mẫu cho từng người nhận.
 
-**Giá:** 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, hộp tặng được chọn khác vị, ví dụ hai hộp Trà Nam Vương cho bố và ông, một hộp vị khác cho mẹ. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+**Giá:** 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, hộp tặng được chọn khác vị, ví dụ hai hộp Trà Nam Vương cho bố và ông, một hộp vị khác cho mẹ. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:nam-vuong]]
 

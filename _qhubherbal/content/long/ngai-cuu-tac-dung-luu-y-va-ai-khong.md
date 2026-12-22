@@ -158,7 +158,7 @@ Ngải cứu là một trong tám vị của **Trà Ngày Dâu Về**, trà th�
 
 Theo quan niệm phương Đông, ngải cứu và gừng là các vị tính ấm mà người xưa hay dùng khi bụng lạnh. Đó là cách thảo mộc truyền thống mô tả từng vị, không phải tuyên bố về tác dụng của trà. Trà Ngày Dâu Về là thực phẩm thông thường đã tự công bố (số 32/ANH KHOI/2026), không phải thuốc, không phải giải pháp cho đau bụng kinh hay kinh nguyệt bất thường. Điều trà mang lại là một thức uống ấm có mùi gừng, vị ngọt dịu của táo đỏ và cam thảo, thoảng hương ngải cứu, không thêm đường, không caffeine, cho những ngày bạn muốn ôm một cốc gì đó nóng trong tay.
 
-**Cách pha:** 1 túi với khoảng 200 ml nước vừa sôi, đậy nắp ủ khoảng 5 phút, uống khi còn ấm, mỗi ngày 1–2 túi. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp ở mọi kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); TikTok Shop và Shopee áp dụng mua 3 tặng 1; được chọn hộp tặng khác vị. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+**Cách pha:** 1 túi với khoảng 200 ml nước vừa sôi, đậy nắp ủ khoảng 5 phút, uống khi còn ấm, mỗi ngày 1–2 túi. Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); TikTok Shop và Shopee áp dụng mua 3 tặng 1; được chọn hộp tặng khác vị. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

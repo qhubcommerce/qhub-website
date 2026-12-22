@@ -162,7 +162,7 @@ Mẹ có thể bắt đầu từ bác sĩ sản khoa trong lần khám hậu s�
 
 Trong lúc đó, trà có thể là một thức uống ấm buổi tối cho người chồng hay người thân cùng thức đêm chăm bé – một tách sau khi xong ca trực, hương hoa cúc, vị đắng dịu hậu ngọt, trước khi họ đi ngủ bù. Trà là thực phẩm, không phải thuốc và không thay thế việc đi khám hay tư vấn của bác sĩ.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị được; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, chọn hộp tặng khác vị được; trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

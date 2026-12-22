@@ -195,7 +195,7 @@ Nếu hộp trà là món phù hợp với bố mẹ bạn, dưới đây là ba
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị, ví dụ một hộp Nam Vương cho bố, một hộp Dưỡng Tâm An cho mẹ. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị, ví dụ một hộp Nam Vương cho bố, một hộp Dưỡng Tâm An cho mẹ. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em, phụ nữ có thai hoặc cho con bú, người mẫn cảm với bất kỳ thành phần nào. Người có bệnh thận, bệnh gan, bệnh mạn tính, người huyết áp thấp, người đang dùng thuốc (nhất là thuốc huyết áp, tiểu đường, chống đông, thuốc ngủ, thuốc an thần) nên hỏi ý kiến bác sĩ trước khi dùng. Người dị ứng hoa cúc hoặc cây họ Cúc không nên dùng hai dòng trà có hoa cúc. Uống trà cách giờ uống thuốc 1–2 giờ, ngưng dùng nếu thấy biểu hiện bất thường.
 

@@ -155,7 +155,7 @@ Nếu bạn tìm một trà thảo mộc túi lọc không caffeine cho những 
 
 Cần nói thẳng: công thức có **ích mẫu, ngải cứu và gừng**, chính là những vị đã nêu trong phần thận trọng ở trên. Vì vậy Trà Ngày Dâu Về **không dùng khi mang thai, nghi có thai hoặc đang cho con bú**, và người ra kinh nhiều hoặc đang dùng thuốc chống đông phải hỏi bác sĩ trước khi dùng. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng thay thế việc thăm khám. Như mọi loại trà thảo mộc, nếu bạn đang thiếu sắt thì nên uống cách bữa ăn.
 
-Giá bán 99.000đ/hộp 30 túi (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không áp dụng cùng mã giảm giá); TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Giá bán 99.000đ/hộp 30 túi (niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị, không áp dụng cùng mã giảm giá); TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

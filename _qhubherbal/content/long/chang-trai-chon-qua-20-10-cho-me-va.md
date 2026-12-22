@@ -145,7 +145,7 @@ Trong rất nhiều lựa chọn quà 20/10, một hộp trà hương hoa là m�
 
 Trà Dưỡng Nhan của QHUB HERBAL là thức uống hương hoa gồm 9 vị theo nhãn: hoa hồng, kỷ tử, táo đỏ, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), hoa nhài, tía tô, lá sen, hoa cúc và cỏ ngọt; **không thêm đường, không caffeine**, hộp 30 túi lọc × 3 g. Trà Dưỡng Nhan là thực phẩm thông thường, không làm đẹp da, không phải mỹ phẩm hay thuốc – hãy tặng như một món quà hương vị, kèm vài dòng viết tay.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD). Nếu đang tìm thêm ý tưởng quà cho người lớn tuổi trong nhà, bài [quà tặng sức khỏe cho bố, cho chồng](/kien-thuc/qua-tang-suc-khoe-cho-bo-cho-chong/) có thêm gợi ý; còn muốn pha trà cho người nhận thưởng thức đúng vị, xem [cách pha Trà Dưỡng Nhan ngon](/kien-thuc/cach-pha-tra-duong-nhan-ngon/).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD). Nếu đang tìm thêm ý tưởng quà cho người lớn tuổi trong nhà, bài [quà tặng sức khỏe cho bố, cho chồng](/kien-thuc/qua-tang-suc-khoe-cho-bo-cho-chong/) có thêm gợi ý; còn muốn pha trà cho người nhận thưởng thức đúng vị, xem [cách pha Trà Dưỡng Nhan ngon](/kien-thuc/cach-pha-tra-duong-nhan-ngon/).
 
 [[buy:duong-nhan]]
 

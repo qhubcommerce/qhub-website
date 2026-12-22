@@ -155,7 +155,7 @@ Nếu bạn muốn có một lựa chọn như vậy, **Trà Nam Vương** của
 
 Cần nói rõ: Trà Nam Vương không giúp bỏ thuốc lá, không làm giảm cơn thèm nicotine và không thay thế tư vấn hay thuốc hỗ trợ cai thuốc. Nó chỉ là một thức uống để bạn có thứ cầm tay, nhâm nhi trong lúc thay đổi thói quen. Sản phẩm là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

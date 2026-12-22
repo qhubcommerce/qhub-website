@@ -149,7 +149,7 @@ Một tách đồ uống ấm, ngồi bên cửa sổ, không cầm điện tho�
 
 Nếu bạn muốn có một lựa chọn cho khoảnh khắc ấy, **Trà Dưỡng Tâm An** của QHUB HERBAL là dòng trà buổi chiều tối với bốn vị theo nhãn: **lạc tiên, tâm sen, đinh lăng và hoa cúc**. Trà không có lá chè nên không chứa caffeine. Nước trà vàng nhạt, thoảng hương hoa cúc, vị thanh, hậu hơi đắng của tâm sen. Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường được dùng với ý "thanh tâm", đinh lăng được dân gian quý như "sâm của người nghèo", hoa cúc tính mát. Đó là công năng truyền thống của từng vị thảo mộc, không phải tác dụng của sản phẩm. Trà là một thức uống cho nghi thức thư giãn, không làm thay việc nghỉ ngơi thật sự, ngủ đủ hay đi khám khi cần.
 
-Cách pha: một túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống ấm. Gói nhỏ, dễ bỏ vào túi xách khi đi xa. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Cách pha: một túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống ấm. Gói nhỏ, dễ bỏ vào túi xách khi đi xa. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

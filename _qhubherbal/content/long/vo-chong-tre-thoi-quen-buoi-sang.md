@@ -161,7 +161,7 @@ Trong 10 phút ấy, Nam thường pha một tách **Trà Cà Gai – Diệp H�
 - **Thành phần đúng nhãn:** cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt, phối theo nguyên tắc Quân – Thần – Tá – Sứ.
 - **Về từng vị, theo quan niệm phương Đông:** cà gai leo vị hơi đắng, tính ấm; diệp hạ châu vị đắng, tính mát, thường xếp vào nhóm vị thanh nhiệt; giảo cổ lam vị đắng, hậu ngọt; cỏ ngọt tạo vị ngọt dịu thay đường. Đó là tính vị truyền thống của từng vị thảo mộc, không phải tác dụng của sản phẩm.
 - **Cách pha:** một gói 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút; khoảng 1–2 gói mỗi ngày.
-- **Giá và ưu đãi:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; các kênh đều được chọn hộp tặng khác vị.
+- **Giá và ưu đãi:** hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1; các kênh đều được chọn hộp tặng khác vị.
 
 Trà Cà Gai – Diệp Hạ Châu là thực phẩm thông thường đã tự công bố, không bảo vệ gan, không làm giảm tác hại của rượu bia và không thay được giấc ngủ hay bữa sáng.
 

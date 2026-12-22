@@ -173,7 +173,7 @@ Khi đi khám, nên mang theo sổ ghi huyết áp đo ở nhà, danh sách thu�
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm và mùi gạo lứt rang ấm áp, hậu ngọt dịu từ cỏ ngọt.
 - **Cách dùng gợi ý cho người huyết áp thấp:** 1 túi với 250–300 ml nước sôi, ủ khoảng 3 phút; 1 túi mỗi ngày, uống ấm sau bữa ăn 15–30 phút, cách thuốc 1–2 giờ.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Trà Lá Ổi Mix Lá Sen không làm tăng huyết áp, không có tác dụng ổn định huyết áp và không thay thế việc đi khám hay thuốc bác sĩ kê. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

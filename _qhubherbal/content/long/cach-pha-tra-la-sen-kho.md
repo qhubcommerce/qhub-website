@@ -195,7 +195,7 @@ Nếu không có thời gian sao lá, cân đo từng gam, túi lọc phối s�
 
 Cách pha: **1 túi lọc với khoảng 200 ml nước sôi, đợi 5 phút**. Pha bình cho gia đình: 3–4 túi cho 1 lít nước sôi, đợi 7–10 phút rồi rút túi ra; uống ấm sau bữa cơm, hoặc để nguội cất tủ lạnh dùng trong ngày. Đây là một thức uống thanh mát, thơm dịu, thay cho ly nước ngọt sau bữa ăn.
 
-Hộp 30 gói × 3 g, giá bán 99.000đ/hộp, cùng giá ở mọi kênh. Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị; TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Hộp 30 gói × 3 g, giá bán 99.000đ/hộp. Trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị; TikTok Shop và Shopee áp dụng mua 3 tặng 1. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

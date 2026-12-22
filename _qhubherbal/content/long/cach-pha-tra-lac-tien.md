@@ -169,7 +169,7 @@ Không phải ai cũng có bờ rào mọc đầy lạc tiên hay thời gian ph
 
 Công thức Trà Dưỡng Tâm An gồm bốn vị: lạc tiên, tâm sen, đinh lăng và hoa cúc. Nước trà màu vàng nhạt, thoảng hương hoa cúc, vị thanh, có chút đắng nhẹ đặc trưng của tâm sen và hậu dịu, không gắt như khi tự pha quá tay. Công thức không có lá chè nên không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút là có một tách trà ấm cho khoảng lặng cuối ngày, không cần cân, không cần lọc bã. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc.
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

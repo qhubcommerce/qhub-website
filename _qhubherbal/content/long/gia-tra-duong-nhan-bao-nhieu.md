@@ -1,7 +1,7 @@
 +++
 seo_title: Giá Trà Dưỡng Nhan: bảng giá, mua chính hãng
 desc: Giá Trà Dưỡng Nhan 99.000đ/hộp 30 gói (niêm yết 140.000đ), website mua 2 tặng 1, sàn mua 3 tặng 1. Bảng tính tiền, cách nhận biết chính hãng, giao hàng, đổi trả, COD.
-- Giá Trà Dưỡng Nhan bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 gói × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi gói; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 thì còn khoảng 2.200đ mỗi gói.
+- Giá Trà Dưỡng Nhan bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 gói × 3 g. Mua lẻ tính ra 3.300đ mỗi gói; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 thì còn khoảng 2.200đ mỗi gói.
 - Mua Trà Dưỡng Nhan ở đâu để được ưu đãi? :: Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.
 - Làm sao biết Trà Dưỡng Nhan là hàng chính hãng? :: Mua qua website qhubherbal.com hoặc gian hàng chính thức mà website dẫn tới, rồi đọc nhãn: tên CÔNG TY TNHH QHUB COMMERCE, đủ 9 vị đúng thành phần, quy cách 30 gói × 3 g, số tự công bố 39/ANH KHOI/2026, ngày sản xuất và hạn sử dụng in rõ. Cảnh giác nơi bán rẻ hơn hẳn 99.000đ hoặc quảng cáo trà "làm trắng da, mờ nám".
 - Trà Dưỡng Nhan có được Bộ Y tế cấp phép không? :: Không có "giấy phép công dụng" nào cho loại trà này. Đây là thực phẩm thông thường mà doanh nghiệp tự công bố (số 39/ANH KHOI/2026) và tự chịu trách nhiệm về an toàn, không phải thuốc, không phải thực phẩm chức năng.
@@ -13,7 +13,7 @@ Một đồng nghiệp gợi ý Trà Dưỡng Nhan. Vân là người cẩn th�
 
 ## Giá Trà Dưỡng Nhan bao nhiêu?
 
-**Trà Dưỡng Nhan của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 gói × 3 g (90 g trà), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.**
+**Trà Dưỡng Nhan của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 gói × 3 g (90 g trà). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.**
 
 Bảng dưới đây gom các con số cần biết:
 
@@ -22,7 +22,7 @@ Bảng dưới đây gom các con số cần biết:
 | Quy cách | Hộp 30 gói lọc × 3 g, tổng 90 g |
 | Thành phần đúng nhãn | Lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), cỏ ngọt |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Giá bán | 99.000đ/hộp |
 | Giá mỗi gói khi mua lẻ | 3.300đ |
 | Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp |
 | Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp |
@@ -167,7 +167,7 @@ Khi đi khám, hãy mang theo danh sách thuốc, thực phẩm bổ sung và tr
 
 ## Trà Dưỡng Nhan: thông tin đầy đủ trước khi đặt
 
-**Trà Dưỡng Nhan** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
+**Trà Dưỡng Nhan** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố (số 39/ANH KHOI/2026), gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng) và cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, giá bán 99.000đ (niêm yết 140.000đ); website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
 
 Trà Dưỡng Nhan không có tác dụng làm trắng da, đẹp da hay chống lão hóa, và không thay cho việc khám khi cơ thể có dấu hiệu bất thường. Đây đơn giản là một thức uống hương hoa không đường cho khoảng nghỉ của bạn, một lựa chọn thay cho ly trà sữa.
 

@@ -123,7 +123,7 @@ Nếu bạn thích hương hoa cúc nhưng muốn một tách trà có thêm chi
 
 Vì vậy, các nghiên cứu về chamomile trong bài này **không áp dụng cho Trà Dưỡng Tâm An**, và các nghiên cứu về cúc vàng trên động vật cũng không phải kết quả của sản phẩm. Theo quan niệm phương Đông, cúc vàng tính mát, có công năng thanh nhiệt, bình can – đó là công năng truyền thống của vị thảo mộc, không phải tác dụng của trà. Gợi ý: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống vào buổi chiều như một khoảng nghỉ năm phút rời màn hình.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

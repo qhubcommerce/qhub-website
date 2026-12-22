@@ -158,7 +158,7 @@ Nấm linh chi không có trong công thức Trà Nam Vương. Nhiều người 
 
 Nếu bạn đang tìm một món quà dùng hằng ngày cho bố hoặc cho chồng, rõ nguồn gốc và dễ pha hơn ấm linh chi sắc, [Trà Nam Vương](/san-pham/nam-vuong/) gồm ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Công thức phối theo Quân – Thần – Tá – Sứ: ba kích và nhục thung dung là Quân; nấm ngọc cẩu và mú từn là Thần; kim tiền thảo, dứa dại là Tá; cỏ ngọt là Sứ. Theo quan niệm phương Đông, ba kích và nhục thung dung là những vị tính ấm, còn kim tiền thảo và dứa dại tính mát để hòa lại – đây là mô tả về từng vị thảo mộc, không phải tuyên bố về tác dụng của trà.
 
-Trà đóng hộp 30 túi lọc × 3 g, pha với nước sôi vài phút, vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt mà không cần thêm đường. Trà Nam Vương là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 99.000đ/hộp, cùng giá ở mọi kênh; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
+Trà đóng hộp 30 túi lọc × 3 g, pha với nước sôi vài phút, vị ngọt ấm của rễ củ, hậu ngọt nhẹ từ cỏ ngọt mà không cần thêm đường. Trà Nam Vương là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Giá bán 99.000đ/hộp; trên website qhubherbal.com đang có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị.
 
 [[buy:nam-vuong]]
 

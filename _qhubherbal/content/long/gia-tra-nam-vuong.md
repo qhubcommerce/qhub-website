@@ -1,7 +1,7 @@
 +++
 seo_title: Giá Trà Nam Vương: chi phí mỗi ngày, cách đặt mua
 desc: Giá Trà Nam Vương 99.000đ/hộp 30 gói (niêm yết 140.000đ): chi phí mỗi ngày khi uống 1–2 gói, ưu đãi website mua 2 tặng 1, sàn mua 3 tặng 1, cách đặt mua chính hãng.
-- Giá Trà Nam Vương bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 gói × 3 g, cùng giá ở mọi kênh. Tính ra khoảng 3.300đ mỗi gói, khoảng 1.100đ mỗi gram trà.
+- Giá Trà Nam Vương bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 gói × 3 g. Tính ra khoảng 3.300đ mỗi gói, khoảng 1.100đ mỗi gram trà.
 - Uống Trà Nam Vương mỗi ngày tốn bao nhiêu tiền? :: Nếu mua lẻ, uống 1 gói mỗi ngày tốn 3.300đ, uống 2 gói tốn 6.600đ. Khi mua 2 tặng 1 tại website, chi phí còn khoảng 2.200đ mỗi gói, tức khoảng 66.000đ mỗi tháng nếu uống 1 gói/ngày.
 - Mua Trà Nam Vương ở đâu được ưu đãi? :: Website qhubherbal.com áp dụng mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), không áp dụng chồng mã giảm giá. TikTok Shop và Shopee áp dụng mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.
 - Một hộp Trà Nam Vương dùng được bao lâu? :: Hộp 30 gói dùng khoảng một tháng nếu uống 1 gói mỗi ngày, hoặc khoảng nửa tháng nếu uống 2 gói. Mỗi gói có thể hãm thêm một lần nước thứ hai nếu bạn thích vị nhạt hơn.
@@ -13,7 +13,7 @@ Một người bạn cùng hội đồng hương giới thiệu Trà Nam Vương
 
 ## Giá Trà Nam Vương bao nhiêu? Câu trả lời ngắn
 
-**Trà Nam Vương của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 gói × 3 g (90 g trà), cùng giá ở mọi kênh. Tính ra khoảng 3.300đ mỗi gói, khoảng 1.100đ mỗi gram. Đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị.**
+**Trà Nam Vương của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 gói × 3 g (90 g trà). Tính ra khoảng 3.300đ mỗi gói, khoảng 1.100đ mỗi gram. Đặt tại website qhubherbal.com được mua 2 tặng 1, còn trên TikTok Shop và Shopee là mua 3 tặng 1; ở mọi kênh đều được chọn hộp tặng khác vị.**
 
 Bảng tóm tắt dưới đây gom các con số cần biết trước khi đặt mua:
 
@@ -22,7 +22,7 @@ Bảng tóm tắt dưới đây gom các con số cần biết trước khi đ�
 | Quy cách | Hộp 30 gói lọc × 3 g, tổng 90 g |
 | Thành phần đúng nhãn | Ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại, cỏ ngọt |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Giá bán | 99.000đ/hộp |
 | Giá mỗi gói (mua lẻ) | 3.300đ |
 | Giá mỗi gram (mua lẻ) | Khoảng 1.100đ |
 | Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp |
@@ -45,7 +45,7 @@ Từ đó ra chi phí theo ngày và theo tháng (tính tròn 30 ngày):
 
 | Cách mua | Giá mỗi gói | 1 gói/ngày: mỗi ngày | 1 gói/ngày: mỗi tháng | 2 gói/ngày: mỗi ngày | 2 gói/ngày: mỗi tháng |
 |---|---|---|---|---|---|
-| Mua lẻ 1 hộp (mọi kênh) | 3.300đ | 3.300đ | 99.000đ | 6.600đ | 198.000đ |
+| Mua lẻ 1 hộp (website) | 3.300đ | 3.300đ | 99.000đ | 6.600đ | 198.000đ |
 | Website: mua 2 tặng 1 | khoảng 2.200đ | khoảng 2.200đ | khoảng 66.000đ | khoảng 4.667đ | khoảng 140.000đ |
 | TikTok Shop, Shopee: mua 3 tặng 1 | 2.475đ | 2.475đ | khoảng 74.250đ | 5.250đ | 157.500đ |
 
@@ -63,7 +63,7 @@ Mẹo nhỏ: mỗi gói có thể hãm thêm lần nước thứ hai cho vị nh
 
 ## Ưu đãi theo kênh: chọn cách mua nào cho hợp?
 
-Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đây là điểm nhiều người hay nhầm, nên cần nói rõ:
+Ưu đãi tặng hộp khác nhau theo kênh. Đây là điểm nhiều người hay nhầm, nên cần nói rõ:
 
 **Website qhubherbal.com – mua 2 tặng 1.** Bạn trả 198.000đ và nhận 3 hộp. Tính ra chỉ khoảng 66.000đ mỗi hộp. Đây là cách có chi phí mỗi gói thấp nhất trong ba kênh.
 
@@ -177,7 +177,7 @@ Bài [khám nam khoa định kỳ](/kien-thuc/kham-nam-khoa-dinh-ky/) hướng d
 
 - **Thành phần đúng nhãn:** ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại, cỏ ngọt. Không thêm đường, không caffeine.
 - **Quy cách:** hộp 30 gói × 3 g (90 g).
-- **Giá:** niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh.
+- **Giá:** niêm yết 140.000đ, giá bán 99.000đ mỗi hộp.
 - **Ưu đãi theo kênh:** website qhubherbal.com mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, không áp dụng cùng mã giảm giá); TikTok Shop, Shopee mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị.
 - **Dịch vụ:** miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 - **Hương vị và cách pha:** nước màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ, hậu ngọt dịu từ cỏ ngọt. Pha 1 gói với khoảng 200 ml nước sôi, ủ 5–7 phút; có thể hãm thêm lần hai.

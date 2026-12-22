@@ -1,7 +1,7 @@
 +++
 seo_title: Giá Trà Ngày Dâu Về: 1 hộp dùng bao lâu?
 desc: Giá Trà Ngày Dâu Về 99.000đ/hộp 30 túi (niêm yết 140.000đ); website mua 2 tặng 1, sàn mua 3 tặng 1. Chi phí mỗi túi, một hộp dùng được mấy kỳ, bảo quản, mua chính hãng.
-- Trà Ngày Dâu Về giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
+- Trà Ngày Dâu Về giá bao nhiêu một hộp? :: Giá niêm yết 140.000đ, giá bán 99.000đ cho hộp 30 túi lọc × 3 g. Mua lẻ tính ra 3.300đ mỗi túi; đặt tại website qhubherbal.com theo ưu đãi mua 2 tặng 1 (198.000đ nhận 3 hộp) thì khoảng 2.200đ mỗi túi.
 - Một hộp Trà Ngày Dâu Về dùng được bao lâu? :: Hộp có 30 túi. Nếu uống 1 túi mỗi ngày liên tục thì đủ khoảng 1 tháng; nếu chỉ uống quanh kỳ kinh khoảng 7 ngày, 1–2 túi mỗi ngày, thì một hộp đủ cho khoảng 2–4 kỳ kinh. Đây là cách tính theo thói quen, không phải liệu trình.
 - Mua Trà Ngày Dâu Về trên Shopee, TikTok Shop có khác website không? :: Giá bán mỗi hộp như nhau ở mọi kênh, nhưng ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Ở mọi kênh đều được chọn hộp tặng khác vị, miễn phí giao hàng, đổi trả 7 ngày, thanh toán khi nhận hàng.
 - Ưu đãi trên website có dùng thêm mã giảm giá được không? :: Không. Mua 2 tặng 1 trên website là mức ưu đãi trọn gói, không cộng dồn thêm mã giảm giá khác.
@@ -13,14 +13,14 @@ Nhưng trước khi bấm đặt, Bảo muốn có đủ số liệu: giá thậ
 
 ## Giá Trà Ngày Dâu Về bao nhiêu?
 
-**Trà Ngày Dâu Về của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
+**Trà Ngày Dâu Về của QHUB HERBAL có giá niêm yết 140.000đ, giá bán 99.000đ cho một hộp 30 túi lọc × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả 297.000đ nhận 4 hộp). Mua lẻ, mỗi túi trà tính ra 3.300đ.**
 
 | Thông tin | Chi tiết |
 |---|---|
 | Quy cách | Hộp 30 túi lọc × 3 g (90 g trà) |
 | Thành phần đúng nhãn | Ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo |
 | Giá niêm yết | 140.000đ/hộp |
-| Giá bán | 99.000đ/hộp, cùng giá ở mọi kênh |
+| Giá bán | 99.000đ/hộp |
 | Ưu đãi website qhubherbal.com | Mua 2 tặng 1: trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị |
 | Ưu đãi TikTok Shop, Shopee | Mua 3 tặng 1: trả 297.000đ nhận 4 hộp, chọn được hộp tặng khác vị |
 | Dịch vụ | Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng (COD) |
@@ -150,7 +150,7 @@ Lạnh tay chân, mệt mỏi những ngày ấy thường là chuyện thườn
 
 ## Trà Ngày Dâu Về: tóm tắt trước khi đặt
 
-**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố, gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
+**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố, gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo, không thêm đường, không caffeine. Hộp 30 túi × 3 g, giá bán 99.000đ (niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh: website qhubherbal.com mua 2 tặng 1, TikTok Shop và Shopee mua 3 tặng 1, được chọn hộp tặng khác vị; miễn phí giao hàng, đổi trả 7 ngày, COD.
 
 Trà Ngày Dâu Về không phải thuốc giảm đau bụng kinh, không thay cho việc khám khi kỳ kinh bất thường. Đây là một thức uống ấm cho những ngày ấy, một cách nói "anh lo cho em" bằng hành động nhỏ.
 

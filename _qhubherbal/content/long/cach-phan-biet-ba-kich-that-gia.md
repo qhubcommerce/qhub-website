@@ -153,7 +153,7 @@ Nếu bạn thích hương vị rễ củ núi rừng của ba kích nhưng khô
 
 Sản phẩm được sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018, số tự công bố 24/ANH KHOI/2026, thành phần ghi rõ trên nhãn. Nước trà màu hổ phách, vị ngọt ấm, chát nhẹ; không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc và không phải thực phẩm chức năng.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

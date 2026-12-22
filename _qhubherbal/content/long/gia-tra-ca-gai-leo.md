@@ -2,7 +2,7 @@
 seo_title: Giá trà cà gai leo: vì sao có loại rẻ, loại đắt?
 desc: Giá trà cà gai leo bao nhiêu và vì sao chênh lệch? Phân tích dạng khô, túi lọc, cao; tỷ lệ cà gai leo, phối hợp, nguồn gốc, tự công bố, nhãn; cách tính giá mỗi gram và chi phí mỗi tháng.
 - Trà cà gai leo túi lọc giá bao nhiêu là hợp lý? :: Không có một con số chuẩn, vì mỗi hộp khác nhau về số gói, số gram, tỷ lệ cà gai leo và thành phần phối hợp. Cách so công bằng là quy ra giá mỗi gram, rồi đối chiếu với tỷ lệ cà gai leo và độ minh bạch của nhãn.
-- Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL giá bao nhiêu? :: Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp 30 gói × 3 g (khoảng 1.100đ mỗi gram), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop, Shopee là mua 3 tặng 1.
+- Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL giá bao nhiêu? :: Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp 30 gói × 3 g (khoảng 1.100đ mỗi gram). Đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp); trên TikTok Shop, Shopee là mua 3 tặng 1.
 - Cách tính giá mỗi gram trà túi lọc thế nào? :: Lấy giá hộp chia cho tổng khối lượng trà, tức số gói nhân số gram mỗi gói. Ví dụ hộp 99.000đ gồm 30 gói × 3 g (90 g) có giá khoảng 1.100đ mỗi gram, tương đương 3.300đ mỗi gói.
 - Trà cà gai leo đắt có tốt hơn loại rẻ không? :: Không nhất thiết. Giá cao có thể đến từ nguyên liệu, quy trình, bao bì, nhưng cũng có thể đến từ chi phí quảng cáo hoặc cách định giá theo "liệu trình". Hãy xem nhãn, tỷ lệ thành phần và hồ sơ tự công bố trước khi xem giá.
 - Mua cà gai leo khô về nấu có rẻ hơn trà túi lọc không? :: Tính theo gram, dược liệu khô thường rẻ hơn, nhưng bạn phải tự sơ chế, nấu, bảo quản và tự đánh giá chất lượng nguồn hàng. Trà túi lọc tốn hơn mỗi gram nhưng tiện, định lượng sẵn và có nhãn để đối chiếu.
@@ -82,11 +82,11 @@ Người mua thường quan tâm "mỗi tháng tốn bao nhiêu" hơn giá mỗi
 
 | Cách mua Trà Cà Gai – Diệp Hạ Châu | Trả | Nhận | Giá mỗi gói | Giá mỗi gram | Chi phí mỗi tháng (1 gói/ngày) |
 |---|---|---|---|---|---|
-| Mua lẻ 1 hộp (mọi kênh) | 99.000đ | 1 hộp (90 g) | 3.300đ | khoảng 1.100đ | 99.000đ |
+| Mua lẻ 1 hộp (website) | 99.000đ | 1 hộp (90 g) | 3.300đ | khoảng 1.100đ | 99.000đ |
 | Website qhubherbal.com: mua 2 tặng 1 | 198.000đ | 3 hộp (270 g) | khoảng 2.200đ | khoảng 733đ | khoảng 66.000đ |
 | TikTok Shop, Shopee: mua 3 tặng 1 | 297.000đ | 4 hộp (360 g) | 2.475đ | 875đ | khoảng 74.250đ |
 
-Giá niêm yết của mỗi hộp là 140.000đ, tương đương khoảng 1.556đ mỗi gram nếu tính theo giá này. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh; ở mọi kênh bạn đều được chọn hộp tặng khác vị.
+Giá niêm yết của mỗi hộp là 140.000đ, tương đương khoảng 1.556đ mỗi gram nếu tính theo giá này. Ưu đãi tặng hộp khác nhau theo kênh; ở mọi kênh bạn đều được chọn hộp tặng khác vị.
 
 Mua nhiều chỉ có lợi nếu bạn dùng hết trong hạn sử dụng và bảo quản được nơi khô ráo. Trà là đồ uống, không cần "đủ liệu trình" – hãy mua theo nhu cầu thật của gia đình.
 
@@ -157,7 +157,7 @@ Khoản tiền dành cho một lần khám và xét nghiệm định kỳ đáng
 
 - **Thành phần đúng nhãn:** cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Không thêm đường, không caffeine.
 - **Quy cách:** 30 gói × 3 g mỗi hộp (90 g).
-- **Giá:** niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh.
+- **Giá:** niêm yết 140.000đ, giá bán 99.000đ mỗi hộp.
 - **Ưu đãi theo kênh:** đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), ưu đãi này không áp dụng cùng mã giảm giá; trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị.
 - **Dịch vụ:** miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 - **Hương vị và cách pha:** đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; pha mỗi gói với khoảng 200 ml nước sôi, hãm 5 phút.

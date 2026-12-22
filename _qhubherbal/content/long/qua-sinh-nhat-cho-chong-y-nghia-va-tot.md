@@ -143,7 +143,7 @@ Nếu chồng bạn thích nhâm nhi trà buổi sáng, một hộp trà thảo 
 
 Nước trà màu hổ phách, vị ngọt ấm, hơi chát nhẹ của rễ củ; không có lá chè nên không chứa caffeine, không thêm đường. Sản phẩm là thực phẩm thông thường, số tự công bố 24/ANH KHOI/2026. Hộp xanh navy ánh vàng gồm 30 túi lọc × 3 g; mỗi túi hãm với khoảng 200 ml nước vừa sôi, ủ 5–7 phút, hợp uống buổi sáng hoặc đầu giờ chiều. Xem thông tin chi tiết tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá – đủ để tặng chồng một hộp, biếu bố một hộp. Trên Shopee, TikTok Shop: mua 3 tặng 1, trả 297.000đ nhận 4 hộp. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh, và đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không áp dụng cộng thêm mã giảm giá – đủ để tặng chồng một hộp, biếu bố một hộp. Trên Shopee, TikTok Shop: mua 3 tặng 1, trả 297.000đ nhận 4 hộp. Ưu đãi tặng hộp khác nhau theo kênh, và đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền, đổi trả trong 7 ngày.
 
 [[buy:nam-vuong]]
 

@@ -143,7 +143,7 @@ Nếu bạn thích nghi thức pha trà nhưng muốn tránh caffeine sau giờ 
 
 Trà Dưỡng Tâm An là trà túi lọc gồm bốn vị thảo mộc: **lạc tiên, tâm sen, đinh lăng và hoa cúc**, không thêm đường. Tách trà có hương hoa cúc dịu, vị thanh, hậu đắng nhẹ của tâm sen. Theo quan niệm phương Đông, lạc tiên và tâm sen là các vị thường được dùng để dưỡng tâm, thanh tâm – đó là cách hiểu truyền thống về từng vị thảo mộc, không phải tuyên bố về tác dụng của trà. Với người uống, đây đơn giản là một thức uống ấm để thay ly matcha hay cà phê vào buổi tối, giữ lại nghi thức pha trà mà không lo caffeine. Bạn có thể tham khảo thêm các [thức uống buổi chiều không caffeine](/kien-thuc/top-6-thuc-uong-buoi-chieu-khong-caffeine-cho/).
 
-Cách dùng: 1 túi lọc với khoảng 200 ml nước sôi, ủ chừng 5 phút. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Cách dùng: 1 túi lọc với khoảng 200 ml nước sôi, ủ chừng 5 phút. Hộp 30 túi × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua tại website đang có ưu đãi mua 2 tặng 1, miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

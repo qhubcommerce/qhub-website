@@ -169,7 +169,7 @@ Nước trà màu hổ phách nhạt, vị đắng nhẹ, hậu ngọt tự nhi�
 
 [[buy:ca-gai-diep-ha-chau]]
 
-**Lưu ý:** phụ nữ mang thai, cho con bú, trẻ em, người huyết áp thấp, người hay lạnh bụng, tiêu chảy, người có bệnh mạn tính hoặc đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng. Uống cách thời điểm dùng thuốc 1–2 giờ. Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website.
+**Lưu ý:** phụ nữ mang thai, cho con bú, trẻ em, người huyết áp thấp, người hay lạnh bụng, tiêu chảy, người có bệnh mạn tính hoặc đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi dùng. Uống cách thời điểm dùng thuốc 1–2 giờ. Ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website.
 
 ## Lời kết
 

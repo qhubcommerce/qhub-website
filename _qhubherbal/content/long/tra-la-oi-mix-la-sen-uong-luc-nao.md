@@ -164,7 +164,7 @@ Người có bệnh mạn tính nên tái khám đúng hẹn, mang theo danh sá
 - **Thành phần đúng nhãn:** lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt. Không thêm đường, không caffeine.
 - **Hương vị:** thanh, hơi chát nhẹ của búp ổi, hương lá sen thơm mát và mùi gạo lứt rang ấm áp; hậu vị ngọt nhẹ từ cỏ ngọt.
 - **Cách pha:** 1 túi với khoảng 200 ml nước sôi, đậy nắp ủ khoảng 5 phút. Mỗi ngày 1–2 túi. Thời điểm gợi ý: sau bữa ăn 15–30 phút; người thiếu sắt để cách bữa từ 1 giờ.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên Shopee, TikTok Shop là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Đây là một thức uống thanh mát sau bữa ăn cho thói quen chén trà cuối bữa, thay cho nước ngọt hay trà sữa. Xem đầy đủ thông tin tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 

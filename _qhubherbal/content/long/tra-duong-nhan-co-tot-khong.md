@@ -5,7 +5,7 @@ desc: Trà Dưỡng Nhan có tốt không? Đánh giá khách quan thành phần
 - Trà Dưỡng Nhan có caffeine và đường không? :: Theo thông tin sản phẩm, trà không thêm đường và không chứa caffeine; vị ngọt nhẹ đến từ táo đỏ, kỷ tử và cỏ ngọt. Vì vậy có thể pha vào buổi chiều mà không nạp thêm caffeine như trà xanh hay cà phê.
 - Uống Trà Dưỡng Nhan mỗi ngày được không? :: Người trưởng thành khỏe mạnh, không thuộc nhóm cần thận trọng thường có thể uống 1–2 gói mỗi ngày như một thức uống thay nước ngọt. Nên bắt đầu với lượng nhỏ, ngưng uống nếu có biểu hiện bất thường như ngứa, nổi mề đay, khó chịu đường tiêu hóa.
 - Ai không nên uống Trà Dưỡng Nhan? :: Phụ nữ có thai, cho con bú, trẻ em, người đang dùng thuốc (nhất là thuốc chống đông như warfarin vì kỷ tử có báo cáo tương tác), người dị ứng phấn hoa hoặc cây họ Cúc cần hỏi bác sĩ trước. Người bệnh tự miễn, sau ghép tạng, sắp phẫu thuật cũng cần hỏi ý kiến bác sĩ.
-- Trà Dưỡng Nhan giá bao nhiêu? :: Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; được chọn hộp tặng khác vị.
+- Trà Dưỡng Nhan giá bao nhiêu? :: Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; được chọn hộp tặng khác vị.
 +++
 Lê Thu Trang, 27 tuổi, nhân viên kế toán ở quận Hải Châu, Đà Nẵng, có một thói quen mà chính cô gọi là "nghiện": mỗi chiều một ly trà sữa trân châu, có hôm hai ly khi chốt sổ cuối tháng. Đầu tháng Mười Một, nhìn hóa đơn ví điện tử và vòng eo chiếc quần tây cũ, Trang quyết định đổi sang một thức uống ít ngọt hơn. Cô lướt thấy hộp Trà Dưỡng Nhan với bao bì màu hồng đất, cái tên nghe "mềm" và lời giới thiệu về hoa hồng, hoa nhài, táo đỏ, kỷ tử.
 
@@ -54,7 +54,7 @@ Muốn tách trà hợp khẩu vị hơn, bạn có thể chỉnh lượng nư�
 
 Hộp 30 túi lọc, mỗi túi đóng sẵn 3 g, không cần cân đo, không cần ấm sắc. Bỏ túi vào cốc, rót nước sôi, chờ vài phút.
 
-**Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh, tức khoảng 3.300đ mỗi gói. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, khoảng 2.200đ mỗi gói), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
+**Giá:** niêm yết 140.000đ, giá bán 99.000đ/hộp, tức khoảng 3.300đ mỗi gói. Ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, khoảng 2.200đ mỗi gói), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
 
 So sánh công bằng:
 
@@ -136,7 +136,7 @@ Ngoài ra, nếu bạn tìm đến loại trà này vì lo da xỉn màu, sạm,
 
 Tóm lại thông tin sản phẩm để bạn tự cân nhắc: Trà Dưỡng Nhan của QHUB HERBAL là thức uống hương hoa gồm 9 vị theo nhãn (hoa hồng, kỷ tử, táo đỏ, đông trùng hạ thảo *Cordyceps militaris* nuôi trồng, hoa nhài, tía tô, lá sen, hoa cúc, cỏ ngọt), **không thêm đường, không caffeine**, hộp 30 túi lọc × 3 g. Trà không làm đẹp da và không thay thế bất kỳ sản phẩm chăm sóc da hay thuốc nào.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

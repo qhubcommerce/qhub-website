@@ -160,7 +160,7 @@ Một tách nước ấm uống chậm rãi sau bữa tối, trước giờ ng�
 
 Cần nói rõ: đây là thực phẩm thông thường, không phải là thuốc và không có tác dụng thay thế thuốc, CBT-I hay việc rà soát đơn thuốc. Người cao tuổi nên pha tách nhỏ 150–200 ml, uống sớm để tránh tiểu đêm, và mang hộp trà theo "túi thuốc" khi đi khám để bác sĩ xem thành phần.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; kênh nào cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (không áp dụng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1; kênh nào cũng được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:xau-ho-tim-tam-sen]]
 

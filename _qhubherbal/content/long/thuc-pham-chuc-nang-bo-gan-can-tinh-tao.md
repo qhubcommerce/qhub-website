@@ -133,7 +133,7 @@ Vì bài viết này đặt câu hỏi với quảng cáo, chúng tôi cũng nó
 
 Thành phần đúng nhãn: **cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt**. Theo kinh nghiệm dân gian, cà gai leo và diệp hạ châu là những vị quen thuộc trong các bài thuốc nam; đó là hiểu biết về từng vị thảo mộc, không phải tuyên bố về tác dụng của hộp trà. Nước trà có vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt, không thêm đường, không caffeine. Mỗi hộp 30 gói × 3 g, pha một gói với khoảng 200 ml nước sôi, hãm 5 phút.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng có thể chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng có thể chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ca-gai-diep-ha-chau]]
 

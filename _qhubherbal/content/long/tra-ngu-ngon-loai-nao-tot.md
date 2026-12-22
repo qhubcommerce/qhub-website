@@ -176,7 +176,7 @@ Chúng tôi cũng làm trà thảo mộc cho buổi tối, nên xin minh bạch 
 
 Cả hai là dòng trà buổi tối theo nghĩa hương vị và thói quen: một tách ấm cho nghi thức thư giãn cuối ngày, không phải thuốc và không thay cho các thói quen ngủ nêu trên. Cách pha: 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống trước giờ ngủ 60–90 phút.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được mua 2 tặng 1 (chọn hộp tặng khác vị); trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

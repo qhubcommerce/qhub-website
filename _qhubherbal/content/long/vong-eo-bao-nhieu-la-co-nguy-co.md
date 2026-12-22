@@ -166,7 +166,7 @@ Trong kế hoạch kể trên, bỏ đồ uống có đường thường là bư
 
 Cần nói rõ: đây là thực phẩm thông thường, không phải thuốc. Trà Lá Ổi Mix Lá Sen không có tác dụng giảm mỡ, giảm vòng eo hay hạ đường huyết; số đo trên thước dây chỉ thay đổi nhờ ăn uống, vận động, giấc ngủ và theo dõi của bác sĩ.
 
-Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1.
+Cách pha: một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1.
 
 [[buy:la-oi-mix-la-sen]]
 

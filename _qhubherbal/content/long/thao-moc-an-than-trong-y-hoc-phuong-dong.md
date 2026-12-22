@@ -153,7 +153,7 @@ Nếu bạn thích hương vị của các vị thảo mộc truyền thống nh
 
 Cần nói rõ: trong các vị được nhắc ở bài này, **Trà Dưỡng Tâm An chỉ có lạc tiên, tâm sen, đinh lăng và hoa cúc**. Trà không chứa toan táo nhân, bá tử nhân, viễn chí, long nhãn, lá vông hay chu sa. Các nghiên cứu nêu trên đều làm trên từng vị hoặc chiết xuất, không phải trên sản phẩm. Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường dùng với ý thanh tâm – đó là công năng truyền thống của vị thảo mộc, không phải tác dụng của trà. Trà là thức uống cho khoảng nghỉ năm phút giữa ngày, không thay được CBT-I hay một buổi khám.
 
-Hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 36/ANH KHOI/2026. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị.
+Hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 36/ANH KHOI/2026. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị.
 
 [[buy:duong-tam-an]]
 

@@ -157,7 +157,7 @@ Với mất ngủ mạn tính, Hiệp hội Bác sĩ Hoa Kỳ (ACP, 2016) và Vi
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Cả hai cùng quy cách hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh bạn đều được chọn hộp tặng khác vị – tiện cho người muốn nếm cả hai. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Cả hai cùng quy cách hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com: mua 2 tặng 1, trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá. Trên Shopee, TikTok Shop: mua 3 tặng 1. Ở mọi kênh bạn đều được chọn hộp tặng khác vị – tiện cho người muốn nếm cả hai. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em; phụ nữ có thai, đang cho con bú nên hỏi bác sĩ, không tự dùng. Người dị ứng họ Cúc không nên dùng. Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc huyết áp hoặc tim mạch, người huyết áp thấp, người có bệnh mạn tính cần hỏi ý kiến bác sĩ trước khi dùng. Vận động viên thi đấu không dùng vì tâm sen có higenamine. Không uống cùng rượu bia; lần đầu uống không lái xe ngay sau đó. Ngưng dùng nếu có biểu hiện bất thường.
 

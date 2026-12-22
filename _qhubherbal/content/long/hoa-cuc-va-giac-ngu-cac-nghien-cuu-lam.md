@@ -154,7 +154,7 @@ Nếu bạn thích một thức uống ấm không caffeine cho khoảng thời 
 
 Cần nói rõ: các nghiên cứu về chamomile trong bài này **không được thực hiện trên Trà Dưỡng Tâm An**, và hoa cúc trong trà túi lọc Việt thường không phải chamomile; vì vậy không thể suy các kết quả đó sang sản phẩm. Theo quan niệm phương Đông, lạc tiên và tâm sen là những vị thường được dùng với ý "thanh tâm", hoa cúc tính mát – đó là công năng truyền thống của từng vị thảo mộc, không phải tác dụng của trà. Trà là thức uống cho nghi thức thư giãn, không làm thay CBT-I, thuốc theo chỉ định hay một buổi khám.
 
-Cách pha: một túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; nên uống trước giờ ngủ khoảng một tiếng và chỉ một tách nhỏ để tránh phải dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị.
+Cách pha: một túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; nên uống trước giờ ngủ khoảng một tiếng và chỉ một tách nhỏ để tránh phải dậy đi tiểu đêm. Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1, trên TikTok Shop và Shopee là mua 3 tặng 1, có thể chọn hộp tặng khác vị.
 
 [[buy:duong-tam-an]]
 

@@ -156,7 +156,7 @@ Nước trà màu hổ phách, mùi rễ củ dịu, vị ngọt ấm, hậu hơ
 
 Cần nói rõ: Trà Nam Vương là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Trà không thay thế được việc tập luyện, không có tác dụng với xương khớp, cơ bắp hay thăng bằng. Nó chỉ là một thức uống ấm cho phần "tĩnh" sau buổi tập.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng đều được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng đều được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

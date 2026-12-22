@@ -152,7 +152,7 @@ Những buổi đưa bố đi khám thường dài: chờ lấy số, chờ lấ
 
 Cần nói rõ: Trà Nam Vương là thực phẩm thông thường, không liên quan đến PSA hay tuyến tiền liệt, không làm thay đổi kết quả xét nghiệm và không thay thế bất kỳ bước thăm khám nào ở trên. Vì kim tiền thảo và dứa dại theo kinh nghiệm dân gian là các vị lợi tiểu, người hay tiểu đêm nên uống buổi sáng hoặc đầu giờ chiều, không uống buổi tối. Bạn có thể xem thành phần chi tiết tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

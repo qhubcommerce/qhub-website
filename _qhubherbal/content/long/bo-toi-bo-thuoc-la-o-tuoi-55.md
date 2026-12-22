@@ -141,7 +141,7 @@ Nước trà màu hổ phách, vị ngọt ấm của rễ củ, hậu hơi chá
 
 Cần nói rõ để bố và cả nhà không kỳ vọng sai: Trà Nam Vương không giúp bỏ thuốc lá, không làm giảm cơn thèm và không thay thế tư vấn hay thuốc hỗ trợ cai. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Nó chỉ là một thức uống dễ chịu để bố có thứ cầm tay trong những khoảnh khắc từng dành cho điếu thuốc.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng đều được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1; trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng đều được chọn vị khác. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:nam-vuong]]
 

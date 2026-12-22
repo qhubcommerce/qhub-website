@@ -159,7 +159,7 @@ Bác sĩ thường hỏi kỹ về chu kỳ, thăm khám, siêu âm vùng chậu
 
 Những ngày đầu kỳ, nhiều cô giáo thích có một bình giữ nhiệt nước ấm trên bàn thay cho cốc trà sữa đá. Nếu bạn muốn một thức uống thảo mộc có hương vị cho những ngày ấy, **Trà Ngày Dâu Về** của QHUB HERBAL là trà túi lọc gồm **ích mẫu, mâm xôi, ngải cứu, cỏ máu, táo đỏ, gừng, cam thảo, thiên niên kiện** – những vị mà theo quan niệm phương Đông thường được dùng trong những ngày kinh nguyệt, như ngải cứu, gừng tính ấm, táo đỏ dưỡng huyết, cam thảo điều hòa các vị. Trà có vị ấm nồng của gừng, ngọt dịu của táo đỏ và cam thảo, không thêm đường, không caffeine. Buổi sáng, bạn có thể hãm một túi 3 g với 200 ml nước sôi trong bình giữ nhiệt, ủ 5–7 phút rồi mang đến lớp để nhấp dần giữa các tiết. Đây là một nghi thức nhỏ để tự chăm sóc mình, không thay cho thuốc, cho việc chườm ấm hay cho việc đi khám khi cơn đau bất thường.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh. Đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị (trên TikTok Shop, Shopee là mua 3 tặng 1); miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ. Đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị (trên TikTok Shop, Shopee là mua 3 tặng 1); miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

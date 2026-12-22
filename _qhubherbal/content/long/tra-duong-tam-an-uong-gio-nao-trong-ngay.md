@@ -194,7 +194,7 @@ Bác sĩ sẽ tìm nguyên nhân và tư vấn phương pháp điều trị phù
 
 **Trà Dưỡng Tâm An** gồm bốn vị: lạc tiên (Quân), tâm sen (Thần), đinh lăng (Tá) và hoa cúc (Sứ). Công thức phối các vị mà theo quan niệm phương Đông thường dùng để thanh tâm, cho một tách trà thanh, hơi đắng nhẹ của tâm sen, thơm hương hoa cúc. Trà không có lá chè nên không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g; pha 1 túi với 150–200 ml nước sôi, ủ 5 phút; gợi ý 1–2 túi mỗi ngày, tách cuối cùng uống xong trước giờ ngủ khoảng 1–2 tiếng.
 
-Đây là thực phẩm thông thường đã tự công bố, không phải thuốc. Xem thành phần chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/). Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Đây là thực phẩm thông thường đã tự công bố, không phải thuốc. Xem thành phần chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/). Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1; hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

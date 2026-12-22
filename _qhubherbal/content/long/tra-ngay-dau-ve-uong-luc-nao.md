@@ -186,7 +186,7 @@ Tổ chức Y tế Thế giới (WHO) ước tính lạc nội mạc tử cung �
 
 **Trà Ngày Dâu Về** của QHUB HERBAL gồm tám vị: ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo. Trà không có lá chè nên không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g, pha một túi với khoảng 200 ml nước sôi, ủ 5 phút; gợi ý uống 1–2 túi mỗi ngày sau bữa ăn, từ khoảng 3–5 ngày trước kỳ kinh đến những ngày đầu của kỳ.
 
-Đây là thực phẩm thông thường đã tự công bố, không phải thuốc và không thay thế việc thăm khám. Thành phần và cách dùng xem tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/); bài [review Trà Ngày Dâu Về](/kien-thuc/review-tra-ngay-dau-ve/) kể thêm về câu chuyện sản phẩm. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp) và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Đây là thực phẩm thông thường đã tự công bố, không phải thuốc và không thay thế việc thăm khám. Thành phần và cách dùng xem tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/); bài [review Trà Ngày Dâu Về](/kien-thuc/review-tra-ngay-dau-ve/) kể thêm về câu chuyện sản phẩm. Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp) và chọn được hộp tặng khác vị; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

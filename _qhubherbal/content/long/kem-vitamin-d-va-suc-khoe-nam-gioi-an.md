@@ -156,7 +156,7 @@ Nếu bạn muốn một thức uống ấm thay cốc cà phê thứ hai hay lo
 
 Cần nói rõ: đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng. Trà không được dùng để bổ sung kẽm hay vitamin D và không thay thế bữa ăn đủ chất, ánh nắng hợp lý hay viên bổ sung khi bác sĩ chỉ định. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:nam-vuong]]
 

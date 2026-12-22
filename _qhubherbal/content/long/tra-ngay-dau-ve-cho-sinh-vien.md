@@ -158,7 +158,7 @@ Khi không có bếp, một túi trà lọc là cách gần nhất để có "c�
 
 **Cách pha trong ký túc xá:** 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5 phút. Muốn mang lên lớp, pha thẳng trong bình giữ nhiệt, lấy túi ra sau 5–7 phút để vị không quá đậm. Gợi ý dùng 1–2 túi mỗi ngày, sau bữa ăn, từ khoảng 3–5 ngày trước ngày dự kiến có kinh đến những ngày đầu của kỳ.
 
-**Giá và chuyện "chia với bạn cùng phòng":** hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị và không cộng thêm mã giảm giá. Ba bạn cùng phòng góp chung, mỗi người khoảng 66.000đ một hộp. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Chi phí từng túi có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/).
+**Giá và chuyện "chia với bạn cùng phòng":** hộp 30 túi lọc × 3 g, giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt trên website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị và không cộng thêm mã giảm giá. Ba bạn cùng phòng góp chung, mỗi người khoảng 66.000đ một hộp. Trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Chi phí từng túi có trong bài [giá Trà Ngày Dâu Về](/kien-thuc/gia-tra-ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

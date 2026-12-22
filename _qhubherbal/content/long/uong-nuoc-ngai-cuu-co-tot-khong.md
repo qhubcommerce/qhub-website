@@ -152,7 +152,7 @@ Nếu bạn thích mùi ngải thoang thoảng mà ngại tự canh lượng lá
 
 Cách pha: một túi với khoảng 200 ml nước sôi, đậy nắp 5 phút, uống khi còn ấm. Nước trà có mùi ngải nhẹ, vị gừng ấm, hậu ngọt của táo đỏ và cam thảo, không thêm đường, không caffeine. Bạn có thể dùng 1–2 túi mỗi ngày trong khoảng 3–5 ngày trước kỳ kinh và những ngày đầu kỳ, như một nghi thức ấm áp cho những ngày ấy. Trà Ngày Dâu Về là thực phẩm, không phải thuốc và không thay thế việc thăm khám khi chu kỳ có vấn đề.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g, cùng giá ở mọi kênh. Đặt tại website được **mua 2 tặng 1** và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website được **mua 2 tặng 1** và chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

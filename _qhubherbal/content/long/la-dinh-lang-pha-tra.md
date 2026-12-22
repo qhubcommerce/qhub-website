@@ -173,7 +173,7 @@ Khi đi khám, hãy mang theo phần lá hoặc rễ đã dùng và kể rõ lư
 
 Nếu bạn thích hương vị của đinh lăng nhưng ngại tự phơi sấy, cân lượng, **Trà Dưỡng Tâm An** của QHUB HERBAL có đinh lăng trong công thức cùng lạc tiên, tâm sen và hoa cúc. Đây là sản phẩm thuộc dòng trà buổi tối, đóng sẵn trong túi lọc nên lượng mỗi lần pha ổn định. Nước trà có hương cỏ khô của đinh lăng và lạc tiên, vị đắng nhẹ của tâm sen, mùi hoa cúc dịu ở hậu vị. Trà không có lá chè nên không chứa caffeine, không thêm đường. Mỗi hộp 30 túi lọc 3 g; pha một túi với khoảng 200 ml nước sôi, ủ 5–7 phút, uống ấm sau bữa tối. Đinh lăng cũng có mặt trong [Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/), phối cùng xấu hổ tím, tâm sen, lạc tiên, hoa cúc vàng và cỏ ngọt.
 
-Trà Dưỡng Tâm An là thực phẩm thông thường, không phải thuốc. Xem thành phần và cách dùng tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/). Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị, còn trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Trà Dưỡng Tâm An là thực phẩm thông thường, không phải thuốc. Xem thành phần và cách dùng tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/). Giá bán 99.000đ/hộp (giá niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1 và chọn được hộp tặng khác vị, còn trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:duong-tam-an]]
 

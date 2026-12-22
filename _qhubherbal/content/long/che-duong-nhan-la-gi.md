@@ -163,7 +163,7 @@ Cần nói rõ: **Trà Dưỡng Nhan của QHUB HERBAL là một thức uống k
 
 Trà Dưỡng Nhan phối 9 vị theo nguyên tắc Quân – Thần – Tá – Sứ: **hoa hồng, kỷ tử** (Quân); **táo đỏ, đông trùng hạ thảo** (*Cordyceps militaris* nuôi trồng) (Thần); **hoa nhài, tía tô, lá sen, hoa cúc** (Tá); **cỏ ngọt** (Sứ). Trà **không thêm đường, không caffeine**, đóng hộp 30 gói × 3 g. Đây là một thức uống hương hoa cho thói quen tự chăm sóc – ví dụ một tách ấm vào giờ xế chiều thay cho ly trà sữa hay ly chè ngọt – chứ không phải món làm đẹp hay có tác dụng gì cho làn da. Nếu bạn đang tập bỏ trà sữa, bài [cai trà sữa thế nào](/kien-thuc/cai-tra-sua-the-nao/) có lộ trình giảm dần cụ thể.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

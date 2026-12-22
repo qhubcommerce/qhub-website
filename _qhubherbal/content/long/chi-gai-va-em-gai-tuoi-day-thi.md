@@ -163,7 +163,7 @@ Có một chi tiết nhỏ My giữ cho riêng mình. Những ngày đến thán
 
 **Sản phẩm này dành cho phụ nữ trưởng thành, không dành cho trẻ em và các bạn tuổi dậy thì.** Vì vậy My không cho Bống uống trà của mình. Hai chị em có "nghi thức" riêng: chị một tách trà, em một cốc nước ấm hay sữa ấm, ngồi cạnh nhau trên ban công nói chuyện. Nếu em đau nhiều hay có điều gì bất thường, hỏi ý kiến bố mẹ và bác sĩ là bước đầu tiên.
 
-Nếu bạn là một người chị, người mẹ, người cô muốn có một thức uống ấm cho những ngày của riêng mình: hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh; đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị (trên TikTok Shop, Shopee là mua 3 tặng 1); miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Nếu bạn là một người chị, người mẹ, người cô muốn có một thức uống ấm cho những ngày của riêng mình: hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ; đặt tại website được mua 2 tặng 1 và được chọn hộp tặng khác vị (trên TikTok Shop, Shopee là mua 3 tặng 1); miễn phí giao hàng, đổi trả trong 7 ngày, thanh toán khi nhận hàng. Xem chi tiết tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

@@ -154,7 +154,7 @@ Nếu bạn đang tập bỏ lon nước ngọt có ga sau bữa trưa như ch�
 
 Trà Lá Ổi Mix Lá Sen là thực phẩm thông thường đã tự công bố, không phải thuốc, không có tác dụng làm hết ợ hơi hay đầy bụng, và không thay cho việc đi khám khi có dấu hiệu cờ đỏ. Xem thành phần chi tiết tại [trang sản phẩm Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh. Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1, hộp tặng có thể chọn vị khác; trên TikTok Shop, Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

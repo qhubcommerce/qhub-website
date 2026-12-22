@@ -168,7 +168,7 @@ Kinh nghiệm truyền thống ít khi dùng ích mẫu đơn độc mà phối 
 
 Cần nói rõ: các nghiên cứu nêu trong bài là nghiên cứu về **ích mẫu, leonurine, stachydrine** – không phải nghiên cứu về Trà Ngày Dâu Về. Trà là một thức uống ấm có vị gừng, hậu ngọt của cam thảo và táo đỏ, không phải thuốc và không thay cho việc thăm khám. Chính vì có ích mẫu trong công thức, các lưu ý an toàn ở trên áp dụng đầy đủ cho sản phẩm.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ, cùng giá ở mọi kênh; đặt tại website qhubherbal.com được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ; đặt tại website qhubherbal.com được **mua 2 tặng 1**, trên TikTok Shop và Shopee là mua 3 tặng 1, được chọn hộp tặng khác vị. Xem thêm tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

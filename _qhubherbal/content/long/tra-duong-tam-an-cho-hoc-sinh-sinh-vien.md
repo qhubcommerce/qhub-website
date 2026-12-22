@@ -187,7 +187,7 @@ Với phụ huynh: thay vì hỏi "được mấy điểm", hãy hỏi "tối qu
 
 Với một sinh viên ở trọ, một hộp 30 túi đủ cho cả mùa thi. Đây là lựa chọn không đường, không caffeine cho khung giờ buổi tối, thay vào chỗ lon nước tăng lực hay ly trà sữa. Xem đầy đủ thông tin tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) và bài [Trà Dưỡng Tâm An uống giờ nào trong ngày](/kien-thuc/tra-duong-tam-an-uong-gio-nao-trong-ngay/).
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop, Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

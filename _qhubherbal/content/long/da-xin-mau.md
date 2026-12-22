@@ -145,7 +145,7 @@ Chăm da xỉn màu chủ yếu là chống nắng, dưỡng ẩm, ngủ đủ v
 
 Trà Dưỡng Nhan của QHUB HERBAL là thức uống hương hoa gồm 9 vị theo nhãn: hoa hồng, kỷ tử, táo đỏ, đông trùng hạ thảo (*Cordyceps militaris* nuôi trồng), hoa nhài, tía tô, lá sen, hoa cúc và cỏ ngọt; **không thêm đường, không caffeine**, hộp 30 túi lọc × 3 g. Cần nói rõ: **Trà Dưỡng Nhan không làm đẹp da, không làm trắng da, không làm da hết xỉn màu** – trà chỉ là một thức uống hương hoa dễ chịu cho giờ nghỉ giữa buổi. Làn da cần những việc đã nêu ở trên, và cần bác sĩ khi có dấu hiệu bất thường.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: mua 2 tặng 1 khi đặt tại website qhubherbal.com (không áp dụng cùng mã giảm giá), mua 3 tặng 1 trên TikTok Shop và Shopee. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
 
 [[buy:duong-nhan]]
 

@@ -133,7 +133,7 @@ Không phải mọi trường hợp hay quên đều là sa sút trí tuệ. Thi
 
 Cần nói thẳng: **Trà Dưỡng Tâm An không cải thiện trí nhớ** và không phòng ngừa sa sút trí tuệ. Lượng đinh lăng trong một túi trà phối bốn vị khác rất xa chiết xuất tinh chế trong phòng thí nghiệm, và các nghiên cứu về đinh lăng nêu trên không phải là kết quả của sản phẩm. Theo kinh nghiệm dân gian, đinh lăng là vị bồi bổ – đó là công năng truyền thống của vị thảo mộc, không phải tác dụng của trà. Trà phù hợp với những ai muốn một thức uống ấm cho khoảng nghỉ năm phút buổi chiều, rời màn hình và hít thở chậm.
 
-Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị.
+Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com (không áp dụng cùng mã giảm giá), còn trên TikTok Shop và Shopee là mua 3 tặng 1, đều được chọn hộp tặng khác vị.
 
 [[buy:duong-tam-an]]
 

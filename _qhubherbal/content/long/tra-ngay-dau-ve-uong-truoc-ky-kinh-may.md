@@ -202,7 +202,7 @@ Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC) xem việ
 
 [Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/) của QHUB HERBAL gồm tám vị: **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo**. Nước trà mang hương ấm của gừng, thoảng mùi ngải cứu, hậu vị ngọt dịu từ táo đỏ và cam thảo; không có lá chè nên không chứa caffeine, không thêm đường. Hộp 30 túi lọc × 3 g; pha 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc, không phải thực phẩm chức năng; một tách trà ấm chỉ là một phần nhỏ trong nghi thức chăm sóc bản thân những ngày trước và trong kỳ kinh.
 
-Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: trên website qhubherbal.com mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không cộng thêm mã giảm giá); trên TikTok Shop, Shopee mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá bán 99.000đ/hộp (giá niêm yết 140.000đ), ưu đãi tặng hộp khác nhau theo kênh: trên website qhubherbal.com mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không cộng thêm mã giảm giá); trên TikTok Shop, Shopee mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:ngay-dau-ve]]
 

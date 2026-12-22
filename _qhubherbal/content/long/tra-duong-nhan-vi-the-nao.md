@@ -172,7 +172,7 @@ Hãy gặp bác sĩ nếu:
 
 Trà Dưỡng Nhan là dòng trà hương hoa của QHUB HERBAL, đúng 9 vị như trên nhãn, **không thêm đường, không caffeine**, hộp 30 túi lọc × 3 g, sản phẩm tự công bố số 39/ANH KHOI/2026. Đây là một thức uống hương hoa không đường cho khoảng nghỉ trong ngày, thay cho ly trà sữa – không phải sản phẩm chăm sóc da, không làm trắng da hay đẹp da.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1. Khách được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: **mua 2 tặng 1 khi đặt tại website** qhubherbal.com, còn trên TikTok Shop và Shopee là mua 3 tặng 1. Khách được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:duong-nhan]]
 

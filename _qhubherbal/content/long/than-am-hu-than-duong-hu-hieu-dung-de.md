@@ -164,7 +164,7 @@ Khi đi khám, hãy mang theo mọi loại thuốc, thực phẩm bổ sung, thu
 
 **Trà Nam Vương** của QHUB HERBAL phối bảy vị: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Ba kích và nhục thung dung là hai vị mà theo quan niệm phương Đông thuộc nhóm ôn bổ thận dương, có tính ấm; kim tiền thảo, dứa dại tính mát được phối thêm để cân bằng. Đọc thêm về [ba kích](/kien-thuc/ba-kich-la-gi/) và [nhục thung dung](/kien-thuc/nhuc-thung-dung-la-gi/).
 
-Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng thay thế thuốc chữa bệnh, không dùng để "bồi" cho người được nói là thận hư, và không thay cho xét nghiệm hay việc đi khám. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ, không caffeine, không thêm đường; bạn có thể coi đó là một thức uống thay cho bia hay nước ngọt. Người hay nóng trong, khô miệng nên pha loãng hơn hoặc chọn thức uống khác. Mỗi hộp 30 túi lọc 3 g, giá bán 99.000đ (niêm yết 140.000đ), cùng giá ở mọi kênh; đặt tại website qhubherbal.com được mua 2 tặng 1. Xem tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
+Trà là thực phẩm thông thường, không phải thuốc, không có tác dụng thay thế thuốc chữa bệnh, không dùng để "bồi" cho người được nói là thận hư, và không thay cho xét nghiệm hay việc đi khám. Nước trà màu nâu hổ phách, vị ngọt ấm, hơi chát nhẹ, không caffeine, không thêm đường; bạn có thể coi đó là một thức uống thay cho bia hay nước ngọt. Người hay nóng trong, khô miệng nên pha loãng hơn hoặc chọn thức uống khác. Mỗi hộp 30 túi lọc 3 g, giá bán 99.000đ (niêm yết 140.000đ); đặt tại website qhubherbal.com được mua 2 tặng 1. Xem tại [trang Trà Nam Vương](/san-pham/nam-vuong/).
 
 [[buy:nam-vuong]]
 

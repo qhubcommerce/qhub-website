@@ -162,7 +162,7 @@ Nếu đang được điều trị thiếu máu, hãy tái khám đúng hẹn v�
 - **Vai trò trong công thức:** lá ổi giữ vai chủ đạo về vị, lá sen cho hương thơm, giảo cổ lam và gạo lứt rang làm tròn vị, cỏ ngọt điều vị cho hậu ngọt dịu.
 - **Hương vị:** chát nhẹ của lá ổi, thơm lá sen, bùi mùi gạo rang, hậu ngọt nhẹ. Uống ấm sau bữa cơm hay để mát trong ngày hè đều dễ uống.
 - **Cách dùng gợi ý:** 1 túi với khoảng 200 ml nước sôi, ủ khoảng 5 phút; 1–2 túi mỗi ngày, uống sau bữa ăn 30–60 phút, không uống lúc bụng đói.
-- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, cùng giá ở mọi kênh; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
+- **Quy cách và giá:** hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh: đặt tại website qhubherbal.com được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), trên TikTok Shop và Shopee là mua 3 tặng 1. Ở mọi kênh đều được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 
 Đây là một thức uống thảo mộc không đường cho thói quen sau bữa cơm, thay cho nước ngọt hay trà sữa – không có tác dụng lên bệnh nào và không thay thế thuốc. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 

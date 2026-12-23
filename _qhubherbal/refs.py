@@ -8113,3 +8113,219 @@ SRC['n41_sai_dat_la_gi'] = [
 NEW_RULES41.append(('n41_sai_dat_la_gi', ['sài đất', 'sphagneticola', 'wedelia', 'ba thùy', 'rôm sảy', 'wedelolactone', 'chị trang', 'cúc xuyến chi', 'bé bin', 'họ cúc'], 63))
 
 RULES[:0] = NEW_RULES41
+
+# Đêm 42 (24/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch, không mở bằng WebFetch)
+NEW_RULES42 = []
+
+# --- diep-ca-la-gi ---
+SRC['n42_diep_ca_la_gi'] = [
+    ('Frontiers in Pharmacology (2021) – Houttuynia cordata Thunb: tổng quan dân tộc dược học (rau ăn và cây thuốc dân gian châu Á)', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.714694/full'),
+    ('Pharmaceuticals (2022) – Tổng quan toàn diện tác dụng dược lý của diếp cá (Houttuynia cordata), chủ yếu ống nghiệm và động vật', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9501394/'),
+    ('Wang và cộng sự (2010), Journal of Evidence-Based Medicine – Tổng quan hệ thống các biến cố bất lợi của thuốc tiêm diếp cá (Houttuynia injection)', 'https://onlinelibrary.wiley.com/doi/10.1111/j.1756-5391.2010.01091.x'),
+    ('Molecules (2017) – Tinh chế tinh dầu diếp cá bằng nhựa macroporous và vi nhũ tương để cải thiện độ an toàn', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6155675/'),
+    ('Nghiên cứu độc tính trên tế bào thận (in vitro) và định lượng UPLC-MS ba aristolactam trong diếp cá', 'https://pesquisa.bvsalud.org/portal/resource/es/mdl-36812795'),
+    ('CDC (Hoa Kỳ) – Sán lá gan lớn Fasciola: lây qua ăn sống cải xoong và cây mọc trong nước ngọt', 'https://www.cdc.gov/liver-flukes/fasciola/index.html'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 8 (rau-ma-la-gi) -> nguong 50
+NEW_RULES42.append(('n42_diep_ca_la_gi', ['diếp cá', 'houttuynia', 'houttuynin', 'decanoyl acetaldehyde', 'aristolactam', 'rau sống', 'giun kim', 'mỹ duyên', 'bà sáu', 'bánh xèo'], 50))
+
+# --- kim-ngan-hoa-la-gi ---
+SRC['n42_kim_ngan_hoa_la_gi'] = [
+    ('Li và cộng sự (2015), Evidence-Based Complementary and Alternative Medicine – Kim ngân hoa (Lonicerae Japonicae Flos) và sơn ngân hoa (Lonicerae Flos): tổng quan dược lý hệ thống', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4519546/'),
+    ('Frontiers in Pharmacology (2022) – Tổng quan hệ thống về kim ngân hoa: thực phẩm và vị thuốc truyền thống quan trọng', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9626961/'),
+    ('Tổng quan (2024) – Kim ngân hoa "dược thực đồng nguyên": hoạt chất, dược động học, kiểm soát chất lượng, độc tính và ứng dụng', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11417411/'),
+    ('Journal of Ethnopharmacology – Tổng quan so sánh kim ngân hoa và sơn ngân hoa (công dụng truyền thống, thực vật học, hóa thực vật, dược lý)', 'https://pubmed.ncbi.nlm.nih.gov/37972908/'),
+    ('USDA – Trung tâm Thông tin Loài xâm lấn Quốc gia Hoa Kỳ: kim ngân Nhật Bản (Lonicera japonica) là loài thực vật xâm lấn', 'https://www.invasivespeciesinfo.gov/terrestrial/plants/japanese-honeysuckle'),
+    ('WebMD – Honeysuckle: công dụng, độ an toàn, thai kỳ và tương tác', 'https://www.webmd.com/vitamins/ai/ingredientmono-512/honeysuckle'),
+]
+# kwcount: bai nay = 128 | bai khac cao nhat = 27 (top-7-loai-tra-hoa-pho-bien-o-viet) -> nguong 78
+NEW_RULES42.append(('n42_kim_ngan_hoa_la_gi', ['kim ngân hoa', 'kim ngân', 'lonicera', 'sơn ngân hoa', 'kim ngân đằng', 'axit chlorogenic', 'luteolosid', 'quốc bảo', 'trà mát', 'honeysuckle'], 78))
+
+# --- lien-kieu-la-gi ---
+SRC['n42_lien_kieu_la_gi'] = [
+    ('Journal of Ethnopharmacology (2018) – Hóa thực vật, dược lý, kiểm soát chất lượng và hướng nghiên cứu của Forsythia suspensa (liên kiều)', 'https://pubmed.ncbi.nlm.nih.gov/28887216/'),
+    ('Molecules (2017) – Forsythiae Fructus (liên kiều): tổng quan hóa thực vật, kiểm soát chất lượng, dược lý và dược động học', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6151565/'),
+    ('Molecules (2022) – Tổng quan về tính chất dược lý của phillyrin', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9231344/'),
+    ('Phytochemistry (2024) – Tổng quan hệ thống cập nhật về hóa thực vật, dược lý, dược động học, kiểm soát chất lượng và độc tính của liên kiều', 'https://www.sciencedirect.com/science/article/abs/pii/S003194222400133X'),
+    ('Cochrane Library – Thảo dược Trung Hoa cho cảm lạnh thông thường: nghiên cứu phần lớn chất lượng thấp', 'https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD004782.pub2/information/ta'),
+    ('WebMD – Forsythia: công dụng, độ an toàn và tương tác', 'https://www.webmd.com/vitamins/ai/ingredientmono-1103/forsythia'),
+]
+# kwcount: bai nay = 81 | bai khac cao nhat = 4 (ngu-ngay-ngung-tho-khi-ngu-dau-hieu-can) -> nguong 43
+NEW_RULES42.append(('n42_lien_kieu_la_gi', ['liên kiều', 'forsythia', 'thanh kiều', 'lão kiều', 'forsythiaside', 'phillyrin', 'ngân kiều tán', 'minh khôi', 'bà hồng', 'amidan'], 43))
+
+# --- sam-dai-hanh-la-gi ---
+SRC['n42_sam_dai_hanh_la_gi'] = [
+    ('Tổng quan (2021), International Journal of Molecular Sciences – Eleutherine bulbosa (Mill.) Urb. Bulb: tổng quan hoạt tính dược lý và triển vọng ứng dụng', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8268349'),
+    ('Toxicology Reports (2021) – Đánh giá độc tính dịch chiết Eleutherine plicata và cơ chế gây chết tế bào', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8353407'),
+    ('Organic Letters – Eleutherlene A–D, các dẫn xuất naphthalene có hoạt tính kháng viêm từ Eleutherine bulbosa', 'https://www.nature.com/nature-index/article/10.1021/acs.orglett.4c04798'),
+    ('Vườn Thực vật Hoàng gia Kew – Plants of the World Online: Eleutherine bulbosa (họ Diên vĩ Iridaceae)', 'https://powo.science.kew.org/taxon/89940-2'),
+    ('Sâm đại hành: đặc điểm tự nhiên, thành phần hóa học và công dụng (tra cứu dược liệu tiếng Việt)', 'https://www.pharmacity.vn/sam-dai-hanh.htm'),
+]
+# kwcount: bai nay = 64 | bai khac cao nhat = 1 (sam-cau-la-gi) -> nguong 33
+NEW_RULES42.append(('n42_sam_dai_hanh_la_gi', ['sâm đại hành', 'eleutherine', 'bulbosa', 'tỏi đỏ', 'tỏi lào', 'eleutherin', 'naphthoquinone', 'bawang dayak', 'họ diên vĩ', 'pắng'], 33))
+
+# --- hoa-cuc-bach-nhat-la-gi ---
+SRC['n42_hoa_cuc_bach_nhat_la_gi'] = [
+    ('Antioxidants (2018) – Tổng quan "Betalains in Some Species of the Amaranthaceae Family": sắc tố betalain/betacyanin ở các loài họ Dền, gồm Gomphrena globosa', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5946119/'),
+    ('PMC (2025) – Tổng quan toàn diện về công dụng dân gian, thành phần hóa học, hoạt tính dược lý và độc tính của phân họ Gomphrenoideae (họ Dền)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12435438/'),
+    ('Food & Function (RSC, 2016) – nghiên cứu về hợp chất và betacyanin của hoa Gomphrena globosa (Viện Bách khoa Bragança)', 'https://pubs.rsc.org/en/content/getauthorversionpdf/C5FO01342A'),
+    ('Kew – Plants of the World Online: thông tin phân loại Gomphrena globosa L. (họ Amaranthaceae)', 'https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:327333-2/general-information'),
+    ('NC State Extension – Gomphrena globosa: đặc điểm cây hoa nút áo (globe amaranth)', 'https://plants.ces.ncsu.edu/plants/gomphrena-globosa/'),
+]
+# kwcount: bai nay = 74 | bai khac cao nhat = 3 (ban-than-30-ngay-khong-bia) -> nguong 39
+NEW_RULES42.append(('n42_hoa_cuc_bach_nhat_la_gi', ['cúc bách nhật', 'thiên nhật hồng', 'bách nhật hồng', 'gomphrena', 'globe amaranth', 'betacyanin', 'gomphrenin', 'họ dền', 'mỹ lệ', 'ngân hà'], 39))
+
+# --- hoa-dau-biec-la-gi ---
+SRC['n42_hoa_dau_biec_la_gi'] = [
+    ('Frontiers in Plant Science (2021) – Tổng quan anthocyanin hoa đậu biếc (Clitoria ternatea): sinh tổng hợp, chiết xuất, độ bền, hoạt tính và ứng dụng', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8718764/'),
+    ('PMC (2025) – Tổng quan "Clitoria ternatea: Perspectives on Its Application in Foods and Potential Health Benefits"', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12609804/'),
+    ('Mukherjee và cộng sự (2008), Journal of Ethnopharmacology – "The Ayurvedic medicine Clitoria ternatea: from traditional use to scientific assessment"', 'https://pubmed.ncbi.nlm.nih.gov/18926895/'),
+    ('FDA – Federal Register (02/9/2021): đưa chiết xuất hoa đậu biếc vào danh mục phẩm màu miễn chứng nhận (21 CFR 73.69)', 'https://www.federalregister.gov/documents/2021/09/02/2021-18995/listing-of-color-additives-exempt-from-certification-butterfly-pea-flower-extract'),
+    ('FDA (5/2025) – Thông cáo phê duyệt ba phẩm màu nguồn gốc tự nhiên, gồm mở rộng phạm vi dùng chiết xuất hoa đậu biếc', 'https://www.fda.gov/news-events/press-announcements/fda-approves-three-food-colors-natural-sources'),
+    ('FoodChain ID – EFSA nêu lo ngại an toàn với hoa đậu biếc khô theo thủ tục thực phẩm truyền thống từ nước thứ ba (EU)', 'https://www.foodchainid.com/?p=46596'),
+]
+# kwcount: bai nay = 92 | bai khac cao nhat = 22 (ky-tu-den-la-gi) -> nguong 58
+NEW_RULES42.append(('n42_hoa_dau_biec_la_gi', ['đậu biếc', 'clitoria ternatea', 'butterfly pea', 'ternatin', 'anthocyanin', 'đổi màu', 'phẩm màu', 'shankhpushpi', 'thanh huyền', 'xôi đậu biếc'], 58))
+
+# --- 7-cach-pha-tra-thao-moc-ngon ---
+SRC['n42_7_cach_pha_tra_thao_moc_ngon'] = [
+    ('Hernandez và cộng sự, Đại học McGill (2019), Environmental Science & Technology – "Plastic Teabags Release Billions of Microparticles and Nanoparticles into Tea"', 'https://pubmed.ncbi.nlm.nih.gov/31552738/'),
+    ('Soft Matter (2023) – "Tea film formation in artificial tap water": váng trà hình thành theo thành phần khoáng của nước', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10411494/'),
+    ('Molecules (2021) – "Effect of Water Hardness on Catechin and Caffeine Content in Green Tea Infusions"', 'https://doi.org/10.3390%2Fmolecules26123485'),
+    ('South Dakota State University Extension – Cách pha trà ủ lạnh an toàn (cold brewed tea)', 'https://extension.sdstate.edu/how-make-cold-brewed-teas-safely'),
+    ('Bệnh viện Nhi Hoàng gia Melbourne (RCH) – Bỏng và bỏng nước sôi ở trẻ em: phòng ngừa và sơ cứu', 'https://www.rch.org.au/kidsinfo/fact_sheets/Burns_prevention_and_first_aid/'),
+    ('NCCIH – Tương tác giữa thảo mộc và thuốc: khoa học nói gì', 'https://www.nccih.nih.gov/health/providers/digest/herb-drug-interactions-science'),
+]
+# kwcount: bai nay = 58 | bai khac cao nhat = 41 (tra-tui-loc-va-tra-kho-so-sanh) -> nguong 50
+NEW_RULES42.append(('n42_7_cach_pha_tra_thao_moc_ngon', ['pha trà', 'túi lọc', 'tráng cốc', 'đậy nắp', 'nước cứng', 'vi nhựa', 'pha lạnh', 'bỏng', 'minh triết', 'diễm my'], 50))
+
+# --- bach-truat-la-gi ---
+SRC['n42_bach_truat_la_gi'] = [
+    ('Frontiers in Pharmacology (2021) – Tổng quan về thân rễ bạch truật (Atractylodes macrocephala): sử dụng truyền thống, hóa thực vật, dược lý, kiểm soát chất lượng, chế biến, độc tính, dược động học', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8595830/'),
+    ('Molecules (2023) – Tổng quan về thành phần hóa học, tác dụng dược lý và cơ chế của nhóm atractylenolide', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10224166/'),
+    ('Journal of Ethnopharmacology (2018) – Công dụng truyền thống, hóa thực vật và dược lý của Atractylodes macrocephala Koidz.: tổng quan', 'https://www.sciencedirect.com/science/article/abs/pii/S0378874118315964'),
+    ('Chinese Medicine (2018) – Tổng quan về thương truật (Atractylodes lancea): sử dụng truyền thống, thành phần và dược lý', 'https://cmjournal.biomedcentral.com/track/pdf/10.1186/s13020-018-0216-7'),
+    ('Frontiers in Pharmacology (2025) – Tổng quan về bài Tứ quân tử thang (Sijunzi decoction) với các rối loạn tiêu hóa', 'https://frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2025.1464498/epub'),
+]
+# kwcount: bai nay = 84 | bai khac cao nhat = 3 (phuc-linh-la-gi) -> nguong 44
+NEW_RULES42.append(('n42_bach_truat_la_gi', ['bạch truật', 'atractylodes macrocephala', 'thương truật', 'atractylenolide', 'atractylodes lancea', 'tứ quân tử thang', 'sao cám', 'mạc đình toản', 'quách thị nhàn', 'bà gấm'], 44))
+
+# --- phuc-linh-la-gi ---
+SRC['n42_phuc_linh_la_gi'] = [
+    ('Frontiers in Pharmacology (2020) – Hóa thực vật và hoạt tính dược lý của Wolfiporia cocos (phục linh): tổng quan', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7533546/'),
+    ('Planta Medica (2011) – Thành phần hóa học và đặc tính dược lý của Poria cocos: tổng quan', 'https://doi.org/10.1055/s-0030-1270823'),
+    ('Bộ Y tế Canada (Health Canada) – Chuyên khảo sản phẩm sức khỏe tự nhiên: Poria (Wolfiporia extensa)', 'https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/mono_poria-wolfiporia-extensa_en.pdf'),
+    ('Drugs.com – Thông tin thảo dược Poria: thành phần, cách dùng, an toàn', 'https://Drugs.com/npp/poria.html'),
+    ('Wikipedia – Fuling jiabing: bánh phục linh kẹp truyền thống của Bắc Kinh', 'https://en.wikipedia.org/wiki/Fuling_jiabing'),
+]
+# kwcount: bai nay = 93 | bai khac cao nhat = 56 (phuc-than-la-gi) -> nguong 75
+NEW_RULES42.append(('n42_phuc_linh_la_gi', ['phục linh', 'wolfiporia', 'poria cocos', 'bạch linh', 'xích linh', 'phục linh bì', 'thổ phục linh', 'fuling jiabing', 'khổng minh uyên', 'văn thị lài'], 75))
+
+# --- hoai-son-la-gi ---
+SRC['n42_hoai_son_la_gi'] = [
+    ('Foods (2024) – A Frontier Review of Nutraceutical Chinese Yam: tổng quan dinh dưỡng và hoạt chất của khoai mài Trung Quốc (hoài sơn)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11119861/'),
+    ('Planta (2020) – Khoai mài Trung Quốc (Dioscorea polystachya), cây lấy củ chưa được khai thác hết: tổng quan', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7505826'),
+    ('Memorial Sloan Kettering Cancer Center – Wild yam: diosgenin không được cơ thể chuyển thành progesterone, bằng chứng và lưu ý', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/wild-yam'),
+    ('MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ) – Wild yam: công dụng, bằng chứng, an toàn', 'https://medlineplus.gov/druginfo/natural/970.html'),
+    ('PubMed – Nghiên cứu vi cấu trúc tinh thể raphide (canxi oxalat) liên quan đến mức độ gây kích ứng', 'https://pubmed.ncbi.nlm.nih.gov/6484508/'),
+    ('Botanical Dermatology Database (BoDD) – Họ Dioscoreaceae: kích ứng da khi tiếp xúc khoai chi Dioscorea', 'https://www.botanical-dermatology-database.info/BotDermFolder/DIOSCOREACEAE.html'),
+]
+# kwcount: bai nay = 113 | bai khac cao nhat = 4 (kim-tien-thao-co-tac-dung-gi) -> nguong 59
+NEW_RULES42.append(('n42_hoai_son_la_gi', ['hoài sơn', 'củ mài', 'dioscorea', 'diosgenin', 'sơn dược', 'khoai mỡ', 'canxi oxalat', 'wild yam', 'đinh thị hương giang', 'bùi văn sử'], 59))
+
+# --- bach-thuoc-la-gi ---
+SRC['n42_bach_thuoc_la_gi'] = [
+    ('Cơ quan Dược phẩm châu Âu (EMA) – Báo cáo đánh giá dự thảo về Paeonia lactiflora Pallas, radix (Paeoniae radix alba – bạch thược)', 'https://ema.europa.eu/documents/herbal-report/draft-assessment-report-paeonia-lactiflora-pallas-radix-paeoniae-radix-alba_en.pdf'),
+    ('EMA – Báo cáo đánh giá dự thảo về Paeonia lactiflora Pall. và Paeonia veitchii Lynch, radix (Paeoniae radix rubra – xích thược)', 'https://www.ema.europa.eu/en/documents/herbal-report/draft-assessment-report-paeonia-lactiflora-pall-and-paeonia-veitchii-lynch-radix-paeoniae-radix-rubra_en.pdf'),
+    ('Frontiers in Pharmacology (2023) – Tổng quan tác dụng bảo vệ tim mạch của paeoniflorin: cơ chế dược lý (chủ yếu dữ liệu tiền lâm sàng)', 'https://www.frontiersin.org/articles/10.3389/fphar.2023.1122969'),
+    ('BMC Complementary Medicine and Therapies (2021) – Tổng quan hệ thống và phân tích gộp về độ an toàn lâm sàng của TGP (total glucosides of paeony) dùng hỗ trợ trong viêm khớp dạng thấp', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8004450/'),
+    ('PMC – Tổng quan hệ thống và phân tích gộp về hiệu quả, an toàn của TGP phối hợp methotrexate trong viêm khớp dạng thấp', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5754451/'),
+    ('WHO – Fact sheet Lạc nội mạc tử cung (Endometriosis)', 'https://www.who.int/news-room/fact-sheets/detail/endometriosis'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 2 (xuyen-khung-la-gi) -> nguong 47
+NEW_RULES42.append(('n42_bach_thuoc_la_gi', ['bạch thược', 'paeonia lactiflora', 'paeoniflorin', 'xích thược', 'mẫu đơn bì', 'total glucosides of paeony', 'tgp', 'thược dược', 'bích ngần', 'albiflorin'], 47))
+
+# --- thuc-dia-la-gi ---
+SRC['n42_thuc_dia_la_gi'] = [
+    ('Tổng quan (2008, PubMed) – Rehmannia glutinosa: tổng quan thực vật học, hóa học và dược lý', 'https://pubmed.ncbi.nlm.nih.gov/18407446/'),
+    ('PMC – Biến đổi thành phần hóa học của dịch chưng thục địa (Rehmanniae Radix Praeparata) qua các thời gian chưng hấp khác nhau', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8872652/'),
+    ('PMC – Đánh giá chất chỉ thị (catalpol, 5-HMF) và hoạt tính sinh học của rễ địa hoàng nuôi cấy in vitro và thương mại sau chưng hấp', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9763011/'),
+    ('Bộ Y tế – Thông tư 30/2017/TT-BYT hướng dẫn phương pháp chế biến các vị thuốc cổ truyền', 'https://caselaw.vn/van-ban-phap-luat/312694-thong-tu-30-2017-tt-byt-ve-huong-dan-phuong-phap-che-bien-cac-vi-thuoc-co-truyen-do-bo-truong-bo-y-te-ban-hanh'),
+    ('MedlinePlus (Thư viện Y khoa Quốc gia Hoa Kỳ) – Thiếu máu: triệu chứng và xét nghiệm chẩn đoán', 'https://medlineplus.gov/anemia.html'),
+    ('NHS (Anh) – Kinh nguyệt nhiều (heavy periods): dấu hiệu và khi nào cần đi khám', 'https://www.nhs.uk/conditions/heavy-periods/'),
+]
+# kwcount: bai nay = 94 | bai khac cao nhat = 9 (vi-sao-cong-thuc-bo-can-vi-mat) -> nguong 52
+NEW_RULES42.append(('n42_thuc_dia_la_gi', ['thục địa', 'sinh địa', 'địa hoàng', 'rehmannia', 'catalpol', '5-hmf', 'nê trệ', 'cửu chưng cửu sái', 'thoan', 'lục vị địa hoàng'], 52))
+
+# --- xuyen-khung-la-gi ---
+SRC['n42_xuyen_khung_la_gi'] = [
+    ('Frontiers in Pharmacology (2025) – Ligusticum chuanxiong: tổng quan hóa học, dược lý và lâm sàng', 'https://www.frontiersin.org/articles/10.3389/fphar.2025.1523176/full'),
+    ('PubMed (2024) – Ligusticum chuanxiong Hort.: tổng quan hóa thực vật, dược lý và độc tính', 'https://pubmed.ncbi.nlm.nih.gov/39180449/'),
+    ('Brazilian Journal of Pharmaceutical Sciences – Ligustrazine ức chế kết tập tiểu cầu qua ức chế hoạt động của các cảm biến calci (nghiên cứu thực nghiệm)', 'https://revistas.usp.br/bjps/article/view/205310'),
+    ('Frontiers in Pharmacology (2021) – Tương tác giữa thuốc thảo mộc phương Đông và warfarin: cập nhật lâm sàng và nghiên cứu', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.751107/pdf'),
+    ('Frontiers in Pharmacology (2022) – Ảnh hưởng của xuyên khung lên dược động học warfarin trên chuột', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2022.1022567/pdf'),
+    ('NHS (Anh) – Đau đầu: khi nào cần đi khám và gọi cấp cứu', 'https://www.nhs.uk/conditions/headaches/'),
+]
+# kwcount: bai nay = 77 | bai khac cao nhat = 10 (duong-quy-la-gi) -> nguong 44
+NEW_RULES42.append(('n42_xuyen_khung_la_gi', ['xuyên khung', 'ligusticum', 'chuanxiong', 'ligustrazine', 'tetramethylpyrazine', 'ligustilide', 'cảo bản', 'kim xuyến', 'lư thị tám', 'hoạt huyết'], 44))
+
+# --- huong-phu-la-gi ---
+SRC['n42_huong_phu_la_gi'] = [
+    ('Frontiers in Pharmacology (2022) – Tổng quan hệ thống về dân tộc dược học, hóa thực vật và dược lý của Cyperi Rhizoma (hương phụ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9585201'),
+    ('Tổng quan trên PubMed – Cyperus spp.: thành phần hóa thực vật, hoạt tính sinh học và tác động sức khỏe', 'https://pubmed.ncbi.nlm.nih.gov/34539969/'),
+    ('Đại học Cornell – Hồ sơ cỏ dại: Purple nutsedge (Cyperus rotundus, cỏ gấu)', 'https://cals.cornell.edu/weed-science/weed-profiles/purple-nutsedge'),
+    ('IUCN Global Invasive Species Database – Cyperus rotundus', 'https://www.iucngisd.org/gisd/species.php?sc=1448'),
+    ('WebMD – Purple nut sedge (củ gấu): công dụng, tác dụng phụ, thận trọng', 'https://www.webmd.com/vitamins/ai/ingredientmono-1297/purple-nut-sedge'),
+    ("Tổng quan tường thuật trên PubMed – Pregnancy and herbal medicines: An unnecessary risk for women's health", 'https://pubmed.ncbi.nlm.nih.gov/29417644/'),
+]
+# kwcount: bai nay = 67 | bai khac cao nhat = 9 (thuc-pham-giau-chat-chong-oxy-hoa-trong-bua) -> nguong 39
+NEW_RULES42.append(('n42_huong_phu_la_gi', ['hương phụ', 'củ gấu', 'cỏ gấu', 'cyperus rotundus', 'tứ chế', 'cyperone', 'chị phương', 'nutsedge', 'lã thu phương', 'hương phụ tứ chế'], 39))
+
+# --- hoa-hop-hoan-la-gi ---
+SRC['n42_hoa_hop_hoan_la_gi'] = [
+    ('Kim J.H. và cộng sự (2007) – Antidepressant-like effects of Albizzia julibrissin in mice: involvement of the 5-HT1A receptor system (Dịch chiết vỏ hợp hoan có tác dụng giống chống trầm cảm trên chuột), Pharmacology Biochemistry and Behavior (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/17477962/'),
+    ('Tổng quan (2023) – Molecular basis and mechanism of action of Albizia julibrissin in depression treatment and clinical application of its formulae (Cơ chế của hợp hoan trong trầm cảm và các bài thuốc), PMC', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10230641'),
+    ('Tổng quan (2025) – Pharmacological Spectrum of Substances Derived from Albizia julibrissin Durazz (Phổ hoạt tính các chất chiết từ cây hợp hoan), International Journal of Molecular Sciences (PMC)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12386540/'),
+    ('USDA Forest Service – Fire Effects Information System (FEIS): Albizia julibrissin (Hồ sơ loài hợp hoan, loài ngoại lai xâm lấn ở Mỹ)', 'https://www.fs.usda.gov/database/feis/plants/tree/albjul/all.html'),
+    ('WebMD – Albizia: uses, side effects, interactions (Tra cứu an toàn khi mang thai, cho con bú, dùng cùng thuốc an thần)', 'https://www.webmd.com/vitamins/ai/ingredientmono-1451/albizia'),
+    ('Qaseem A. và cộng sự (2016) – Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians (CBT-I là lựa chọn ban đầu cho mất ngủ mạn tính), Annals of Internal Medicine (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+]
+# kwcount: bai nay = 89 | bai khac cao nhat = 5 (tra-hoa-hong-la-gi) -> nguong 48
+NEW_RULES42.append(('n42_hoa_hop_hoan_la_gi', ['hợp hoan', 'albizia', 'julibrissin', 'hợp hoan bì', 'giải uất', 'silk tree', 'kha ngọc diệu', 'dạ hợp', '5-ht1a', 'julibroside'], 48))
+
+# --- long-nhan-la-gi ---
+SRC['n42_long_nhan_la_gi'] = [
+    ('USDA FoodData Central – Longans, dried (FDC 169907) (Nhãn sấy khô: khoảng 286 kcal, 74 g carbohydrate/100 g; bản trình bày trên NutritionValue.org)', 'https://www.nutritionvalue.org/Longans%2C_dried_nutritional_value.html'),
+    ('USDA FoodData Central – Longans, raw (Nhãn tươi: khoảng 60 kcal, 15 g carbohydrate/100 g; bản trình bày trên NutritionValue.org)', 'https://www.nutritionvalue.org/Longans%2C_raw_nutritional_value.html?size=100+g'),
+    ('Tổng quan (2020) – Phytochemical constituents and biological activities of longan (Dimocarpus longan Lour.) fruit: a review (Thành phần và hoạt tính sinh học của quả nhãn), Food Science and Human Wellness (DOAJ)', 'https://doaj.org/article/5dc0943ae75b4835ba2050e8d22f0b75'),
+    ('Trung tâm An toàn Thực phẩm Hồng Kông (CFS) (2021) – Excessive sulphur dioxide found in longan sample (Mẫu nhãn có sulfur dioxide vượt giới hạn)', 'https://www.cfs.gov.hk/english/press/20210707_8787.html'),
+    ('Cleveland Clinic – Sulfite Sensitivity (Nhạy cảm sulfit, thường gặp hơn ở người hen suyễn)', 'https://my.clevelandclinic.org/health/articles/11323-sulfite-sensitivity'),
+    ('TCVN 13765:2023 – Cùi nhãn sấy (Tiêu chuẩn quốc gia về long nhãn), Thư viện Pháp luật', 'https://thuvienphapluat.vn/TCVN/Cong-nghe-Thuc-pham/TCVN-13765-2023-Cui-nhan-say-920518.aspx'),
+]
+# kwcount: bai nay = 84 | bai khac cao nhat = 43 (tao-do-va-long-nhan-mon-boi-bo-quen) -> nguong 64
+NEW_RULES42.append(('n42_long_nhan_la_gi', ['dimocarpus', 'longan', 'nhãn sấy', 'cùi nhãn', 'thục anh', '286 kcal', 'sulfit', 'nghiêm xuân cảnh', 'tcvn 13765', 'long nhãn'], 64))
+
+# --- phuc-than-la-gi ---
+SRC['n42_phuc_than_la_gi'] = [
+    ('Nie A. và cộng sự (2020) – Phytochemistry and Pharmacological Activities of Wolfiporia cocos (F.A. Wolf) Ryvarden & Gilb. (Thành phần polysaccharide, triterpenoid và hoạt tính của nấm phục linh), Frontiers in Pharmacology (PMC)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7533546'),
+    ('Shah V.K. và cộng sự (2014) – Pachymic Acid Enhances Pentobarbital-Induced Sleeping Behaviors via GABAA-ergic Systems in Mice (Pachymic acid từ phục linh làm tăng tác dụng thuốc ngủ trên chuột), Biomolecules & Therapeutics (PMC)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4131518'),
+    ('(2022) – The Positive Effects of Poria cocos Extract on Quality of Sleep in Insomnia Rat Models (Dịch chiết phục linh trên mô hình chuột cống mất ngủ), International Journal of Environmental Research and Public Health', 'https://doi.org/10.3390/ijerph19116629'),
+    ('Research progress on the pharmacological effects of Poria cocos: a narrative update (Tổng quan cập nhật tác dụng dược lý của phục linh), PMC', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12894036/'),
+    ('Health Canada – Natural Health Products Ingredients Database: Poria (Wolfiporia extensa) monograph (Chuyên luận nấm phục linh)', 'https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/mono_poria-wolfiporia-extensa_en.pdf'),
+    ('WebMD – Poria Mushroom: uses, side effects, interactions (Chưa đủ dữ liệu an toàn khi mang thai, cho con bú)', 'https://www.webmd.com/vitamins/ai/ingredientmono-246/poria-mushroom'),
+]
+# kwcount: bai nay = 57 | bai khac cao nhat = 20 (phuc-linh-la-gi) -> nguong 39
+NEW_RULES42.append(('n42_phuc_than_la_gi', ['phục thần', 'rễ thông', 'pachymic', 'ninh tâm', 'xích phục linh', 'mạc đăng quân', 'quách ngọc lan', 'pentobarbital', 'phục thần mộc', 'wolfiporia'], 39))
+
+# --- hat-sen-la-gi ---
+SRC['n42_hat_sen_la_gi'] = [
+    ('USDA SR Legacy – Seeds, lotus seeds, dried (FDC 170149): năng lượng, protein, carbohydrate, khoáng chất của hạt sen khô', 'https://getfoodfacts.com/food/seeds-lotus-seeds-dried-170149'),
+    ('University Hospitals – Bảng dinh dưỡng hạt sen khô (dữ liệu USDA)', 'https://www.uhhospitals.org/health-information/health-and-wellness-library/nutrition-facts/article/nutritionfacts-v1/seeds-lotus-seeds-dried-1-cup'),
+    ('Tổng quan (2009) – The sacred lotus (Nelumbo nucifera): hồ sơ hóa thực vật và hoạt tính', 'https://pubmed.ncbi.nlm.nih.gov/19298686/'),
+    ('Tổng quan – Plumula Nelumbinis (tâm sen): công dụng truyền thống, hóa thực vật, dược lý, dược động học và an toàn', 'https://pubmed.ncbi.nlm.nih.gov/33011369/'),
+    ('Tổng quan – Tiềm năng dược lý và cơ chế của các alkaloid bisbenzylisoquinoline từ tâm sen (liensinine, neferine)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12562030/'),
+]
+# kwcount: bai nay = 102 | bai khac cao nhat = 47 (tam-sen-hat-sen-ngo-sen-khac-nhau-the) -> nguong 75
+NEW_RULES42.append(('n42_hat_sen_la_gi', ['hạt sen', 'liên nhục', 'nelumbo nucifera', 'chè hạt sen', 'cháo hạt sen', 'liên tử tâm', 'hạt sen khô', 'thu sáp', 'nghiêm thị lụa', 'võ thành lễ'], 75))
+
+RULES[:0] = NEW_RULES42

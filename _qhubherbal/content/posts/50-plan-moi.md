@@ -5121,3 +5121,207 @@ products: la-oi-mix-la-sen
 Ý dĩ là gì? Hạt bo bo trong món ăn kiện tỳ.
 
 [[buy:la-oi-mix-la-sen]]
+
++++
+slug: diep-ca-la-gi
+title: Diếp cá là gì? Rau thơm "mát" và những điều cần biết
+desc: Diếp cá là gì, cách nhận biết, mùi tanh đặc trưng, công năng theo quan niệm phương Đông, cách ăn sống, nấu nước, nghiên cứu hiện có và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-24
+products: ca-gai-diep-ha-chau
++++
+Diếp cá là gì? Rau thơm "mát" và những điều cần biết.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: kim-ngan-hoa-la-gi
+title: Kim ngân hoa là gì? Hoa thanh nhiệt trong trà mát mùa nóng
+desc: Kim ngân hoa là gì, phân biệt kim ngân và các loài gần giống, công năng thanh nhiệt theo quan niệm phương Đông, cách pha trà và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-24
+products: ca-gai-diep-ha-chau
++++
+Kim ngân hoa là gì? Hoa thanh nhiệt trong trà mát mùa nóng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: lien-kieu-la-gi
+title: Liên kiều là gì? Vị thảo mộc thanh nhiệt và lưu ý khi dùng
+desc: Liên kiều là gì, quả của cây Forsythia, công năng theo quan niệm phương Đông, cặp kim ngân – liên kiều, bằng chứng khoa học và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-24
+products: ca-gai-diep-ha-chau
++++
+Liên kiều là gì? Vị thảo mộc thanh nhiệt và lưu ý khi dùng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: sam-dai-hanh-la-gi
+title: Sâm đại hành là gì? Củ đỏ của núi rừng và cách dùng
+desc: Sâm đại hành là gì, củ đỏ họ Diên vĩ, công năng theo kinh nghiệm dân gian, cách dùng, nghiên cứu hiện có và những lưu ý trước khi dùng.
+cat: thao-moc
+date: 2026-12-24
+products: ca-gai-diep-ha-chau
++++
+Sâm đại hành là gì? Củ đỏ của núi rừng và cách dùng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: hoa-cuc-bach-nhat-la-gi
+title: Hoa cúc bách nhật là gì? Trà thiên nhật hồng và cách pha
+desc: Hoa cúc bách nhật (thiên nhật hồng) là gì, cách phân biệt, cách pha trà màu tím hồng, công năng theo quan niệm phương Đông và lưu ý khi uống.
+cat: thao-moc
+date: 2026-12-24
+products: duong-tam-an
++++
+Hoa cúc bách nhật là gì? Trà thiên nhật hồng và cách pha.
+
+[[buy:duong-tam-an]]
+
++++
+slug: hoa-dau-biec-la-gi
+title: Hoa đậu biếc là gì? Trà màu xanh tím và những điều cần biết
+desc: Hoa đậu biếc là gì, vì sao nước có màu xanh tím rồi đổi màu khi thêm chanh, cách pha trà, dùng tạo màu món ăn và lưu ý an toàn khi dùng.
+cat: thao-moc
+date: 2026-12-24
+products: duong-tam-an
++++
+Hoa đậu biếc là gì? Trà màu xanh tím và những điều cần biết.
+
+[[buy:duong-tam-an]]
+
++++
+slug: bach-truat-la-gi
+title: Bạch truật là gì? Vị kiện tỳ quen thuộc và lưu ý
+desc: Bạch truật là gì, củ Atractylodes macrocephala, công năng kiện tỳ theo quan niệm phương Đông, phân biệt thương truật, nghiên cứu hiện có và lưu ý.
+cat: thao-moc
+date: 2026-12-24
+products: la-oi-mix-la-sen
++++
+Bạch truật là gì? Vị kiện tỳ quen thuộc và lưu ý.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: phuc-linh-la-gi
+title: Phục linh là gì? Nấm mọc rễ thông trong bài kiện tỳ
+desc: Phục linh là gì, nấm Wolfiporia mọc ký sinh rễ thông, công năng theo quan niệm phương Đông, cách dùng trong món ăn, bằng chứng khoa học và lưu ý.
+cat: thao-moc
+date: 2026-12-24
+products: la-oi-mix-la-sen
++++
+Phục linh là gì? Nấm mọc rễ thông trong bài kiện tỳ.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: hoai-son-la-gi
+title: Hoài sơn là gì? Củ mài trong bữa ăn bổ tỳ
+desc: Hoài sơn (củ mài, Dioscorea) là gì, dinh dưỡng, công năng bổ tỳ theo quan niệm phương Đông, cách nấu cháo, canh và lưu ý cho người tiểu đường.
+cat: thao-moc
+date: 2026-12-24
+products: la-oi-mix-la-sen
++++
+Hoài sơn là gì? Củ mài trong bữa ăn bổ tỳ.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: bach-thuoc-la-gi
+title: Bạch thược là gì? Rễ mẫu đơn trắng trong bài thuốc phụ nữ
+desc: Bạch thược là gì, rễ mẫu đơn trắng Paeonia lactiflora, công năng theo quan niệm phương Đông, vai trò trong bài thuốc phụ nữ, nghiên cứu và lưu ý.
+cat: thao-moc
+date: 2026-12-24
+products: ngay-dau-ve
++++
+Bạch thược là gì? Rễ mẫu đơn trắng trong bài thuốc phụ nữ.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: thuc-dia-la-gi
+title: Thục địa là gì? Vị bổ huyết đen bóng và cách dùng
+desc: Thục địa là gì, rễ sinh địa chế biến đen bóng, công năng bổ huyết theo quan niệm phương Đông, cách dùng, nghiên cứu hiện có và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-24
+products: ngay-dau-ve
++++
+Thục địa là gì? Vị bổ huyết đen bóng và cách dùng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: xuyen-khung-la-gi
+title: Xuyên khung là gì? Vị hành khí hoạt huyết và lưu ý khi dùng
+desc: Xuyên khung là gì, thân rễ Ligusticum, công năng hành khí hoạt huyết theo quan niệm phương Đông, bằng chứng khoa học và lưu ý an toàn khi dùng.
+cat: thao-moc
+date: 2026-12-24
+products: ngay-dau-ve
++++
+Xuyên khung là gì? Vị hành khí hoạt huyết và lưu ý khi dùng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: huong-phu-la-gi
+title: Hương phụ là gì? Củ gấu và những ngày khó chịu của phụ nữ
+desc: Hương phụ (củ gấu, Cyperus rotundus) là gì, công năng theo quan niệm phương Đông, những ngày khó chịu của phụ nữ, nghiên cứu hiện có và lưu ý.
+cat: thao-moc
+date: 2026-12-24
+products: ngay-dau-ve
++++
+Hương phụ là gì? Củ gấu và những ngày khó chịu của phụ nữ.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: hoa-hop-hoan-la-gi
+title: Hoa hợp hoan là gì? Bông hoa "giải uất" của người xưa
+desc: Hoa hợp hoan là gì, hoa cây Albizia julibrissin, công năng giải uất theo quan niệm phương Đông, cách dùng, nghiên cứu hiện có và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-24
+products: xau-ho-tim-tam-sen
++++
+Hoa hợp hoan là gì? Bông hoa "giải uất" của người xưa.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: long-nhan-la-gi
+title: Long nhãn là gì? Nhãn sấy khô trong chè dưỡng tâm
+desc: Long nhãn là gì, cùi nhãn sấy khô, dinh dưỡng, công năng dưỡng tâm theo quan niệm phương Đông, cách nấu chè long nhãn và lưu ý khi ăn nhiều.
+cat: thao-moc
+date: 2026-12-24
+products: xau-ho-tim-tam-sen
++++
+Long nhãn là gì? Nhãn sấy khô trong chè dưỡng tâm.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: phuc-than-la-gi
+title: Phục thần là gì? Phục linh ôm rễ thông và giấc ngủ
+desc: Phục thần là gì, phần nấm phục linh ôm rễ thông, khác phục linh thế nào, công năng theo quan niệm phương Đông, giấc ngủ và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-24
+products: xau-ho-tim-tam-sen
++++
+Phục thần là gì? Phục linh ôm rễ thông và giấc ngủ.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: hat-sen-la-gi
+title: Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào
+desc: Hạt sen (liên nhục) là gì, dinh dưỡng, khác tâm sen thế nào, công năng theo quan niệm phương Đông, cách nấu chè, cháo hạt sen và lưu ý khi ăn.
+cat: thao-moc
+date: 2026-12-24
+products: xau-ho-tim-tam-sen
++++
+Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào.
+
+[[buy:xau-ho-tim-tam-sen]]

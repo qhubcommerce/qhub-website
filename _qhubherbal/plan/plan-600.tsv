@@ -713,38 +713,38 @@ night	product	kind	cat	slug	title	status
 40	la-oi-mix-la-sen	moi	thao-moc	dau-do-la-gi	"Đậu đỏ là gì? Nước đậu đỏ rang và chuyện ""lợi thủy"""	done 2026-12-23 01:45
 40	duong-tam-an	viet-lai	top	top-tra-cho-nguoi-hay-cang-thang	Top 7 loại trà cho người hay căng thẳng, áp lực	done 2026-12-23 01:45
 40	ca-gai-diep-ha-chau	moi	thao-moc	sai-dat-la-gi	Sài đất là gì? Cây hoa vàng thanh nhiệt và cách dùng	done 2026-12-23 01:45
-41	xau-ho-tim-tam-sen	moi	thao-moc	hoa-hop-hoan-la-gi	"Hoa hợp hoan là gì? Bông hoa ""giải uất"" của người xưa"	todo
-41	xau-ho-tim-tam-sen	moi	thao-moc	phuc-than-la-gi	Phục thần là gì? Phục linh ôm rễ thông và giấc ngủ	todo
-41	xau-ho-tim-tam-sen	moi	thao-moc	long-nhan-la-gi	Long nhãn là gì? Nhãn sấy khô trong chè dưỡng tâm	todo
-41	ngay-dau-ve	moi	thao-moc	xuyen-khung-la-gi	Xuyên khung là gì? Vị hành khí hoạt huyết và lưu ý khi dùng	todo
-41	ngay-dau-ve	moi	thao-moc	bach-thuoc-la-gi	Bạch thược là gì? Rễ mẫu đơn trắng trong bài thuốc phụ nữ	todo
-41	ngay-dau-ve	moi	thao-moc	thuc-dia-la-gi	Thục địa là gì? Vị bổ huyết đen bóng và cách dùng	todo
+41	xau-ho-tim-tam-sen	moi	thao-moc	hoa-hop-hoan-la-gi	"Hoa hợp hoan là gì? Bông hoa ""giải uất"" của người xưa"	done 2026-12-24 01:39
+41	xau-ho-tim-tam-sen	moi	thao-moc	phuc-than-la-gi	Phục thần là gì? Phục linh ôm rễ thông và giấc ngủ	done 2026-12-24 01:39
+41	xau-ho-tim-tam-sen	moi	thao-moc	long-nhan-la-gi	Long nhãn là gì? Nhãn sấy khô trong chè dưỡng tâm	done 2026-12-24 01:39
+41	ngay-dau-ve	moi	thao-moc	xuyen-khung-la-gi	Xuyên khung là gì? Vị hành khí hoạt huyết và lưu ý khi dùng	done 2026-12-24 01:39
+41	ngay-dau-ve	moi	thao-moc	bach-thuoc-la-gi	Bạch thược là gì? Rễ mẫu đơn trắng trong bài thuốc phụ nữ	done 2026-12-24 01:39
+41	ngay-dau-ve	moi	thao-moc	thuc-dia-la-gi	Thục địa là gì? Vị bổ huyết đen bóng và cách dùng	done 2026-12-24 01:39
 41	la-oi-mix-la-sen	moi	thao-moc	y-di-la-gi	Ý dĩ là gì? Hạt bo bo trong món ăn kiện tỳ	done 2026-12-23 01:45
-41	la-oi-mix-la-sen	moi	thao-moc	bach-truat-la-gi	Bạch truật là gì? Vị kiện tỳ quen thuộc và lưu ý	todo
-41	la-oi-mix-la-sen	moi	thao-moc	phuc-linh-la-gi	Phục linh là gì? Nấm mọc rễ thông trong bài kiện tỳ	todo
-41	duong-tam-an	viet-lai	top	7-cach-pha-tra-thao-moc-ngon	7 mẹo pha trà thảo mộc túi lọc ngon hơn	todo
-41	duong-tam-an	moi	thao-moc	hoa-dau-biec-la-gi	Hoa đậu biếc là gì? Trà màu xanh tím và những điều cần biết	todo
-41	ca-gai-diep-ha-chau	moi	thao-moc	kim-ngan-hoa-la-gi	Kim ngân hoa là gì? Hoa thanh nhiệt trong trà mát mùa nóng	todo
-41	ca-gai-diep-ha-chau	moi	thao-moc	lien-kieu-la-gi	Liên kiều là gì? Vị thảo mộc thanh nhiệt và lưu ý khi dùng	todo
+41	la-oi-mix-la-sen	moi	thao-moc	bach-truat-la-gi	Bạch truật là gì? Vị kiện tỳ quen thuộc và lưu ý	done 2026-12-24 01:39
+41	la-oi-mix-la-sen	moi	thao-moc	phuc-linh-la-gi	Phục linh là gì? Nấm mọc rễ thông trong bài kiện tỳ	done 2026-12-24 01:39
+41	duong-tam-an	viet-lai	top	7-cach-pha-tra-thao-moc-ngon	7 mẹo pha trà thảo mộc túi lọc ngon hơn	done 2026-12-24 01:39
+41	duong-tam-an	moi	thao-moc	hoa-dau-biec-la-gi	Hoa đậu biếc là gì? Trà màu xanh tím và những điều cần biết	done 2026-12-24 01:39
+41	ca-gai-diep-ha-chau	moi	thao-moc	kim-ngan-hoa-la-gi	Kim ngân hoa là gì? Hoa thanh nhiệt trong trà mát mùa nóng	done 2026-12-24 01:39
+41	ca-gai-diep-ha-chau	moi	thao-moc	lien-kieu-la-gi	Liên kiều là gì? Vị thảo mộc thanh nhiệt và lưu ý khi dùng	done 2026-12-24 01:39
 41	nam-vuong	moi	thao-moc	nam-linh-chi-la-gi	Nấm linh chi là gì? Bằng chứng khoa học và cách dùng an toàn	done 2026-12-11
 41	nam-vuong	moi	thao-moc	sam-ngoc-linh-la-gi	Sâm Ngọc Linh là gì? Sâm Việt quý và cách tránh mua nhầm	done 2026-12-11
-41	duong-tam-an	moi	thao-moc	hoa-cuc-bach-nhat-la-gi	Hoa cúc bách nhật là gì? Trà thiên nhật hồng và cách pha	todo
-41	ca-gai-diep-ha-chau	moi	thao-moc	diep-ca-la-gi	"Diếp cá là gì? Rau thơm ""mát"" và những điều cần biết"	todo
+41	duong-tam-an	moi	thao-moc	hoa-cuc-bach-nhat-la-gi	Hoa cúc bách nhật là gì? Trà thiên nhật hồng và cách pha	done 2026-12-24 01:39
+41	ca-gai-diep-ha-chau	moi	thao-moc	diep-ca-la-gi	"Diếp cá là gì? Rau thơm ""mát"" và những điều cần biết"	done 2026-12-24 01:39
 41	nam-vuong	moi	thao-moc	nhan-sam-la-gi	Nhân sâm là gì? Ginsenoside, lợi ích và ai không nên dùng	done 2026-12-11
-42	ngay-dau-ve	moi	thao-moc	huong-phu-la-gi	Hương phụ là gì? Củ gấu và những ngày khó chịu của phụ nữ	todo
+42	ngay-dau-ve	moi	thao-moc	huong-phu-la-gi	Hương phụ là gì? Củ gấu và những ngày khó chịu của phụ nữ	done 2026-12-24 01:39
 42	ngay-dau-ve	moi	thao-moc	sam-to-nu-la-gi	Sâm tố nữ là gì? Phytoestrogen và vì sao cần thận trọng	todo
 42	ngay-dau-ve	moi	thao-moc	hoa-anh-thao-la-gi	Hoa anh thảo là gì? Dầu hoa anh thảo và bằng chứng khoa học	todo
-42	la-oi-mix-la-sen	moi	thao-moc	hoai-son-la-gi	Hoài sơn là gì? Củ mài trong bữa ăn bổ tỳ	todo
+42	la-oi-mix-la-sen	moi	thao-moc	hoai-son-la-gi	Hoài sơn là gì? Củ mài trong bữa ăn bổ tỳ	done 2026-12-24 01:39
 42	la-oi-mix-la-sen	moi	thao-moc	mach-nha-la-gi	Mạch nha là gì? Mầm lúa mạch và chuyện ăn khó tiêu	todo
 42	la-oi-mix-la-sen	moi	thao-moc	sa-nhan-la-gi	Sa nhân là gì? Hạt thơm ấm bụng trong món ăn dân gian	todo
 42	duong-tam-an	moi	thao-moc	sa-la-gi	Sả là gì? Hương thơm thư giãn và trà sả gừng	todo
 42	duong-tam-an	moi	thao-moc	hung-chanh-la-gi	Húng chanh là gì? Lá tần dày lá trong vườn nhà Việt	todo
 42	duong-tam-an	moi	thao-moc	kinh-gioi-la-gi	Kinh giới là gì? Rau thơm ấm và kinh nghiệm xông giải cảm	todo
-42	ca-gai-diep-ha-chau	moi	thao-moc	sam-dai-hanh-la-gi	Sâm đại hành là gì? Củ đỏ của núi rừng và cách dùng	todo
+42	ca-gai-diep-ha-chau	moi	thao-moc	sam-dai-hanh-la-gi	Sâm đại hành là gì? Củ đỏ của núi rừng và cách dùng	done 2026-12-24 01:39
 42	ca-gai-diep-ha-chau	moi	thao-moc	cay-hoan-ngoc-la-gi	Cây hoàn ngọc là gì? Lá xanh trong vườn thuốc nam và lưu ý	todo
 42	nam-vuong	moi	thao-moc	sam-bo-chinh-la-gi	Sâm Bố Chính là gì? Củ sâm Quảng Bình và cách dùng	done 2026-12-11
 42	nam-vuong	moi	thao-moc	dang-sam-la-gi	Đẳng sâm là gì? Vị bổ khí hiền hòa trong bữa ăn	done 2026-12-11
-42	xau-ho-tim-tam-sen	moi	thao-moc	hat-sen-la-gi	Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào	todo
+42	xau-ho-tim-tam-sen	moi	thao-moc	hat-sen-la-gi	Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào	done 2026-12-24 01:39
 42	xau-ho-tim-tam-sen	moi	thao-moc	thao-quyet-minh-la-gi	Thảo quyết minh là gì? Hạt muồng rang và những lưu ý khi uống	todo
 42	ca-gai-diep-ha-chau	moi	thao-moc	ha-kho-thao-la-gi	Hạ khô thảo là gì? Vị thanh can trong trà thảo mộc	todo
 42	nam-vuong	moi	thao-moc	hoang-ky-la-gi	Hoàng kỳ là gì? Vị bổ khí quen thuộc và lưu ý khi dùng	done 2026-12-12

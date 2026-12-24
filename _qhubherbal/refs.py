@@ -8329,3 +8329,223 @@ SRC['n42_hat_sen_la_gi'] = [
 NEW_RULES42.append(('n42_hat_sen_la_gi', ['hạt sen', 'liên nhục', 'nelumbo nucifera', 'chè hạt sen', 'cháo hạt sen', 'liên tử tâm', 'hạt sen khô', 'thu sáp', 'nghiêm thị lụa', 'võ thành lễ'], 75))
 
 RULES[:0] = NEW_RULES42
+
+# Đêm 43 (25/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch, không mở bằng WebFetch)
+NEW_RULES43 = []
+
+# --- sam-to-nu-la-gi ---
+SRC['n43_sam_to_nu_la_gi'] = [
+    ('Malaivijitnond S. (2012) – Ứng dụng y học của phytoestrogen từ thảo dược Thái Pueraria mirifica, Frontiers of Medicine', 'https://journal.hep.com.cn/fmd/EN/10.1007/s11684-012-0184-8'),
+    ('Nghiên cứu trên chuột Donryu – Pueraria mirifica gây tác dụng estrogen ở tuyến vú, tử cung và thúc đẩy sinh ung thư vú, PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5127102/'),
+    ('Tổng quan – Các sản phẩm thảo dược "làm nở ngực" ("Bust enhancing" herbal products), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/12798545/'),
+    ('Trung tâm Các vấn đề Người tiêu dùng Quốc gia Nhật Bản (Kokusen, 2017) – Cảnh báo về thực phẩm sức khỏe chứa Pueraria mirifica', 'https://www.kokusen.go.jp/news/data/n-20170713_1.html'),
+    ('Khảo sát (2022) – Mức độ phổ biến của thực phẩm bổ sung quảng cáo tác dụng giống estrogen ở phụ nữ Nhật Bản, PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9653890/'),
+    ('Memorial Sloan Kettering Cancer Center – Kudzu (sắn dây), mục tra cứu thảo dược', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/kudzu'),
+]
+# kwcount: bai nay = 89 | bai khac cao nhat = 1 (sam-ngoc-linh-la-gi) -> nguong 45
+NEW_RULES43.append(('n43_sam_to_nu_la_gi', ['sâm tố nữ', 'pueraria mirifica', 'kwao krua', 'miroestrol', 'deoxymiroestrol', 'phytoestrogen', 'nở ngực', 'sâm thái', 'hứa diệu thư', 'sâm nở ngực'], 45))
+
+# --- hoa-anh-thao-la-gi ---
+SRC['n43_hoa_anh_thao_la_gi'] = [
+    ('NCCIH – Viện Y tế Quốc gia Hoa Kỳ: Dầu hoa anh thảo (Evening Primrose Oil)', 'https://www.nccih.nih.gov/health/evening-primrose-oil?nav=govd'),
+    ('Tổng quan Cochrane (2013) – Dầu hoa anh thảo và dầu lưu ly đường uống cho bệnh chàm', 'https://pubmed.ncbi.nlm.nih.gov/23633319/'),
+    ('Tổng quan hệ thống (2011) – Các thảo dược làm nhẹ triệu chứng tiền kinh nguyệt', 'https://pubmed.ncbi.nlm.nih.gov/21171936/'),
+    ('Thử nghiệm ngẫu nhiên (2013) – Tác dụng của dầu hoa anh thảo đường uống lên cơn bốc hỏa mãn kinh, Archives of Gynecology and Obstetrics', 'https://pubmed.ncbi.nlm.nih.gov/23625331/'),
+    ('Nghiên cứu tiến cứu – Hiệu quả của hoa anh thảo và vitamin E với đau ngực chu kỳ, PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11095819/'),
+    ('Memorial Sloan Kettering Cancer Center – Dầu hoa anh thảo, mục About Herbs', 'https://www.mskcc.org/cancer-care/herb/evening-primrose-oil'),
+]
+# kwcount: bai nay = 102 | bai khac cao nhat = 13 (thuoc-giam-dau-bung-kinh-dung-dung-cach-va) -> nguong 58
+NEW_RULES43.append(('n43_hoa_anh_thao_la_gi', ['hoa anh thảo', 'dầu hoa anh thảo', 'oenothera biennis', 'evening primrose', 'gla', 'gamma-linolenic', 'đau ngực chu kỳ', 'dầu lưu ly', 'kha minh nguyệt', 'primula'], 58))
+
+# --- hong-hoa-la-gi ---
+SRC['n43_hong_hoa_la_gi'] = [
+    ('Asgarpanah J., Kazemivash N. (2013) – Hóa thực vật, dược lý và đặc tính y học của Carthamus tinctorius L., PubMed', 'https://pubmed.ncbi.nlm.nih.gov/23371463/'),
+    ('Tổng quan – Hồng hoa (Carthami flos): dân tộc dược học, dược lý và ứng dụng lâm sàng, FAO AGRIS', 'https://agris.fao.org/search/en/providers/122535/records/65df08d40f3e94b9e5d431fe'),
+    ('WebMD – Hoa rum (Safflower): công dụng, tác dụng phụ, thai kỳ và tương tác', 'https://www.webmd.com/vitamins/ai/ingredientmono-96/safflower'),
+    ('Vinmec – Tác dụng của cây hồng hoa dược liệu', 'https://www.vinmec.com/vi/y-hoc-co-truyen/duoc-lieu/tac-dung-cua-cay-hong-hoa-duoc-lieu/'),
+    ('Frontiers in Pharmacology (2021) – Tương tác giữa thảo dược Trung Hoa và warfarin: cập nhật lâm sàng và nghiên cứu', 'https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.751107/epub'),
+    ('MasterClass – Hoa rum và nhụy hoa nghệ tây khác nhau thế nào (Safflower vs. Saffron)', 'https://www.masterclass.com/articles/safflower-vs-saffron'),
+]
+# kwcount: bai nay = 73 | bai khac cao nhat = 7 (uong-tra-khi-den-thang-loai-nao-nen-loai) -> nguong 40
+NEW_RULES43.append(('n43_hong_hoa_la_gi', ['hồng hoa', 'hoa rum', 'carthamus tinctorius', 'safflower', 'hydroxysafflor yellow a', 'carthamin', 'nhụy hoa nghệ tây', 'tây tạng hồng hoa', 'dầu rum', 'văn thục đoan'], 40))
+
+# --- mach-nha-la-gi ---
+SRC['n43_mach_nha_la_gi'] = [
+    ('Nghiên cứu lưu trữ trên PMC – Dịch chiết nước của mạch nha (Fructus Hordei Germinatus) thể hiện hoạt tính chống tăng prolactin máu qua thụ thể dopamine D2 (nghiên cứu trên động vật)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC4164367'),
+    ('Brazilian Journal of Pharmaceutical Sciences – So sánh tác dụng lên prolactin của mạch nha có độ dài mầm khác nhau trên chuột tăng prolactin máu', 'https://revistas.usp.br/bjps/article/view/204223'),
+    ('Celiac Disease Foundation – Các nguồn thực phẩm chứa gluten (gồm các dạng malt lúa mạch)', 'https://celiac.org/gluten-free-living/what-is-gluten/sources-of-gluten/'),
+    ('Chinese Medicine Regulatory Office Hồng Kông – Phân biệt mạch nha (Hordei Fructus Germinatus) và cốc nha (Oryzae Fructus Germinatus)', 'https://www.cmro.gov.hk/files/gcmti/research/mmi/ech_search/034_HFG_vs_OFG_en.pdf'),
+    ('NIDDK (Viện Y tế Quốc gia Hoa Kỳ) – Triệu chứng và nguyên nhân của chứng khó tiêu', 'https://www.niddk.nih.gov/health-information/digestive-diseases/indigestion-dyspepsia/symptoms-causes'),
+    ('LactMed – Thư viện Y khoa Quốc gia Hoa Kỳ: Lúa mạch (barley) trong thời kỳ cho con bú', 'https://www.drugs.com/breastfeeding/barley.html'),
+]
+# kwcount: bai nay = 110 | bai khac cao nhat = 4 (thuc-dia-la-gi) -> nguong 57
+NEW_RULES43.append(('n43_mach_nha_la_gi', ['mạch nha', 'hordei fructus germinatus', 'hordeum vulgare', 'kẹo mạch nha', 'cốc nha', 'maltose', 'amylase', 'hồi nhũ', 'chị thoa', 'mầm lúa mạch'], 57))
+
+# --- sa-nhan-la-gi ---
+SRC['n43_sa_nhan_la_gi'] = [
+    ('Heliyon (2024) – Sa nhân Amomum villosum Lour.: tổng quan dân tộc dược học, hóa thực vật và dược lý', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC10923843'),
+    ('Molecules (2019) – So sánh tinh dầu quả Amomum villosum và thứ xanthioides bằng GC-MS và kỹ thuật thống kê hóa học', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6539846/'),
+    ('Frontiers in Pharmacology (2017) – Tinh dầu sa nhân (Amomi Fructus) làm giảm viêm niêm mạc ruột do 5-fluorouracil (nghiên cứu trên động vật)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5684147/'),
+    ('PMC – Tinh dầu Amomum villosum ức chế gan nhiễm mỡ không do rượu qua trục ruột – gan (nghiên cứu trên động vật)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6077613/'),
+    ('Drugs.com – Chuyên khảo về sa nhân (sha ren)', 'https://www.drugs.com/npp/sha-ren.html'),
+    ('Hong Kong Chinese Materia Medica Standards – Tiêu chuẩn dược liệu sa nhân (Amomi Fructus), tập 9', 'https://www.cmro.gov.hk/hkcmms/vol9/pdf_e/Amomi_Fructus_v9_e.pdf'),
+]
+# kwcount: bai nay = 98 | bai khac cao nhat = 4 (thuc-dia-la-gi) -> nguong 51
+NEW_RULES43.append(('n43_sa_nhan_la_gi', ['sa nhân', 'amomum villosum', 'amomum longiligulare', 'sa nhân tím', 'amomi fructus', 'bornyl acetate', 'xanthioides', 'dương xuân sa', 'rượu sa nhân', 'anh chiêm'], 51))
+
+# --- thao-qua-la-gi ---
+SRC['n43_thao_qua_la_gi'] = [
+    ('Phytochemistry Reviews (Springer, PMC) – Thảo quả Amomum tsao-ko: tổng quan cách dùng truyền thống, thực vật học, hóa học và dược lý', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC8743105'),
+    ('PMC – Thành phần và hoạt tính kháng khuẩn của tinh dầu thảo quả Amomum tsao-ko từ các vùng khác nhau (GC-MS và GC-IMS)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9141665/'),
+    ('Hong Kong Chinese Materia Medica Standards – Tiêu chuẩn dược liệu thảo quả (Tsaoko Fructus), tập 5', 'https://www.cmro.gov.hk/hkcmms/vol5/pdf_e/Tsaoko_Fructus_v5_e.pdf'),
+    ('Bộ Khoa học và Công nghệ – Bảo hộ chỉ dẫn địa lý "Vị Xuyên" cho sản phẩm thảo quả (Lanxangia tsaoko)', 'https://most.gov.vn/en/Pages/Detailnews.aspx?IDNews=793'),
+    ('Thư viện Pháp luật – Tiêu chuẩn ngành 04TCN 142-2006: Quy trình kỹ thuật trồng thảo quả', 'https://thuvienphapluat.vn/TCVN/Nong-nghiep/04TCN-142-2006-quy-trinh-ky-thuat-trong-thao-qua-903529.aspx'),
+    ('Wikipedia – Lanxangia tsaoko (phân loại học thảo quả)', 'https://en.wikipedia.org/wiki/Lanxangia_tsaoko'),
+]
+# kwcount: bai nay = 86 | bai khac cao nhat = 24 (vung-nui-tay-bac-va-nhung-vi-duoc-lieu) -> nguong 55
+NEW_RULES43.append(('n43_thao_qua_la_gi', ['thảo quả', 'lanxangia tsao-ko', 'amomum tsao-ko', 'tsaoko fructus', '1,8-cineole', 'vị xuyên', 'bát xát', 'hoàng liên sơn', 'nồi phở', 'ông khải'], 55))
+
+# --- bi-dao-la-gi ---
+SRC['n43_bi_dao_la_gi'] = [
+    ('Tổng quan (2021) – A Literature-Based Update on Benincasa hispida (Thunb.) Cogn.: Traditional Uses, Nutraceutical, and Phytopharmacological Profiles (Cập nhật tài liệu về bí đao: công dụng truyền thống, dinh dưỡng và dược lý), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8683187/'),
+    ('Dữ liệu dinh dưỡng USDA – Waxgourd (Chinese preserving melon), raw (Bí đao sống), thư viện sức khỏe University Hospitals', 'https://www.uhhospitals.org/health-information/health-and-wellness-library/nutrition-facts/article/nutritionfacts-v1/waxgourd-chinese-preserving-melon-raw-1-cup-cubes'),
+    ('Tổ chức Y tế Thế giới WHO (2015) – Kêu gọi các quốc gia giảm lượng đường tiêu thụ ở người lớn và trẻ em (hướng dẫn đường tự do dưới 10% năng lượng)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('WHO eLENA – Giảm đồ uống có đường để giảm nguy cơ tăng cân không lành mạnh ở người lớn', 'https://www.who.int/tools/elena/interventions/ssbs-adult-weight'),
+    ('Bottle Gourd Juice: Poison or Panacea (Nước ép quả bầu: thuốc độc hay thuốc tiên – về ngộ độc cucurbitacin), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10364191/'),
+]
+# kwcount: bai nay = 126 | bai khac cao nhat = 3 (thuc-pham-de-tieu-cho-nguoi-hay-day-bung) -> nguong 65
+NEW_RULES43.append(('n43_bi_dao_la_gi', ['bí đao', 'nước bí đao', 'trà bí đao', 'benincasa hispida', 'wax gourd', 'đông qua', 'bí xanh', 'bí phấn', 'cucurbitacin', 'bích trâm'], 65))
+
+# --- sa-la-gi ---
+SRC['n43_sa_la_gi'] = [
+    ('Tổng quan (2015) – Dân tộc dược học, hóa thực vật và hoạt tính sinh học của dịch chiết sả chanh (Cymbopogon citratus), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/25986281/'),
+    ('Goes và cộng sự (2015) – Tác dụng của hương sả lên lo âu thực nghiệm ở người, Journal of Alternative and Complementary Medicine (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/26366471/'),
+    ('Leite và cộng sự (1986) – Dược lý của sả chanh: đánh giá độc tính, tác dụng gây ngủ và giảm lo âu trên người, Journal of Ethnopharmacology (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/3762195/'),
+    ('Memorial Sloan Kettering Cancer Center – Thông tin thảo dược: Sả chanh (Lemongrass)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lemongrass'),
+    ('WebMD – Sả chanh: công dụng, tác dụng phụ và lưu ý an toàn', 'https://www.webmd.com/vitamins-supplements/ingredientmono-719-LEMONGRASS.aspx'),
+    ('Trongtokit và cộng sự (2005) – So sánh khả năng xua muỗi của 38 loại tinh dầu, PubMed', 'https://pubmed.ncbi.nlm.nih.gov/16041723/'),
+]
+# kwcount: bai nay = 64 | bai khac cao nhat = 2 (tra-hoa-hong-la-gi) -> nguong 33
+NEW_RULES43.append(('n43_sa_la_gi', ['sả chanh', 'cymbopogon citratus', 'sả java', 'citronella', 'citral', 'geranial', 'geraniol', 'trà sả gừng', 'tinh dầu sả', 'hương mao'], 33))
+
+# --- hung-chanh-la-gi ---
+SRC['n43_hung_chanh_la_gi'] = [
+    ('Tổng quan (2016) – Húng chanh Plectranthus amboinicus: ý nghĩa thực vật học, hóa thực vật, dược lý và dinh dưỡng, tạp chí Molecules', 'https://mdpi.com/1420-3049/21/4/369'),
+    ('Tổng quan hệ thống (2025) – Húng chanh: công dụng truyền thống, thành phần hóa thực vật và ứng dụng, PubMed', 'https://pubmed.ncbi.nlm.nih.gov/40430526/'),
+    ('Cochrane (2018) – Mật ong cho ho cấp ở trẻ em', 'https://www.cochrane.org/evidence/CD007094/honey-acute-cough-children'),
+    ('Sở Y tế Công cộng California (CDPH) – Khi nào cần tránh mật ong: ngộ độc botulinum ở trẻ nhũ nhi', 'https://www.cdph.ca.gov/Programs/cls/idld/ibtpp/Pages/When-to-Avoid-Honey.aspx'),
+    ('WHO – Sổ tay chăm sóc trẻ em tại bệnh viện: đánh giá trẻ ho hoặc khó thở (NCBI Bookshelf)', 'https://ncbi.nlm.nih.gov/books/NBK154448'),
+    ('Nghiên cứu về món torbangun (lá húng chanh) trong ẩm thực truyền thống người Batak, PubMed', 'https://pubmed.ncbi.nlm.nih.gov/16672214/'),
+]
+# kwcount: bai nay = 64 | bai khac cao nhat = 14 (top-8-vi-thao-moc-trong-che-duong-nhan) -> nguong 39
+NEW_RULES43.append(('n43_hung_chanh_la_gi', ['húng chanh', 'tần dày lá', 'plectranthus amboinicus', 'coleus amboinicus', 'carvacrol', 'thymol', 'đường phèn', 'botulinum', 'torbangun', 'bích trâm'], 39))
+
+# --- kinh-gioi-la-gi ---
+SRC['n43_kinh_gioi_la_gi'] = [
+    ('Tổng quan (2022) – Kinh giới Elsholtzia ciliata: hóa thực vật và dược lý, tạp chí Molecules (PMC)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9572931'),
+    ('Tổng quan (2022) – Thành phần hóa học và tác dụng dược lý của Schizonepeta tenuifolia, tạp chí Molecules', 'https://mdpi.com/1420-3049/27/16/5249'),
+    ('Cochrane (2017) – Hít không khí nóng ẩm khi bị cảm lạnh (PubMed)', 'https://pubmed.ncbi.nlm.nih.gov/28849871/'),
+    ('Báo cáo (PubMed) – Liệu pháp hít hơi nước: bỏng nước sôi nghiêm trọng là một tác dụng phụ', 'https://pubmed.ncbi.nlm.nih.gov/22781995/'),
+    ('Cơ quan Dược phẩm châu Âu (EMA) – Tuyên bố công khai về sản phẩm thảo dược chứa pulegone và menthofuran', 'https://www.ema.europa.eu/en/documents/scientific-guideline/public-statement-use-herbal-medicinal-products-containing-pulegone-and-menthofuran-revision-1_en.pdf'),
+    ('CDC – Xử trí cảm lạnh thông thường và khi nào cần đi khám', 'https://www.cdc.gov/common-cold/treatment'),
+]
+# kwcount: bai nay = 71 | bai khac cao nhat = 4 (an-uong-cho-nam-gioi-chuan-bi-lam-bo) -> nguong 38
+NEW_RULES43.append(('n43_kinh_gioi_la_gi', ['kinh giới', 'elsholtzia ciliata', 'schizonepeta tenuifolia', 'kinh giới trung quốc', 'pulegone', 'xông hơi', 'nồi nước xông', 'phát hãn giải biểu', 'ông hiển', 'xông giải cảm'], 38))
+
+# --- cay-hoan-ngoc-la-gi ---
+SRC['n43_cay_hoan_ngoc_la_gi'] = [
+    ('JARQ – JIRCAS (Nhật Bản): Khảo sát dân tộc thực vật học và thực vật học về hoàn ngọc (Pseuderanthemum palatiferum) – một cây thuốc mới ở đồng bằng sông Cửu Long', 'https://www.jircas.go.jp/sites/default/files/publication/jarq/39-03-07_0.pdf'),
+    ('JARQ – JIRCAS: Ảnh hưởng của cây hoàn ngọc lên tăng trưởng và tiêu chảy ở heo con', 'https://www.jircas.go.jp/ja/publication/jarq/40/1/85'),
+    ('Journal of Ethnopharmacology (2010) – Tác dụng hạ đường huyết của dịch chiết lá Pseuderanthemum palatiferum trên chuột bình thường và chuột gây tiểu đường bằng streptozotocin', 'https://www.sciencedirect.com/science/article/abs/pii/S0378874110006112'),
+    ('PubMed Central – Khả năng dọn gốc tự do nội bào và giảm chất trung gian gây viêm ở đại thực bào RAW264.7 của dịch chiết lá tươi Pseuderanthemum palatiferum', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3976772/'),
+    ('Thai Journal of Pharmaceutical Sciences – Độc tính cấp và bán cấp của dịch chiết lá Pseuderanthemum palatiferum', 'https://he01.tci-thaijo.org/index.php/IJPS/article/view/9093'),
+    ('Tạp chí Khoa học Đại học Cần Thơ – Nghiên cứu độc tính cấp và bán cấp của lá xuân hoa (Pseuderanthemum palatiferum)', 'https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/view/650'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 1 (tra-la-sen-tui-loc-loai-nao-tot) -> nguong 24
+NEW_RULES43.append(('n43_cay_hoan_ngoc_la_gi', ['hoàn ngọc', 'pseuderanthemum palatiferum', 'xuân hoa', 'cây con khỉ', 'nhật nguyệt', 'tu lình', 'họ ô rô', 'lá cẩm', 'vũ đình thạc', 'kim sơn'], 24))
+
+# --- ha-kho-thao-la-gi ---
+SRC['n43_ha_kho_thao_la_gi'] = [
+    ('Frontiers in Pharmacology (2022) – Hạ khô thảo (Prunella vulgaris L.): tổng quan dân tộc dược học, hóa thực vật, kiểm soát chất lượng và tác dụng dược lý', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9261270/'),
+    ('Current Pharmaceutical Design – Prunella vulgaris: tổng quan toàn diện về thành phần hóa học, tác dụng dược lý và ứng dụng lâm sàng', 'https://www.eurekaselect.com/article/97283'),
+    ('Pharmaceuticals (2023) – Prunella vulgaris L.: tổng quan cập nhật về thực vật học, thành phần hóa học, phương pháp chiết xuất và hoạt tính sinh học', 'https://www2.mdpi.com/1424-8247/16/8/1106'),
+    ('WebMD – Self-heal (hạ khô thảo): công dụng, tác dụng phụ, tương tác và lưu ý', 'https://www.webmd.com/vitamins/ai/ingredientmono-130/self-heal'),
+    ('Tạp chí Dược sĩ Trung Quốc – Tác dụng hạ huyết áp của dịch chiết phức hợp Prunella vulgaris trên chuột tăng huyết áp tự phát', 'https://search.bvsalud.org/portal/resource/en/wpr-493921'),
+    ('WHO (2015) – Khuyến nghị giảm lượng đường tự do ở người lớn và trẻ em', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 59 | bai khac cao nhat = 5 (nong-gan-la-gi) -> nguong 32
+NEW_RULES43.append(('n43_ha_kho_thao_la_gi', ['hạ khô thảo', 'prunella vulgaris', 'self-heal', 'rosmarinic acid', 'ursolic acid', 'thanh can hỏa', 'tán kết', 'nước mát hạ khô thảo', 'hứa bội nghi', 'can hỏa'], 32))
+
+# --- bup-giam-actiso-do-la-gi ---
+SRC['n43_bup_giam_actiso_do_la_gi'] = [
+    ('Food Chemistry (2014) – Da-Costa-Rocha và cộng sự: Bụp giấm (Hibiscus sabdariffa L.) – tổng quan hóa thực vật và dược lý', 'https://pubmed.ncbi.nlm.nih.gov/25038696/'),
+    ('Journal of Nutrition (2010) – McKay và cộng sự: Trà bụp giấm làm giảm huyết áp ở người lớn tiền tăng huyết áp và tăng huyết áp nhẹ', 'https://pubmed.ncbi.nlm.nih.gov/20018807/'),
+    ('Journal of Hypertension (2015) – Serban và cộng sự: Ảnh hưởng của trà chua (Hibiscus sabdariffa) lên tăng huyết áp – tổng quan hệ thống và phân tích gộp các thử nghiệm ngẫu nhiên có đối chứng', 'https://pubmed.ncbi.nlm.nih.gov/25875025/'),
+    ('Nutrition Reviews (2022) – Tổng quan hệ thống và phân tích gộp về tác dụng của Hibiscus sabdariffa lên huyết áp và các chỉ số tim mạch – chuyển hóa', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9086798'),
+    ('Journal of Medicinal Food (2011) – Ndu và cộng sự: Tương tác giữa dịch chiết Hibiscus sabdariffa và hydrochlorothiazide trên động vật thí nghiệm', 'https://journals.sagepub.com/doi/10.1089/jmf.2010.0117?icid=int.sj-abstract.similar-articles.7'),
+    ('PubMed – Ảnh hưởng của thức uống zobo (nước chiết Hibiscus sabdariffa) lên dược động học của acetaminophen ở người tình nguyện', 'https://pubmed.ncbi.nlm.nih.gov/15151167/'),
+]
+# kwcount: bai nay = 82 | bai khac cao nhat = 16 (ky-tu-den-la-gi) -> nguong 49
+NEW_RULES43.append(('n43_bup_giam_actiso_do_la_gi', ['bụp giấm', 'actiso đỏ', 'hibiscus sabdariffa', 'roselle', 'anthocyanin', 'hydrochlorothiazide', 'zobo', 'đài hoa', 'lê phước hậu', 'delphinidin'], 49))
+
+# --- hoa-hoe-la-gi ---
+SRC['n43_hoa_hoe_la_gi'] = [
+    ('Dược điển Việt Nam – Chuyên luận Hòe (Nụ hoa), Trung tâm Thuốc', 'https://trungtamthuoc.com/duoc-dien/hoe-nu-hoa'),
+    ('Tiêu chuẩn quốc gia TCVN 11776-15:2017 – Dược liệu sau chế biến, Phần 15: Hòe hoa chế, Thư viện Pháp luật', 'https://thuvienphapluat.vn/TCVN/Cong-nghe-Thuc-pham/TCVN-11776-15-2017-Duoc-lieu-sau-che-bien-Phan-15-Hoe-hoa-che-918610.aspx'),
+    ('Effects of different postharvest drying processes on flavonoid content and enzymatic activity of Styphnolobium japonicum (L.) Schott flowers (Ảnh hưởng của phương pháp làm khô đến hàm lượng flavonoid trong hoa hòe), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11327557/'),
+    ('Tổng quan Cochrane – Phlebotonics for haemorrhoids (Thuốc tăng trương lực tĩnh mạch cho bệnh trĩ)', 'https://www.cochrane.org/CD004322'),
+    ('Drugs.com – Rutin Interactions (Tương tác thuốc của rutin)', 'https://drugs.com/drug-interactions/bioflavonoids,rutin.html'),
+    ('Huỳnh Lời, Đại học Duy Tân – Chiết xuất rutin từ nụ hoa Hòe và điều chế quercetin từ rutin', 'https://files02.duytan.edu.vn/svruploads/dtu-duytan/upload/file/638708850921186973-9(67).-Chiết-xuất-rutin-từ-nụ-hoa-Hòe-và-điều-chế-quercetin-từ-rutin-(Huỳnh-Lời).pdf'),
+]
+# kwcount: bai nay = 83 | bai khac cao nhat = 3 (xa-den-la-cay-gi) -> nguong 43
+NEW_RULES43.append(('n43_hoa_hoe_la_gi', ['hoa hòe', 'nụ hòe', 'hòe mễ', 'styphnolobium japonicum', 'sophora japonica', 'rutin', 'hòe hoa thán', 'sao tồn tính', 'phlebotonics', 'cù văn phát'], 43))
+
+# --- thao-quyet-minh-la-gi ---
+SRC['n43_thao_quyet_minh_la_gi'] = [
+    ('Molecular Medicine Reports (2017) – Thảo quyết minh (Cassiae semen): tổng quan hóa thực vật và dược lý', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5547955/'),
+    ('Molecules (2021) – Hóa thực vật, công dụng dân gian, hoạt tính sinh học của Cassia obtusifolia L.: tổng quan toàn diện', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8538231/'),
+    ('Phytomedicine (2019) – Anthraquinone trong dịch chiết nước thảo quyết minh gây tổn thương gan ở chuột qua rối loạn chuyển hóa lipid', 'https://www.sciencedirect.com/science/article/abs/pii/S0944711319302259'),
+    ('Toxicology Reports (2017) – Đánh giá an toàn bột thảo quyết minh đông khô: độc tính mạn tính 26 tuần trên chuột cống', 'https://www.sciencedirect.com/science/article/pii/S2214750017300082'),
+    ('LiverTox – NIH: Senna (nhuận tràng anthraquinone) và tổn thương gan', 'https://livertox.nlm.nih.gov/Senna.htm'),
+    ('MedlinePlus – Thư viện Y khoa Quốc gia Hoa Kỳ: Senna (an toàn, tương tác thuốc)', 'https://medlineplus.gov/druginfo/natural/652.html'),
+]
+# kwcount: bai nay = 80 | bai khac cao nhat = 8 (ba-kich-trong-nghien-cuu-khoa-hoc-hien-dai) -> nguong 44
+NEW_RULES43.append(('n43_thao_quyet_minh_la_gi', ['thảo quyết minh', 'hạt muồng', 'quyết minh tử', 'cassia obtusifolia', 'senna tora', 'anthraquinone', 'aurantio-obtusin', 'ketsumei-cha', 'muồng ngủ', 'kim thoa'], 44))
+
+# --- thien-ma-la-gi ---
+SRC['n43_thien_ma_la_gi'] = [
+    ('PMC (2018) – Tổng quan tác dụng của gastrodin trên hệ thần kinh trung ương', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5801292/'),
+    ('PubMed (2024) – Hóa học, hoạt tính sinh học và dược lý của gastrodin: góc nhìn cơ chế', 'https://pubmed.ncbi.nlm.nih.gov/38573028/'),
+    ('PubMed (2022) – Hiệu quả của gastrodin trong đau nửa đầu: phân tích gộp', 'https://pubmed.ncbi.nlm.nih.gov/36090869/'),
+    ('PMC – Đề cương thử nghiệm EASTERN: gastrodin đường uống cho đau đầu do lạm dụng thuốc, ngẫu nhiên mù đôi có giả dược', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9993247/'),
+    ('Microchemical Journal (2024) – Phát hiện thiên ma pha trộn bằng xét nghiệm PCR dựa trên dấu chỉ DNA lục lạp', 'https://www.sciencedirect.com/science/article/abs/pii/S0026265X24006258'),
+    ('CDC Hoa Kỳ – Dấu hiệu và triệu chứng đột quỵ', 'https://cdc.gov/stroke/signs-symptoms/index.html'),
+]
+# kwcount: bai nay = 69 | bai khac cao nhat = 3 (cau-dang-la-gi) -> nguong 36
+NEW_RULES43.append(('n43_thien_ma_la_gi', ['thiên ma', 'gastrodia elata', 'gastrodin', '4-hydroxybenzyl alcohol', 'armillaria', 'định phong thảo', 'đông ma', 'be fast', 'nông văn khải', 'chị mến'], 36))
+
+# --- cau-dang-la-gi ---
+SRC['n43_cau_dang_la_gi'] = [
+    ('Tổng quan – Câu đằng (Uncaria rhynchophylla) và các thành phần chính trên hệ thần kinh trung ương: tác dụng dược lý', 'https://www.researchgate.net/publication/334270809_Uncaria_rhynchophylla_and_Its_Major_Constituents_on_Central_Nervous_System_A_Review_on_Their_Pharmacological_Actions'),
+    ('Tổng quan (2024) – Công dụng truyền thống, hóa thực vật, dược lý và độc tính của câu đằng (Uncariae Ramulus Cum Uncis)', 'https://www.researchgate.net/publication/378061807_Advanced_researches_of_traditional_uses_phytochemistry_pharmacology_and_toxicology_of_medical_Uncariae_Ramulus_Cum_Uncis'),
+    ('PMC (2020) – Câu đằng và các thành phần tác động lên chuyển hóa lipid gan ở chuột tăng huyết áp tự phát', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7381107/'),
+    ('PMC – Hồ sơ hóa học UFLC-PDA-MS/MS của bảy loài Uncaria kết hợp thử nghiệm trên thụ thể melatonin/5-HT', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7046893/'),
+    ('Phytochemical Analysis (2025) – Đề xuất chuẩn hóa Uncaria rhynchophylla làm nguồn duy nhất của dược liệu câu đằng', 'https://analyticalsciencejournals.onlinelibrary.wiley.com/doi/full/10.1002/pca.70004'),
+    ("NCCIH – NIH Hoa Kỳ: Vuốt mèo (cat's claw, Uncaria tomentosa)", 'https://nccih.nih.gov/health/cats-claw'),
+]
+# kwcount: bai nay = 79 | bai khac cao nhat = 2 (thien-ma-la-gi) -> nguong 41
+NEW_RULES43.append(('n43_cau_dang_la_gi', ['câu đằng', 'uncaria rhynchophylla', 'rhynchophylline', 'isorhynchophylline', 'uncaria tomentosa', "cat's claw", 'vuốt mèo', 'hậu hạ', 'móc câu', 'diệu hiền'], 41))
+
+# --- da-giao-dang-la-gi ---
+SRC['n43_da_giao_dang_la_gi'] = [
+    ('Viện Y tế Quốc gia Hoa Kỳ (NIH) – LiverTox: Polygonum multiflorum (He Shou Wu) – cơ sở dữ liệu tổn thương gan do thuốc và thảo dược', 'https://www.ncbi.nlm.nih.gov/books/NBK548795/'),
+    ('Frontiers in Pharmacology (2022) – Beware of the Potential Risks for Polygoni Multiflori Caulis-Induced Liver Injury (Cảnh giác với nguy cơ tổn thương gan do dạ giao đằng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010879/'),
+    ('Frontiers in Pharmacology (2019) – Polygonum multiflorum-Induced Liver Injury: Clinical Characteristics, Risk Factors, Material Basis, Action Mechanism and Current Challenges (Tổn thương gan do hà thủ ô: đặc điểm lâm sàng, yếu tố nguy cơ, cơ chế)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6923272/'),
+    ('Liver Damage Associated with Polygonum multiflorum Thunb.: A Systematic Review of Case Reports and Case Series (Tổn thương gan liên quan đến hà thủ ô: tổng quan hệ thống các báo cáo ca bệnh), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/25648693/'),
+    ('Advances in the Study of the Potential Hepatotoxic Components and Mechanism of Polygonum multiflorum (Tiến bộ nghiên cứu về thành phần có thể gây độc gan và cơ chế của hà thủ ô), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7545463/'),
+    ('Pharmacognosy Magazine (2024) – Investigation into the effect of emodin-8-O-β-D-glucoside on sleep improvement in a mouse experimental model (Tác dụng của emodin-8-O-β-D-glucoside lên giấc ngủ trên chuột)', 'https://www.citedrive.com/en/discovery/investigation-into-the-effect-of-emodin-8-ioi-%CE%B2-d-glucoside-on-sleep-improvement-in-a-mouse-experimental-model'),
+]
+# kwcount: bai nay = 57 | bai khac cao nhat = 8 (top-duoc-lieu-nui-rung-viet-nam) -> nguong 33
+NEW_RULES43.append(('n43_da_giao_dang_la_gi', ['dạ giao đằng', 'thủ ô đằng', 'polygoni multiflori caulis', 'reynoutria multiflora', 'polygonum multiflorum', 'hà thủ ô đỏ', 'emodin', 'stilbene', 'livertox', 'giáp thị thục'], 33))
+
+RULES[:0] = NEW_RULES43

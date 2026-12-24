@@ -5325,3 +5325,219 @@ products: xau-ho-tim-tam-sen
 Hạt sen là gì? Liên nhục bổ dưỡng khác tâm sen thế nào.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: sam-to-nu-la-gi
+title: Sâm tố nữ là gì? Phytoestrogen và vì sao cần thận trọng
+desc: Sâm tố nữ (Pueraria mirifica) là gì, phytoestrogen trong củ, bằng chứng nghiên cứu, rủi ro gan và nội tiết, ai không nên dùng và vì sao cần hỏi bác sĩ.
+cat: thao-moc
+date: 2026-12-25
+products: ngay-dau-ve
++++
+Sâm tố nữ là gì? Phytoestrogen và vì sao cần thận trọng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: hoa-anh-thao-la-gi
+title: Hoa anh thảo là gì? Dầu hoa anh thảo và bằng chứng khoa học
+desc: Hoa anh thảo là gì, dầu hoa anh thảo chứa GLA ra sao, bằng chứng khoa học về tiền kinh nguyệt, da, mãn kinh và lưu ý an toàn khi dùng.
+cat: thao-moc
+date: 2026-12-25
+products: ngay-dau-ve
++++
+Hoa anh thảo là gì? Dầu hoa anh thảo và bằng chứng khoa học.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: hong-hoa-la-gi
+title: Hồng hoa là gì? Vị hoạt huyết mạnh và ai tuyệt đối không dùng
+desc: Hồng hoa (Carthamus tinctorius) là gì, khác nhụy nghệ tây thế nào, công năng theo quan niệm phương Đông, cảnh báo thai kỳ, thuốc chống đông.
+cat: thao-moc
+date: 2026-12-25
+products: ngay-dau-ve
++++
+Hồng hoa là gì? Vị hoạt huyết mạnh và ai tuyệt đối không dùng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: mach-nha-la-gi
+title: Mạch nha là gì? Mầm lúa mạch và chuyện ăn khó tiêu
+desc: Mạch nha là gì: mầm lúa mạch, kẹo mạch nha và nước mạch nha khác nhau ra sao, enzyme, công năng theo quan niệm phương Đông, lưu ý gluten, đường.
+cat: thao-moc
+date: 2026-12-25
+products: la-oi-mix-la-sen
++++
+Mạch nha là gì? Mầm lúa mạch và chuyện ăn khó tiêu.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: sa-nhan-la-gi
+title: Sa nhân là gì? Hạt thơm ấm bụng trong món ăn dân gian
+desc: Sa nhân là gì, phân biệt các loại sa nhân, tinh dầu và hương vị, cách dùng trong món ăn, công năng theo quan niệm phương Đông và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-25
+products: la-oi-mix-la-sen
++++
+Sa nhân là gì? Hạt thơm ấm bụng trong món ăn dân gian.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: thao-qua-la-gi
+title: Thảo quả là gì? Gia vị phở và tác dụng ấm bụng
+desc: Thảo quả là gì, vùng trồng Tây Bắc, hương vị trong nồi phở, cách nướng và dùng, công năng theo quan niệm phương Đông, bằng chứng khoa học và lưu ý.
+cat: thao-moc
+date: 2026-12-25
+products: la-oi-mix-la-sen
++++
+Thảo quả là gì? Gia vị phở và tác dụng ấm bụng.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: bi-dao-la-gi
+title: Bí đao là gì? Nước bí đao, sự thật và lời đồn
+desc: Bí đao là gì, dinh dưỡng thực tế, nước bí đao có làm thon dáng không, công năng theo quan niệm phương Đông, cách nấu ít đường và ai nên lưu ý.
+cat: thao-moc
+date: 2026-12-25
+products: la-oi-mix-la-sen
++++
+Bí đao là gì? Nước bí đao, sự thật và lời đồn.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: sa-la-gi
+title: Sả là gì? Hương thơm thư giãn và trà sả gừng
+desc: Sả là gì, citral và tinh dầu sả, bằng chứng khoa học còn hạn chế, cách pha trà sả gừng tại nhà, theo quan niệm phương Đông và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-25
+products: duong-tam-an
++++
+Sả là gì? Hương thơm thư giãn và trà sả gừng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: hung-chanh-la-gi
+title: Húng chanh là gì? Lá tần dày lá trong vườn nhà Việt
+desc: Húng chanh (tần dày lá) là gì, tinh dầu và hương vị, kinh nghiệm dân gian khi ho, cách dùng an toàn cho trẻ nhỏ, bằng chứng khoa học và lưu ý.
+cat: thao-moc
+date: 2026-12-25
+products: duong-tam-an
++++
+Húng chanh là gì? Lá tần dày lá trong vườn nhà Việt.
+
+[[buy:duong-tam-an]]
+
++++
+slug: kinh-gioi-la-gi
+title: Kinh giới là gì? Rau thơm ấm và kinh nghiệm xông giải cảm
+desc: Kinh giới là gì, rau thơm trong bữa cơm Việt, theo quan niệm phương Đông về giải cảm, xông hơi đúng cách, bằng chứng khoa học và khi nào cần đi khám.
+cat: thao-moc
+date: 2026-12-25
+products: duong-tam-an
++++
+Kinh giới là gì? Rau thơm ấm và kinh nghiệm xông giải cảm.
+
+[[buy:duong-tam-an]]
+
++++
+slug: cay-hoan-ngoc-la-gi
+title: Cây hoàn ngọc là gì? Lá xanh trong vườn thuốc nam và lưu ý
+desc: Cây hoàn ngọc (xuân hoa) là gì, nhận biết cây, kinh nghiệm dân gian, nghiên cứu còn hạn chế, cách dùng an toàn và vì sao không thay được việc đi khám.
+cat: thao-moc
+date: 2026-12-25
+products: ca-gai-diep-ha-chau
++++
+Cây hoàn ngọc là gì? Lá xanh trong vườn thuốc nam và lưu ý.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: ha-kho-thao-la-gi
+title: Hạ khô thảo là gì? Vị thanh can trong trà thảo mộc
+desc: Hạ khô thảo (Prunella vulgaris) là gì, nước mát hạ khô thảo, công năng theo quan niệm phương Đông, nghiên cứu khoa học, ai nên tránh và lưu ý.
+cat: thao-moc
+date: 2026-12-25
+products: ca-gai-diep-ha-chau
++++
+Hạ khô thảo là gì? Vị thanh can trong trà thảo mộc.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: bup-giam-actiso-do-la-gi
+title: Bụp giấm (actiso đỏ) là gì? Trà đỏ chua dịu và lưu ý huyết áp
+desc: Bụp giấm (actiso đỏ, hibiscus) là gì, anthocyanin và vị chua, nghiên cứu về huyết áp, tương tác thuốc, cách pha trà và ai cần thận trọng.
+cat: thao-moc
+date: 2026-12-25
+products: ca-gai-diep-ha-chau
++++
+Bụp giấm (actiso đỏ) là gì? Trà đỏ chua dịu và lưu ý huyết áp.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: hoa-hoe-la-gi
+title: Hoa hòe là gì? Nụ hoa vàng, rutin và cách pha trà
+desc: Hoa hòe là gì, nụ hòe chứa rutin ra sao, sao vàng và sao đen khác nhau, công năng theo quan niệm phương Đông, cách pha trà và ai không nên dùng.
+cat: thao-moc
+date: 2026-12-25
+products: ca-gai-diep-ha-chau
++++
+Hoa hòe là gì? Nụ hoa vàng, rutin và cách pha trà.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: thao-quyet-minh-la-gi
+title: Thảo quyết minh là gì? Hạt muồng rang và những lưu ý khi uống
+desc: Thảo quyết minh (hạt muồng) là gì, anthraquinone và tác dụng nhuận tràng, rủi ro khi uống lâu dài, cách rang, ai không nên dùng và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-25
+products: xau-ho-tim-tam-sen
++++
+Thảo quyết minh là gì? Hạt muồng rang và những lưu ý khi uống.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: thien-ma-la-gi
+title: Thiên ma là gì? Vị thảo mộc gắn với chứng đau đầu chóng mặt
+desc: Thiên ma (Gastrodia elata) là gì, gastrodin, công năng theo quan niệm phương Đông, nghiên cứu khoa học, hàng giả và khi nào đau đầu cần đi khám ngay.
+cat: thao-moc
+date: 2026-12-25
+products: xau-ho-tim-tam-sen
++++
+Thiên ma là gì? Vị thảo mộc gắn với chứng đau đầu chóng mặt.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: cau-dang-la-gi
+title: Câu đằng là gì? Móc câu trong thảo mộc bình can, an thần
+desc: Câu đằng (Uncaria) là gì, nhận biết móc câu, alkaloid rhynchophylline, công năng theo quan niệm phương Đông, nghiên cứu và lưu ý với thuốc huyết áp.
+cat: thao-moc
+date: 2026-12-25
+products: xau-ho-tim-tam-sen
++++
+Câu đằng là gì? Móc câu trong thảo mộc bình can, an thần.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: da-giao-dang-la-gi
+title: Dạ giao đằng là gì? Dây hà thủ ô và giấc ngủ theo quan niệm xưa
+desc: Dạ giao đằng (dây hà thủ ô đỏ) là gì, công năng theo quan niệm phương Đông về giấc ngủ, nguy cơ tổn thương gan của họ hà thủ ô và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-25
+products: xau-ho-tim-tam-sen
++++
+Dạ giao đằng là gì? Dây hà thủ ô và giấc ngủ theo quan niệm xưa.
+
+[[buy:xau-ho-tim-tam-sen]]

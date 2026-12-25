@@ -68,7 +68,7 @@ AUTHOR = {
     "url": SITE + "/tac-gia/nguyen-van-quang/",
     "role": "Founder & CEO, QHUB Commerce",
     "bio": "Đi lên từ bán hàng thị trường, qua trade marketing, brand marketing đến vận hành thương mại điện tử cho các doanh nghiệp đồ uống, thực phẩm và hàng tiêu dùng. Trực tiếp vận hành gian hàng trên Shopee, TikTok Shop, Facebook, Lazada, Tiki và Website.",
-    "path": ["Suntory PepsiCo", "Trà Cozy", "Men' Vodka", "Quang Linh Vlog Store", "Trà Tâm Đạo", "Hệ thống nhà máy thực phẩm chức năng & mỹ phẩm (Dulin, Hiup)", "QHUB Commerce"],
+    "path": ["Suntory PepsiCo", "Trà Cozy", "Men' Vodka", "Quang Linh Vlog Store", "Hệ thống nhà máy thực phẩm chức năng & mỹ phẩm (Dulin, Hiup)", "QHUB Commerce"],
 }
 
 
@@ -594,7 +594,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 ABOUT_FAQ = [
     ("QHUB Commerce là công ty gì?", "QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE, mã số thuế 5400570349, trụ sở tại Phú Thọ) là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website và livestream cho doanh nghiệp, cùng chịu trách nhiệm về doanh thu và lợi nhuận."),
     ("QHUB là gì?", "QHUB là tên gọi ngắn của QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE). Website chính thức là qhub.com.vn. QHUB Commerce cũng là chủ sở hữu thương hiệu trà thảo mộc túi lọc QHUB HERBAL (qhubherbal.com)."),
-    ("Ai là người sáng lập QHUB Commerce?", "Người sáng lập kiêm CEO là anh Nguyễn Văn Quang. Anh đi lên từ bán hàng thị trường, trade marketing, brand marketing đến vận hành thương mại điện tử, từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store, Trà Tâm Đạo và hệ thống nhà máy thực phẩm chức năng, mỹ phẩm (Dulin, Hiup)."),
+    ("Ai là người sáng lập QHUB Commerce?", "Người sáng lập kiêm CEO là anh Nguyễn Văn Quang. Anh đi lên từ bán hàng thị trường, trade marketing, brand marketing đến vận hành thương mại điện tử, từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store và hệ thống nhà máy thực phẩm chức năng, mỹ phẩm (Dulin, Hiup)."),
     ("QHUB Commerce cung cấp những dịch vụ gì?", "Chẩn đoán hệ thống bán hàng; xây dựng và vận hành gian hàng TikTok Shop, Shopee, Facebook, Website; sản xuất video và livestream; affiliate và KOC; chạy quảng cáo GMV Max, Shopee Ads, Meta Ads; dữ liệu, báo cáo và chăm sóc khách hàng."),
     ("Chi phí hợp tác với QHUB như thế nào?", "QHUB làm theo mô hình gắn với kết quả: khoảng 2–4% doanh thu cho vận hành hệ thống và 7–15% ngân sách cho vận hành quảng cáo, tùy quy mô và ngành hàng. Buổi chẩn đoán đầu tiên 60 phút miễn phí."),
     ("Liên hệ QHUB Commerce bằng cách nào?", "Gọi hoặc nhắn Zalo 0856 510 113, email qhubcommerce@gmail.com, hoặc đặt lịch chẩn đoán miễn phí tại qhub.com.vn."),
@@ -638,7 +638,7 @@ def build_about():
 <li><strong>Quảng cáo:</strong> TikTok GMV Max, Shopee Ads, Meta Ads, tối ưu theo lợi nhuận chứ không chỉ theo doanh số.</li>
 </ul>
 <h2>Người sáng lập</h2>
-<p><a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a> là Founder &amp; CEO của QHUB Commerce. Anh đi lên từ bán hàng thị trường, qua trade marketing, brand marketing đến vận hành thương mại điện tử cho các doanh nghiệp đồ uống, thực phẩm và hàng tiêu dùng; từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store, Trà Tâm Đạo và hệ thống nhà máy thực phẩm chức năng, mỹ phẩm (Dulin, Hiup). Cùng anh là bốn đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC và đội host livestream.</p>
+<p><a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a> là Founder &amp; CEO của QHUB Commerce. Anh đi lên từ bán hàng thị trường, qua trade marketing, brand marketing đến vận hành thương mại điện tử cho các doanh nghiệp đồ uống, thực phẩm và hàng tiêu dùng; từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store và hệ thống nhà máy thực phẩm chức năng, mỹ phẩm (Dulin, Hiup). Cùng anh là bốn đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC và đội host livestream.</p>
 <h2>Đối tác đồng hành</h2>
 <p>QHUB đang đồng hành xây dựng và vận hành kênh bán hàng trực tuyến cùng các thương hiệu CHEF BIGGY (thực phẩm, đồ ăn vặt), Quang Linh Food (QL Food, thực phẩm thuộc hệ sinh thái Quang Linh Vlog), Muse và Bübchen (chăm sóc mẹ &amp; bé).</p>
 <h2>Thương hiệu QHUB HERBAL</h2>

@@ -58,6 +58,23 @@ TOPIC = {k: {"slug": k, "name": n, "desc": d} for k, n, d in TOPICS}
 CONSUMER = {"tra-thao-moc", "nguyen-lieu-thao-moc", "cong-thuc-tra", "qua-tang", "tra-theo-nhu-cau"}
 SELLER_TOPICS = [t for t in TOPICS if t[0] not in CONSUMER]
 CONSUMER_TOPICS = [t for t in TOPICS if t[0] in CONSUMER]
+# Bài nổi bật: chủ đề gần dịch vụ vận hành của QHUB nhất, hiện đầu trang chủ và đầu mục Kiến thức.
+# Khi có số liệu GA4 (lượt xem theo trang) thì thay danh sách này theo bài được xem nhiều nhất.
+FEATURED = [
+    "co-nen-thue-agency-van-hanh-tiktok-shop-hay-tu-xay-doi",
+    "cach-chon-don-vi-van-hanh-tiktok-shop-12-cau-nen-hoi-truoc-khi-ky",
+    "thue-ngoai-van-hanh-shopee-chi-phi-quy-trinh-cach-chon-don-vi",
+    "hop-tac-van-hanh-chia-doanh-thu-la-gi",
+    "van-hanh-tiktok-shop-la-gi-ban-do-cong-viec-hang-ngay-tuan-thang",
+    "ban-hang-tren-tiktok-shop-mat-bao-nhieu-phan-tram-doanh-thu",
+    "ngan-sach-gmv-max-bat-dau-bao-nhieu-tang",
+    "livestream-ban-hang-tiktok-shop-tu-phien-dau-tien-den-phien-ra-don-deu",
+    "affiliate-tiktok-shop-xay-mang-luoi-koc-ban-hang-cho-minh",
+]
+# Thứ tự chủ đề hiển thị ở mục Kiến thức: gần dịch vụ của QHUB trước
+TOPIC_ORDER = ["hop-tac-van-hanh", "van-hanh-tiktok-shop", "van-hanh-shopee", "quang-cao-tiktok", "quang-cao-shopee", "livestream", "affiliate-koc",
+               "phi-san-tiktok-shop", "phi-san-shopee", "lich-sale", "ban-hang-facebook", "website-seo", "thue-phap-ly", "thuong-hieu", "nganh-hang",
+               "tiktok-shop", "tiktok", "content-tiktok", "youtube", "instagram", "threads", "khoi-nghiep-online"]
 FOOT_SELLER = ["hop-tac-van-hanh", "van-hanh-tiktok-shop", "van-hanh-shopee", "khoi-nghiep-online", "thue-phap-ly", "livestream", "affiliate-koc", "quang-cao-tiktok"]
 # Từ cấm tuyệt đối với bài trà thảo mộc (thực phẩm thông thường)
 BANNED_CONSUMER = r"thần dược|tráng dương|cường dương|ích tinh|cam kết 100|khỏi bệnh|chữa khỏi|đặc trị|Đông y"
@@ -288,7 +305,7 @@ CTA = """<aside class="kt-cta">
   <img src="/logo-qhub.png" alt="" width="64" height="64">
   <div>
     <h2>Cần người ngồi vào vận hành cùng anh chị?</h2>
-    <p>QHUB Commerce là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. Đội QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website: nội dung, livestream, affiliate, quảng cáo, dữ liệu. Buổi chẩn đoán đầu tiên 60 phút, miễn phí.</p>
+    <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Đội QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website: nội dung, livestream, affiliate, quảng cáo, dữ liệu. Buổi chẩn đoán đầu tiên 60 phút, miễn phí.</p>
     <a class="btn btn-primary" href="/#dat-lich">Đặt lịch chẩn đoán miễn phí</a>
     <a class="kt-cta-link" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113</a>
     <a class="kt-cta-link" href="/dich-vu/hop-tac-chia-doanh-thu/">Hoặc xem gói hợp tác chia doanh thu: không phí cố định</a>
@@ -434,7 +451,10 @@ def build_hub(posts):
             "isPartOf": {"@type": "WebSite", "@id": SITE + "/#website"}, "publisher": {"@id": SITE + "/#organization"}}
     page = head("Kiến thức thương mại điện tử thực chiến | QHUB Commerce", desc, url, extra=ld(coll) + ld(crumbs(items)))
     tile = lambda k, n, d: f'<a class="kt-topic" href="/kien-thuc/chu-de/{k}/"><b>{e(n)}</b><span>{e(d)}</span><i>{counts[k]} bài</i></a>'
-    topics = "".join(tile(*t) for t in SELLER_TOPICS)
+    ordered = sorted(SELLER_TOPICS, key=lambda t: TOPIC_ORDER.index(t[0]) if t[0] in TOPIC_ORDER else 99)
+    topics = "".join(tile(*t) for t in ordered)
+    by_slug = {p["slug"]: p for p in posts}
+    featured = "".join(card(by_slug[x]) for x in FEATURED if x in by_slug)
     topics_tea = "".join(tile(*t) for t in CONSUMER_TOPICS)
     latest = "".join(card(p) for p in posts[:30]) or '<p class="kt-empty">Bài viết đầu tiên sẽ lên trong ít ngày tới.</p>'
     page += f"""<main id="main" class="kt-main">
@@ -445,6 +465,7 @@ def build_hub(posts):
   <p>Những gì đội QHUB học được khi trực tiếp vận hành gian hàng, livestream và quảng cáo cho doanh nghiệp. Viết lại thật cụ thể để anh chị áp dụng được ngay: TikTok Shop, Shopee, phí sàn, GMV Max, lịch sale, Facebook, YouTube, Instagram, Threads và website.</p>
   <p class="kt-count">{len(posts)} bài viết · {len(TOPICS)} chủ đề</p>
 </header>
+<section aria-labelledby="kt-f"><h2 id="kt-f" class="kt-h2">Bài viết nổi bật</h2><div class="kt-grid">{featured}</div></section>
 <section aria-labelledby="kt-t"><h2 id="kt-t" class="kt-h2">Dành cho chủ shop và doanh nghiệp</h2><div class="kt-topic-grid">{topics}</div></section>
 <section aria-labelledby="kt-tra" id="tra-thao-moc"><h2 id="kt-tra" class="kt-h2">Trà thảo mộc cho người dùng</h2><p>Chọn mua, cách pha, công thức, quà tặng và cách chọn vị trà cho từng người, viết bởi đội đứng sau thương hiệu <a href="/qhub-herbal.html">QHUB HERBAL</a>.</p><div class="kt-topic-grid">{topics_tea}</div></section>
 <section aria-labelledby="kt-l"><h2 id="kt-l" class="kt-h2">Bài mới</h2>
@@ -490,7 +511,7 @@ def build_author(posts):
 ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + "/#organization",
        "name": "CÔNG TY TNHH QHUB COMMERCE", "legalName": "CÔNG TY TNHH QHUB COMMERCE",
        "alternateName": ["QHUB Commerce", "QHUB", "QHUB COMMERCE CO.,LTD", "QHUB COMMERCE COMPANY LIMITED"],
-       "description": "QHUB Commerce là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn tại Việt Nam: vận hành TikTok Shop, Shopee, Facebook, Website, livestream, KOC và quảng cáo; chủ sở hữu thương hiệu trà thảo mộc QHUB HERBAL.",
+       "description": "QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh tại Việt Nam: kiến tạo hệ thống và trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website, livestream, affiliate, KOC và quảng cáo; tư vấn tối ưu sản xuất, phát triển kênh offline, chuẩn hóa hóa đơn và đối soát thuế cho thương mại điện tử; chủ sở hữu thương hiệu trà thảo mộc QHUB HERBAL.",
        "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/logo-qhub.png", "width": 512, "height": 512},
        "image": SITE + "/og-qhub.png", "email": "qhubcommerce@gmail.com", "telephone": "+84856510113",
        "taxID": "5400570349", "vatID": "5400570349", "foundingDate": "2026-04-13",
@@ -572,7 +593,7 @@ Sitemap: {SITE}/sitemap.xml
     svc_lines = "".join(f"- [{x['title']}]({SITE}/dich-vu/{x['slug']}/): {x['desc']}\n" for x in SERVICES)
     llms = f"""# QHUB Commerce
 
-> QHUB Commerce (gọi ngắn là QHUB; CÔNG TY TNHH QHUB COMMERCE, MST 5400570349, Phú Thọ, Việt Nam; website chính thức https://qhub.com.vn) là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website cho thương hiệu: nội dung video, livestream, affiliate/KOC, quảng cáo (GMV Max, Shopee Ads, Meta Ads), dữ liệu và CRM. QHUB cũng sở hữu thương hiệu trà thảo mộc QHUB HERBAL (https://qhubherbal.com).
+> QHUB Commerce (gọi ngắn là QHUB; CÔNG TY TNHH QHUB COMMERCE, MST 5400570349, Phú Thọ, Việt Nam; website chính thức https://qhub.com.vn) là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website cho thương hiệu: nội dung video, livestream, affiliate/KOC, quảng cáo (GMV Max, Shopee Ads, Meta Ads), dữ liệu và CRM. QHUB cũng sở hữu thương hiệu trà thảo mộc QHUB HERBAL (https://qhubherbal.com).
 
 Người sáng lập kiêm CEO: Nguyễn Văn Quang ({SITE}/tac-gia/nguyen-van-quang/). Đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC, đội host livestream. Đối tác: CHEF BIGGY, Quang Linh Food (QL Food), Muse, Bübchen.
 
@@ -592,7 +613,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 
 
 ABOUT_FAQ = [
-    ("QHUB Commerce là công ty gì?", "QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE, mã số thuế 5400570349, trụ sở tại Phú Thọ) là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website và livestream cho doanh nghiệp, cùng chịu trách nhiệm về doanh thu và lợi nhuận."),
+    ("QHUB Commerce là công ty gì?", "QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE, mã số thuế 5400570349, trụ sở tại Phú Thọ) là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website và livestream cho doanh nghiệp, cùng chịu trách nhiệm về doanh thu và lợi nhuận."),
     ("QHUB là gì?", "QHUB là tên gọi ngắn của QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE). Website chính thức là qhub.com.vn. QHUB Commerce cũng là chủ sở hữu thương hiệu trà thảo mộc túi lọc QHUB HERBAL (qhubherbal.com)."),
     ("Ai là người sáng lập QHUB Commerce?", "Người sáng lập kiêm CEO là anh Nguyễn Văn Quang. Anh đi lên từ bán hàng thị trường, trade marketing, brand marketing đến vận hành thương mại điện tử, từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store và hệ thống chuỗi nhà máy sản xuất mỹ phẩm, thực phẩm chức năng, sữa bột, thực phẩm bổ sung."),
     ("QHUB Commerce cung cấp những dịch vụ gì?", "Chẩn đoán hệ thống bán hàng; xây dựng và vận hành gian hàng TikTok Shop, Shopee, Facebook, Website; sản xuất video và livestream; affiliate và KOC; chạy quảng cáo GMV Max, Shopee Ads, Meta Ads; dữ liệu, báo cáo và chăm sóc khách hàng."),
@@ -623,7 +644,7 @@ def build_about():
 {crumb_html(items)}
 <header class="kt-hub-head">
   <h1>Giới thiệu QHUB Commerce</h1>
-  <p><strong>QHUB Commerce</strong>, gọi ngắn là <strong>QHUB</strong>, là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn tại Việt Nam. Đội QHUB không bán khóa học hay công cụ: chúng tôi ngồi vào vận hành cùng doanh nghiệp trên TikTok Shop, Shopee, Facebook và Website, xây hệ thống bán hàng có quy trình, chỉ số và báo cáo, và chỉ thắng khi doanh nghiệp thắng.</p>
+  <p><strong>QHUB Commerce</strong>, gọi ngắn là <strong>QHUB</strong>, là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu tại Việt Nam. Đội QHUB không bán khóa học hay công cụ: chúng tôi ngồi vào vận hành cùng doanh nghiệp trên TikTok Shop, Shopee, Facebook và Website, xây hệ thống bán hàng có quy trình, chỉ số và báo cáo, và chỉ thắng khi doanh nghiệp thắng.</p>
 </header>
 <section class="kt-body-text">
 <h2>Thông tin doanh nghiệp</h2>
@@ -734,7 +755,7 @@ def build_services():
 {crumb_html(items)}
 <header class="kt-hub-head">
   <h1>Dịch vụ của QHUB Commerce</h1>
-  <p>QHUB Commerce là Phòng Tăng Trưởng Thuê Ngoài cho doanh nghiệp bán hàng đa sàn. Doanh nghiệp có thể thuê từng dịch vụ hoặc giao cả hệ thống cho đội QHUB vận hành, với phí gắn với doanh thu.</p>
+  <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Doanh nghiệp có thể thuê từng dịch vụ hoặc giao cả hệ thống cho đội QHUB vận hành, với phí gắn với doanh thu.</p>
 </header>
 <div class="kt-grid">{cards}</div>
 <section class="kt-body-text kt-narrow" style="margin-top:32px"><h2>Mô hình phí</h2><p>{e(PRICING)}</p><p>Với shop và doanh nghiệp chưa muốn gánh chi phí cố định, QHUB có <a href="/dich-vu/hop-tac-chia-doanh-thu/">gói hợp tác chia doanh thu</a>: hỗ trợ miễn phí chẩn đoán và thiết lập ban đầu, không thu phí cố định hằng tháng, chỉ thu một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra.</p></section>
@@ -771,13 +792,18 @@ def sync_home_latest(posts):
     a, z = "<!-- KT-LATEST:START -->", "<!-- KT-LATEST:END -->"
     if a not in h or z not in h:
         return
-    latest = sorted(posts, key=lambda q: (q["date"], q.get("order", 0)), reverse=True)[:6]
+    by_slug = {q["slug"]: q for q in posts}
+    feat = [by_slug[x] for x in FEATURED if x in by_slug][:6]
+    seller = [q for q in posts if q["topic"] not in CONSUMER and q["slug"] not in FEATURED]
+    newest = sorted(seller, key=lambda q: (q["date"], q.get("order", 0)), reverse=True)[:3]
     block = ""
-    if latest:
-        block = ('\n<section class="sec" id="kien-thuc-moi">\n  <div class="wrap">\n    <div class="sec-head"><h2>Kiến thức mới từ đội QHUB</h2>'
-                 '<p>Kinh nghiệm thực chiến về TikTok Shop, Shopee, quảng cáo và lịch sale, cập nhật mỗi ngày.</p></div>\n'
-                 '    <div class="kt-grid">' + "".join(card(q) for q in latest) + '</div>\n'
-                 '    <p class="kt-more"><a href="/kien-thuc/">Xem tất cả bài viết trong mục Kiến thức</a></p>\n  </div>\n</section>\n')
+    if feat or newest:
+        block = ('\n<section class="sec" id="kien-thuc-moi">\n  <div class="wrap">\n    <div class="sec-head"><h2>Kiến thức từ đội QHUB</h2>'
+                 '<p>Bài viết thực chiến về vận hành TikTok Shop, Shopee, quảng cáo, livestream và hợp tác vận hành. Đọc miễn phí, cập nhật mỗi ngày.</p></div>\n'
+                 '    <h3 class="kt-h3">Bài viết nổi bật</h3>\n'
+                 '    <div class="kt-grid">' + "".join(card(q) for q in feat) + '</div>\n'
+                 + ('    <h3 class="kt-h3">Bài mới</h3>\n    <div class="kt-grid">' + "".join(card(q) for q in newest) + '</div>\n' if newest else '')
+                 + '    <p class="kt-more"><a href="/kien-thuc/">Xem tất cả bài viết trong mục Kiến thức</a></p>\n  </div>\n</section>\n')
     h2 = h[:h.index(a) + len(a)] + block + h[h.index(z):]
     if h2 != h:
         open(path, "w", encoding="utf-8").write(h2)

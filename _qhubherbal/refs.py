@@ -8549,3 +8549,224 @@ SRC['n43_da_giao_dang_la_gi'] = [
 NEW_RULES43.append(('n43_da_giao_dang_la_gi', ['dạ giao đằng', 'thủ ô đằng', 'polygoni multiflori caulis', 'reynoutria multiflora', 'polygonum multiflorum', 'hà thủ ô đỏ', 'emodin', 'stilbene', 'livertox', 'giáp thị thục'], 33))
 
 RULES[:0] = NEW_RULES43
+
+
+# Đêm 44 (26/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES44 = []
+
+# --- can-tay-la-gi ---
+SRC['n44_can_tay_la_gi'] = [
+    ('Cleveland Clinic – Celery Juice Is a Trendy Detox Drink, But Does It Actually Have Benefits? (Nước ép cần tây – trào lưu "detox" có thật sự có lợi?)', 'https://health.clevelandclinic.org/celery-juice-is-a-trendy-detox-drink-but-does-it-actually-have-benefits'),
+    ('NIH Office of Dietary Supplements – Vitamin K: Fact Sheet for Health Professionals (Vitamin K và tương tác với warfarin)', 'https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/'),
+    ('National Kidney Foundation – To Juice or Not to Juice? (Người bệnh thận và nước ép rau củ)', 'https://www.kidney.org/news-stories/to-juice-or-not-to-juice?page=0'),
+    ('PubMed (2024) – Antihypertensive Property of Celery: A Narrative Review on Current Knowledge (Tổng quan về đặc tính hạ huyết áp của cần tây)', 'https://pubmed.ncbi.nlm.nih.gov/38505582/'),
+    ('PubMed – Food-dependent exercise-induced anaphylaxis in the celery-mugwort-birch-spice syndrome (Phản vệ do gắng sức liên quan dị ứng cần tây)', 'https://pubmed.ncbi.nlm.nih.gov/19860787/'),
+    ('PubMed – Phytophotodermatitis from celery among grocery store workers (Viêm da do ánh sáng vì tiếp xúc cần tây)', 'https://pubmed.ncbi.nlm.nih.gov/2960270/'),
+]
+# kwcount: bai nay = 108 | bai khac cao nhat = 43 (dang-dung-thuoc-chong-dong-co-uong-tra-duong) -> nguong 76
+NEW_RULES44.append(('n44_can_tay_la_gi', ['cần tây', 'nước ép cần tây', 'apium graveolens', 'apigenin', 'phthalide', 'furocoumarin', 'psoralen', 'warfarin', 'bà lựu', 'minh thư'], 76))
+
+# --- muop-dang-la-gi ---
+SRC['n44_muop_dang_la_gi'] = [
+    ('Cochrane (2012) – Momordica charantia for type 2 diabetes mellitus (Mướp đắng cho người tiểu đường típ 2 – tổng quan hệ thống)', 'https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD007845.pub3/information'),
+    ('Frontiers in Nutrition (2024) – The metabolic effect of Momordica charantia cannot be determined based on the available clinical evidence: a systematic review and meta-analysis of randomized clinical trials (Chưa xác định được tác động chuyển hóa của mướp đắng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10808600/'),
+    ('Viện Y tế Quốc gia Hoa Kỳ (NIH) – LiverTox: Bitter Melon (Mướp đắng – dữ liệu lâm sàng và an toàn)', 'https://www.ncbi.nlm.nih.gov/books/NBK590483/'),
+    ('Krawinkel MB, Keding GB (2006) – Bitter gourd (Momordica Charantia): A dietary approach to hyperglycemia (Mướp đắng và tăng đường huyết – tổng quan)', 'https://pubmed.ncbi.nlm.nih.gov/16910221/'),
+    ('Memorial Sloan Kettering Cancer Center – Bitter Melon (Thông tin thảo dược: mướp đắng, cảnh báo và tương tác)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/bitter-melon'),
+    ('Cornell University – Vicine (Độc chất vicine và favism)', 'https://www.poisonousplants.ansci.cornell.edu/toxicagents/vicine.html'),
+]
+# kwcount: bai nay = 109 | bai khac cao nhat = 14 (tra-ca-gai-diep-ha-chau-cho-nguoi-tieu) -> nguong 62
+NEW_RULES44.append(('n44_muop_dang_la_gi', ['mướp đắng', 'khổ qua', 'momordica charantia', 'charantin', 'polypeptide-p', 'vicine', 'g6pd', 'canh khổ qua', 'chú tư', 'hạ đường huyết'], 62))
+
+# --- day-thia-canh-la-gi ---
+SRC['n44_day_thia_canh_la_gi'] = [
+    ('NIH – LiverTox – Gymnema (mục Gymnema trong cơ sở dữ liệu tổn thương gan do thuốc và thảo dược của Viện Y tế Quốc gia Hoa Kỳ)', 'https://pubmed.ncbi.nlm.nih.gov/39666848/'),
+    ('PubMed (2010) – Toxic hepatitis induced by Gymnema sylvestre, a natural remedy for type 2 diabetes mellitus (Viêm gan nhiễm độc do Gymnema sylvestre)', 'https://pubmed.ncbi.nlm.nih.gov/20856101/'),
+    ('Phytotherapy Research (2021) – The effect of Gymnema sylvestre supplementation on glycemic control in type 2 diabetes patients: A systematic review and meta-analysis (Phân tích gộp về Gymnema và kiểm soát đường huyết)', 'https://pubmed.ncbi.nlm.nih.gov/34467577/'),
+    ('PubMed (2007) – Gymnema sylvestre for diabetes mellitus: a systematic review (Tổng quan hệ thống về Gymnema cho bệnh tiểu đường)', 'https://pubmed.ncbi.nlm.nih.gov/18047444/'),
+    ('Nutrients (2020) – Consuming Gymnema sylvestre Reduces the Desire for High-Sugar Sweet Foods (Gymnema làm giảm mong muốn ăn đồ ngọt nhiều đường)', 'https://pubmed.ncbi.nlm.nih.gov/32290122/'),
+    ('PMC – Safety and Efficacy of Dietary Supplements for Diabetes (An toàn và hiệu quả của thực phẩm bổ sung cho bệnh tiểu đường)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7887529/'),
+]
+# kwcount: bai nay = 87 | bai khac cao nhat = 17 (tra-ca-gai-diep-ha-chau-cho-nguoi-tieu) -> nguong 52
+NEW_RULES44.append(('n44_day_thia_canh_la_gi', ['dây thìa canh', 'gymnema', 'gymnema sylvestre', 'gymnemic acid', 'gurmar', 'gliclazide', 'hạ đường huyết', 'livertox', 'bà hạnh', 'diêm điền'], 52))
+
+# --- la-dua-la-gi ---
+SRC['n44_la_dua_la_gi'] = [
+    ('PMC – Comprehensive Characterization of Aroma Profile of "Glutinous Rice" Flavor in Pandanus amaryllifolius Roxb. Using HS–SPME–GC–O–MS and HS-GC-IMS Technology Coupled with OAV (Phân tích hồ sơ mùi "hương gạo nếp" của lá dứa)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11941618/'),
+    ('FAO AGRIS – 2-Acetyl-1-pyrroline: A key aroma component of aromatic rice and other food products (2-AP: thành phần mùi then chốt của gạo thơm và thực phẩm khác)', 'https://agris.fao.org/search/en/records/65df4dce0f3e94b9e5d72639'),
+    ('PMC – Fragrance in Pandanus amaryllifolius Roxb. Despite the Presence of a Betaine Aldehyde Dehydrogenase 2 (Mùi thơm ở lá dứa dù có gen BADH2)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269274/'),
+    ('Botany, phytochemistry, pharmacology, and applications of Pandanus amaryllifolius Roxb.: A review (Tổng quan thực vật học, hóa thực vật, dược lý và ứng dụng của lá dứa)', 'https://ouci.dntb.gov.ua/works/4YExgd04'),
+    ('Pharmacognosy Magazine – Antihyperglycemic effects of Pandanus amaryllifolius Roxb. leaf extract (Nghiên cứu tiền lâm sàng về chiết xuất lá dứa và đường huyết)', 'https://phcog.com/article/node/729'),
+    ('PMC – Ultrasonic Extraction of 2-Acetyl-1-Pyrroline (2AP) from Pandanus amaryllifolius Roxb. Using Ethanol as Solvent (Chiết 2-AP từ lá dứa bằng siêu âm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9370269/'),
+]
+# kwcount: bai nay = 151 | bai khac cao nhat = 75 (dua-dai-cay-quen-vung-ven-bien-va-cach) -> nguong 113
+NEW_RULES44.append(('n44_la_dua_la_gi', ['lá dứa', 'lá nếp', 'pandanus amaryllifolius', '2-acetyl-1-pyrroline', '2-ap', 'pandan', 'xôi lá dứa', 'nước sâm', 'dứa dại', 'chị thoa'], 113))
+
+# --- huong-nhu-la-gi ---
+SRC['n44_huong_nhu_la_gi'] = [
+    ('PubMed (2017) – The Clinical Efficacy and Safety of Tulsi in Humans: A Systematic Review of the Literature (Tổng quan hệ thống về hiệu quả và an toàn của tulsi trên người)', 'https://pubmed.ncbi.nlm.nih.gov/28400848/'),
+    ('Frontiers in Nutrition – PMC (2022) – A randomized, double-blind, placebo-controlled trial investigating the effects of an Ocimum tenuiflorum (Holy Basil) extract (Holixer) on stress, mood, and sleep in adults experiencing stress (Thử nghiệm chiết xuất hương nhu tía trên căng thẳng, tâm trạng, giấc ngủ)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9524226/'),
+    ('MSD Manual – Holy Basil (Hương nhu tía: công dụng và lưu ý an toàn)', 'https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/holy-basil'),
+    ('MedlinePlus, NIH – Eugenol oil overdose (Ngộ độc dầu eugenol)', 'https://medlineplus.gov/ency/article/002647.htm'),
+    ('Vanderbilt University Medical Center Poison Control (2025) – What is the main toxic component of oil of cloves? (Thành phần độc chính của dầu đinh hương)', 'https://www.vumc.org/poison-control/toxicology-question-week/december-16-2025-what-main-toxic-component-oil-cloves'),
+    ('PubMed – Steam inhalation therapy: severe scalds as an adverse side effect (Xông hơi nước: bỏng nặng là tác dụng phụ)', 'https://pubmed.ncbi.nlm.nih.gov/22781995/'),
+]
+# kwcount: bai nay = 93 | bai khac cao nhat = 18 (top-thao-moc-trong-vuon-nha) -> nguong 56
+NEW_RULES44.append(('n44_huong_nhu_la_gi', ['hương nhu', 'hương nhu tía', 'hương nhu trắng', 'ocimum tenuiflorum', 'ocimum gratissimum', 'tulsi', 'holy basil', 'eugenol', 'nồi xông', 'chị hà'], 56))
+
+# --- la-han-qua-la-gi ---
+SRC['n44_la_han_qua_la_gi'] = [
+    ('WHO (2023) – WHO advises not to use non-sugar sweeteners for weight control in newly released guideline (WHO khuyên không dùng chất tạo ngọt không đường để kiểm soát cân nặng)', 'https://www.who.int/news/item/15-05-2023-who-advises-not-to-use-non-sugar-sweeteners-for-weight-control-in-newly-released-guideline'),
+    ('U.S. FDA – Agency Response Letter GRAS Notice No. GRN 000627: Siraitia grosvenorii Swingle (Luo Han Guo) fruit juice concentrate (Thư phản hồi hồ sơ GRAS về nước ép cô đặc la hán quả)', 'https://www.fda.gov/food/gras-notice-inventory/agency-response-letter-gras-notice-no-grn-000627'),
+    ('EFSA ANS Panel (2019) – Safety of use of Monk fruit extract as a food additive in different food categories (Đánh giá an toàn chiết xuất la hán quả làm phụ gia thực phẩm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7008860/'),
+    ('PubMed (2016) – The biosynthetic pathway of the nonsugar, high-intensity sweetener mogroside V from Siraitia grosvenorii (Con đường sinh tổng hợp mogroside V)', 'https://pubmed.ncbi.nlm.nih.gov/27821754/'),
+    ('Cleveland Clinic – Nature Medicine (2023) – The artificial sweetener erythritol and cardiovascular event risk (Erythritol và nguy cơ biến cố tim mạch)', 'https://pubmed.ncbi.nlm.nih.gov/36849732/'),
+    ('PubMed (2025) – Eat the fruit, do not swallow the seed: A rare case of Cucurbitaceae allergy causing anaphylaxis (Ca phản vệ hiếm gặp do dị ứng họ Bầu bí)', 'https://pubmed.ncbi.nlm.nih.gov/41078333/'),
+]
+# kwcount: bai nay = 123 | bai khac cao nhat = 44 (chat-tao-ngot-tu-nhien-va-nhan-tao-khac) -> nguong 84
+NEW_RULES44.append(('n44_la_han_qua_la_gi', ['la hán quả', 'la hán', 'siraitia grosvenorii', 'mogroside', 'monk fruit', 'erythritol', 'đường la hán', 'hạt ươi', 'chất tạo ngọt không đường', 'chú lực'], 84))
+
+# --- cat-canh-la-gi ---
+SRC['n44_cat_canh_la_gi'] = [
+    ('PMC (2020) – The Pharmacological Effects and Health Benefits of Platycodon grandiflorus—A Medicine Food Homology Species (Tác dụng dược lý của cát cánh – loài dược thực đồng nguyên)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7073691/'),
+    ('PMC (2025) – Platycodon grandiflorum, as a medicinal and food homologous plant: a comprehensive review (Tổng quan cát cánh: thành phần, cơ chế, ứng dụng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12599880/'),
+    ('PubMed (2024) – Jiegeng decoction ameliorated acute pharyngitis through suppressing NF-κB and MAPK signaling pathways (Cát cánh thang trên mô hình viêm họng cấp)', 'https://www.pubmed.gov/38734391/'),
+    ('PubMed – Rapid effects of Kikyo-to on sore throat pain associated with acute upper respiratory tract infection (Kikyo-to – cát cánh, cam thảo – và đau họng)', 'https://pubmed.ncbi.nlm.nih.gov/24356393/'),
+    ('PubMed – Effects of Gancao on pharmacokinetic profiles of platycodin D and deapio-platycodin D in Jiegeng decoction (Cam thảo ảnh hưởng dược động học platycodin D)', 'https://pubmed.ncbi.nlm.nih.gov/25980422/'),
+    ('NHS – Cough (Ho: khi nào cần đi khám)', 'https://www.nhs.uk/conditions/Cough'),
+]
+# kwcount: bai nay = 111 | bai khac cao nhat = 22 (dinh-lang-la-gi) -> nguong 67
+NEW_RULES44.append(('n44_cat_canh_la_gi', ['cát cánh', 'platycodon', 'platycodin', 'doraji', 'hoa chuông', 'cát cánh thang', 'kikyo-to', 'saponin', 'thu hằng', 'tuyên phế'], 67))
+
+# --- kha-tu-la-gi ---
+SRC['n44_kha_tu_la_gi'] = [
+    ('PubMed (2022) – A comprehensive review on the diverse pharmacological perspectives of Terminalia chebula Retz (Tổng quan dược lý kha tử)', 'https://pubmed.ncbi.nlm.nih.gov/36051270/'),
+    ('Peterson CT và cs., J Altern Complement Med (2017) – Therapeutic Uses of Triphala in Ayurvedic Medicine (Cách dùng Triphala trong Ayurveda)', 'https://pubmed.ncbi.nlm.nih.gov/28696777/'),
+    ('Memorial Sloan Kettering Cancer Center – Triphala (Tra cứu thảo mộc: Triphala)', 'https://www.mskcc.org/cancer-care/herb/triphala'),
+    ('PMC – Effectiveness of Mouthrinse formulated from Aqueous Extract of Terminalia chebula on Salivary Streptococcus mutans Count and pH among 8- to 12-year-old School Children: A Randomized Clinical Trial (Nước súc miệng kha tử ở trẻ em)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5233703/'),
+    ('ClinicalTrials.gov – "Triphala" – A New Herbal Mouthwash in Gingivitis (Nước súc miệng Triphala cho viêm nướu)', 'https://clinicaltrials.gov/study/NCT01898000'),
+    ('American Family Physician (2017) – Hoarseness in Adults (Khản tiếng ở người lớn)', 'https://www.aafp.org/pubs/afp/issues/2017/1201/p720.html'),
+]
+# kwcount: bai nay = 98 | bai khac cao nhat = 18 (tra-la-oi-mix-la-sen-co-gay-tao) -> nguong 58
+NEW_RULES44.append(('n44_kha_tu_la_gi', ['kha tử', 'terminalia chebula', 'haritaki', 'triphala', 'chebulagic', 'chebulinic', 'khản tiếng', 'dây thanh', 'bích ngọc', 'tanin'], 58))
+
+# --- re-tranh-la-gi ---
+SRC['n44_re_tranh_la_gi'] = [
+    ('Molecules (2021) – Imperata cylindrica: A Review of Phytochemistry, Pharmacology, and Industrial Applications (Tổng quan hóa thực vật, dược lý và ứng dụng của cỏ tranh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7962198/'),
+    ('Molecules – Isoeugenin, a Novel Nitric Oxide Synthase Inhibitor Isolated from the Rhizomes of Imperata cylindrica (Isoeugenin phân lập từ thân rễ cỏ tranh ức chế enzyme tổng hợp NO)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6332495/'),
+    ('International Journal of Pharmaceutical Sciences and Research – Diuretic activity of ethanolic extract of Imperata cylindrica (L.) P. Beauv. leaves on rat (Hoạt tính lợi tiểu của dịch chiết lá cỏ tranh trên chuột)', 'https://ijpsr.com/?p=93867'),
+    ('American Journal of Psychiatry (2001) – Herbal Diuretics and Lithium Toxicity (Thảo mộc lợi tiểu và ngộ độc lithium)', 'https://psychiatryonline.org/doi/10.1176/appi.ajp.158.8.1329'),
+    ('NHS – Lithium: taking lithium with other medicines and herbal supplements (Dùng lithium cùng thuốc khác và thảo dược)', 'https://www.nhs.uk/medicines/lithium/taking-lithium-with-other-medicines-and-herbal-supplements'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 23 (nuoc-mat-dan-gian-viet-nam-rau-ngo-rau) -> nguong 57
+NEW_RULES44.append(('n44_re_tranh_la_gi', ['rễ tranh', 'bạch mao căn', 'cỏ tranh', 'imperata cylindrica', 'mía lau', 'nước mát', 'lô căn', 'isoeugenin', 'lithium', 'anh khánh'], 57))
+
+# --- xuyen-tam-lien-la-gi ---
+SRC['n44_xuyen_tam_lien_la_gi'] = [
+    ('PLoS One (2017) – Andrographis paniculata (Chuān Xīn Lián) for symptomatic relief of acute respiratory tract infections in adults and children: A systematic review and meta-analysis (Tổng quan hệ thống về xuyên tâm liên và triệu chứng nhiễm khuẩn hô hấp cấp)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5544222/'),
+    ('Therapeutic Goods Administration (TGA, Úc) – Medicines containing Andrographis paniculata: safety advisory (Cảnh báo an toàn thuốc chứa xuyên tâm liên – nguy cơ dị ứng, phản vệ)', 'https://www.tga.gov.au/news/safety-alerts/medicines-containing-andrographis-paniculata-safety-advisory'),
+    ('Therapeutic Goods Administration (TGA, Úc) (2026) – Andrographis paniculata (andrographis) – anaphylaxis: updated safety review (Rà soát an toàn cập nhật về phản vệ)', 'https://www.tga.gov.au/sites/default/files/2026-04/andrographis-paniculata-andrographis-anaphylaxis-updated-safety-review.pdf'),
+    ('Memorial Sloan Kettering Cancer Center – Andrographis (Thông tin thảo dược: tác dụng phụ, tương tác, chống chỉ định)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/andrographis'),
+    ('Frontiers in Pharmacology (2022) – Andrographolide, a natural anti-inflammatory agent: An Update (Andrographolide – cập nhật về cơ chế chống viêm)', 'https://www.frontiersin.org/articles/10.3389/fphar.2022.920435'),
+    ('Thai PBS World (2021) – Fah Talai Jone herb formally approved for use in Thailand in treatment of mild COVID-19 symptoms (Thái Lan cho phép dùng xuyên tâm liên cho COVID-19 nhẹ)', 'https://www.thaipbsworld.com/?p=268822'),
+]
+# kwcount: bai nay = 69 | bai khac cao nhat = 13 (nguoi-me-noi-tro-va-nhung-ngay-khong-ten) -> nguong 41
+NEW_RULES44.append(('n44_xuyen_tam_lien_la_gi', ['xuyên tâm liên', 'andrographis', 'andrographolide', 'công cộng', 'khổ đảm thảo', 'fah talai jone', 'phản vệ', 'tga', 'kan jang', 'anh tuấn'], 41))
+
+# --- nghe-vang-la-gi ---
+SRC['n44_nghe_vang_la_gi'] = [
+    ('NIH LiverTox – Turmeric (Cơ sở dữ liệu tổn thương gan do thuốc và thảo dược: mục Nghệ)', 'https://www.ncbi.nlm.nih.gov/books/NBK548561/'),
+    ('NCCIH – Turmeric: Usefulness and Safety (Nghệ: công dụng và an toàn)', 'https://www.nccih.nih.gov/health/turmeric'),
+    ('Halegoua-DeMarzio và cs. (2023) – Liver Injury Associated with Turmeric – A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN] (Tổn thương gan liên quan đến nghệ: 10 ca từ mạng lưới DILIN)', 'https://pubmed.ncbi.nlm.nih.gov/36252717/'),
+    ('Lombardi và cs., Istituto Superiore di Sanità (2020) – Turmeric (Curcuma longa L.) food supplements and hepatotoxicity: an integrated evaluation approach (Thực phẩm bổ sung nghệ và độc tính trên gan – đánh giá các ca tại Ý)', 'https://pubmed.ncbi.nlm.nih.gov/33346172/'),
+    ('Shoba và cs. (1998) – Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers (Ảnh hưởng của piperine lên dược động học curcumin)', 'https://pubmed.ncbi.nlm.nih.gov/9619120/'),
+    ('BMJ Evidence-Based Medicine (2023) – Curcumin and proton pump inhibitors for functional dyspepsia: a randomised, double blind controlled trial (Curcumin và thuốc ức chế bơm proton cho khó tiêu chức năng)', 'https://ebm.bmj.com/content/28/6/399'),
+]
+# kwcount: bai nay = 87 | bai khac cao nhat = 9 (top-thao-moc-giau-polyphenol) -> nguong 48
+NEW_RULES44.append(('n44_nghe_vang_la_gi', ['nghệ vàng', 'curcuma longa', 'curcumin', 'tinh bột nghệ', 'piperine', 'viên nghệ', 'khương hoàng', 'uất kim', 'hla-b*35:01', 'cô lựu'], 48))
+
+# --- tra-xanh-la-gi ---
+SRC['n44_tra_xanh_la_gi'] = [
+    ('EFSA (2018) – Scientific opinion on the safety of green tea catechins (Ý kiến khoa học về an toàn của catechin trà xanh)', 'https://www.efsa.europa.eu/en/efsajournal/pub/5239'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Hàm lượng caffeine trong cà phê, trà, nước ngọt)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều?)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('NIH LiverTox – Green Tea (Cơ sở dữ liệu tổn thương gan: mục Trà xanh)', 'https://www.ncbi.nlm.nih.gov/books/NBK547925'),
+    ('University of East Anglia (2017) – A 1 h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (Uống trà cách bữa 1 giờ giảm ức chế hấp thu sắt)', 'https://research-portal.uea.ac.uk/en/publications/a-1-h-time-interval-between-a-meal-containing-iron-and-consumptio/'),
+    ('IARC/WHO (2016) – Drinking very hot beverages probably carcinogenic (Uống đồ uống rất nóng trên 65°C có thể gây ung thư)', 'https://www.iarc.who.int/media-centre-iarc-news-drinking-very-hot-beverages'),
+]
+# kwcount: bai nay = 128 | bai khac cao nhat = 105 (tra-thao-moc-va-tra-xanh-khac-nhau) -> nguong 117
+NEW_RULES44.append(('n44_tra_xanh_la_gi', ['trà xanh', 'camellia sinensis', 'catechin', 'egcg', 'chiết xuất trà xanh', 'trà mạn', 'tân cương', 'caffeine', 'anh tùng', 'chị hằng'], 117))
+
+# --- dao-nhan-la-gi ---
+SRC['n44_dao_nhan_la_gi'] = [
+    ('EFSA (2016) – Apricot kernels pose risk of cyanide poisoning (Nhân hạt mơ có nguy cơ gây ngộ độc cyanide)', 'https://www.efsa.europa.eu/en/press/news/160427'),
+    ('EFSA CONTAM Panel (2019) – Evaluation of the health risks related to the presence of cyanogenic glycosides in foods other than raw apricot kernels (Rủi ro của glycoside sinh cyanide trong thực phẩm khác ngoài nhân mơ sống)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7009189/'),
+    ('Int J Mol Sci (2024) – Traditional Use, Phytochemistry, Pharmacology, Toxicology and Clinical Applications of Persicae Semen: A Review (Tổng quan về đào nhân)', 'https://pubmed.ncbi.nlm.nih.gov/39073515/'),
+    ('Molecules (2021) – Amygdalin: Toxicity, Anticancer Activity and Analytical Procedures for Its Determination in Plant Seeds (Amygdalin: độc tính và định lượng trong hạt)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8069783/'),
+    ('National Cancer Institute – Laetrile/Amygdalin (PDQ®) – Health Professional Version (Laetrile/amygdalin: tổng hợp bằng chứng)', 'https://cancer.gov/about-cancer/treatment/cam/hp/laetrile-pdq'),
+    ('Ann Emerg Med (1998) – Acute cyanide toxicity caused by apricot kernel ingestion (Ngộ độc cyanide cấp do ăn nhân hạt mơ)', 'https://pubmed.ncbi.nlm.nih.gov/9832674/'),
+]
+# kwcount: bai nay = 114 | bai khac cao nhat = 11 (qua-tet-tra-thao-moc-cho-ca-gia-dinh) -> nguong 63
+NEW_RULES44.append(('n44_dao_nhan_la_gi', ['đào nhân', 'nhân hạt đào', 'persicae', 'prunus persica', 'amygdalin', 'cyanide', 'nhân hạt mơ', 'laetrile', 'chị trang', 'mộc châu'], 63))
+
+# --- que-la-gi ---
+SRC['n44_que_la_gi'] = [
+    ('BfR – FAQ on coumarin in cinnamon and other foods (Hỏi đáp về coumarin trong quế và thực phẩm khác)', 'https://www.bfr.bund.de/cm/349/faq-on-coumarin-in-cinnamon-and-other-foods.pdf'),
+    ('BfR – Consumers, who eat a lot of cinnamon, currently have an overly high exposure to coumarin (Người ăn nhiều quế đang tiếp xúc quá nhiều coumarin)', 'https://www.bfr.bund.de/cm/349/consumers_who_eat_a_lot_of_cinnamon_currently_have_an_overly_high_exposure_to_coumarin.pdf'),
+    ('NCCIH – Cinnamon (Quế: hiệu quả và an toàn)', 'https://nccih.nih.gov/health/cinnamon'),
+    ('Allen RW et al. (2013), Annals of Family Medicine – Cinnamon use in type 2 diabetes: an updated systematic review and meta-analysis (Quế ở người tiểu đường type 2: phân tích tổng hợp)', 'https://pubmed.ncbi.nlm.nih.gov/24019277/'),
+    ('Mayo Clinic – Diabetes treatment: Can cinnamon lower blood sugar? (Quế có hạ đường huyết không?)', 'https://www.mayoclinic.org/diseases-conditions/diabetes/expert-answers/diabetes/faq-20058472'),
+    ('Pediatrics (2013) – Ingesting and aspirating dry cinnamon by children and adolescents: the "cinnamon challenge" (Thử thách nuốt bột quế ở trẻ em, thanh thiếu niên)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3639465'),
+]
+# kwcount: bai nay = 211 | bai khac cao nhat = 38 (top-tra-am-nguoi-mua-dong) -> nguong 125
+NEW_RULES44.append(('n44_que_la_gi', ['quế', 'nhục quế', 'quế chi', 'coumarin', 'cassia', 'ceylon', 'cinnamaldehyde', 'cinnamon challenge', 'chị diệp', 'trà my'], 125))
+
+# --- duong-nau-co-tot-hon-duong-trang ---
+SRC['n44_duong_nau_co_tot_hon_duong_trang'] = [
+    ('WHO (2015) – Guideline: sugars intake for adults and children (Hướng dẫn về lượng đường cho người lớn và trẻ em)', 'https://www.who.int/publications/i/item/9789241549028'),
+    ('EUFIC – Is brown sugar healthier than white sugar? (Đường nâu có lành mạnh hơn đường trắng?)', 'https://www.eufic.org/en/misinformation/article/is-brown-sugar-healthier-than-white-sugar'),
+    ('Daily JW et al. (2015), Pain Medicine – Efficacy of Ginger for Alleviating the Symptoms of Primary Dysmenorrhea: A Systematic Review and Meta-analysis (Gừng và đau bụng kinh nguyên phát)', 'https://academic.oup.com/painmedicine/article/16/12/2243/2460294'),
+    ('Ginger for Pain Management in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis (2024) (Gừng trong đau bụng kinh nguyên phát)', 'https://pubmed.ncbi.nlm.nih.gov/38770631/'),
+    ('Hormes JM, Rozin P (2009) – Perimenstrual chocolate craving. What happens after menopause? (Thèm sô-cô-la quanh kỳ kinh sau mãn kinh)', 'https://pubmed.ncbi.nlm.nih.gov/19595725/'),
+    ('Food intake, body weight, and sweetness preferences over the menstrual cycle in humans (Lượng ăn và sở thích vị ngọt theo chu kỳ kinh)', 'https://pubmed.ncbi.nlm.nih.gov/6878471/'),
+]
+# kwcount: bai nay = 80 | bai khac cao nhat = 28 (duong-tu-do-la-gi) -> nguong 54
+NEW_RULES44.append(('n44_duong_nau_co_tot_hon_duong_trang', ['đường nâu', 'đường trắng', 'mật rỉ', 'molasses', 'đường thốt nốt', 'đường phèn', 'đường tự do', 'đường đen', 'bảo ngọc', 'thèm ngọt'], 54))
+
+# --- bach-hop-la-gi ---
+SRC['n44_bach_hop_la_gi'] = [
+    ('MDPI Pharmaceuticals (2024) – Lilium brownii/Baihe as Nutraceuticals: Insights into Its Composition and Therapeutic Properties (bách hợp: thành phần và đặc tính)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11434738/'),
+    ('Frontiers in Pharmacology (2025) – Traditional uses, nutritional properties, phytochemical metabolites, pharmacological properties, and potential applications of Lilium spp.: a systematic review (tổng quan hệ thống chi Lilium)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12682905/'),
+    ('PMC – Total Polysaccharides of Lily Bulb Ameliorate Menopause-Like Behavior in Ovariectomized Mice: Multiple Mechanisms Distinct from Estrogen Therapy (polysaccharide bách hợp trên chuột mô hình mãn kinh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6683782/'),
+    ('PMC (2022) – Evaluation of the Clinical Efficacy of the Classic Prescription "Baihe Dihuang Decoction" Based on Meta-Analysis (phân tích gộp bài Bách hợp địa hoàng thang)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9484902/'),
+    ('FDA – Lovely Lilies and Curious Cats: A Dangerous Combination (cảnh báo hoa ly gây suy thận ở mèo)', 'https://www.fda.gov/animalveterinary/resourcesforyou/animalhealthliteracy/ucm206751.htm'),
+    ('ASPCA – Which Lilies Are Toxic to Pets? (loài hoa ly nào độc với thú cưng)', 'https://www.aspca.org/node/66521'),
+]
+# kwcount: bai nay = 133 | bai khac cao nhat = 37 (rau-meo-la-gi) -> nguong 85
+NEW_RULES44.append(('n44_bach_hop_la_gi', ['bách hợp', 'lilium', 'hoa ly', 'loa kèn', 'lilium lancifolium', 'lilium brownii', 'chè bách hợp', 'mèo', 'bách hợp địa hoàng', 'chị hà'], 85))
+
+# --- co-roi-ngua-la-gi ---
+SRC['n44_co_roi_ngua_la_gi'] = [
+    ('Kubica P. và cộng sự, Planta Medica (2020) – Verbena officinalis (Common Vervain) – A Review on the Investigations of This Medicinally Important Plant Species (tổng quan về cỏ roi ngựa)', 'https://pubmed.ncbi.nlm.nih.gov/32937665/'),
+    ('Frontiers in Pharmacology (2016) – Anticonvulsant, Anxiolytic, and Sedative Activities of Verbena officinalis (tác dụng chống co giật, giảm lo âu, an thần trên chuột)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5174135/'),
+    ('EMA – Verbenae citriodorae folium: herbal medicinal product (chuyên luận lá lemon verbena, cây khác với mã tiên thảo)', 'https://www.ema.europa.eu/en/medicines/herbal/verbenae-citriodorae-folium'),
+    ('NLM LactMed – Vervain (dữ liệu dùng vervain khi cho con bú)', 'https://ncbi.nlm.nih.gov/books/NBK501852/'),
+    ('Hurrell R.F. và cộng sự, British Journal of Nutrition (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (đồ uống giàu polyphenol làm giảm hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Harvard Health Publishing – Sleep hygiene: Simple practices for better rest (vệ sinh giấc ngủ)', 'https://www.health.harvard.edu/staying-healthy/sleep-hygiene-simple-practices-for-better-rest'),
+]
+# kwcount: bai nay = 84 | bai khac cao nhat = 6 (hoa-cuc-vang-va-hoa-cuc-la-ma-khac) -> nguong 45
+NEW_RULES44.append(('n44_co_roi_ngua_la_gi', ['cỏ roi ngựa', 'mã tiên thảo', 'verbena officinalis', 'vervain', 'lemon verbena', 'aloysia citrodora', 'verbenalin', 'verbascoside', 'verveine', 'anh khang'], 45))
+
+# --- mach-mon-la-gi ---
+SRC['n44_mach_mon_la_gi'] = [
+    ('PMC (2024) – Ophiopogonin D: review of pharmacological activity (tổng quan hoạt tính của ophiopogonin D)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11295246/'),
+    ('PMC (2024) – Extraction, purification, structural characterization, bioactivities, modifications and structure–activity relationship of polysaccharides from Ophiopogon japonicus: a review (tổng quan polysaccharide mạch môn)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11610408/'),
+    ('PMC – Effects of Ophiopogon japonicus oligosaccharides on type 2 diabetes in rats via modulation of gut microbiota and metabolites (oligosaccharide mạch môn trên chuột tiểu đường type 2)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12675414/'),
+    ('Cochrane Library – Shengmai (a traditional Chinese herbal medicine) for heart failure (tổng quan Sinh mạch cho suy tim)', 'https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD005052.pub5/abstract'),
+    ('Memorial Sloan Kettering Cancer Center – Sheng Mai Yin (thông tin thảo dược Sinh mạch ẩm)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/sheng-mai-yin'),
+    ('NIDCR (NIH) – Dry Mouth (khô miệng: nguyên nhân và cách xử trí)', 'https://www.nidcr.nih.gov/health-info/dry-mouth'),
+]
+# kwcount: bai nay = 110 | bai khac cao nhat = 8 (tra-thao-moc-cho-nguoi-cao-tuoi-hay-nong-trong) -> nguong 59
+NEW_RULES44.append(('n44_mach_mon_la_gi', ['mạch môn', 'mạch môn đông', 'ophiopogon', 'ophiopogonin', 'lan tiên', 'thổ mạch môn', 'liriope', 'sinh mạch tán', 'khô miệng', 'cô nhung'], 59))
+
+RULES[:0] = NEW_RULES44

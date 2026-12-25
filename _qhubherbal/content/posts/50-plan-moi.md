@@ -5541,3 +5541,219 @@ products: xau-ho-tim-tam-sen
 Dạ giao đằng là gì? Dây hà thủ ô và giấc ngủ theo quan niệm xưa.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: can-tay-la-gi
+title: Cần tây là gì? Nước ép cần tây: lợi ích thật và lưu ý
+desc: Cần tây là gì, thành phần dinh dưỡng, nước ép cần tây có thật sự "thải độc" không, bằng chứng khoa học, ai cần thận trọng (thuốc chống đông, dị ứng, thận).
+cat: thao-moc
+date: 2026-12-26
+products: la-oi-mix-la-sen
++++
+Cần tây là gì? Nước ép cần tây: lợi ích thật và lưu ý.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: muop-dang-la-gi
+title: Mướp đắng là gì? Khổ qua và đường huyết: bằng chứng nói gì
+desc: Mướp đắng (khổ qua) là gì, hoạt chất charantin, nghiên cứu về đường huyết nói gì, cách ăn và uống hợp lý, cảnh báo với người dùng thuốc tiểu đường và bà bầu.
+cat: thao-moc
+date: 2026-12-26
+products: la-oi-mix-la-sen
++++
+Mướp đắng là gì? Khổ qua và đường huyết: bằng chứng nói gì.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: day-thia-canh-la-gi
+title: Dây thìa canh là gì? Gymnema và người tiểu đường cần biết
+desc: Dây thìa canh (Gymnema sylvestre) là gì, gymnemic acid làm mất vị ngọt, nghiên cứu về đường huyết, nguy cơ hạ đường huyết và tổn thương gan cần biết.
+cat: thao-moc
+date: 2026-12-26
+products: la-oi-mix-la-sen
++++
+Dây thìa canh là gì? Gymnema và người tiểu đường cần biết.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: la-dua-la-gi
+title: Lá dứa là gì? Lá nếp thơm trong món ăn và nước uống Việt
+desc: Lá dứa (lá nếp thơm, Pandanus amaryllifolius) là gì, hợp chất tạo mùi 2-AP, cách dùng trong món ăn và nước uống Việt, nghiên cứu và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-26
+products: la-oi-mix-la-sen
++++
+Lá dứa là gì? Lá nếp thơm trong món ăn và nước uống Việt.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: huong-nhu-la-gi
+title: Hương nhu là gì? Mùi thơm của ký ức và cách dùng an toàn
+desc: Hương nhu là gì, phân biệt hương nhu tía và trắng, eugenol trong tinh dầu, cách dùng trong xông và nước uống dân gian, lưu ý an toàn khi dùng tinh dầu.
+cat: thao-moc
+date: 2026-12-26
+products: duong-tam-an
++++
+Hương nhu là gì? Mùi thơm của ký ức và cách dùng an toàn.
+
+[[buy:duong-tam-an]]
+
++++
+slug: la-han-qua-la-gi
+title: La hán quả là gì? Vị ngọt tự nhiên không đường và cách dùng
+desc: La hán quả là gì, mogroside tạo vị ngọt gấp nhiều lần đường, cách nấu nước la hán, chất tạo ngọt từ la hán quả và những lưu ý khi chọn sản phẩm.
+cat: thao-moc
+date: 2026-12-26
+products: duong-tam-an
++++
+La hán quả là gì? Vị ngọt tự nhiên không đường và cách dùng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: cat-canh-la-gi
+title: Cát cánh là gì? Rễ hoa chuông trong trà thanh họng
+desc: Cát cánh (rễ hoa chuông, Platycodon) là gì, saponin platycodin, công năng theo quan niệm phương Đông về họng, món ăn Hàn Quốc và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-26
+products: duong-tam-an
++++
+Cát cánh là gì? Rễ hoa chuông trong trà thanh họng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: kha-tu-la-gi
+title: Kha tử là gì? Quả chát trong kinh nghiệm giữ giọng
+desc: Kha tử (Terminalia chebula) là gì, vị chát tanin, kinh nghiệm dân gian ngậm giữ giọng, vai trò trong Triphala, nghiên cứu và người nên thận trọng.
+cat: thao-moc
+date: 2026-12-26
+products: duong-tam-an
++++
+Kha tử là gì? Quả chát trong kinh nghiệm giữ giọng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: re-tranh-la-gi
+title: Rễ tranh là gì? Bạch mao căn trong nước mát ngày hè
+desc: Rễ tranh (bạch mao căn, cỏ tranh) là gì, cách nấu nước mía lau rễ tranh ngày hè, công năng theo quan niệm phương Đông, nghiên cứu và lưu ý khi dùng.
+cat: thao-moc
+date: 2026-12-26
+products: ca-gai-diep-ha-chau
++++
+Rễ tranh là gì? Bạch mao căn trong nước mát ngày hè.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: xuyen-tam-lien-la-gi
+title: Xuyên tâm liên là gì? Vị đắng nổi tiếng và ai không nên dùng
+desc: Xuyên tâm liên (Andrographis) là gì, andrographolide, nghiên cứu về cảm lạnh, vì sao có vị đắng, tác dụng phụ, phản ứng dị ứng và ai không nên dùng.
+cat: thao-moc
+date: 2026-12-26
+products: ca-gai-diep-ha-chau
++++
+Xuyên tâm liên là gì? Vị đắng nổi tiếng và ai không nên dùng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: nghe-vang-la-gi
+title: Nghệ vàng là gì? Curcumin, gan và những lời đồn cần kiểm chứng
+desc: Nghệ vàng là gì, curcumin hấp thu kém ra sao, nghiên cứu về gan và viêm, cảnh báo tổn thương gan do viên nghệ liều cao và cách dùng nghệ trong bữa ăn.
+cat: thao-moc
+date: 2026-12-26
+products: ca-gai-diep-ha-chau
++++
+Nghệ vàng là gì? Curcumin, gan và những lời đồn cần kiểm chứng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tra-xanh-la-gi
+title: Trà xanh là gì? Catechin, caffeine và cách uống không hại gan
+desc: Trà xanh là gì, catechin EGCG, caffeine trong mỗi tách, lợi ích theo nghiên cứu, vì sao chiết xuất trà xanh liều cao có thể hại gan và cách uống hợp lý.
+cat: thao-moc
+date: 2026-12-26
+products: ca-gai-diep-ha-chau
++++
+Trà xanh là gì? Catechin, caffeine và cách uống không hại gan.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: dao-nhan-la-gi
+title: Đào nhân là gì? Nhân hạt đào trong thảo mộc và cảnh báo an toàn
+desc: Đào nhân (nhân hạt đào) là gì, amygdalin có thể sinh cyanide, công năng theo quan niệm phương Đông về hoạt huyết, cảnh báo an toàn và ai tuyệt đối tránh.
+cat: thao-moc
+date: 2026-12-26
+products: ngay-dau-ve
++++
+Đào nhân là gì? Nhân hạt đào trong thảo mộc và cảnh báo an toàn.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: que-la-gi
+title: Quế là gì? Quế chi, nhục quế và lượng dùng an toàn
+desc: Quế là gì, phân biệt quế chi, nhục quế, quế Ceylon và quế Cassia, coumarin và lượng dùng an toàn, nghiên cứu về đường huyết và lưu ý cho người bệnh gan.
+cat: thao-moc
+date: 2026-12-26
+products: ngay-dau-ve
++++
+Quế là gì? Quế chi, nhục quế và lượng dùng an toàn.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: duong-nau-co-tot-hon-duong-trang
+title: Đường nâu có tốt hơn đường trắng? Sự thật cho ngày ấy
+desc: Đường nâu có tốt hơn đường trắng không, so sánh dinh dưỡng, khoáng chất thực tế bao nhiêu, quan niệm uống nước đường nâu ngày ấy và khuyến nghị của WHO.
+cat: thao-moc
+date: 2026-12-26
+products: ngay-dau-ve
++++
+Đường nâu có tốt hơn đường trắng? Sự thật cho ngày ấy.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: bach-hop-la-gi
+title: Bách hợp là gì? Củ hoa loa kèn trong món ăn dưỡng tâm
+desc: Bách hợp (củ hoa loa kèn, Lilium) là gì, cách dùng trong chè và món ăn dưỡng tâm, công năng theo quan niệm phương Đông, an toàn với người và độc với mèo.
+cat: thao-moc
+date: 2026-12-26
+products: xau-ho-tim-tam-sen
++++
+Bách hợp là gì? Củ hoa loa kèn trong món ăn dưỡng tâm.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: co-roi-ngua-la-gi
+title: Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối
+desc: Cỏ roi ngựa (mã tiên thảo, Verbena officinalis) là gì, phân biệt với chanh sả lemon verbena, nghiên cứu, cách pha trà buổi tối và lưu ý khi mang thai.
+cat: thao-moc
+date: 2026-12-26
+products: xau-ho-tim-tam-sen
++++
+Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: mach-mon-la-gi
+title: Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm
+desc: Mạch môn (mạch môn đông, củ cây lan tiên) là gì, công năng dưỡng âm theo quan niệm phương Đông, cách nấu nước mạch môn, nghiên cứu và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-26
+products: xau-ho-tim-tam-sen
++++
+Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm.
+
+[[buy:xau-ho-tim-tam-sen]]

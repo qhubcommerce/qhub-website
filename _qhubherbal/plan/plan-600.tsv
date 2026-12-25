@@ -751,38 +751,38 @@ night	product	kind	cat	slug	title	status
 42	xau-ho-tim-tam-sen	moi	thao-moc	thien-ma-la-gi	Thiên ma là gì? Vị thảo mộc gắn với chứng đau đầu chóng mặt	done 2026-12-25 01:37
 43	la-oi-mix-la-sen	moi	thao-moc	thao-qua-la-gi	Thảo quả là gì? Gia vị phở và tác dụng ấm bụng	done 2026-12-25 01:37
 43	la-oi-mix-la-sen	moi	thao-moc	bi-dao-la-gi	Bí đao là gì? Nước bí đao, sự thật và lời đồn	done 2026-12-25 01:37
-43	la-oi-mix-la-sen	moi	thao-moc	can-tay-la-gi	Cần tây là gì? Nước ép cần tây: lợi ích thật và lưu ý	todo
-43	duong-tam-an	moi	thao-moc	huong-nhu-la-gi	Hương nhu là gì? Mùi thơm của ký ức và cách dùng an toàn	todo
-43	duong-tam-an	moi	thao-moc	la-han-qua-la-gi	La hán quả là gì? Vị ngọt tự nhiên không đường và cách dùng	todo
-43	duong-tam-an	moi	thao-moc	cat-canh-la-gi	Cát cánh là gì? Rễ hoa chuông trong trà thanh họng	todo
+43	la-oi-mix-la-sen	moi	thao-moc	can-tay-la-gi	Cần tây là gì? Nước ép cần tây: lợi ích thật và lưu ý	done 2026-12-26 01:37
+43	duong-tam-an	moi	thao-moc	huong-nhu-la-gi	Hương nhu là gì? Mùi thơm của ký ức và cách dùng an toàn	done 2026-12-26 01:37
+43	duong-tam-an	moi	thao-moc	la-han-qua-la-gi	La hán quả là gì? Vị ngọt tự nhiên không đường và cách dùng	done 2026-12-26 01:37
+43	duong-tam-an	moi	thao-moc	cat-canh-la-gi	Cát cánh là gì? Rễ hoa chuông trong trà thanh họng	done 2026-12-26 01:37
 43	ca-gai-diep-ha-chau	moi	thao-moc	bup-giam-actiso-do-la-gi	Bụp giấm (actiso đỏ) là gì? Trà đỏ chua dịu và lưu ý huyết áp	done 2026-12-25 01:37
 43	ca-gai-diep-ha-chau	moi	thao-moc	hoa-hoe-la-gi	Hoa hòe là gì? Nụ hoa vàng, rutin và cách pha trà	done 2026-12-25 01:37
-43	ca-gai-diep-ha-chau	moi	thao-moc	re-tranh-la-gi	Rễ tranh là gì? Bạch mao căn trong nước mát ngày hè	todo
+43	ca-gai-diep-ha-chau	moi	thao-moc	re-tranh-la-gi	Rễ tranh là gì? Bạch mao căn trong nước mát ngày hè	done 2026-12-26 01:37
 43	nam-vuong	moi	thao-moc	tun-khun-la-gi	Tứn khửn là gì? Cây thuốc của người Thái và những điều cần biết	done 2026-12-12
 43	nam-vuong	moi	thao-moc	rau-meo-la-gi	Râu mèo là gì? Trà lợi tiểu dân gian và giới hạn của bằng chứng	done 2026-12-12
 43	xau-ho-tim-tam-sen	moi	thao-moc	cau-dang-la-gi	Câu đằng là gì? Móc câu trong thảo mộc bình can, an thần	done 2026-12-25 01:37
 43	xau-ho-tim-tam-sen	moi	thao-moc	da-giao-dang-la-gi	Dạ giao đằng là gì? Dây hà thủ ô và giấc ngủ theo quan niệm xưa	done 2026-12-25 01:37
 43	ngay-dau-ve	moi	thao-moc	hong-hoa-la-gi	Hồng hoa là gì? Vị hoạt huyết mạnh và ai tuyệt đối không dùng	done 2026-12-25 01:37
-43	ngay-dau-ve	moi	thao-moc	dao-nhan-la-gi	Đào nhân là gì? Nhân hạt đào trong thảo mộc và cảnh báo an toàn	todo
+43	ngay-dau-ve	moi	thao-moc	dao-nhan-la-gi	Đào nhân là gì? Nhân hạt đào trong thảo mộc và cảnh báo an toàn	done 2026-12-26 01:37
 43	nam-vuong	moi	thao-moc	chuoi-hot-rung-la-gi	Chuối hột rừng là gì? Hạt chuối trong nước uống dân gian	done 2026-12-12
-43	xau-ho-tim-tam-sen	moi	thao-moc	bach-hop-la-gi	Bách hợp là gì? Củ hoa loa kèn trong món ăn dưỡng tâm	todo
-43	ngay-dau-ve	moi	thao-moc	que-la-gi	Quế là gì? Quế chi, nhục quế và lượng dùng an toàn	todo
-44	duong-tam-an	moi	thao-moc	kha-tu-la-gi	Kha tử là gì? Quả chát trong kinh nghiệm giữ giọng	todo
+43	xau-ho-tim-tam-sen	moi	thao-moc	bach-hop-la-gi	Bách hợp là gì? Củ hoa loa kèn trong món ăn dưỡng tâm	done 2026-12-26 01:37
+43	ngay-dau-ve	moi	thao-moc	que-la-gi	Quế là gì? Quế chi, nhục quế và lượng dùng an toàn	done 2026-12-26 01:37
+44	duong-tam-an	moi	thao-moc	kha-tu-la-gi	Kha tử là gì? Quả chát trong kinh nghiệm giữ giọng	done 2026-12-26 01:37
 44	duong-tam-an	moi	thao-moc	bang-dai-hai-la-gi	Bàng đại hải là gì? Hạt đười ươi và nước uống cho người nói nhiều	todo
 44	duong-tam-an	moi	thao-moc	ty-ba-diep-la-gi	Tỳ bà diệp là gì? Lá nhót tây trong siro ho dân gian	todo
-44	ca-gai-diep-ha-chau	moi	thao-moc	xuyen-tam-lien-la-gi	Xuyên tâm liên là gì? Vị đắng nổi tiếng và ai không nên dùng	todo
-44	ca-gai-diep-ha-chau	moi	thao-moc	nghe-vang-la-gi	Nghệ vàng là gì? Curcumin, gan và những lời đồn cần kiểm chứng	todo
-44	ca-gai-diep-ha-chau	moi	thao-moc	tra-xanh-la-gi	Trà xanh là gì? Catechin, caffeine và cách uống không hại gan	todo
+44	ca-gai-diep-ha-chau	moi	thao-moc	xuyen-tam-lien-la-gi	Xuyên tâm liên là gì? Vị đắng nổi tiếng và ai không nên dùng	done 2026-12-26 01:37
+44	ca-gai-diep-ha-chau	moi	thao-moc	nghe-vang-la-gi	Nghệ vàng là gì? Curcumin, gan và những lời đồn cần kiểm chứng	done 2026-12-26 01:37
+44	ca-gai-diep-ha-chau	moi	thao-moc	tra-xanh-la-gi	Trà xanh là gì? Catechin, caffeine và cách uống không hại gan	done 2026-12-26 01:37
 44	nam-vuong	moi	thao-moc	co-xuoc-la-gi	Cỏ xước là gì? Ngưu tất nam và kinh nghiệm dùng cho gối mỏi	done 2026-12-12
 44	nam-vuong	moi	thao-moc	day-dau-xuong-la-gi	Dây đau xương là gì? Kinh nghiệm dân gian và lưu ý an toàn	done 2026-12-12
 44	nam-vuong	moi	thao-moc	tho-phuc-linh-la-gi	Thổ phục linh là gì? Củ khúc khắc trong nước uống thảo mộc	done 2026-12-13
-44	xau-ho-tim-tam-sen	moi	thao-moc	co-roi-ngua-la-gi	Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối	todo
-44	xau-ho-tim-tam-sen	moi	thao-moc	mach-mon-la-gi	Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm	todo
-44	ngay-dau-ve	moi	thao-moc	duong-nau-co-tot-hon-duong-trang	Đường nâu có tốt hơn đường trắng? Sự thật cho ngày ấy	todo
+44	xau-ho-tim-tam-sen	moi	thao-moc	co-roi-ngua-la-gi	Cỏ roi ngựa là gì? Mã tiên thảo và trà thư giãn buổi tối	done 2026-12-26 01:37
+44	xau-ho-tim-tam-sen	moi	thao-moc	mach-mon-la-gi	Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm	done 2026-12-26 01:37
+44	ngay-dau-ve	moi	thao-moc	duong-nau-co-tot-hon-duong-trang	Đường nâu có tốt hơn đường trắng? Sự thật cho ngày ấy	done 2026-12-26 01:37
 44	ngay-dau-ve	moi	thao-moc	che-vang-la-gi	Chè vằng là gì? Trà của phụ nữ sau sinh và cách phân biệt lá ngón	todo
-44	la-oi-mix-la-sen	moi	thao-moc	muop-dang-la-gi	Mướp đắng là gì? Khổ qua và đường huyết: bằng chứng nói gì	todo
-44	la-oi-mix-la-sen	moi	thao-moc	day-thia-canh-la-gi	Dây thìa canh là gì? Gymnema và người tiểu đường cần biết	todo
-44	la-oi-mix-la-sen	moi	thao-moc	la-dua-la-gi	Lá dứa là gì? Lá nếp thơm trong món ăn và nước uống Việt	todo
+44	la-oi-mix-la-sen	moi	thao-moc	muop-dang-la-gi	Mướp đắng là gì? Khổ qua và đường huyết: bằng chứng nói gì	done 2026-12-26 01:37
+44	la-oi-mix-la-sen	moi	thao-moc	day-thia-canh-la-gi	Dây thìa canh là gì? Gymnema và người tiểu đường cần biết	done 2026-12-26 01:37
+44	la-oi-mix-la-sen	moi	thao-moc	la-dua-la-gi	Lá dứa là gì? Lá nếp thơm trong món ăn và nước uống Việt	done 2026-12-26 01:37
 44	xau-ho-tim-tam-sen	moi	thao-moc	thien-mon-dong-la-gi	Thiên môn đông là gì? Vị dưỡng âm và cách phân biệt mạch môn	todo
 44	ngay-dau-ve	moi	thao-moc	ha-thu-o-do-la-gi	Hà thủ ô đỏ là gì? Tóc, gan và những cảnh báo cần biết	todo
 45	ca-gai-diep-ha-chau	moi	thao-moc	tra-shan-tuyet-la-gi	Trà Shan tuyết là gì? Chè cổ thụ vùng cao và hương vị riêng	todo

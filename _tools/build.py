@@ -100,7 +100,7 @@ def ver():
 V = ver()
 
 
-def head(title, desc, url, og_type="website", image=SITE + "/og-qhub.png", extra="", robots="index,follow,max-image-preview:large"):
+def head(title, desc, url, og_type="website", image=SITE + "/og-qhub-2026.png", extra="", robots="index,follow,max-image-preview:large"):
     return f"""<!doctype html>
 <html lang="vi">
 <head>
@@ -142,11 +142,11 @@ def head(title, desc, url, og_type="website", image=SITE + "/og-qhub.png", extra
       <a href="/gioi-thieu/">Giới thiệu</a>
       <a href="/dich-vu/">Dịch vụ</a>
       <a href="/kien-thuc/">Kiến thức</a>
+      <a href="/#du-an">Hành trình</a>
       <a href="/#doi-ngu">Đội ngũ</a>
-      <a href="/qhub-herbal.html">QHUB HERBAL</a>
-      <a class="nav-cta" href="/#dat-lich">Đặt lịch chẩn đoán</a>
+      <a class="nav-cta" href="/#dat-lich">Đặt lịch tư vấn</a>
     </nav>
-    <a class="btn btn-primary btn-sm" href="/#dat-lich">Đặt lịch chẩn đoán</a>
+    <a class="btn btn-primary btn-sm" href="/#dat-lich">Đặt lịch tư vấn</a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Mở menu">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -173,7 +173,7 @@ FOOT = f"""<footer class="footer">
     </div>
     <div>
       <h4>Kiến thức trà thảo mộc</h4>
-      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in CONSUMER_TOPICS)}<li><a href="/dich-vu/hop-tac-chia-doanh-thu/">Hợp tác chia doanh thu</a></li><li><a href="/gioi-thieu/">Giới thiệu QHUB</a></li><li><a href="/dich-vu/">Dịch vụ</a></li><li><a href="/chinh-sach.html">Chính sách</a></li></ul>
+      <ul>{''.join(f'<li><a href="/kien-thuc/chu-de/{k}/">{e(n)}</a></li>' for k, n, _ in CONSUMER_TOPICS)}<li><a href="/dich-vu/hop-tac-chia-doanh-thu/">Hợp tác chia doanh thu</a></li><li><a href="/dich-vu/tu-van-toi-uu-san-xuat/">Tư vấn tối ưu sản xuất</a></li><li><a href="/dich-vu/phat-trien-kenh-offline/">Phát triển kênh offline</a></li><li><a href="/dich-vu/hoa-don-thue-thuong-mai-dien-tu/">Hóa đơn và đối soát thuế</a></li><li><a href="/gioi-thieu/">Giới thiệu QHUB</a></li><li><a href="/dich-vu/">Dịch vụ</a></li><li><a href="/chinh-sach.html">Chính sách</a></li></ul>
     </div>
     <div class="foot-herbal"><h4>Trà thảo mộc QHUB HERBAL chính hãng</h4><ul>{''.join(f'<li><a href="/{sl}">{e(n)}</a></li>' for sl, n in HERBAL_LINKS)}<li><a href="/qhub-herbal.html">Xem cả bảy vị</a></li></ul></div>
     <div class="legal"><span>© {dt.date.today().year} QHUB Commerce.</span><span>qhub.com.vn</span></div>
@@ -305,12 +305,26 @@ CTA = """<aside class="kt-cta">
   <img src="/logo-qhub.png" alt="" width="64" height="64">
   <div>
     <h2>Cần người ngồi vào vận hành cùng anh chị?</h2>
-    <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Đội QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website: nội dung, livestream, affiliate, quảng cáo, dữ liệu. Buổi chẩn đoán đầu tiên 60 phút, miễn phí.</p>
-    <a class="btn btn-primary" href="/#dat-lich">Đặt lịch chẩn đoán miễn phí</a>
+    <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Đội QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook và Website: nội dung, livestream, affiliate, quảng cáo, dữ liệu. Buổi tư vấn đầu tiên 60 phút, miễn phí.</p>
+    <a class="btn btn-primary" href="/#dat-lich">Đặt lịch tư vấn chiến lược</a>
     <a class="kt-cta-link" href="https://zalo.me/0856510113" target="_blank" rel="noopener">Hoặc nhắn Zalo 0856 510 113</a>
     <a class="kt-cta-link" href="/dich-vu/hop-tac-chia-doanh-thu/">Hoặc xem gói hợp tác chia doanh thu: không phí cố định</a>
   </div>
 </aside>"""
+
+PROOF = """<section class="proof-strip" aria-label="Năng lực của QHUB">
+  <div class="ps-stats">
+    <div><b>2,4 triệu+</b><span>người theo dõi trên 5 kênh TikTok do Founder xây dựng</span></div>
+    <div><b>33 triệu+</b><span>lượt thích trên các kênh đó</span></div>
+    <div><b>10 năm</b><span>ngành hàng tiêu dùng nhanh, offline và online</span></div>
+    <div><b>6 nhà máy</b><span>đạt chuẩn GMP, CGMP từng làm marketing</span></div>
+  </div>
+  <p class="ps-cap">Thương hiệu Founder Nguyễn Văn Quang đã trực tiếp xây dựng và vận hành</p>
+  <ul class="ps-logos">
+    <li><img src="/du-an/menvodka-logo.jpg" alt="Men'Vodka" loading="lazy"></li><li><img src="/logo-chef-biggy.png" alt="Chef Biggy" loading="lazy"></li><li><img src="/du-an/oris-logo.jpg" alt="Nước khoáng Oris" loading="lazy"></li><li><img src="/logo-bubchen.png" alt="Bübchen" loading="lazy"></li><li><img src="/logo-muse.png" alt="Muse" loading="lazy"></li><li><img src="/du-an/cozy-logo.jpg" alt="Trà Cozy" loading="lazy"></li><li><img src="/du-an/pepsico-logo.jpg" alt="Suntory PepsiCo" loading="lazy"></li><li class="t">Trà Tâm Đạo</li><li class="t">Quang Linh Vlog</li><li><img src="/herbal-symbol-forest.png" alt="QHUB HERBAL" loading="lazy"></li>
+  </ul>
+  <p class="ps-more"><a href="/#du-an">Xem chi tiết các thương hiệu</a> · <a href="/#ai-agent">Vận hành bằng AI Agent</a> · <a href="/#lo-trinh-90-ngay">Lộ trình 90 ngày đầu</a></p>
+</section>"""
 
 HERBAL_CTA = """<aside class="kt-cta">
   <img src="/herbal-symbol-forest.png" alt="" width="64" height="64">
@@ -347,7 +361,7 @@ def build_post(p, posts, published):
     body, toc = render_md(p["body_md"], published)
     items = [("Trang chủ", SITE + "/"), ("Kiến thức", SITE + "/kien-thuc/"), (t["name"], f"{SITE}/kien-thuc/chu-de/{t['slug']}/"), (p["title"], url)]
     article = {"@context": "https://schema.org", "@type": "BlogPosting", "headline": p["title"], "description": p["description"],
-               "inLanguage": "vi", "mainEntityOfPage": url, "url": url, "image": SITE + "/og-qhub.png",
+               "inLanguage": "vi", "mainEntityOfPage": url, "url": url, "image": SITE + "/og-qhub-2026.png",
                "datePublished": p["date"].isoformat(), "dateModified": p["updated"].isoformat(),
                "author": {"@type": "Person", "@id": SITE + "/tac-gia/nguyen-van-quang/#person", "name": AUTHOR["name"], "url": AUTHOR["url"], "jobTitle": "Founder & CEO", "image": SITE + "/quang-avatar.jpg", "worksFor": {"@id": SITE + "/#organization"}},
                "publisher": PUBLISHER, "articleSection": t["name"], "keywords": ", ".join([p.get("keyword", "")] + list(p.get("keywords", []))).strip(", "),
@@ -513,7 +527,7 @@ ORG = {"@context": "https://schema.org", "@type": "Organization", "@id": SITE + 
        "alternateName": ["QHUB Commerce", "QHUB", "QHUB COMMERCE CO.,LTD", "QHUB COMMERCE COMPANY LIMITED"],
        "description": "QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh tại Việt Nam: kiến tạo hệ thống và trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website, livestream, affiliate, KOC và quảng cáo; tư vấn tối ưu sản xuất, phát triển kênh offline, chuẩn hóa hóa đơn và đối soát thuế cho thương mại điện tử; chủ sở hữu thương hiệu trà thảo mộc QHUB HERBAL.",
        "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/logo-qhub.png", "width": 512, "height": 512},
-       "image": SITE + "/og-qhub.png", "email": "qhubcommerce@gmail.com", "telephone": "+84856510113",
+       "image": SITE + "/og-qhub-2026.png", "email": "qhubcommerce@gmail.com", "telephone": "+84856510113",
        "taxID": "5400570349", "vatID": "5400570349", "foundingDate": "2026-04-13",
        "address": {"@type": "PostalAddress", "streetAddress": "Khu Vai, Xã An Nghĩa", "addressRegion": "Phú Thọ", "addressCountry": "VN"},
        "areaServed": {"@type": "Country", "name": "Việt Nam"},
@@ -616,9 +630,9 @@ ABOUT_FAQ = [
     ("QHUB Commerce là công ty gì?", "QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE, mã số thuế 5400570349, trụ sở tại Phú Thọ) là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. QHUB trực tiếp vận hành TikTok Shop, Shopee, Facebook, Website và livestream cho doanh nghiệp, cùng chịu trách nhiệm về doanh thu và lợi nhuận."),
     ("QHUB là gì?", "QHUB là tên gọi ngắn của QHUB Commerce (CÔNG TY TNHH QHUB COMMERCE). Website chính thức là qhub.com.vn. QHUB Commerce cũng là chủ sở hữu thương hiệu trà thảo mộc túi lọc QHUB HERBAL (qhubherbal.com)."),
     ("Ai là người sáng lập QHUB Commerce?", "Người sáng lập kiêm CEO là anh Nguyễn Văn Quang. Anh đi lên từ bán hàng thị trường, trade marketing, brand marketing đến vận hành thương mại điện tử, từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store và hệ thống chuỗi nhà máy sản xuất mỹ phẩm, thực phẩm chức năng, sữa bột, thực phẩm bổ sung."),
-    ("QHUB Commerce cung cấp những dịch vụ gì?", "Chẩn đoán hệ thống bán hàng; xây dựng và vận hành gian hàng TikTok Shop, Shopee, Facebook, Website; sản xuất video và livestream; affiliate và KOC; chạy quảng cáo GMV Max, Shopee Ads, Meta Ads; dữ liệu, báo cáo và chăm sóc khách hàng."),
+    ("QHUB Commerce cung cấp những dịch vụ gì?", "Chẩn đoán hệ thống bán hàng; xây dựng và vận hành gian hàng TikTok Shop, Shopee, Facebook, Website; sản xuất video và livestream; affiliate và KOC; chạy quảng cáo GMV Max, Shopee Ads, Meta Ads; vận hành kết hợp AI Agent; dữ liệu, báo cáo và chăm sóc khách hàng. Ngoài ra QHUB tư vấn tối ưu sản xuất, phát triển kênh offline và chuẩn hóa hóa đơn, đối soát thuế cho thương mại điện tử."),
     ("Chi phí hợp tác với QHUB như thế nào?", "QHUB làm theo mô hình gắn với kết quả: khoảng 2–4% doanh thu cho vận hành hệ thống và 7–15% ngân sách cho vận hành quảng cáo, tùy quy mô và ngành hàng. Buổi chẩn đoán đầu tiên 60 phút miễn phí."),
-    ("Liên hệ QHUB Commerce bằng cách nào?", "Gọi hoặc nhắn Zalo 0856 510 113, email qhubcommerce@gmail.com, hoặc đặt lịch chẩn đoán miễn phí tại qhub.com.vn."),
+    ("Liên hệ QHUB Commerce bằng cách nào?", "Gọi hoặc nhắn Zalo 0856 510 113, email qhubcommerce@gmail.com, hoặc đặt lịch tư vấn miễn phí tại qhub.com.vn."),
 ]
 
 
@@ -634,7 +648,7 @@ def build_about():
     facts = [("Tên doanh nghiệp", "CÔNG TY TNHH QHUB COMMERCE"), ("Tên gọi ngắn", "QHUB Commerce, QHUB"),
              ("Mã số thuế", "5400570349"), ("Ngày cấp phép", "13/04/2026, Phòng Đăng ký kinh doanh – Sở Tài chính tỉnh Phú Thọ"),
              ("Người sáng lập, đại diện pháp luật", "Nguyễn Văn Quang – Founder &amp; CEO"), ("Trụ sở", "Khu Vai, Xã An Nghĩa, Tỉnh Phú Thọ, Việt Nam"),
-             ("Lĩnh vực", "Vận hành thương mại điện tử đa sàn: TikTok Shop, Shopee, Facebook, Website, livestream, KOC, quảng cáo"),
+             ("Lĩnh vực", "Vận hành bán hàng đa kênh: TikTok Shop, Shopee, Facebook, Website, livestream, KOC, quảng cáo, AI Agent; tư vấn sản xuất, kênh offline, hóa đơn và đối soát thuế"),
              ("Thương hiệu sở hữu", '<a href="https://qhubherbal.com/">QHUB HERBAL</a> – trà thảo mộc túi lọc'),
              ("Liên hệ", '<a href="tel:0856510113">0856 510 113</a> (Zalo) · <a href="mailto:qhubcommerce@gmail.com">qhubcommerce@gmail.com</a>')]
     rows = "".join(f"<tr><th scope=\"row\">{k}</th><td>{v}</td></tr>" for k, v in facts)
@@ -646,6 +660,7 @@ def build_about():
   <h1>Giới thiệu QHUB Commerce</h1>
   <p><strong>QHUB Commerce</strong>, gọi ngắn là <strong>QHUB</strong>, là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu tại Việt Nam. Đội QHUB không bán khóa học hay công cụ: chúng tôi ngồi vào vận hành cùng doanh nghiệp trên TikTok Shop, Shopee, Facebook và Website, xây hệ thống bán hàng có quy trình, chỉ số và báo cáo, và chỉ thắng khi doanh nghiệp thắng.</p>
 </header>
+{PROOF}
 <section class="kt-body-text">
 <h2>Thông tin doanh nghiệp</h2>
 <div class="kt-table"><table>{rows}</table></div>
@@ -657,11 +672,14 @@ def build_about():
 <li><strong>Nội dung và livestream:</strong> quay dựng video ngắn, chụp ảnh, kịch bản và host livestream.</li>
 <li><strong>Affiliate và KOC:</strong> mạng lưới KOC đồng hành lâu dài, trải nghiệm và giới thiệu sản phẩm.</li>
 <li><strong>Quảng cáo:</strong> TikTok GMV Max, Shopee Ads, Meta Ads, tối ưu theo lợi nhuận chứ không chỉ theo doanh số.</li>
+<li><strong>Vận hành bằng AI Agent:</strong> AI hỗ trợ quảng cáo, booking KOC, video AI, chăm sóc khách hàng, xử lý đơn, tồn kho, lịch đăng bài và báo cáo tự động; livestream treo 24/7.</li>
+<li><strong>Tư vấn bổ trợ:</strong> <a href="/dich-vu/tu-van-toi-uu-san-xuat/">tối ưu sản xuất và nguồn hàng</a>, <a href="/dich-vu/phat-trien-kenh-offline/">phát triển kênh offline</a>, <a href="/dich-vu/hoa-don-thue-thuong-mai-dien-tu/">chuẩn hóa hóa đơn và đối soát thuế</a>.</li>
 </ul>
+<p>Lộ trình 90 ngày đầu hợp tác gồm ba giai đoạn: chẩn đoán và thiết lập (ngày 1–15), triển khai và vận hành (ngày 16–45), tối ưu và mở rộng (ngày 46–90). <a href="/#lo-trinh-90-ngay">Xem chi tiết</a>.</p>
 <h2>Người sáng lập</h2>
-<p><a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a> là Founder &amp; CEO của QHUB Commerce. Anh đi lên từ bán hàng thị trường, qua trade marketing, brand marketing đến vận hành thương mại điện tử cho các doanh nghiệp đồ uống, thực phẩm và hàng tiêu dùng; từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store và hệ thống chuỗi nhà máy sản xuất mỹ phẩm, thực phẩm chức năng, sữa bột, thực phẩm bổ sung. Cùng anh là bốn đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC và đội host livestream.</p>
-<h2>Đối tác đồng hành</h2>
-<p>QHUB đang đồng hành xây dựng và vận hành kênh bán hàng trực tuyến cùng các thương hiệu CHEF BIGGY (thực phẩm, đồ ăn vặt), Quang Linh Food (QL Food, thực phẩm thuộc hệ sinh thái Quang Linh Vlog), Muse và Bübchen (chăm sóc mẹ &amp; bé).</p>
+<p><a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a> là Founder &amp; CEO của QHUB Commerce. Anh đi lên từ bán hàng thị trường, qua trade marketing, brand marketing đến vận hành thương mại điện tử cho các doanh nghiệp đồ uống, thực phẩm và hàng tiêu dùng; từng làm việc tại Suntory PepsiCo, Trà Cozy, Men' Vodka, Quang Linh Vlog Store, Trà Tâm Đạo và hệ thống chuỗi nhà máy sản xuất mỹ phẩm, thực phẩm chức năng, sữa bột, thực phẩm bổ sung. Cùng anh là team media, đội vận hành sàn, đội ngũ KOC, đội host livestream và hệ thống AI Agent.</p>
+<h2>Thương hiệu Founder đã trực tiếp làm việc</h2>
+<p>Trong 10 năm, anh Nguyễn Văn Quang đã trực tiếp xây dựng và vận hành marketing, kinh doanh cho các thương hiệu: Men'Vodka, snack Chef Biggy, nước khoáng Oris, bia Phượng Hoàng, Muse, Bübchen, Trà Tâm Đạo (TDG Tea), Quang Linh Vlog, Trà Cozy, Suntory PepsiCo và chuỗi nhà máy sản xuất mỹ phẩm, thực phẩm chức năng, sữa bột, thực phẩm bổ sung. <a href="/#du-an">Xem chi tiết từng thương hiệu</a>.</p>
 <h2>Thương hiệu QHUB HERBAL</h2>
 <p>QHUB Commerce là chủ sở hữu <a href="https://qhubherbal.com/">QHUB HERBAL</a>, thương hiệu trà thảo mộc túi lọc với bảy vị trà. Đây cũng là nơi đội QHUB tự áp dụng mọi quy trình trước khi làm cho doanh nghiệp đối tác.</p>
 <h2>Kiến thức QHUB chia sẻ</h2>
@@ -689,7 +707,7 @@ def sync_home_org():
 
 
 DEFAULT_STEPS = [
-    ("Trao đổi 60 phút", "QHUB lắng nghe tình trạng doanh nghiệp và xác nhận hai bên có phù hợp không. Không phí, không áp lực."),
+    ("Tư vấn 60 phút", "QHUB lắng nghe tình hình doanh nghiệp và cùng đánh giá mức độ phù hợp. Không mất phí, không ràng buộc."),
     ("Chẩn đoán sơ bộ", "xác định điểm nghẽn và lộ trình 12 tháng."),
     ("Đề xuất hợp tác", "phạm vi, KPI theo tháng và mô hình phí được chốt rõ ràng."),
     ("Bắt đầu vận hành", "đội QHUB làm việc theo nhịp ngày, tuần, tháng, báo cáo trên dashboard chung."),
@@ -719,8 +737,9 @@ def build_services():
 <header class="kt-hub-head">
   <h1>{e(sv['title'])}</h1>
   <p>{e(sv['lead'])}</p>
-  <p><a class="btn btn-primary" href="/#dat-lich">Đặt lịch chẩn đoán miễn phí 60 phút</a></p>
+  <p><a class="btn btn-primary" href="/#dat-lich">Đặt lịch tư vấn chiến lược 60 phút</a> <a class="btn btn-ghost-dark" href="/ho-so-nang-luc-qhub-commerce.pdf" download>Tải hồ sơ năng lực (PDF)</a></p>
 </header>
+{PROOF}
 <section class="kt-body-text">
 <h2>Dịch vụ này dành cho ai</h2>
 <ul>{fit}</ul>
@@ -731,7 +750,7 @@ def build_services():
 <h2>Chi phí</h2>
 <p>{e(sv.get('pricing', PRICING))}</p>
 <h2>Đội ngũ thực hiện</h2>
-<p>Dự án do <a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a>, Founder &amp; CEO, trực tiếp phụ trách chiến lược, cùng bốn đội hợp tác: team media, đội vận hành sàn, đội ngũ KOC và đội host livestream. QHUB đang đồng hành cùng các thương hiệu CHEF BIGGY, Quang Linh Food, Muse, Bübchen và tự xây dựng thương hiệu QHUB HERBAL. <a href="/gioi-thieu/">Xem giới thiệu QHUB Commerce</a>.</p>
+<p>Dự án do <a href="/tac-gia/nguyen-van-quang/">Nguyễn Văn Quang</a>, Founder &amp; CEO, trực tiếp phụ trách chiến lược. Anh có 10 năm trong ngành hàng tiêu dùng nhanh, từng trực tiếp xây dựng và vận hành các thương hiệu Men'Vodka, Chef Biggy, Muse, Bübchen, Trà Tâm Đạo, Quang Linh Vlog. Cùng anh là team media, đội vận hành sàn, đội ngũ KOC, đội host livestream và hệ thống AI Agent hỗ trợ quảng cáo, đơn hàng, chăm sóc khách hàng, báo cáo. <a href="/gioi-thieu/">Xem giới thiệu QHUB Commerce</a>.</p>
 <h2>Câu hỏi thường gặp</h2>
 <div class="kt-faq">{faqs}</div>
 <h2>Tìm hiểu thêm</h2>
@@ -748,15 +767,16 @@ def build_services():
     items = [("Trang chủ", SITE + "/"), ("Dịch vụ", hub_url)]
     lst = {"@context": "https://schema.org", "@type": "CollectionPage", "url": hub_url, "name": "Dịch vụ QHUB Commerce", "inLanguage": "vi",
            "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/dich-vu/{x['slug']}/", "name": x["title"]} for i, x in enumerate(SERVICES)]}}
-    desc = "Dịch vụ của QHUB Commerce: vận hành TikTok Shop, Shopee, livestream bán hàng, KOC affiliate và quảng cáo GMV Max cho doanh nghiệp, phí gắn với kết quả."
+    desc = "Dịch vụ của QHUB Commerce: vận hành TikTok Shop, Shopee, livestream, KOC affiliate, quảng cáo GMV Max; tư vấn sản xuất, kênh offline, hóa đơn và đối soát thuế."
     page = head("Dịch vụ vận hành TikTok Shop, Shopee, livestream | QHUB", desc, hub_url, extra=ld(lst) + ld(crumbs(items)))
     page += f"""<main id="main" class="kt-main">
 <div class="wrap">
 {crumb_html(items)}
 <header class="kt-hub-head">
   <h1>Dịch vụ của QHUB Commerce</h1>
-  <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Doanh nghiệp có thể thuê từng dịch vụ hoặc giao cả hệ thống cho đội QHUB vận hành, với phí gắn với doanh thu.</p>
+  <p>QHUB Commerce là đối tác chiến lược vận hành bán hàng đa kênh cho thương hiệu. Doanh nghiệp có thể thuê từng dịch vụ hoặc giao cả hệ thống cho đội QHUB vận hành, với phí gắn với doanh thu. Bên cạnh vận hành bán hàng, QHUB tư vấn tối ưu sản xuất, phát triển kênh offline và chuẩn hóa hóa đơn, đối soát thuế cho thương mại điện tử.</p>
 </header>
+{PROOF}
 <div class="kt-grid">{cards}</div>
 <section class="kt-body-text kt-narrow" style="margin-top:32px"><h2>Mô hình phí</h2><p>{e(PRICING)}</p><p>Với shop và doanh nghiệp chưa muốn gánh chi phí cố định, QHUB có <a href="/dich-vu/hop-tac-chia-doanh-thu/">gói hợp tác chia doanh thu</a>: hỗ trợ miễn phí chẩn đoán và thiết lập ban đầu, không thu phí cố định hằng tháng, chỉ thu một tỷ lệ phần trăm trên doanh thu do phần việc QHUB vận hành tạo ra.</p></section>
 {CTA}

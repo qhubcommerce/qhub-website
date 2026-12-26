@@ -20,7 +20,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Tư vấn tối ưu sản xuất và nguồn hàng cho thương hiệu bán online](https://qhub.com.vn/dich-vu/tu-van-toi-uu-san-xuat/): QHUB tư vấn tối ưu sản xuất: kết nối nhà máy gia công đạt chuẩn, rà soát giá vốn, quy cách đóng gói, bao bì cho thương mại điện tử và hồ sơ công bố sản phẩm.
 - [Tư vấn phát triển kênh offline: nhà phân phối, siêu thị, điểm bán](https://qhub.com.vn/dich-vu/phat-trien-kenh-offline/): QHUB tư vấn phát triển kênh offline cho thương hiệu: chính sách phân phối, tìm và phát triển nhà phân phối theo vùng, chuẩn bị hồ sơ làm việc với siêu thị và chuỗi bán lẻ.
 - [Chuẩn hóa hóa đơn và đối soát thuế cho bán hàng thương mại điện tử](https://qhub.com.vn/dich-vu/hoa-don-thue-thuong-mai-dien-tu/): QHUB tư vấn chuẩn hóa hóa đơn và đối soát cho bán hàng đa sàn: khớp doanh thu, phí sàn, đơn hoàn hủy với hóa đơn điện tử, quy trình xuất hóa đơn và chứng từ.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 720 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 730 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -153,6 +153,7 @@ Mở gian hàng, chính sách, điểm hiệu quả, liên kết affiliate và m
 ## Vận hành TikTok Shop
 Vận hành gian hàng TikTok Shop hằng ngày: sản phẩm, giá, kho, livestream, affiliate KOC, chăm sóc đơn và đội ngũ.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/van-hanh-tiktok-shop/
+- [Quay video đóng gói hàng làm bằng chứng khiếu nại: quy chuẩn](https://qhub.com.vn/kien-thuc/quay-video-dong-goi-hang-lam-bang-chung/): Quay video đóng gói hàng sao cho sàn chấp nhận: góc quay, quy chuẩn từng bước, đặt tên file theo mã vận đơn, lưu bao lâu, quay mở hàng hoàn, lỗi khiến video bị bác.
 - [Lịch lấy hàng Tết 2027 trên TikTok Shop và Shopee: cắt đơn khi nào](https://qhub.com.vn/kien-thuc/lich-lay-hang-tet-2027-tiktok-shop-shopee/): Lịch lấy hàng Tết 2027 cho shop TikTok Shop, Shopee: bảng cắt đơn ngược từ mùng 1 (06/02/2027), cài thời gian chuẩn bị hàng, mẫu báo khách, xử lý đơn kẹt.
 - [Một ngày làm việc của đội vận hành TikTok Shop tại QHUB](https://qhub.com.vn/kien-thuc/mot-ngay-lam-viec-cua-doi-van-hanh-tiktok-shop-tai-qhub/): Một ngày vận hành TikTok Shop tại QHUB theo từng khung giờ: đọc số, điểm gian hàng, xử lý đơn, CSKH, duyệt video, GMV Max, livestream tối và báo cáo cuối ngày.
 - [Rủi ro vận hành TikTok Shop và kế hoạch dự phòng](https://qhub.com.vn/kien-thuc/rui-ro-van-hanh-tiktok-shop-va-ke-hoach-du-phong/): Rủi ro TikTok Shop gồm chín nhóm: vi phạm, khóa gian hàng, giữ tiền, đổi phí, phụ thuộc KOC, đứt kho, hoàn hàng, quảng cáo, nhân sự. Có ma trận dự phòng.
@@ -192,7 +193,6 @@ Vận hành gian hàng TikTok Shop hằng ngày: sản phẩm, giá, kho, livest
 - [Bao bì và mã vạch EAN-13: chuẩn bị gì trước khi lên sàn](https://qhub.com.vn/kien-thuc/bao-bi-va-ma-vach-ean-13-chuan-bi-gi-truoc-khi-len-san/): Mã vạch EAN-13 là gì, đăng ký ở đâu, phí bao nhiêu, nhãn bao bì cần ghi gì. Checklist chuẩn bị bao bì và mã vạch trước khi lên TikTok Shop, Shopee.
 - [Thuê agency vận hành TikTok Shop: chi phí, cách chọn, hợp đồng](https://qhub.com.vn/kien-thuc/thue-agency-van-hanh-tiktok-shop-chi-phi-cach-chon-hop-dong/): Thuê agency vận hành TikTok Shop: các mô hình phí, chi phí ngoài phí dịch vụ, tiêu chí chọn khách quan, kiểm tra TikTok Shop Partner và điều khoản hợp đồng.
 - [Phòng tăng trưởng thuê ngoài là gì? Khác gì agency và đơn vị tư vấn](https://qhub.com.vn/kien-thuc/phong-tang-truong-thue-ngoai-la-gi-khac-gi-agency-va-don-vi-tu-van/): Phòng tăng trưởng thuê ngoài là gì, khác agency và đơn vị tư vấn ở đâu, khi nào doanh nghiệp nên dùng và cách đặt chỉ tiêu, báo cáo để không mất kiểm soát.
-- [Có nên thuê agency vận hành TikTok Shop hay tự xây đội?](https://qhub.com.vn/kien-thuc/co-nen-thue-agency-van-hanh-tiktok-shop-hay-tu-xay-doi/): Nên thuê agency TikTok Shop hay tự xây đội? So sánh chi phí, tốc độ, rủi ro, quyền kiểm soát, kèm bảng chấm điểm và mô hình lai cho doanh nghiệp.
 
 ## Quảng cáo TikTok & GMV Max
 Chạy GMV Max cho sản phẩm và LIVE, ROI mục tiêu, sáng tạo quảng cáo, đọc báo cáo và tối ưu ngân sách.
@@ -266,6 +266,7 @@ Các loại phí TikTok Shop, cách tính trên từng đơn, cách định giá
 ## Vận hành Shopee
 Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho vận, đánh giá, chỉ số shop và Shopee Mall.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/van-hanh-shopee/
+- [Đăng ký bán hàng Shopee cho cá nhân 2026: hồ sơ và các bước](https://qhub.com.vn/kien-thuc/dang-ky-ban-hang-shopee-ca-nhan/): Đăng ký bán hàng Shopee cho cá nhân 2026: hồ sơ cần có, các bước xác minh danh tính, cài vận chuyển, ngân hàng, đăng 10 sản phẩm đầu và nghĩa vụ thuế.
 - [Đăng nhập Kênh Người Bán Shopee trên máy tính: tour các mục chính](https://qhub.com.vn/kien-thuc/dang-nhap-kenh-nguoi-ban-shopee-tren-may-tinh/): Đăng nhập Kênh Người Bán Shopee trên máy tính qua banhang.shopee.vn: nhận diện trang giả, xác minh đăng nhập, tour 8 mục chính và cách xử lý khi không vào được.
 - [Kênh Người Bán Shopee trên điện thoại: cài đặt và việc làm được](https://qhub.com.vn/kien-thuc/kenh-nguoi-ban-shopee-tren-dien-thoai/): Kênh Người Bán Shopee trên điện thoại: cách mở trong ứng dụng Shopee, tour các mục, việc nên làm trên điện thoại hay máy tính, cài thông báo, tài khoản phụ.
 - [Câu hỏi thường gặp khi vận hành Shopee](https://qhub.com.vn/kien-thuc/cau-hoi-thuong-gap-khi-van-hanh-shopee/): Hỏi đáp Shopee cho người vận hành gian hàng: đăng ký, đăng sản phẩm, giao hàng, Sao Quả Tạ, khuyến mãi, quảng cáo, đơn hoàn và phí, kèm mốc quy định 2026.
@@ -305,7 +306,6 @@ Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho v
 - [SEO Shopee: đặt tên sản phẩm lên top tìm kiếm](https://qhub.com.vn/kien-thuc/seo-shopee-dat-ten-san-pham-len-top-tim-kiem/): SEO Shopee bắt đầu từ tên sản phẩm: công thức đặt tên, giới hạn ký tự, chọn từ khóa, ngành hàng, thuộc tính, mô tả, ảnh và các lỗi spam khiến sản phẩm bị ẩn.
 - [Shopee Mall: điều kiện, phí, hồ sơ đăng ký năm 2026](https://qhub.com.vn/kien-thuc/shopee-mall-dieu-kien-phi-ho-so-dang-ky/): Shopee Mall 2026: điều kiện chỉ số vận hành, hồ sơ thương hiệu theo từng mô hình, các bước đăng ký, phí cố định, phí xử lý giao dịch 6% và đổi trả 15 ngày.
 - [Đăng bán thực phẩm trên Shopee: tự công bố, mã vạch, ảnh sản phẩm](https://qhub.com.vn/kien-thuc/dang-ban-thuc-pham-tren-shopee-tu-cong-bo-ma-vach-anh-san-pham/): Đăng bán thực phẩm Shopee cần hồ sơ tự công bố, chứng từ theo ngành, mã vạch đúng và bộ ảnh rõ thông tin. Checklist từng bước, lấy trà QHUB HERBAL làm ví dụ.
-- [Thuê ngoài vận hành Shopee: khi nào nên thuê và cần chuẩn bị gì](https://qhub.com.vn/kien-thuc/thue-ngoai-van-hanh-shopee-khi-nao-nen-thue-va-can-chuan-bi-gi/): Thuê vận hành Shopee khi nào là hợp lý, doanh nghiệp cần chuẩn bị tài khoản, hàng hóa, giấy tờ, số liệu gì và 30 ngày đầu làm việc với đơn vị vận hành ra sao.
 
 ## Quảng cáo Shopee
 Shopee Ads: quảng cáo tìm kiếm, khám phá, Shop+ Ads, GMV Max, giá thầu, từ khóa và cách đọc ROAS.
@@ -376,6 +376,7 @@ Phí cố định, phí xử lý giao dịch, gói dịch vụ, Voucher Xtra và
 ## Bán hàng Facebook
 Bán hàng trên Facebook: fanpage, nhóm, livestream, quảng cáo Meta, inbox chốt đơn và chăm sóc khách cũ.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/ban-hang-facebook/
+- [Zalo OA là gì: đăng ký tài khoản chính thức cho shop online](https://qhub.com.vn/kien-thuc/zalo-oa-la-gi-dang-ky-cho-shop/): Zalo OA là gì, khác Zalo cá nhân ra sao; hồ sơ xác thực, các bước tạo, mẫu tin chào, menu, trả lời tự động, nối website, fanpage và luật gửi tin.
 - [Lộ trình bán hàng Facebook 90 ngày cho thương hiệu mới](https://qhub.com.vn/kien-thuc/lo-trinh-ban-hang-facebook-90-ngay-cho-thuong-hieu-moi/): Lộ trình bán hàng Facebook 90 ngày cho thương hiệu mới: 3 giai đoạn 30 ngày, mục tiêu và chỉ số từng giai đoạn, lịch 13 tuần, công thức chi phí mỗi đơn hòa vốn.
 - [Tối ưu chi phí mỗi tin nhắn khi chạy quảng cáo Facebook](https://qhub.com.vn/kien-thuc/toi-uu-chi-phi-moi-tin-nhan-khi-chay-quang-cao/): Chi phí mỗi tin nhắn Facebook bao nhiêu là chấp nhận được? Cách Meta đếm cuộc trò chuyện, công thức tính trần từ tỷ lệ chốt và 6 đòn bẩy giảm chi phí.
 - [Facebook Marketplace: có nên bán hàng ở đây không?](https://qhub.com.vn/kien-thuc/facebook-marketplace-co-nen-ban-hang-o-day/): Facebook Marketplace hợp với ai, hàng nào bị cấm, đăng tin ra sao, cách tránh lừa đảo và nghĩa vụ pháp lý khi bán qua mạng xã hội từ 01/7/2026.
@@ -509,6 +510,7 @@ Dùng Threads để xây cộng đồng và kéo khách: cách viết, nhịp đ
 ## Website chuẩn SEO
 Xây website bán hàng chuẩn SEO và dễ được AI như ChatGPT, Gemini nhắc tới: cấu trúc, nội dung, kỹ thuật, đo lường.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/website-seo/
+- [Chi phí làm website bán hàng online 2026: bảng tính từng hạng mục](https://qhub.com.vn/kien-thuc/chi-phi-lam-website-ban-hang-online-2026/): Chi phí làm website bán hàng online 2026: bảng tính 3 phương án cho năm đầu và năm sau, phí tên miền .vn, nền tảng, hosting và các khoản ẩn hay bị quên.
 - [Lộ trình 6 tháng SEO cho website doanh nghiệp](https://qhub.com.vn/kien-thuc/lo-trinh-6-thang-seo-cho-website-doanh-nghiep/): Lộ trình SEO 6 tháng cho website doanh nghiệp: kỹ thuật và từ khóa, nội dung trụ cột, liên kết, E-E-A-T, GEO, đo bằng Search Console và GA4, có bảng lịch từng tháng.
 - [Checklist SEO website trước khi ra mắt](https://qhub.com.vn/kien-thuc/checklist-seo-website-truoc-khi-ra-mat/): Checklist SEO trước khi ra mắt website: kỹ thuật, nội dung on-page, đo lường và 7 ngày đầu, kèm bảng kiểm tra, công cụ và cột đạt/chưa để tick từng mục.
 - [Bảo mật website bán hàng: HTTPS, sao lưu, chống spam](https://qhub.com.vn/kien-thuc/bao-mat-website-ban-hang-https-sao-luu-chong-spam/): Bảo mật website bán hàng cho shop nhỏ: cài HTTPS miễn phí, cập nhật, mật khẩu và xác thực 2 lớp, sao lưu 3-2-1, chống spam form, bảo vệ dữ liệu khách.
@@ -672,6 +674,7 @@ Cách bán từng ngành hàng trên TikTok Shop, Shopee: thực phẩm, trà, m
 ## Livestream bán hàng
 Setup phòng live, kịch bản, host, chỉ số và những lỗi vi phạm cần tránh khi livestream bán hàng trên TikTok Shop, Shopee, Facebook.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/livestream/
+- [Livestream dịp Tết 2027: có nên live đêm Giao thừa và mùng 1–3?](https://qhub.com.vn/kien-thuc/livestream-dip-tet-co-nen-live-giao-thua/): Livestream ngày Tết 2027 có nên làm? Lịch nghỉ vận chuyển, nhóm hàng còn bán được, kịch bản phiên Giao thừa, lì xì đúng luật, lương host và phiên mở hàng.
 - [Cách giữ chân người xem livestream: 30 câu nói và 6 kỹ thuật](https://qhub.com.vn/kien-thuc/cach-giu-chan-nguoi-xem-livestream/): Cách giữ chân người xem livestream bán hàng: 6 kỹ thuật, 30 câu nói mẫu dùng ngay, lưu ý mini game đúng luật và cách đọc chỉ số thời gian xem trung bình.
 - [Câu mở đầu livestream bán hàng: 40 mẫu giữ người xem ở lại](https://qhub.com.vn/kien-thuc/cau-mo-dau-livestream-ban-hang/): 40 câu mở đầu livestream bán hàng chia 5 nhóm, cách chào lại mỗi 5 phút cho người mới vào, lỗi khiến người xem thoát và những câu không được dùng.
 - [Kịch bản livestream 60 phút cho shop nhỏ: chia theo từng phút](https://qhub.com.vn/kien-thuc/kich-ban-livestream-60-phut-cho-shop-nho/): Kịch bản livestream 60 phút cho shop nhỏ một người live: 5 phút khởi động, 3 vòng giới thiệu – chốt 15 phút, 10 phút dồn ưu đãi, có bảng theo phút và lời host mẫu.
@@ -714,6 +717,7 @@ Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra m�
 ## Hiểu đúng & chọn mua trà thảo mộc
 Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-thao-moc/
+- [Trà thảo mộc pha sẵn để tủ lạnh được bao lâu?](https://qhub.com.vn/kien-thuc/tra-thao-moc-pha-san-de-tu-lanh-duoc-bao-lau/): Trà thảo mộc để tủ lạnh được bao lâu? Nên uống trong 24 giờ, tối đa khoảng 48 giờ nếu pha sạch, làm nguội nhanh, bình kín. Công thức bình 1 lít, bảng thời gian.
 - [Trà túi lọc để qua đêm có uống được không?](https://qhub.com.vn/kien-thuc/tra-tui-loc-de-qua-dem-co-uong-duoc-khong/): Trà túi lọc để qua đêm có uống được không? Để ngoài bàn qua đêm thì nên đổ; cất tủ lạnh trong bình kín thì dùng trong 24 giờ. Bảng từng tình huống, dấu hiệu hỏng.
 - [Trà túi lọc bị đắng: 6 nguyên nhân và cách khắc phục](https://qhub.com.vn/kien-thuc/tra-tui-loc-bi-dang-nguyen-nhan-cach-khac-phuc/): Trà túi lọc bị đắng thường do hãm quá lâu, ít nước, bóp túi hoặc vì vị như tâm sen vốn đắng. 6 nguyên nhân, cách sửa và dấu hiệu đắng do trà hỏng.
 - [Trà túi lọc bị mốc: dấu hiệu nhận biết và có uống được không](https://qhub.com.vn/kien-thuc/tra-tui-loc-bi-moc-co-uong-duoc-khong/): Trà túi lọc bị mốc thì không uống, kể cả pha nước sôi. Cách nhận biết đốm mốc, mùi ẩm, phân biệt với bột trà, nguyên nhân mùa nồm, cách đổi hàng và bảo quản.
@@ -738,6 +742,7 @@ Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý,
 ## Thảo mộc Việt: chọn, dùng, bảo quản
 Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy và bảo quản tại nhà, ai cần thận trọng với từng vị.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/nguyen-lieu-thao-moc/
+- [Táo đỏ loại nào ngon? Cách chọn táo đỏ khô, tránh táo tẩm đường](https://qhub.com.vn/kien-thuc/tao-do-kho-loai-nao-ngon-cach-chon/): Táo đỏ loại nào ngon: vỏ đỏ sẫm nhăn tự nhiên, thịt dày, ngọt thanh. Cách thử bẻ, ngửi, nếm, nhận biết táo tẩm đường, táo mốc, bảo quản và pha trà.
 - [Tâm sen khô loại nào tốt? Phân biệt hàng vùng trồng và hàng nhuộm](https://qhub.com.vn/kien-thuc/tam-sen-kho-loai-nao-tot-phan-biet/): Tâm sen khô loại nào tốt? Cách nhìn màu, bẻ, ngửi, nếm, thử nước ngâm để tránh hàng nhuộm, xông lưu huỳnh; vùng trồng sen hạt, giá tham khảo, bảo quản.
 - [Trà túi lọc atiso: đọc nhãn để biết là lá, thân, rễ hay bông](https://qhub.com.vn/kien-thuc/tra-tui-loc-atiso-doc-nhan-la-than-re-hay-bong/): Trà túi lọc atiso có thể làm từ lá, thân, rễ, bông hoặc phối vị khác. Cách đọc nhãn, bảng vị theo bộ phận, atiso Đà Lạt, ai cần thận trọng và tiêu chí chọn hộp.
 - [Trà hoa nhài có tác dụng gì? Bằng chứng và giới hạn](https://qhub.com.vn/kien-thuc/tra-hoa-nhai-co-tac-dung-gi/): Trà hoa nhài có tác dụng gì? Phần lớn nghiên cứu là về hương nhài khi ngửi và trà xanh ướp nhài; bài tách bạch hai loại, caffeine, ai cần thận trọng.
@@ -775,6 +780,8 @@ Pha trà túi lọc đúng cách, trà lạnh, trà hoa quả, mocktail, trà s�
 ## Quà tặng trà & quà Tết
 Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo người nhận và ngân sách, cách gói và lời chúc.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/qua-tang/
+- [Quà Tết cho bố chồng: chọn món vừa ý, vừa khéo cho nàng dâu](https://qhub.com.vn/kien-thuc/qua-tet-cho-bo-chong/): Quà Tết cho bố chồng: hỏi qua chồng sở thích của bố, chọn quà theo thói quen, tránh rượu khi bố đang hạn chế, bảng ngân sách, lời nói khi biếu và lời chúc mẫu.
+- [Gửi quà Tết cho người ở xa: chọn món bền, đóng gói, hạn gửi](https://qhub.com.vn/kien-thuc/gui-qua-tet-cho-nguoi-o-xa/): Gửi quà Tết cho người ở xa: món nào chịu được vài ngày vận chuyển, cách đóng gói chống ẩm, mốc gửi cuối trước Tết 2027, lời nhắn mẫu và lưu ý gửi nước ngoài.
 - [Quà Tết về quê: mang gì gọn nhẹ mà ông bà, họ hàng đều quý](https://qhub.com.vn/kien-thuc/qua-tet-ve-que/): Quà Tết về quê nên gọn, dễ chia, cả nhà dùng chung: bảng quà theo người nhận và ngân sách, mẹo mang lên xe khách, máy bay, gửi hàng thẳng về quê trước 23 Chạp.
 - [Đi biếu Tết ngày nào là hợp? Lịch biếu trước và sau Tết](https://qhub.com.vn/kien-thuc/di-bieu-tet-ngay-nao/): Đi biếu Tết ngày nào: thường từ 15 đến 28 tháng Chạp. Bảng đối chiếu âm – dương 2027, thứ tự biếu thầy cô, sếp, họ hàng, giờ đến chơi và mùng 1–3 thăm ai.
 - [Quà Tết thay rượu: gợi ý cho người không uống rượu bia](https://qhub.com.vn/kien-thuc/qua-tet-thay-ruou/): Quà Tết thay rượu vẫn sang: trà, cà phê đặc sản, nước ép, hạt, mật ong. Bảng phối hộp theo ngân sách, cách trình bày và lời nói khéo khi biếu người kiêng rượu.
@@ -814,6 +821,7 @@ Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo 
 ## Trà cho từng người, từng khoảnh khắc
 Chọn vị trà theo nhóm người, thời điểm trong ngày và khẩu vị: dân văn phòng, nam giới bận rộn, người lớn tuổi, ngày Tết, buổi tối.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-theo-nhu-cau/
+- [Mang nước vào phòng thi được không? Quy định và đồ nên chuẩn bị](https://qhub.com.vn/kien-thuc/mang-nuoc-vao-phong-thi-duoc-khong/): Mang nước vào phòng thi được không: quy chế thi tốt nghiệp THPT hiện hành, chai nước trong không nhãn, đồ bị cấm, uống bao nhiêu trước giờ thi, checklist túi đồ.
 - [Đồ uống không cồn cho bữa tiệc tại nhà: tính lượng cho 10 khách](https://qhub.com.vn/kien-thuc/do-uong-khong-con-cho-bua-tiec-tai-nha/): Đồ uống không cồn cho bữa tiệc tại nhà 10 khách: tính 3–4 ly mỗi người, công thức bình trà 3 lít, quầy tự rót, thẻ ghi chú và bảng chi phí.
 - [Trà sữa có caffeine không? Caffeine ẩn trong trà chanh, matcha, cacao](https://qhub.com.vn/kien-thuc/tra-sua-co-caffeine-khong/): Trà sữa có caffeine không? Phần lớn là có, vì nền trà đen, trà xanh, ô long. Bảng ước lượng mg theo nền trà, trà chanh, matcha, cacao và cách gọi bản không caffeine.
 - [Đồ uống không caffeine ở quán cà phê: người nhạy caffeine gọi gì](https://qhub.com.vn/kien-thuc/do-uong-khong-caffeine-o-quan-ca-phe/): Đồ uống không caffeine ở quán cà phê: món an toàn, món dễ nhầm như trà đào, matcha, cacao; decaf còn bao nhiêu caffeine; câu hỏi nhân viên và bảng tra nhanh.

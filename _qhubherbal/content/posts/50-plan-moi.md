@@ -5757,3 +5757,219 @@ products: xau-ho-tim-tam-sen
 Mạch môn là gì? Củ cây lan tiên trong trà dưỡng âm.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: bang-dai-hai-la-gi
+title: Bàng đại hải là gì? Hạt đười ươi và nước uống cho người nói nhiều
+desc: Bàng đại hải (hạt đười ươi, ươi) là gì, cách ngâm nở, công năng theo quan niệm phương Đông cho người nói nhiều, nghiên cứu và lưu ý an toàn khi dùng lâu.
+cat: thao-moc
+date: 2026-12-27
+products: duong-tam-an
++++
+Bàng đại hải là gì? Hạt đười ươi và nước uống cho người nói nhiều.
+
+[[buy:duong-tam-an]]
+
++++
+slug: ty-ba-diep-la-gi
+title: Tỳ bà diệp là gì? Lá nhót tây trong siro ho dân gian
+desc: Tỳ bà diệp (lá nhót tây, lá sơn trà Nhật) là gì, vì sao phải chải lông lá, vai trò trong siro ho dân gian, nghiên cứu và lưu ý hạt chứa amygdalin.
+cat: thao-moc
+date: 2026-12-27
+products: duong-tam-an
++++
+Tỳ bà diệp là gì? Lá nhót tây trong siro ho dân gian.
+
+[[buy:duong-tam-an]]
+
++++
+slug: che-vang-la-gi
+title: Chè vằng là gì? Trà của phụ nữ sau sinh và cách phân biệt lá ngón
+desc: Chè vằng là gì, vì sao phụ nữ sau sinh hay uống, cách phân biệt chè vằng với lá ngón cực độc, nghiên cứu hiện có và những ai nên thận trọng.
+cat: thao-moc
+date: 2026-12-27
+products: ngay-dau-ve
++++
+Chè vằng là gì? Trà của phụ nữ sau sinh và cách phân biệt lá ngón.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: ha-thu-o-do-la-gi
+title: Hà thủ ô đỏ là gì? Tóc, gan và những cảnh báo cần biết
+desc: Hà thủ ô đỏ là gì, chuyện đen tóc trong dân gian, các ca tổn thương gan được ghi nhận, sinh và chế khác nhau thế nào, ai tuyệt đối không nên tự dùng.
+cat: thao-moc
+date: 2026-12-27
+products: ngay-dau-ve
++++
+Hà thủ ô đỏ là gì? Tóc, gan và những cảnh báo cần biết.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: thien-mon-dong-la-gi
+title: Thiên môn đông là gì? Vị dưỡng âm và cách phân biệt mạch môn
+desc: Thiên môn đông là gì, công năng dưỡng âm theo quan niệm phương Đông, cách phân biệt với mạch môn, nghiên cứu hiện có và ai nên thận trọng khi dùng.
+cat: thao-moc
+date: 2026-12-27
+products: xau-ho-tim-tam-sen
++++
+Thiên môn đông là gì? Vị dưỡng âm và cách phân biệt mạch môn.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: bach-tra-la-gi
+title: Bạch trà là gì? Trà trắng ít chế biến và điều cần biết
+desc: Bạch trà (trà trắng) là gì, quy trình làm héo và sấy ít chế biến, hàm lượng caffeine thực tế, cách pha đúng nhiệt độ và ai nên hạn chế.
+cat: thao-moc
+date: 2026-12-27
+products: ca-gai-diep-ha-chau
++++
+Bạch trà là gì? Trà trắng ít chế biến và điều cần biết.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: matcha-la-gi
+title: Matcha là gì? Bột trà xanh, caffeine và ai nên hạn chế
+desc: Matcha là gì, khác bột trà xanh thường thế nào, lượng caffeine mỗi ly, L-theanine, cách pha và những ai nên hạn chế như người dạ dày, phụ nữ mang thai.
+cat: thao-moc
+date: 2026-12-27
+products: ca-gai-diep-ha-chau
++++
+Matcha là gì? Bột trà xanh, caffeine và ai nên hạn chế.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: tra-shan-tuyet-la-gi
+title: Trà Shan tuyết là gì? Chè cổ thụ vùng cao và hương vị riêng
+desc: Trà Shan tuyết là gì, chè cổ thụ vùng cao Hà Giang, Yên Bái, Lào Cai, các loại trà làm từ Shan tuyết, hương vị, caffeine và cách pha cho đúng.
+cat: thao-moc
+date: 2026-12-27
+products: ca-gai-diep-ha-chau
++++
+Trà Shan tuyết là gì? Chè cổ thụ vùng cao và hương vị riêng.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: quat-tac-la-gi
+title: Quất (tắc) là gì? Nước tắc mật ong ngày se lạnh
+desc: Quất (tắc) là gì, cách làm nước tắc mật ong ngày se lạnh, vitamin C, kinh nghiệm dân gian khi đau họng và lưu ý không cho trẻ dưới 1 tuổi ăn mật ong.
+cat: thao-moc
+date: 2026-12-27
+products: duong-tam-an
++++
+Quất (tắc) là gì? Nước tắc mật ong ngày se lạnh.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tra-chanh-vang-say-la-gi
+title: Trà chanh vàng sấy là gì? Vitamin C, vị chua và lưu ý dạ dày
+desc: Trà chanh vàng sấy là gì, lượng vitamin C còn lại sau khi sấy, vị chua và axit, cách pha cùng mật ong và lưu ý cho người đau dạ dày, men răng.
+cat: thao-moc
+date: 2026-12-27
+products: duong-tam-an
++++
+Trà chanh vàng sấy là gì? Vitamin C, vị chua và lưu ý dạ dày.
+
+[[buy:duong-tam-an]]
+
++++
+slug: la-dau-tam-la-gi
+title: Lá dâu tằm là gì? Tang diệp và đường huyết sau ăn
+desc: Lá dâu tằm (tang diệp) là gì, hoạt chất DNJ và nghiên cứu về đường huyết sau ăn, cách pha trà lá dâu và lưu ý cho người đang dùng thuốc tiểu đường.
+cat: thao-moc
+date: 2026-12-27
+products: la-oi-mix-la-sen
++++
+Lá dâu tằm là gì? Tang diệp và đường huyết sau ăn.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: nu-voi-la-gi
+title: Nụ vối là gì? Nước vối của người Hà Nội và chuyện tiêu hóa
+desc: Nụ vối là gì, nước vối của người Hà Nội, cách ủ và nấu, nghiên cứu về vối và tiêu hóa, đường huyết, cùng lưu ý khi uống thay nước lọc.
+cat: thao-moc
+date: 2026-12-27
+products: la-oi-mix-la-sen
++++
+Nụ vối là gì? Nước vối của người Hà Nội và chuyện tiêu hóa.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: vo-hat-ma-de-psyllium-la-gi
+title: Vỏ hạt mã đề (psyllium) là gì? Chất xơ hòa tan và cách dùng
+desc: Vỏ hạt mã đề (psyllium husk) là gì, chất xơ hòa tan hoạt động ra sao, cách dùng an toàn với đủ nước, tương tác thuốc và ai cần hỏi bác sĩ trước.
+cat: thao-moc
+date: 2026-12-27
+products: la-oi-mix-la-sen
++++
+Vỏ hạt mã đề (psyllium) là gì? Chất xơ hòa tan và cách dùng.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: co-nho-noi-la-gi
+title: Cỏ nhọ nồi là gì? Cây cỏ mực trong kinh nghiệm dân gian
+desc: Cỏ nhọ nồi (cỏ mực, hạn liên thảo) là gì, kinh nghiệm dân gian cầm máu, đen tóc, nghiên cứu hiện có và vì sao không tự dùng khi chảy máu bất thường.
+cat: thao-moc
+date: 2026-12-27
+products: ngay-dau-ve
++++
+Cỏ nhọ nồi là gì? Cây cỏ mực trong kinh nghiệm dân gian.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: nhuy-hoa-nghe-tay-la-gi
+title: Nhụy hoa nghệ tây là gì? Saffron thật giả và lưu ý khi dùng
+desc: Nhụy hoa nghệ tây (saffron) là gì, cách nhận biết saffron thật giả, nghiên cứu về tâm trạng và PMS, liều an toàn và vì sao bà bầu phải tránh liều cao.
+cat: thao-moc
+date: 2026-12-27
+products: ngay-dau-ve
++++
+Nhụy hoa nghệ tây là gì? Saffron thật giả và lưu ý khi dùng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: hong-tra-la-gi
+title: Hồng trà là gì? Trà đen, caffeine và giờ uống phù hợp
+desc: Hồng trà (trà đen) là gì, khác trà xanh ở khâu oxy hóa, lượng caffeine mỗi tách, giờ uống phù hợp, ảnh hưởng hấp thu sắt và ai nên hạn chế.
+cat: thao-moc
+date: 2026-12-27
+products: xau-ho-tim-tam-sen
++++
+Hồng trà là gì? Trà đen, caffeine và giờ uống phù hợp.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-o-long-co-gay-mat-ngu-khong
+title: Trà ô long có gây mất ngủ không? Caffeine và cách uống hợp lý
+desc: Trà ô long có gây mất ngủ không? Lượng caffeine trong ô long, thời gian bán thải, nên ngừng uống trước giờ ngủ bao lâu và cách uống ô long hợp lý.
+cat: thao-moc
+date: 2026-12-27
+products: xau-ho-tim-tam-sen
++++
+Trà ô long có gây mất ngủ không? Caffeine và cách uống hợp lý.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-uop-sen-tay-ho-la-gi
+title: Trà ướp sen Tây Hồ là gì? Thú chơi trà và chuyện uống buổi tối
+desc: Trà ướp sen Tây Hồ là gì, cách ướp trà bằng gạo sen bách diệp, vì sao đắt, caffeine trong trà nền và chuyện có nên uống trà sen buổi tối.
+cat: thao-moc
+date: 2026-12-27
+products: xau-ho-tim-tam-sen
++++
+Trà ướp sen Tây Hồ là gì? Thú chơi trà và chuyện uống buổi tối.
+
+[[buy:xau-ho-tim-tam-sen]]

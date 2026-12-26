@@ -8770,3 +8770,222 @@ SRC['n44_mach_mon_la_gi'] = [
 NEW_RULES44.append(('n44_mach_mon_la_gi', ['mạch môn', 'mạch môn đông', 'ophiopogon', 'ophiopogonin', 'lan tiên', 'thổ mạch môn', 'liriope', 'sinh mạch tán', 'khô miệng', 'cô nhung'], 59))
 
 RULES[:0] = NEW_RULES44
+
+
+# Đêm 45 (27/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES45 = []
+
+# --- bach-tra-la-gi ---
+SRC['n45_bach_tra_la_gi'] = [
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Hàm lượng caffeine trong trà đã pha, Journal of Analytical Toxicology)', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Hilal Y, Engelhardt U (2007) – Characterisation of white tea – comparison to green and black tea (Đặc tính trà trắng so với trà xanh, trà đen)', 'https://link.springer.com/doi/10.1007/s00003-007-0250-3'),
+    ('FAO – Fuding White Tea Culture System in Fujian Province, China (Hệ thống văn hóa trà trắng Phúc Đỉnh, GIAHS)', 'https://www.fao.org/giahs/giahs-around-the-world/china-fuding-white-tea/en'),
+    ('Ahmad Fuzi SF và cộng sự, Đại học East Anglia (2017) – A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (Uống trà cách bữa 1 giờ và hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/29046302/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('ACOG (2010) – Committee Opinion No. 462: Moderate caffeine consumption during pregnancy (Caffeine khi mang thai)', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+]
+# kwcount: bai nay = 81 | bai khac cao nhat = 8 (tra-shan-tuyet-la-gi) -> nguong 45
+NEW_RULES45.append(('n45_bach_tra_la_gi', ['bạch trà', 'trà trắng', 'white tea', 'bạch hào ngân châm', 'bạch mẫu đơn', 'phúc đỉnh', 'fuding', 'làm héo', 'chị mai', 'thanh mai'], 45))
+
+# --- matcha-la-gi ---
+SRC['n45_matcha_la_gi'] = [
+    ('Kochman J và cộng sự (2020) – Health Benefits and Chemical Composition of Matcha Green Tea: A Review (Tổng quan thành phần và lợi ích của matcha, Molecules)', 'https://pubmed.ncbi.nlm.nih.gov/33375458/'),
+    ('EFSA (2018) – EFSA assesses safety of green tea catechins (Đánh giá an toàn catechin trà xanh, mốc 800 mg EGCG/ngày dạng bổ sung)', 'https://www.efsa.europa.eu/en/press/news/180418'),
+    ('Einöther SJ và cộng sự (2010) – L-theanine and caffeine improve task switching but not intersensory attention or subjective alertness (L-theanine kết hợp caffeine và khả năng chú ý)', 'https://pubmed.ncbi.nlm.nih.gov/20079786/'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (Bao nhiêu caffeine là quá nhiều)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('ACOG (2010) – Committee Opinion No. 462: Moderate caffeine consumption during pregnancy (Caffeine khi mang thai)', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+    ('Ahmad Fuzi SF và cộng sự, Đại học East Anglia (2017) – A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (Uống trà cách bữa 1 giờ và hấp thu sắt)', 'https://pubmed.ncbi.nlm.nih.gov/29046302/'),
+]
+# kwcount: bai nay = 95 | bai khac cao nhat = 21 (l-theanine-trong-tra-xanh-va-cam-giac-thu) -> nguong 58
+NEW_RULES45.append(('n45_matcha_la_gi', ['matcha', 'tencha', 'che bóng', 'cối đá', 'matcha latte', 'usucha', 'koicha', 'chasen', 'chị hân', 'ngọc hân'], 58))
+
+# --- tra-shan-tuyet-la-gi ---
+SRC['n45_tra_shan_tuyet_la_gi'] = [
+    ('Báo Nhân Dân – Hà Giang đón nhận chỉ dẫn địa lý cho sản phẩm chè Shan tuyết', 'https://nhandan.vn/ha-giang-don-nhan-chi-dan-dia-ly-cho-san-pham-che-shan-tuyet-post342720.html'),
+    ("VietNamNet – Ha Giang's ancient tea trees get top recognition and protection (Chè cổ thụ Hà Giang được công nhận và bảo vệ)", 'https://vietnamnet.vn/en/ha-giangs-ancient-tea-trees-get-top-recognition-and-protection-564960.html'),
+    ('Bộ Công Thương – 300.000 cây chè cổ thụ hàng trăm năm tuổi ở Phình Hồ, Yên Bái', 'https://moit.gov.vn/tin-tuc/thi-truong-trong-nuoc/300.000-cay-che-co-thu-hang-tram-nam-tuoi-o-phinh-ho-yen-bai.html'),
+    ('Sains Malaysiana (2025) – Exploring the diversity of Shan Tea in Vietnam through SSR markers, morphological traits, and biochemical content (Đa dạng di truyền, hình thái, sinh hóa của chè Shan Việt Nam)', 'https://cendekia.unisza.edu.my/neuaxis-e/Record/oai:generic.eprints.org:25210/Description'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Hàm lượng caffeine trong trà đã pha)', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Quốc hội (2025) – Nghị quyết 202/2025/QH15 về việc sắp xếp đơn vị hành chính cấp tỉnh', 'https://luatvietnam.vn/hanh-chinh/nghi-quyet-202-2025-qh15-cua-quoc-hoi-ve-viec-sap-xep-don-vi-hanh-chinh-cap-tinh-402728-d1.html'),
+]
+# kwcount: bai nay = 90 | bai khac cao nhat = 14 (bach-tra-la-gi) -> nguong 52
+NEW_RULES45.append(('n45_tra_shan_tuyet_la_gi', ['shan tuyết', 'chè shan', 'chè cổ thụ', 'tây côn lĩnh', 'suối giàng', 'phình hồ', 'tà xùa', 'hoàng su phì', 'anh bảo', 'quốc bảo'], 52))
+
+# --- la-dau-tam-la-gi ---
+SRC['n45_la_dau_tam_la_gi'] = [
+    ('Lown M. và cộng sự (2017), PLoS ONE – Mulberry-extract improves glucose tolerance and decreases insulin concentrations in normoglycaemic adults (thử nghiệm ngẫu nhiên, mù đôi, có giả dược)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5321430/'),
+    ('PubMed Central – Mulberry leaf extract improves glycaemic response and insulaemic response to sucrose in healthy subjects (thử nghiệm ngẫu nhiên, mù đôi trên người khỏe mạnh)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8047566/'),
+    ('PubMed Central – Understanding the Impact of Different Doses of Reducose® Mulberry Leaf Extract on Blood Glucose and Insulin Responses after Eating a Complex Meal (thử nghiệm bắt chéo nhiều mức liều)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11174565/'),
+    ('PubMed Central (2021) – Medicinal properties of Morus alba for the control of type 2 diabetes mellitus: a systematic review (tổng quan hệ thống)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8593624/'),
+    ('PubMed Central – 1-Deoxynojirimycin: Occurrence, Extraction, Chemistry, Oral Pharmacokinetics, Biological Activities and In Silico Target Fishing (tổng quan về DNJ)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6273535/'),
+    ('NCCIH (NIH) – White Mulberry Leaf (thông tin khoa học và an toàn về lá dâu trắng)', 'https://nccih.nih.gov/health/white-mulberry-leaf'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 5 (nu-voi-la-gi) -> nguong 26
+NEW_RULES45.append(('n45_la_dau_tam_la_gi', ['lá dâu tằm', 'tang diệp', 'morus alba', 'dnj', '1-deoxynojirimycin', 'alpha-glucosidase', 'mulberry', 'tang cúc ẩm', 'chú hạnh', 'vạn phúc'], 26))
+
+# --- nu-voi-la-gi ---
+SRC['n45_nu_voi_la_gi'] = [
+    ('PubMed Central (2020) – Ethnopharmacology, Phytochemistry, and Pharmacology of Syzygium nervosum (tổng quan về cây vối)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7652606/'),
+    ('BioTechnologia (2024) – Phytochemical composition, antioxidant, antibacterial, and enzyme inhibitory activities of organic extracts from flower buds of Cleistocalyx operculatus (nghiên cứu ống nghiệm về nụ vối)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC11231999/'),
+    ('AGRIS/FAO – Inhibitory activities of extracts from Cleistocalyx operculatus flower buds on pancreatic lipase and α-amylase (ức chế enzym tiêu hóa, ống nghiệm)', 'https://agris.fao.org/search/en/records/65dfbf414c5aef494fe4f0dd'),
+    ('Tạp chí Khoa học Hồng Bàng – Đánh giá hoạt tính ức chế enzym α-glucosidase và xanthin oxidase của cao chiết từ nụ vối', 'https://tapchikhoahochongbang.vn/js/article/view/1201'),
+    ('Viện Dinh dưỡng – Antioxidant effects of Cleistocalyx operculatus in vitro and in diabetic rats (ống nghiệm và chuột tiểu đường)', 'https://viendinhduong.vn/en/lookup/de-tai-nghien-cuu-khoa-hoc/68035d0b359ef722321fcdda'),
+    ('Molecules (MDPI) – The Effects of 2′,4′-Dihydroxy-6′-methoxy-3′,5′-dimethylchalcone from Cleistocalyx operculatus Buds on Human Pancreatic Cancer Cell Lines (chalcone DMC, nghiên cứu tế bào)', 'https://www.mdpi.com/1420-3049/24/14/2538'),
+]
+# kwcount: bai nay = 82 | bai khac cao nhat = 10 (top-thao-moc-viet-nam-noi-tieng) -> nguong 46
+NEW_RULES45.append(('n45_nu_voi_la_gi', ['nụ vối', 'lá vối', 'nước vối', 'ủ lá vối', 'cleistocalyx operculatus', 'syzygium nervosum', 'ấm tích', 'bà tuyết', 'hàng bông', 'dmc'], 46))
+
+# --- vo-hat-ma-de-psyllium-la-gi ---
+SRC['n45_vo_hat_ma_de_psyllium_la_gi'] = [
+    ('FDA – 21 CFR 101.81: Health claims – soluble fiber from certain foods and risk of coronary heart disease (tuyên bố sức khỏe về chất xơ hòa tan từ vỏ hạt psyllium)', 'https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81'),
+    ('MedlinePlus (NIH) – Blond psyllium (thông tin về hiệu quả, an toàn, tương tác)', 'https://medlineplus.gov/druginfo/natural/866.html'),
+    ('Memorial Sloan Kettering Cancer Center – Psyllium (hướng dẫn dùng thuốc cho người bệnh)', 'https://www.mskcc.org/cancer-care/patient-education/medications/adult/psyllium'),
+    ('AGA – ACG (2023) – Clinical practice guideline on the pharmacological management of chronic idiopathic constipation (hướng dẫn xử trí táo bón mạn tính vô căn)', 'https://experts.umn.edu/en/publications/american-gastroenterological-association-american-college-of-gast/'),
+    ('Przegląd Gastroenterologiczny (2024) – The role and therapeutic effectiveness of Plantago ovata husk (psyllium husk) in gastrointestinal diseases, Part 2: clinical use (tổng quan ứng dụng lâm sàng)', 'https://www.termedia.pl/The-role-and-therapeutic-effectiveness-of-Plantago-ovata-husk-psyllium-husk-in-the-prevention-and-non-pharmacological-treatment-of-gastrointestinal-diseases-Part-2-Clinical-use-of-psyllium-husk-in-the,41,54536,1,1.html'),
+    ('BMC Endocrine Disorders (2024) – The effect of psyllium on fasting blood sugar, HbA1c, HOMA IR, and insulin control: a GRADE-assessed systematic review and meta-analysis of randomized controlled trials', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11155034/'),
+]
+# kwcount: bai nay = 64 | bai khac cao nhat = 6 (polyphenol-flavonoid-la-gi-va-co-trong-dau) -> nguong 35
+NEW_RULES45.append(('n45_vo_hat_ma_de_psyllium_la_gi', ['psyllium', 'vỏ hạt mã đề', 'plantago ovata', 'ispaghula', 'arabinoxylan', 'plantago major', 'xa tiền tử', 'chị mai anh', 'chất xơ tạo gel', 'nghẹn'], 35))
+
+# --- bang-dai-hai-la-gi ---
+SRC['n45_bang_dai_hai_la_gi'] = [
+    ('Chinese Journal of Natural Medicines (2018) – Ethnopharmacology, phytochemistry, and pharmacology of Sterculia lychnophora Hance (Pangdahai) (tổng quan về bàng đại hải)', 'https://pubmed.ncbi.nlm.nih.gov/30322606/'),
+    ('Phytomedicine Plus (2024) – In-vitro and in-vivo anti-inflammatory properties of extracts and isolates of Pangdahai (tính chống viêm, ống nghiệm và động vật)', 'https://doaj.org/article/ed57238557634dca8154956950fcf4c8'),
+    ('Arabian Journal of Chemistry (2024) – Antioxidant capacity, anti-inflammatory activity, and mutagenicity of Sterculia lychnophora (Pangdahai) polysaccharide (polysaccharide hạt ươi)', 'https://doaj.org/article/e9fea9ccc7ae4a34843f5be6ce687270'),
+    ('PubMed Central – Composition Analysis and Inhibitory Effect of Sterculia lychnophora against Biofilm Formation by Streptococcus mutans (thí nghiệm với vi khuẩn trong miệng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4852106/'),
+    ('NIDCD/NIH – Teachers: Take Care of Your Voice (chăm sóc giọng nói cho giáo viên)', 'https://www.nidcd.nih.gov/health/teachers-take-care-your-voice'),
+    ('American Family Physician (2017) – Hoarseness in Adults (khàn tiếng ở người lớn)', 'https://www.aafp.org/pubs/afp/issues/2017/1201/p720.html'),
+]
+# kwcount: bai nay = 71 | bai khac cao nhat = 14 (la-han-qua-la-gi) -> nguong 43
+NEW_RULES45.append(('n45_bang_dai_hai_la_gi', ['bàng đại hải', 'hạt ươi', 'đười ươi', 'scaphium macropodum', 'sterculia lychnophora', 'pangdahai', 'malva nut', 'khàn tiếng', 'chị hạnh', 'nhặt ươi'], 43))
+
+# --- ty-ba-diep-la-gi ---
+SRC['n45_ty_ba_diep_la_gi'] = [
+    ('International Journal of Molecular Sciences (2016) – Biological Activities of Extracts from Loquat (Eriobotrya japonica Lindl.): A Review (tổng quan hoạt tính sinh học của tỳ bà)', 'https://mdpi.com/1422-0067/17/12/1983'),
+    ('Revista Brasileira de Farmacognosia – Antitussive and expectorant properties of growing and fallen leaves of loquat (Eriobotrya japonica) (tác dụng giảm ho, long đờm của lá trên động vật)', 'https://scielo.br/j/rbfar/a/Gg5zLMQmJ6Q5KMFKb7zhZgx/?lang=en'),
+    ('Bộ Nông Lâm Thủy sản Nhật Bản (MAFF) – Cyanogenic glycosides in loquat seeds (glycoside sinh cyanide trong hạt tỳ bà)', 'https://www.maff.go.jp/e/policies/food_safety/attach/pdf/amygdalin_in_loquat_seeds.pdf'),
+    ('PubMed Central – Amygdalin: Toxicity, Anticancer Activity and Analytical Procedures for Its Determination in Plant Seeds (độc tính amygdalin trong hạt)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8069783/'),
+    ('FDA – FDA issues warning about toxic amygdalin found in apricot seeds (cảnh báo amygdalin trong hạt mơ)', 'https://www.fda.gov/food/alerts-advisories-safety-information/fda-issues-warning-about-toxic-amygdalin-found-apricot-seeds'),
+    ('ACCP (2006) – Angiotensin-converting enzyme inhibitor-induced cough: ACCP evidence-based clinical practice guidelines (ho do thuốc ức chế men chuyển)', 'https://pubmed.ncbi.nlm.nih.gov/16428706/'),
+]
+# kwcount: bai nay = 47 | bai khac cao nhat = 22 (dao-nhan-la-gi) -> nguong 35
+NEW_RULES45.append(('n45_ty_ba_diep_la_gi', ['tỳ bà diệp', 'nhót tây', 'eriobotrya japonica', 'loquat', 'sơn trà nhật bản', 'axit ursolic', 'amygdalin', 'hạt tỳ bà', 'bà liên', 'phì phà'], 35))
+
+# --- quat-tac-la-gi ---
+SRC['n45_quat_tac_la_gi'] = [
+    ('Molecules (2023) – Phytochemicals, Bioactive Properties and Commercial Potential of Calamondin (Citrofortunella microcarpa) Fruits: A Review (thành phần quả quất/tắc)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10146261/'),
+    ('Cochrane – Honey for acute cough in children (mật ong với ho cấp ở trẻ trên 1 tuổi)', 'https://www.cochrane.org/evidence/CD007094/honey-acute-cough-children'),
+    ('Cochrane – Vitamin C for preventing and treating the common cold (vitamin C và cảm lạnh)', 'https://www.cochrane.org/CD000980/vitamin-c-preventing-and-treating-common-cold'),
+    ('CDC – Botulism Prevention (không cho trẻ dưới 12 tháng ăn mật ong)', 'https://www.cdc.gov/botulism/prevention/index.html'),
+    ('WHO (2015) – Guideline: sugars intake for adults and children (khuyến nghị đường tự do)', 'https://www.who.int/publications/i/item/9789241549028'),
+    ('NIDDK/NIH – Eating, Diet, & Nutrition for GER & GERD (chế độ ăn khi trào ngược)', 'https://niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition'),
+]
+# kwcount: bai nay = 97 | bai khac cao nhat = 25 (12-nguyen-tac-ve-sinh-giac-ngu) -> nguong 61
+NEW_RULES45.append(('n45_quat_tac_la_gi', ['quất', 'tắc', 'calamansi', 'calamondin', 'citrus microcarpa', 'nước tắc mật ong', 'botulinum', 'men răng', 'chị trang', 'bé na'], 61))
+
+# --- che-vang-la-gi ---
+SRC['n45_che_vang_la_gi'] = [
+    ('Molecules (2021) – Gelsemium elegans Benth: Chemical Components, Pharmacological Effects, and Toxicity Mechanisms (thành phần alkaloid và cơ chế gây độc của lá ngón)', 'https://www.mdpi.com/1420-3049/26/23/7145'),
+    ('PubMed Central (2025) – Caution on the severe damage of Gelsemium elegans poisoning: a case report on family poisoning and systematic review (ngộ độc lá ngón cả gia đình và tổng quan hệ thống)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12375676/'),
+    ('Frontiers in Neurology (2017) – Gelsemium elegans Poisoning: A Case with 8 Months of Follow-up and Review of the Literature (ca ngộ độc lá ngón theo dõi 8 tháng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5434100/'),
+    ('Tạp chí Khoa học và Công nghệ Việt Nam – Bioactivities and chemical constituents of a Vietnamese medicinal plant Vang se Jasminum subtriplinerve Blume (thành phần hóa học và hoạt tính sinh học của chè vằng)', 'https://vjol.vista.gov.vn/JSTD/article/view/9901'),
+    ('PubMed Central – Efficacy of Jasminum subtriplinerve Extract against 7,12-Dimethylbenz[α]anthracene-Induced Cancer in Mice (thí nghiệm dịch chiết chè vằng trên chuột)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11637824/'),
+    ('VOH – Phụ nữ uống chè vằng sau sinh có tác dụng gì và liệu có tốt như lời đồn?', 'https://voh.com.vn/me-va-be/uong-che-vang-sau-sinh-409644.html'),
+]
+# kwcount: bai nay = 97 | bai khac cao nhat = 16 (ong-noi-va-vuon-thuoc-nam) -> nguong 57
+NEW_RULES45.append(('n45_che_vang_la_gi', ['chè vằng', 'jasminum subtriplinerve', 'vằng sẻ', 'lá ngón', 'gelsemium elegans', 'gelsemine', 'cao chè vằng', 'ở cữ', 'chị lệ', 'hải lăng'], 57))
+
+# --- ha-thu-o-do-la-gi ---
+SRC['n45_ha_thu_o_do_la_gi'] = [
+    ('NIH LiverTox – He Shou Wu (Polygonum multiflorum) (mục hà thủ ô trong cơ sở dữ liệu tổn thương gan do thuốc và thảo dược)', 'https://www.ncbi.nlm.nih.gov/books/NBK548795/'),
+    ('PubMed Central (2015) – Liver Damage Associated with Polygonum multiflorum Thunb.: A Systematic Review of Case Reports and Case Series (tổng quan hệ thống các ca tổn thương gan do hà thủ ô)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4306360/'),
+    ('Frontiers in Pharmacology (2019) – Polygonum multiflorum-Induced Liver Injury: Clinical Characteristics, Risk Factors, Material Basis, Action Mechanism and Current Challenges (đặc điểm lâm sàng, yếu tố nguy cơ tổn thương gan)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6923272/'),
+    ('PubMed Central – Beware of the Potential Risks for Polygoni Multiflori Caulis-Induced Liver Injury (nguy cơ tổn thương gan của dạ giao đằng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9010879/'),
+    ('PubMed Central – Polygonum multiflorum Thunb.: A Review on Chemical Analysis, Processing Mechanism, Quality Evaluation, and Hepatotoxicity (thành phần, chế biến và độc tính gan)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5912012/'),
+    ('PubMed Central – Mechanistic Studies on the Use of Polygonum multiflorum for the Treatment of Hair Graying (nghiên cứu cơ chế về tóc bạc, tiền lâm sàng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4657090/'),
+]
+# kwcount: bai nay = 78 | bai khac cao nhat = 29 (da-giao-dang-la-gi) -> nguong 54
+NEW_RULES45.append(('n45_ha_thu_o_do_la_gi', ['hà thủ ô', 'tóc bạc sớm', 'anh bảo', 'hà thủ ô trắng', 'fo-ti', 'rụng tóc', 'he shou wu', 'tóc bạc', 'polygonum multiflorum'], 54))
+
+# --- co-nho-noi-la-gi ---
+SRC['n45_co_nho_noi_la_gi'] = [
+    ('Biomolecules (2021) – Eclipta prostrata (L.) L. (Asteraceae): Ethnomedicinal Uses, Chemical Constituents, and Biological Activities (tổng quan thành phần và hoạt tính cỏ nhọ nồi)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8615741/'),
+    ('Archives of Dermatological Research (2008) – Hair growth promoting activity of Eclipta alba in male albino rats (thí nghiệm mọc tóc trên chuột cống)', 'https://pubmed.ncbi.nlm.nih.gov/18478241/'),
+    ('PubMed Central (2014) – Comparative Hair Restorer Efficacy of Medicinal Herb on Nude (Foxn1nu) Mice (so sánh dược liệu mọc tóc trên chuột trụi lông)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4247959/'),
+    ('PubMed – Eclipta prostrata promotes the induction of anagen, sustains the anagen phase through regulation of FGF-7 and FGF-5 (tác động lên chu kỳ nang tóc trên động vật)', 'https://pubmed.ncbi.nlm.nih.gov/30757935/'),
+    ('Procoagulant substances and mechanisms of hemostatic herb Eclipta alba (chất thúc đẩy đông máu trong cỏ mực, nghiên cứu phòng thí nghiệm)', 'https://ouci.dntb.gov.ua/works/42obvnWl'),
+]
+# kwcount: bai nay = 66 | bai khac cao nhat = 42 (sai-dat-la-gi) -> nguong 54
+NEW_RULES45.append(('n45_co_nho_noi_la_gi', ['cỏ nhọ nồi', 'cỏ mực', 'hạn liên thảo', 'eclipta prostrata', 'eclipta alba', 'wedelolactone', 'nhị chí hoàn', 'bhringraj', 'chị hân', 'sài đất'], 54))
+
+# --- thien-mon-dong-la-gi ---
+SRC['n45_thien_mon_dong_la_gi'] = [
+    ('Frontiers in Pharmacology (2022) – Asparagus cochinchinensis: A review of its botany, traditional uses, phytochemistry, pharmacology, and applications (Tổng quan thực vật, công dụng truyền thống, hoạt chất và dược lý của thiên môn đông)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC9748433/'),
+    ('Memorial Sloan Kettering Cancer Center – Chinese Asparagus (Thông tin thảo dược về thiên môn đông, bằng chứng chủ yếu tiền lâm sàng)', 'https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chinese-asparagus'),
+    ('PubMed Central – A Novel Cytotoxic Steroidal Saponin from the Roots of Asparagus cochinchinensis (Saponin steroid mới gây độc tế bào ung thư trong ống nghiệm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8538803/'),
+    ('BMC Complementary and Alternative Medicine (2017) – Aqueous root extract of Asparagus cochinchinensis (Lour.) Merr. has antioxidant activity in D-galactose-induced aging mice (Chiết xuất rễ thiên môn chống oxy hóa trên chuột lão hóa thực nghiệm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5613520/'),
+]
+# kwcount: bai nay = 92 | bai khac cao nhat = 10 (mach-mon-la-gi) -> nguong 51
+NEW_RULES45.append(('n45_thien_mon_dong_la_gi', ['thiên môn đông', 'thiên môn', 'asparagus cochinchinensis', 'asparagi radix', 'nhị đông cao', 'tam tài thang', 'chú toàn', 'shatavari', 'ho khan'], 51))
+
+# --- hong-tra-la-gi ---
+SRC['n45_hong_tra_la_gi'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (Hàm lượng caffeine: cà phê pha khoảng 96 mg, trà đen khoảng 47 mg, trà xanh khoảng 28 mg mỗi 237 ml)', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Caffeine trong trà pha khoảng 14–61 mg/phần; trà thảo mộc không phát hiện caffeine), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Tanaka T, Matsuo Y (2020) – Production Mechanisms of Black Tea Polyphenols (Cơ chế hình thành theaflavin, thearubigin trong hồng trà), Chemical and Pharmaceutical Bulletin', 'https://pubmed.ncbi.nlm.nih.gov/33268645/'),
+    ('Hurrell RF và cộng sự (1999) – Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages (Đồ uống chứa polyphenol ức chế hấp thu sắt không heme), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/10999016/'),
+    ('Ahmad Fuzi SF và cộng sự (2017) – A 1 h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption (Uống trà cách bữa 1 giờ giảm ức chế hấp thu sắt), British Journal of Nutrition', 'https://pubmed.ncbi.nlm.nih.gov/29046302/'),
+    ('ACOG (2010) – Committee Opinion No. 462: Moderate caffeine consumption during pregnancy (Tiêu thụ caffeine vừa phải khi mang thai: dưới 200 mg/ngày)', 'https://pubmed.ncbi.nlm.nih.gov/20664420/'),
+]
+# kwcount: bai nay = 68 | bai khac cao nhat = 14 (bach-tra-la-gi) -> nguong 41
+NEW_RULES45.append(('n45_hong_tra_la_gi', ['hồng trà', 'trà đen', 'black tea', 'theaflavin', 'thearubigin', 'sắt không heme', 'chị thư', 'assam', 'hắc trà', 'ctc'], 41))
+
+# --- tra-o-long-co-gay-mat-ngu-khong ---
+SRC['n45_tra_o_long_co_gay_mat_ngu_khong'] = [
+    ('Drake C và cộng sự (2013) – Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed (Caffeine 400 mg uống 6 giờ trước khi ngủ vẫn giảm thời gian ngủ), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Grzegorzewski J và cộng sự (2022) – Pharmacokinetics of Caffeine: A Systematic Analysis of Reported Data for Application in Metabolic Phenotyping and Liver Function Testing (Dược động học, thời gian bán thải caffeine), Frontiers in Pharmacology', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8914174/'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Caffeine trong trà pha khoảng 14–61 mg/phần), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Giesbrecht T và cộng sự (2010) – L-theanine and caffeine improve task switching but not intersensory attention or subjective alertness (L-theanine kết hợp caffeine vẫn kích thích sự tập trung), Nutritional Neuroscience', 'https://pubmed.ncbi.nlm.nih.gov/20079786/'),
+    ('Qaseem A và cộng sự (2016) – Management of Chronic Insomnia Disorder in Adults: A Clinical Practice Guideline From the American College of Physicians (CBT-I là lựa chọn đầu tay)', 'https://pubmed.ncbi.nlm.nih.gov/27136449/'),
+    ('StatPearls – Chronic Insomnia (Tiêu chuẩn mất ngủ mạn tính: ít nhất 3 đêm/tuần, kéo dài từ 3 tháng)', 'https://www.statpearls.com/articlelibrary/viewarticle/19531'),
+]
+# kwcount: bai nay = 52 | bai khac cao nhat = 26 (lieu-phap-nhan-thuc-hanh-vi-cho-mat-ngu) -> nguong 39
+NEW_RULES45.append(('n45_tra_o_long_co_gay_mat_ngu_khong', ['ô long', 'oolong', 'thiết quan âm', 'cầu đất', 'anh khôi', 'thời gian bán thải', 'drake', 'gongfu', 'adenosine', 'cbt-i'], 39))
+
+# --- tra-uop-sen-tay-ho-la-gi ---
+SRC['n45_tra_uop_sen_tay_ho_la_gi'] = [
+    ('Znews – Vì sao ướp 1 kg trà cần đến 1.300 bông sen (số bông sen cho 1 kg trà sen)', 'https://znews.vn/vi-sao-uop-1-kg-tra-can-den-1300-bong-sen-post1695667.html'),
+    ('Báo Nhân Dân – Tôn vinh nghề ướp trà sen Tây Hồ là Di sản văn hóa phi vật thể quốc gia', 'https://nhandan.vn/post-824097.html'),
+    ('VnExpress – Kỳ công nghề làm trà sen Hồ Tây (gạo sen, cách ướp)', 'https://vnexpress.net/ky-cong-nghe-lam-tra-sen-ho-tay-2283013.html'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (lượng caffeine trà xanh, trà đen, cà phê)', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (mức 400 mg/ngày)', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake C. và cộng sự (2013) – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed, J Clin Sleep Med (caffeine và giấc ngủ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+]
+# kwcount: bai nay = 39 | bai khac cao nhat = 6 (tra-va-nghi-thuc-thu-gian-cua-nguoi-nhat) -> nguong 23
+NEW_RULES45.append(('n45_tra_uop_sen_tay_ho_la_gi', ['trà sen tây hồ', 'trà ướp sen', 'gạo sen', 'sen bách diệp', 'ướp gạo', 'quảng an', 'hương liệu sen', 'chè thái nguyên', 'ông khiêm'], 23))
+
+# --- tra-chanh-vang-say-la-gi ---
+SRC['n45_tra_chanh_vang_say_la_gi'] = [
+    ('USDA (qua bảng dữ liệu SR 09150) – Lemons, raw, without peel (vitamin C chanh vàng tươi)', 'https://www.nutritionvalue.org/Lemons%2C_without_peel%2C_raw_nutritional_value.html'),
+    ('NIH Office of Dietary Supplements – Vitamin C: Fact Sheet for Health Professionals (nhu cầu khuyến nghị, ảnh hưởng của nhiệt)', 'https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/'),
+    ('American Dental Association – Dental Erosion (mòn răng do axit)', 'https://www.ada.org/resources/ada-library/oral-health-topics/dental-erosion'),
+    ('NIDDK – Eating, Diet, & Nutrition for GER & GERD (thực phẩm có thể làm trào ngược nặng hơn)', 'https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition'),
+    ("FDA – Grapefruit Juice and Some Drugs Don't Mix (bưởi chùm, cam Seville, pomelo, tangelo)", 'https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (đường tự do < 10%, lý tưởng < 5%)', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 46 (quat-tac-la-gi) -> nguong 56
+NEW_RULES45.append(('n45_tra_chanh_vang_say_la_gi', ['chanh vàng', 'citrus limon', 'chanh sấy', 'axit citric', 'mòn men răng', 'sấy lạnh', 'bưởi chùm', 'mật ong', 'chị ngọc'], 56))
+
+# --- nhuy-hoa-nghe-tay-la-gi ---
+SRC['n45_nhuy_hoa_nghe_tay_la_gi'] = [
+    ('ISO (2014) – How to recognize quality saffron? (giới thiệu tiêu chuẩn ISO 3632)', 'https://www.iso.org/news/2014/02/Ref1819.html'),
+    ('Bostan H.B., Mehri S., Hosseinzadeh H. (2017) – Toxicology effects of saffron and its constituents: a review, Iran J Basic Med Sci (liều an toàn, độc tính, thai kỳ)', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5339650'),
+    ('Agha-Hosseini M. và cộng sự (2008) – Crocus sativus L. (saffron) in the treatment of premenstrual syndrome: a double-blind, randomised, placebo-controlled trial, BJOG (PMS)', 'https://pubmed.ncbi.nlm.nih.gov/18271889/'),
+    ('Effect of saffron on premenstrual syndrome and dysmenorrhea: a systematic review and meta-analysis – PubMed (phân tích gộp PMS)', 'https://pubmed.ncbi.nlm.nih.gov/41151539/'),
+    ('Hausenblas H.A. và cộng sự (2013) – Saffron (Crocus sativus L.) and major depressive disorder: a meta-analysis of randomized clinical trials, J Integr Med', 'https://pubmed.ncbi.nlm.nih.gov/24299602/'),
+    ('The neuropsychotropic effects of Crocus sativus L. (saffron): an overview of systematic reviews and meta-analyses – PMC (tổng quan các tổng quan)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9516399/'),
+]
+# kwcount: bai nay = 89 | bai khac cao nhat = 18 (hong-hoa-la-gi) -> nguong 54
+NEW_RULES45.append(('n45_nhuy_hoa_nghe_tay_la_gi', ['nhụy hoa nghệ tây', 'saffron', 'crocus sativus', 'crocin', 'safranal', 'picrocrocin', 'iso 3632', 'hoa rum', 'chị mai anh'], 54))
+
+RULES[:0] = NEW_RULES45

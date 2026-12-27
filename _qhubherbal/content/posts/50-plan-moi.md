@@ -5973,3 +5973,171 @@ products: xau-ho-tim-tam-sen
 Trà ướp sen Tây Hồ là gì? Thú chơi trà và chuyện uống buổi tối.
 
 [[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: vo-buoi-hoa-buoi-la-gi
+title: Vỏ bưởi, hoa bưởi là gì? Hương thơm tinh dầu và cách dùng
+desc: Vỏ bưởi, hoa bưởi là gì: tinh dầu limonene, naringin, cách dùng trong bếp và hương thơm, tương tác thuốc của bưởi, ai nên thận trọng.
+cat: thao-moc
+date: 2026-12-28
+products: duong-tam-an
++++
+Vỏ bưởi, hoa bưởi là gì? Hương thơm tinh dầu và cách dùng.
+
+[[buy:duong-tam-an]]
+
++++
+slug: qua-dau-tam-la-gi
+title: Quả dâu tằm là gì? Tang thầm, sắt và màu tím của mùa hè
+desc: Quả dâu tằm (tang thầm) là gì: anthocyanin, vitamin C, sự thật về hàm lượng sắt, cách ngâm siro ít đường, tang thầm theo quan niệm phương Đông và lưu ý.
+cat: thao-moc
+date: 2026-12-28
+products: ngay-dau-ve
++++
+Quả dâu tằm là gì? Tang thầm, sắt và màu tím của mùa hè.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tra-pho-nhi-la-gi
+title: Trà Phổ Nhĩ là gì? Trà lên men lâu năm và những điều cần biết
+desc: Trà Phổ Nhĩ là gì: phổ nhĩ sống và chín, quá trình lên men sau, lượng caffeine, nguy cơ nấm mốc, fluoride ở trà già và cách uống hợp lý.
+cat: thao-moc
+date: 2026-12-28
+products: xau-ho-tim-tam-sen
++++
+Trà Phổ Nhĩ là gì? Trà lên men lâu năm và những điều cần biết.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: tra-rooibos-la-gi
+title: Trà rooibos là gì? Hồng trà Nam Phi không caffeine
+desc: Trà rooibos là gì: cây Aspalathus linearis Nam Phi, không caffeine, ít tanin, aspalathin, bằng chứng nghiên cứu, cách pha và ai nên thận trọng.
+cat: thao-moc
+date: 2026-12-28
+products: xau-ho-tim-tam-sen
++++
+Trà rooibos là gì? Hồng trà Nam Phi không caffeine.
+
+[[buy:xau-ho-tim-tam-sen]]
+
++++
+slug: nhua-dao-la-gi
+title: Nhựa đào là gì? Đào giao trong chè dưỡng nhan và lưu ý
+desc: Nhựa đào (đào giao) là gì: bản chất polysaccharide, giá trị dinh dưỡng thật, cách ngâm nấu chè dưỡng nhan, phân biệt hàng giả và ai nên hạn chế.
+cat: thao-moc
+date: 2026-12-28
+products: ngay-dau-ve
++++
+Nhựa đào là gì? Đào giao trong chè dưỡng nhan và lưu ý.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: tuyet-yen-la-gi
+title: Tuyết yến là gì? Món chè dưỡng nhan và sự thật dinh dưỡng
+desc: Tuyết yến là gì: nhựa cây karaya, không phải yến sào, thành phần chất xơ, cách ngâm nấu chè dưỡng nhan, quảng cáo phóng đại và lưu ý an toàn.
+cat: thao-moc
+date: 2026-12-28
+products: ngay-dau-ve
++++
+Tuyết yến là gì? Món chè dưỡng nhan và sự thật dinh dưỡng.
+
+[[buy:ngay-dau-ve]]
+
++++
+slug: che-day-la-gi
+title: Chè dây là gì? Lá chè của vùng núi và chuyện dạ dày
+desc: Chè dây (Ampelopsis cantoniensis) là gì: flavonoid, nghiên cứu về dạ dày, cách dùng trong dân gian, khi nào đau dạ dày phải đi khám và lưu ý.
+cat: thao-moc
+date: 2026-12-28
+products: la-oi-mix-la-sen
++++
+Chè dây là gì? Lá chè của vùng núi và chuyện dạ dày.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: la-khoi-la-gi
+title: Lá khôi là gì? Khôi tía trong kinh nghiệm dân gian về dạ dày
+desc: Lá khôi (khôi tía, Ardisia) là gì: đặc điểm, kinh nghiệm dân gian về dạ dày, bằng chứng còn hạn chế, nhầm lẫn khi mua, dấu hiệu cần nội soi.
+cat: thao-moc
+date: 2026-12-28
+products: la-oi-mix-la-sen
++++
+Lá khôi là gì? Khôi tía trong kinh nghiệm dân gian về dạ dày.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tra-sam-dua-la-gi
+title: Trà sâm dứa là gì? Thức uống quen của người Sài Gòn
+desc: Trà sâm dứa là gì: trà ướp hương lá dứa, caffeine trong trà nền, hương liệu, trà đá quán ăn Sài Gòn, cách pha tại nhà và lưu ý khi uống buổi tối.
+cat: thao-moc
+date: 2026-12-28
+products: duong-tam-an
++++
+Trà sâm dứa là gì? Thức uống quen của người Sài Gòn.
+
+[[buy:duong-tam-an]]
+
++++
+slug: tra-thao-moc-dong-chai-co-tot-khong
+title: Trà thảo mộc đóng chai có tốt không? Đọc nhãn đường đúng cách
+desc: Trà thảo mộc đóng chai có tốt không: lượng đường mỗi chai so với khuyến nghị WHO, cách đọc nhãn dinh dưỡng, chất tạo ngọt và lựa chọn ít đường.
+cat: thao-moc
+date: 2026-12-28
+products: duong-tam-an
++++
+Trà thảo mộc đóng chai có tốt không? Đọc nhãn đường đúng cách.
+
+[[buy:duong-tam-an]]
+
++++
+slug: kombucha-la-gi
+title: Kombucha là gì? Trà lên men: lợi ích thật và rủi ro khi tự làm
+desc: Kombucha là gì: trà lên men bằng SCOBY, bằng chứng lợi ích còn hạn chế, cồn, axit, nguy cơ nhiễm bẩn khi tự làm tại nhà và ai không nên uống.
+cat: thao-moc
+date: 2026-12-28
+products: ca-gai-diep-ha-chau
++++
+Kombucha là gì? Trà lên men: lợi ích thật và rủi ro khi tự làm.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: cay-song-doi-la-gi
+title: Cây sống đời là gì? Lá thuốc bỏng trong vườn nhà và lưu ý
+desc: Cây sống đời (lá bỏng, Kalanchoe pinnata) là gì: bufadienolide, kinh nghiệm dân gian đắp vết bỏng, độc tính khi ăn nhiều, sơ cứu bỏng đúng cách.
+cat: thao-moc
+date: 2026-12-28
+products: ca-gai-diep-ha-chau
++++
+Cây sống đời là gì? Lá thuốc bỏng trong vườn nhà và lưu ý.
+
+[[buy:ca-gai-diep-ha-chau]]
+
++++
+slug: bac-ha-la-gi
+title: Bạc hà là gì? Menthol, tiêu hóa và ai nên tránh
+desc: Bạc hà là gì: menthol, tinh dầu bạc hà và hội chứng ruột kích thích, vì sao người trào ngược nên tránh, trẻ nhỏ, cách dùng lá bạc hà an toàn.
+cat: thao-moc
+date: 2026-12-28
+products: la-oi-mix-la-sen
++++
+Bạc hà là gì? Menthol, tiêu hóa và ai nên tránh.
+
+[[buy:la-oi-mix-la-sen]]
+
++++
+slug: tang-bach-bi-la-gi
+title: Tang bạch bì là gì? Vỏ rễ dâu trong kinh nghiệm dân gian
+desc: Tang bạch bì (vỏ rễ dâu tằm) là gì: cách sơ chế, công năng theo quan niệm phương Đông, nghiên cứu hiện có, phân biệt các bộ phận cây dâu và lưu ý.
+cat: thao-moc
+date: 2026-12-28
+products: duong-tam-an
++++
+Tang bạch bì là gì? Vỏ rễ dâu trong kinh nghiệm dân gian.
+
+[[buy:duong-tam-an]]

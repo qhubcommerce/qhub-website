@@ -8989,3 +8989,174 @@ SRC['n45_nhuy_hoa_nghe_tay_la_gi'] = [
 NEW_RULES45.append(('n45_nhuy_hoa_nghe_tay_la_gi', ['nhụy hoa nghệ tây', 'saffron', 'crocus sativus', 'crocin', 'safranal', 'picrocrocin', 'iso 3632', 'hoa rum', 'chị mai anh'], 54))
 
 RULES[:0] = NEW_RULES45
+
+
+# Đêm 46 (28/12/2026): cụm đặc thù đặt lên đầu RULES (URL lấy từ kết quả WebSearch)
+NEW_RULES46 = []
+
+# --- vo-buoi-hoa-buoi-la-gi ---
+SRC['n46_vo_buoi_hoa_buoi_la_gi'] = [
+    ('FDA – Grapefruit Juice and Some Drugs Don\'t Mix (tương tác thuốc của bưởi chùm, lưu ý cả pomelo, cam Seville, tangelo), U.S. Food and Drug Administration', 'https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix'),
+    ('Bailey DG, Dresser G, Arnold JMO (2013) – Grapefruit–medication interactions: forbidden fruit or avoidable consequences? (hơn 85 thuốc có thể tương tác), Canadian Medical Association Journal', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3589309'),
+    ('Chemical analysis of essential oil extracted from pomelo sourced from Bangladesh (thành phần tinh dầu vỏ bưởi, limonene chủ đạo), Heliyon (2022)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9720520/'),
+    ('Lehrner J và cộng sự (2000) – Ambient odor of orange in a dental office reduces anxiety and improves mood in female patients (mùi tinh dầu cam và cảm xúc), Physiology & Behavior', 'https://pubmed.ncbi.nlm.nih.gov/11134689/'),
+    ('Matura M và cộng sự (2005) – Selected oxidized fragrance terpenes are common contact allergens (limonene bị oxy hóa gây dị ứng tiếp xúc), Contact Dermatitis', 'https://pubmed.ncbi.nlm.nih.gov/15932583/'),
+    ('The Royal Children\'s Hospital Melbourne – Essential oil poisoning (ngộ độc tinh dầu ở trẻ em), Clinical Practice Guidelines', 'https://www.rch.org.au/clinicalguide/guideline_index/essential_oil_poisoning/'),
+]
+# kwcount: bai nay = 91 | bai khac cao nhat = 7 (tra-chanh-vang-say-la-gi) -> nguong 49
+NEW_RULES46.append(('n46_vo_buoi_hoa_buoi_la_gi', ['vỏ bưởi', 'hoa bưởi', 'tinh dầu bưởi', 'bưởi chùm', 'pomelo', 'furanocoumarin', 'naringin', 'chị huệ', 'bưởi diễn', 'nước gội'], 49))
+
+# --- tra-sam-dua-la-gi ---
+SRC['n46_tra_sam_dua_la_gi'] = [
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (lượng caffeine trà xanh, trà đen, cà phê), Mayo Clinic', 'https://mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Spilling the Beans: How Much Caffeine is Too Much? (mức 400 mg/ngày ở người lớn khỏe mạnh), U.S. Food and Drug Administration', 'https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much'),
+    ('Drake C và cộng sự (2013) – Caffeine effects on sleep taken 0, 3, or 6 hours before going to bed (caffeine và giấc ngủ), Journal of Clinical Sleep Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807'),
+    ('Fragrance in Pandanus amaryllifolius Roxb. Despite the Presence of a Betaine Aldehyde Dehydrogenase 2 (2-acetyl-1-pyrroline – chất thơm chính của lá dứa), PMC (2021)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8269274/'),
+    ('Bộ Y tế – Thông tư 05/2011/TT-BYT ban hành QCVN 10:2011/BYT về nước đá dùng liền (quy chuẩn nước đá dùng để ăn uống), Hệ thống pháp luật', 'https://hethongphapluat.com/thong-tu-05-2011-tt-byt-ve-quy-chuan-ky-thuat-quoc-gia-doi-voi-nuoc-da-dung-lien-do-bo-y-te-ban-hanh.html'),
+    ('Báo Sài Gòn Giải Phóng – TPHCM phát hiện mẫu nước đóng chai, nước đá không đạt chất lượng (kiểm tra nước đá tại TP.HCM), SGGP', 'https://www.sggp.org.vn/tphcm-phat-hien-mau-nuoc-dong-chai-nuoc-da-khong-dat-chat-luong-post777103.html'),
+]
+# kwcount: bai nay = 97 | bai khac cao nhat = 13 (pha-binh-tra-la-oi-cho-ca-nha) -> nguong 55
+NEW_RULES46.append(('n46_tra_sam_dua_la_gi', ['trà sâm dứa', 'sâm dứa', 'trà đá', 'nước đá', 'đá viên', 'bình trà', 'anh lực', 'hữu lực', 'quán cơm', '2-ap'], 55))
+
+# --- tra-thao-moc-dong-chai-co-tot-khong ---
+SRC['n46_tra_thao_moc_dong_chai_co_tot_khong'] = [
+    ('WHO (2015) – Guideline: sugars intake for adults and children (khuyến nghị đường tự do <10%, lý tưởng <5% năng lượng), Tổ chức Y tế Thế giới', 'https://www.who.int/publications/i/item/9789241549028'),
+    ('WHO (2023) – Use of non-sugar sweeteners: WHO guideline (khuyến nghị không dùng chất tạo ngọt không đường để kiểm soát cân nặng), Tổ chức Y tế Thế giới', 'https://www.who.int/publications/i/item/9789240073616'),
+    ('CDC – Get the Facts: Sugar-Sweetened Beverages and Consumption (đồ uống có đường và sức khỏe), Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ', 'https://www.cdc.gov/nutrition/php/data-research/sugar-sweetened-beverages.html'),
+    ('Bộ Y tế (2023) – Thông tư 29/2023/TT-BYT hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm, VCCI', 'https://vcci.com.vn/legal-document/thong-tu-292023tt-byt-huong-dan-noi-dung-cach-ghi-thanh-phan-dinh-duong-gia-tri-dinh-duong-tren-nhan-thuc-pham'),
+    ('Mayo Clinic – Caffeine content for coffee, tea, soda and more (lượng caffeine trong trà, đồ uống pha sẵn), Mayo Clinic', 'https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/in-depth/caffeine/art-20049372'),
+    ('FDA – Questions and Answers on the Occurrence of Benzene in Soft Drinks and Other Beverages (benzen trong đồ uống có benzoat và vitamin C), Cơ quan Quản lý Thực phẩm và Dược phẩm Hoa Kỳ', 'https://www.fda.gov/food/process-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages'),
+]
+# kwcount: bai nay = 70 | bai khac cao nhat = 47 (duong-tu-do-la-gi) -> nguong 58
+NEW_RULES46.append(('n46_tra_thao_moc_dong_chai_co_tot_khong', ['đóng chai', 'mỗi chai', 'gam đường', 'đường tự do', 'chất tạo ngọt', 'trên nhãn', '100 ml', 'anh tín', 'chị lụa', 'siro'], 58))
+
+# --- tang-bach-bi-la-gi ---
+SRC['n46_tang_bach_bi_la_gi'] = [
+    ('Tổng quan – Phytochemistry, pharmacology, and clinical trials of Morus alba (hóa học, dược lý và thử nghiệm lâm sàng của cây dâu tằm), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/26850343/'),
+    ('Nghiên cứu – Anti-inflammatory effects of mulberry (Morus alba L.) root bark and its active compounds (tác động kháng viêm của vỏ rễ dâu trong mô hình thí nghiệm), AGRIS – FAO', 'https://agris.fao.org/search/zh/records/65de7b5db766d82b18fdaf86'),
+    ('Tổng quan (2021) – The Pro-Health Benefits of Morusin Administration: An Update Review (morusin, dữ liệu chủ yếu tiền lâm sàng), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/34578920/'),
+    ('Tổng quan (2025) – Morusin as a drug candidate: opportunities, limitations, and the path toward clinical translation (giới hạn sinh khả dụng, chưa có thử nghiệm lâm sàng), Frontiers in Pharmacology', 'https://www.frontiersin.org/articles/10.3389/fphar.2025.1704535/full'),
+    ('Vinmec – Tang bạch bì có tác dụng gì? (tính vị, công năng theo quan niệm phương Đông), Hệ thống Y tế Vinmec', 'https://www.vinmec.com/vie/bai-viet/tang-bach-bi-co-tac-dung-gi-vi'),
+]
+# kwcount: bai nay = 73 | bai khac cao nhat = 3 (la-dau-tam-la-gi) -> nguong 38
+NEW_RULES46.append(('n46_tang_bach_bi_la_gi', ['tang bạch bì', 'vỏ rễ', 'rễ dâu', 'morusin', 'kuwanon', 'tả bạch tán', 'bà khuê', 'bảo trân', 'phế nhiệt', 'prenyl'], 38))
+
+# --- qua-dau-tam-la-gi ---
+SRC['n46_qua_dau_tam_la_gi'] = [
+    ('The Mulberry (Morus alba L.) Fruit – A Review of Characteristic Components and Health Benefits (2017, tổng quan thành phần quả dâu tằm, anthocyanin cyanidin-3-glucoside), Journal of Agricultural and Food Chemistry – PubMed', 'https://pubmed.ncbi.nlm.nih.gov/29129054/'),
+    ('NIH Office of Dietary Supplements – Iron: Fact Sheet for Health Professionals (nhu cầu sắt, sắt heme và không heme, sinh khả dụng, vitamin C), NIH ODS', 'https://ods.od.nih.gov/Factsheets/Iron-Healthprofessional/'),
+    ('Mulberries, raw – dữ liệu dinh dưỡng theo USDA (sắt 1,85 mg, vitamin C 36,4 mg/100 g quả tươi), NutritionValue.org', 'https://www.nutritionvalue.org/Mulberries%2C_raw_nutritional_value.html'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (khuyến nghị đường tự do dưới 10%, tốt hơn dưới 5% năng lượng), World Health Organization', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+    ('Poison Control – Is White Mulberry Poisonous? (quả chín và nhựa mủ ở bộ phận còn xanh của dâu tằm trắng), National Capital Poison Center', 'https://poison.org/articles/is-white-mulberry-poisonous'),
+    ('Tổng quan về quả dâu tằm (Mori Fructus): cách dùng truyền thống và nghiên cứu dược lý (2024), Frontiers in Pharmacology', 'https://www.frontiersin.org/articles/10.3389/fphar.2024.1364948/full'),
+]
+# kwcount: bai nay = 65 | bai khac cao nhat = 16 (ky-tu-den-la-gi) -> nguong 40
+NEW_RULES46.append(('n46_qua_dau_tam_la_gi', ['quả dâu', 'tang thầm', 'siro dâu', 'rượu dâu', 'sắt không heme', 'sao mai', 'anthocyanin', 'cyanidin', 'mộc châu', 'sắt heme'], 40))
+
+# --- nhua-dao-la-gi ---
+SRC['n46_nhua_dao_la_gi'] = [
+    ('A review on peach gum polysaccharide: Hydrolysis, structure, properties and applications (tổng quan cấu trúc, tính chất và ứng dụng polysaccharide nhựa đào)', 'https://ouci.dntb.gov.ua/works/42YxJjW7'),
+    ('Rheological Properties and Emulsion Stability of Peach Gum Polysaccharides with Different Molecular Weights (tính chất lưu biến, ứng dụng công nghệ thực phẩm của nhựa đào), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12523432/'),
+    ('Live Science – Does vegan collagen actually work? (thực vật không tạo collagen; "collagen thuần chay" là gì)', 'https://livescience.com/does-vegan-collagen-actually-work'),
+    ('Peach gum (nhựa đào: nguồn gốc, cách dùng trong ẩm thực và thảo mộc truyền thống Trung Hoa), Wikipedia', 'https://en.wikipedia.org/wiki/Peach_gum'),
+    ('Traditional Use, Phytochemistry, Pharmacology, Toxicology and Clinical Applications of Persicae Semen: A Review (tổng quan đào nhân, độc tính amygdalin – để phân biệt với nhựa đào), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/39073515/'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (khuyến nghị đường tự do), World Health Organization', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 71 | bai khac cao nhat = 25 (che-duong-nhan-la-gi) -> nguong 48
+NEW_RULES46.append(('n46_nhua_dao_la_gi', ['nhựa đào', 'đào giao', 'thục quyên', 'chị quyên', 'collagen thực vật', 'polysaccharide nhựa đào', 'dai giòn', 'peach gum'], 48))
+
+# --- tuyet-yen-la-gi ---
+SRC['n46_tuyet_yen_la_gi'] = [
+    ('FDA – 21 CFR 201.319: Water-soluble gums, hydrophilic gums, and hydrophilic mucilloids (cảnh báo bắt buộc về nguy cơ trương nở gây tắc họng, thực quản, nghẹn – có karaya gum), Cornell LII', 'https://www.law.cornell.edu/cfr/text/21/201.319'),
+    ('JECFA (FAO/WHO) – Karaya gum: đánh giá phụ gia thực phẩm, WHO JECFA database', 'https://apps.who.int/food-additives-contaminants-jecfa-database/Home/Chemical/1'),
+    ('Sterculia urens (cây nguồn gôm karaya), Wikipedia', 'https://en.wikipedia.org/wiki/Sterculia_urens'),
+    ('Gum karaya (thành phần, tính trương nở, công dụng làm phụ gia, nhuận tràng tạo khối, keo dán răng giả), Wikipedia', 'https://en.wikipedia.org/wiki/Gum_karaya'),
+    ('WHO (2015) – WHO calls on countries to reduce sugars intake among adults and children (khuyến nghị đường tự do), World Health Organization', 'https://who.int/news/item/04-03-2015-who-calls-on-countries-to-reduce-sugars-intake-among-adults-and-children'),
+]
+# kwcount: bai nay = 73 | bai khac cao nhat = 22 (top-8-vi-thao-moc-trong-che-duong-nhan) -> nguong 47
+NEW_RULES46.append(('n46_tuyet_yen_la_gi', ['tuyết yến', 'karaya', 'sterculia', 'tôn thất vĩnh', 'anh vĩnh', 'yến thực vật', 'trương nở', 'e416'], 47))
+
+# --- tra-pho-nhi-la-gi ---
+SRC['n46_tra_pho_nhi_la_gi'] = [
+    ('Huang F và cộng sự (2019) – Theabrownin from Pu-erh tea attenuates hypercholesterolemia via modulation of gut microbiota and bile acid metabolism (Theabrownin từ phổ nhĩ, cholesterol và hệ vi khuẩn ruột – nghiên cứu trên chuột), Nature Communications', 'https://pubmed.ncbi.nlm.nih.gov/31672964/'),
+    ('Toxins (2018) – Mycotoxins in Tea: Occurrence, Methods of Determination and Risk Evaluation (Độc tố vi nấm trong trà: tần suất, phương pháp xác định và đánh giá nguy cơ)', 'https://pubmed.ncbi.nlm.nih.gov/30380767/'),
+    ('Journal of Epidemiology (2016) – Prevalence of Brick Tea-Type Fluorosis in the Tibet Autonomous Region (Nhiễm fluor do uống trà gạch ở Tây Tạng)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4728115/'),
+    ('Journal of Agricultural and Food Chemistry (2004) – Fluoride content in tea and its relationship with tea quality (Hàm lượng fluoride trong trà và cấp lá)', 'https://pubmed.ncbi.nlm.nih.gov/15237954/'),
+    ('PubMed Central (2016) – The Microbiome and Metabolites in Fermented Pu-erh Tea as Revealed by High-Throughput Sequencing and Quantitative Multiplex Metabolite Analysis (Hệ vi sinh và chất chuyển hóa trong phổ nhĩ lên men)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4918958/'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Hàm lượng caffeine trong trà đã pha), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+]
+# kwcount: bai nay = 90 | bai khac cao nhat = 4 (tuyet-yen-la-gi) -> nguong 47
+NEW_RULES46.append(('n46_tra_pho_nhi_la_gi', ['phổ nhĩ', 'pu-erh', 'wo dui', 'ủ đống', 'mao trà', 'theabrownin', 'bánh trà', 'trà gạch', 'anh vĩnh', 'quốc vĩnh'], 47))
+
+# --- tra-rooibos-la-gi ---
+SRC['n46_tra_rooibos_la_gi'] = [
+    ('Ủy ban châu Âu (2021) – Commission Implementing Regulation (EU) 2021/865 đăng ký "Rooibos"/"Red Bush" là Tên gọi xuất xứ được bảo hộ (PDO), EUR-Lex', 'https://eur-lex.europa.eu/eli/reg_impl/2021/865/oj/eng'),
+    ('Chin JM và cộng sự (2008) – Caffeine content of brewed teas (Hàm lượng caffeine trong trà đã pha; trà thảo mộc không phát hiện caffeine), Journal of Analytical Toxicology', 'https://pubmed.ncbi.nlm.nih.gov/19007524/'),
+    ('Marnewick JL và cộng sự (2011) – Effects of rooibos (Aspalathus linearis) on oxidative stress and biochemical parameters in adults at risk for cardiovascular disease (Thử nghiệm nhỏ trên người: rooibos và chỉ số lipid, oxy hóa), Journal of Ethnopharmacology', 'https://pubmed.ncbi.nlm.nih.gov/20833235/'),
+    ('Beverages (2024) – The Effect of Rooibos Tea (Aspalathus linearis) Consumption on Human Health Outcomes: A Systematic Literature Review (Tổng quan hệ thống các nghiên cứu rooibos trên người)', 'https://www.mdpi.com/2306-5710/10/4/113'),
+    ('Sinisalo M và cộng sự (2010) – Possible hepatotoxic effect of rooibos tea: a case report (Báo cáo ca tăng men gan nghi liên quan rooibos), European Journal of Clinical Pharmacology', 'https://pubmed.ncbi.nlm.nih.gov/20072844/'),
+    ('Molecules (2016) – Inhibitory Interactions of Aspalathus linearis (Rooibos) Extracts and Compounds, Aspalathin and Z-2-(β-d-Glucopyranosyloxy)-3-phenylpropenoic Acid, on Cytochromes Metabolizing Hypoglycemic and Hypolipidemic Drugs (Rooibos và enzym chuyển hóa thuốc – ống nghiệm)', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6273468/'),
+]
+# kwcount: bai nay = 114 | bai khac cao nhat = 17 (tra-thu-gian-loai-nao-tot) -> nguong 65
+NEW_RULES46.append(('n46_tra_rooibos_la_gi', ['rooibos', 'aspalathus', 'aspalathin', 'nothofagin', 'cederberg', 'red bush', 'nam phi', 'chị quyên', 'lệ quyên', 'cape town'], 65))
+
+# --- che-day-la-gi ---
+SRC['n46_che_day_la_gi'] = [
+    ('Anti-inflammatory compounds from Ampelopsis cantoniensis (phân lập hợp chất chống viêm từ chè dây, nghiên cứu phòng thí nghiệm), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/25924510/'),
+    ('Nghiên cứu tối ưu hóa quy trình chiết xuất dihydromyricetin từ lá chè dây Ampelopsis cantoniensis (DHM là thành phần chính của lá), VNRAS', 'https://vnras.com/nghien-cuu-toi-uu-hoa-quy-trinh-chiet-xuat-dihydromyricetin-tu-la-che-day-ampelopsis-cantoniensis/'),
+    ('Chemical Constituents and α-Glucosidase Inhibitory, Antioxidant and Hepatoprotective Activities of Ampelopsis grossedentata (loài họ hàng "vine tea"), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10745659/'),
+    ('Medicinal plant activity on Helicobacter pylori related diseases (tổng quan thảo mộc và H. pylori, chủ yếu dữ liệu tiền lâm sàng), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/25132753/'),
+    ('American Family Physician (2023) – Peptic Ulcer Disease and H. pylori Infection: Common Questions and Answers (nguyên nhân, xét nghiệm, dấu hiệu báo động), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/36791443/'),
+    ('American Family Physician (2015) – Diagnosis and Treatment of Peptic Ulcer Disease and H. pylori Infection (chẩn đoán, phác đồ, xét nghiệm lại), AAFP', 'https://www.aafp.org/afp/2015/0215/p236.html'),
+]
+# kwcount: bai nay = 80 | bai khac cao nhat = 12 (la-khoi-la-gi) -> nguong 46
+NEW_RULES46.append(('n46_che_day_la_gi', ['chè dây', 'ampelopsis', 'dihydromyricetin', 'khau rả', 'song nho', 'anh kiên', 'chị mai', 'cantoniensis', 'h. pylori'], 46))
+
+# --- la-khoi-la-gi ---
+SRC['n46_la_khoi_la_gi'] = [
+    ('Phytochemical analysis of Ardisia silvestris leaf extracts and their antioxidant and antibacterial activities (2020, phân tích thành phần, thử chống oxy hóa và kháng khuẩn trong ống nghiệm), Journal of Agriculture and Development – ĐH Nông Lâm TP.HCM', 'https://jad.hcmuaf.edu.vn/index.php/jad/article/view/296'),
+    ('Nghiên cứu một số đặc điểm phân bố và tái sinh tự nhiên của loài khôi nhung (Ardisia silvestris Pit.) tại Khu bảo tồn thiên nhiên Sơn Trà, Tạp chí Khoa học Lâm nghiệp', 'https://vjfs.vafs.gov.vn/js/article/view/472'),
+    ('Báo Đà Nẵng (2017) – Cần bảo tồn cây thuốc lá khôi (khai thác quá mức, cần bảo tồn)', 'https://baodanang.vn/ytesuckhoe/201705/phuong-hay-thuoc-quy-can-bao-ton-cay-thuoc-la-khoi-2553108/'),
+    ('Lá khôi – Wikipedia tiếng Việt (tên gọi, đặc điểm, phân bố)', 'https://vi.wikipedia.org/wiki/L%C3%A1_kh%C3%B4i'),
+    ('American Family Physician (2023) – Peptic Ulcer Disease and H. pylori Infection: Common Questions and Answers (nguyên nhân, xét nghiệm, dấu hiệu báo động), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/36791443/'),
+]
+# kwcount: bai nay = 62 | bai khac cao nhat = 4 (diep-ca-la-gi) -> nguong 33
+NEW_RULES46.append(('n46_la_khoi_la_gi', ['lá khôi', 'khôi tía', 'khôi nhung', 'ardisia', 'silvestris', 'chị duyên', 'cây khôi', 'khổ sâm', 'đơn tướng quân'], 33))
+
+# --- bac-ha-la-gi ---
+SRC['n46_bac_ha_la_gi'] = [
+    ('Alammar N. và cộng sự (2019) – The impact of peppermint oil on the irritable bowel syndrome: a meta-analysis of the pooled clinical data (phân tích gộp tinh dầu bạc hà và hội chứng ruột kích thích), BMC Complementary and Alternative Medicine', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6337770'),
+    ('Ingrosso M.R. và cộng sự (2022) – Systematic review and meta-analysis: efficacy of peppermint oil in irritable bowel syndrome (tổng quan hệ thống, phân tích gộp), Alimentary Pharmacology & Therapeutics', 'https://pubmed.ncbi.nlm.nih.gov/35942669/'),
+    ('Lacy B.E. và cộng sự (2021) – ACG Clinical Guideline: Management of Irritable Bowel Syndrome (hướng dẫn lâm sàng của Hiệp hội Tiêu hóa Hoa Kỳ), American Journal of Gastroenterology', 'https://pubmed.ncbi.nlm.nih.gov/33315591/'),
+    ('NCCIH – Peppermint Oil (tinh dầu bạc hà: bằng chứng và an toàn), National Center for Complementary and Integrative Health, NIH', 'https://www.nccih.nih.gov/health/peppermintoil'),
+    ('McKay D.L., Blumberg J.B. (2006) – A review of the bioactivity and potential health benefits of peppermint tea (tổng quan về trà bạc hà), Phytotherapy Research', 'https://pubmed.ncbi.nlm.nih.gov/16767798/'),
+    ('Molecular mechanisms underlying menthol binding and activation of TRPM8 ion channel (cơ chế menthol hoạt hóa thụ thể lạnh TRPM8), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7391767/'),
+]
+# kwcount: bai nay = 140 | bai khac cao nhat = 20 (top-thao-moc-trong-vuon-nha) -> nguong 80
+NEW_RULES46.append(('n46_bac_ha_la_gi', ['bạc hà', 'menthol', 'trpm8', 'tinh dầu bạc hà', 'peppermint', 'dọc mùng', 'bao tan ở ruột', 'cơ thắt thực quản dưới', 'gấm', 'spearmint'], 80))
+
+# --- kombucha-la-gi ---
+SRC['n46_kombucha_la_gi'] = [
+    ('Kapp JM, Sumner W (2019) – Kombucha: a systematic review of the empirical evidence of human health benefit (tổng quan hệ thống bằng chứng lợi ích sức khỏe trên người), Annals of Epidemiology', 'https://www.pubmed.gov/30527803/'),
+    ('CDC (1995) – Unexplained severe illness possibly associated with consumption of Kombucha tea – Iowa, 1995 (ca bệnh nhiễm toan nặng nghi liên quan kombucha), MMWR', 'https://www.cdc.gov/mmwr/preview/mmwrhtml/00039742.htm'),
+    ('TTB – General Kombucha Information (quy định kombucha từ 0,5% cồn là đồ uống có cồn), Alcohol and Tobacco Tax and Trade Bureau', 'https://www.ttb.gov/kombucha/kombucha-general'),
+    ('Phan TG và cộng sự (1998) – Lead poisoning from drinking Kombucha tea brewed in a ceramic pot (nhiễm độc chì do ủ kombucha trong bình gốm), Medical Journal of Australia', 'https://pubmed.ncbi.nlm.nih.gov/9887919/'),
+    ('Kole AS và cộng sự (2009) – A case of Kombucha tea toxicity (ca ngộ độc kombucha: sốt cao, nhiễm toan lactic), PubMed', 'https://pubmed.ncbi.nlm.nih.gov/19460826/'),
+    ('Nummer BA (2013) – Kombucha brewing under the US FDA model Food Code: Risk analysis and processing guidance (phân tích rủi ro và hướng dẫn quy trình ủ kombucha), Journal of Environmental Health', 'https://digitalcommons.usu.edu/nfs_facpub/445'),
+]
+# kwcount: bai nay = 104 | bai khac cao nhat = 7 (tra-la-oi-mix-la-sen-va-che-do) -> nguong 55
+NEW_RULES46.append(('n46_kombucha_la_gi', ['kombucha', 'scoby', 'nấm thủy sâm', 'nước mồi', 'huyền trân', 'axit axetic', 'lên men lần hai', 'nhiễm toan', 'bình gốm', 'men răng'], 55))
+
+# --- cay-song-doi-la-gi ---
+SRC['n46_cay_song_doi_la_gi'] = [
+    ('A Review of the Popular Uses, Anatomical, Chemical, and Biological Aspects of Kalanchoe (Crassulaceae): A Genus of Plants Known as "Miracle Leaf" (tổng quan công dụng dân gian, hóa học, sinh học chi Kalanchoe), PubMed Central', 'https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10383218/'),
+    ('ASPCA – Kalanchoe (cây chi Kalanchoe độc với chó, mèo), ASPCA Animal Poison Control', 'https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/kalanchoe'),
+    ('NHS – Burns and scalds: treatment (sơ cứu bỏng: làm mát dưới nước 20 phút, không chườm đá, không bôi kem, mỡ), NHS', 'https://www.nhs.uk/conditions/burns-and-scalds/treatment/'),
+    ('WHO – Burns, fact sheet (thông tin về bỏng và sơ cứu), World Health Organization', 'https://www.who.int/en/news-room/fact-sheets/detail/burns'),
+    ('ClinicalTrials.gov NCT01127126 – Bryophyllum Versus Placebo for Overactive Bladder (thử nghiệm Bryophyllum với bàng quang tăng hoạt)', 'https://clinicaltrials.gov/study/NCT01127126'),
+    ('ClinicalTrials.gov NCT00391339 – Bryophyllum vs. Nifedipine (thử nghiệm Bryophyllum so với nifedipine khi dọa sinh non)', 'https://clinicaltrials.gov/study/NCT00391339'),
+]
+# kwcount: bai nay = 75 | bai khac cao nhat = 6 (son-tra-la-gi) -> nguong 40
+NEW_RULES46.append(('n46_cay_song_doi_la_gi', ['sống đời', 'kalanchoe', 'bryophyllum', 'bufadienolide', 'lá bỏng', 'thành nhân', 'bánh xèo', 'glycoside tim', 'sơ cứu bỏng', 'digoxin'], 40))
+
+RULES[:0] = NEW_RULES46

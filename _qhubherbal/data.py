@@ -11,7 +11,7 @@ SITE = {
     "company": "CÔNG TY TNHH QHUB COMMERCE",
     "mst": "5400570349",
     # Thông tin đăng ký doanh nghiệp – bắt buộc công khai (Điều 4 NĐ 248/2026). Điền khi có số liệu trên GCN ĐKDN.
-    "dkdn_date": "13/04/2026",        # ngày cấp lần đầu, ví dụ "15/03/2024"
+    "dkdn_date": "",        # ngày cấp lần đầu, ví dụ "15/03/2024"
     "dkdn_place": "Phòng Đăng ký kinh doanh – Sở Tài chính tỉnh Phú Thọ",       # ví dụ "Phòng Đăng ký kinh doanh – Sở Tài chính tỉnh Phú Thọ"
     "legal_rep": "Nguyễn Văn Quang",        # họ tên người đại diện theo pháp luật
     "legal_rep_title": "Giám đốc",
@@ -38,7 +38,7 @@ SITE = {
     "manufacturer": "Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi",
     "manufacturer_addr": "Số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa",
     "iso": "Nhà máy đạt chứng nhận ISO 22000:2018 (GL 0561/2025-FSMS · GLOBALCERT)",
-    "disclaimer": "Sản phẩm này không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.",
+    "disclaimer": "",  # 28/12/2026 anh Quang bỏ: trà là thực phẩm thường, không phải TPCN
 }
 
 # Ưu đãi sốc cuối năm – anh Quang yêu cầu 15/12/2026. build.py tự bật trong [start, end] (giờ VN) và tự tắt sau đó.
@@ -299,7 +299,7 @@ GIFTS = [
 ]
 
 TRUST = [
-  ("Thứ không dám mời người nhà, QHUB không bán", "Mỗi công thức đều được tìm hiểu từ sách thảo mộc cổ, phối theo Quân – Thần – Tá – Sứ và sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018 (GLOBALCERT, số GL 0561/2025-FSMS). Một tách trà QHUB, mình yên tâm rót cho cha mẹ."),
+  ("Thứ không dám mời người nhà, QHUB không bán", "Mỗi công thức đều được tìm hiểu từ sách thảo mộc cổ, phối theo Quân – Thần – Tá – Sứ và sản xuất tại nhà máy đạt ISO 22000:2018 (GLOBALCERT, số GL 0561/2025-FSMS). Một tách trà QHUB, mình yên tâm rót cho cha mẹ."),
   ("Nói rõ từng vị, từng con số", "Vị chủ đạo in rõ phần trăm ngay trên hộp: cà gai leo 40%, diệp hạ châu 15%, xấu hổ tím 30%, tâm sen 10%, lá ổi 50%, lá sen 20%. Bạn biết mình đang uống gì – không có gì phải giấu."),
   ("Ngọt vì cỏ cây, không vì đường", "Vị ngọt dịu đến từ cỏ ngọt, táo đỏ, cam thảo. Không thêm đường, không lá chè, không cà phê – người lớn tuổi, người đang giữ dáng đều dùng được."),
   ("Giấy tờ đàng hoàng, tra được", "Mỗi sản phẩm có hồ sơ tự công bố riêng và mã vạch GS1 893… Số hồ sơ in trên hộp, liệt kê công khai trong bảng bên dưới."),

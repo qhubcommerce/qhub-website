@@ -74,7 +74,7 @@
       {% endfor %}
     </div>
     <div class="cta-row"><a class="btn btn--lg btn--buy" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}">{{ site.promo }} · {{ vnd(site.price_sale*site.promo_qty) }}</a></div>
-    <p class="fineprint center">Công dụng nêu trên là của từng vị thảo mộc theo kinh nghiệm dân gian và quan niệm phương Đông. Sản phẩm là thực phẩm (trà thảo mộc túi lọc), không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.</p>
+    <p class="fineprint center">Công dụng nêu trên là của từng vị thảo mộc theo kinh nghiệm dân gian và quan niệm phương Đông.</p>
   </div>
 </section>
 {% endif %}
@@ -179,9 +179,9 @@
         <tr><th>Số tự công bố</th><td>{{ p.tcb }}</td></tr>
         <tr><th>Mã vạch</th><td>{{ p.gtin }}</td></tr>
         <tr><th>Phân phối</th><td>{{ site.company }}, {{ site.address }}</td></tr>
-        <tr><th>Sản xuất</th><td>{{ site.manufacturer }}, tỉnh Thanh Hóa – nhà máy đạt chứng nhận ISO 22000:2018</td></tr>
+        <tr><th>Sản xuất</th><td>Nhà máy đạt chứng nhận ISO 22000:2018</td></tr>
       </table>
-      <p class="fineprint"><b>{{ site.disclaimer }}</b></p>
+      {% if site.disclaimer %}<p class="fineprint"><b>{{ site.disclaimer }}</b></p>{% endif %}
     </div>
   </div>
 </section>

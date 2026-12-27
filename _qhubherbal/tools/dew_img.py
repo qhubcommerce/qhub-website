@@ -281,8 +281,7 @@ def img_uses(p, W=900, H=900):
             for ln in wrap(use.replace(' · ', ', '), fu, cw - 24)[:2]:
                 text(b, (x0 + cw / 2, fy), ln, fu, GOLD, 'ms'); fy += 20
     glass(b, (44, 822, W - 44, 884), r=18, alpha=225, shadow=False)
-    text(b, (W / 2, 845), 'Công dụng của từng vị theo kinh nghiệm dân gian & quan niệm phương Đông', font(600, 17), FOREST_D, 'mm')
-    text(b, (W / 2, 868), 'Sản phẩm là trà thảo mộc túi lọc, không phải là thuốc, không thay thế thuốc chữa bệnh.', font(400, 15), MUTED, 'mm')
+    text(b, (W / 2, 853), 'Công dụng của từng vị theo kinh nghiệm dân gian & quan niệm phương Đông', font(600, 17), FOREST_D, 'mm')
     return b
 
 

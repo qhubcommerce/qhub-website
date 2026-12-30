@@ -20,7 +20,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Tư vấn tối ưu sản xuất và nguồn hàng cho thương hiệu bán online](https://qhub.com.vn/dich-vu/tu-van-toi-uu-san-xuat/): QHUB tư vấn tối ưu sản xuất: kết nối nhà máy gia công đạt chuẩn, rà soát giá vốn, quy cách đóng gói, bao bì cho thương mại điện tử và hồ sơ công bố sản phẩm.
 - [Tư vấn phát triển kênh offline: nhà phân phối, siêu thị, điểm bán](https://qhub.com.vn/dich-vu/phat-trien-kenh-offline/): QHUB tư vấn phát triển kênh offline cho thương hiệu: chính sách phân phối, tìm và phát triển nhà phân phối theo vùng, chuẩn bị hồ sơ làm việc với siêu thị và chuỗi bán lẻ.
 - [Chuẩn hóa hóa đơn và đối soát thuế cho bán hàng thương mại điện tử](https://qhub.com.vn/dich-vu/hoa-don-thue-thuong-mai-dien-tu/): QHUB tư vấn chuẩn hóa hóa đơn và đối soát cho bán hàng đa sàn: khớp doanh thu, phí sàn, đơn hoàn hủy với hóa đơn điện tử, quy trình xuất hóa đơn và chứng từ.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 760 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 770 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -642,6 +642,7 @@ Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ
 ## Thuế & pháp lý bán hàng online
 Thuế hộ kinh doanh và cá nhân bán hàng online, hóa đơn, đăng ký kinh doanh, giấy tờ theo ngành, khuyến mại và quảng cáo đúng luật.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/thue-phap-ly/
+- [Giấy chứng nhận đủ điều kiện an toàn thực phẩm: ai cần, ai miễn](https://qhub.com.vn/kien-thuc/giay-chung-nhan-du-dieu-kien-attp-ai-can-ai-mien/): Giấy chứng nhận đủ điều kiện an toàn thực phẩm: cơ sở nào phải có, 10 nhóm được miễn, hồ sơ, nơi cấp, thời hạn 3 năm, thuê gia công thì giấy của ai, bảng tự kiểm.
 - [Đăng ký hộ kinh doanh online 2026: hồ sơ, các bước, lệ phí](https://qhub.com.vn/kien-thuc/dang-ky-ho-kinh-doanh-online-2026-ho-so-cac-buoc/): Đăng ký hộ kinh doanh online 2026: nộp ở UBND xã, phường qua cổng dịch vụ công, khoảng 3 ngày làm việc. Hồ sơ, cách chọn tên, mã ngành, lệ phí và việc làm sau đó.
 - [Hóa đơn điện tử từ máy tính tiền: hộ kinh doanh nào phải dùng](https://qhub.com.vn/kien-thuc/hoa-don-dien-tu-tu-may-tinh-tien-ho-kinh-doanh/): Hóa đơn điện tử khởi tạo từ máy tính tiền: hộ kinh doanh nào phải dùng, khác hóa đơn thường ra sao, thủ tục, chi phí, đơn online, COD và khách không lấy hóa đơn.
 - [Thưởng Tết bằng tiền và hiện vật: tính thuế TNCN thế nào](https://qhub.com.vn/kien-thuc/thuong-tet-bang-tien-va-hien-vat-tinh-thue-tncn/): Thưởng Tết có tính thuế TNCN không? Có. Bài chỉ rõ tính vào tháng nào, thưởng hiện vật, lao động thời vụ, bảng tính cho lương 12 và 30 triệu theo biểu 5 bậc.
@@ -663,6 +664,8 @@ Thuế hộ kinh doanh và cá nhân bán hàng online, hóa đơn, đăng ký k
 ## Bán hàng theo ngành hàng
 Cách bán từng ngành hàng trên TikTok Shop, Shopee: thực phẩm, trà, mỹ phẩm, mẹ và bé, thời trang, gia dụng, đặc sản và hơn thế nữa.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/nganh-hang/
+- [Nhận đặt đồ handmade theo yêu cầu dịp Tết: cọc, hạn chốt, giao](https://qhub.com.vn/kien-thuc/nhan-dat-do-handmade-theo-yeu-cau-dip-tet/): Nhận đặt đồ handmade theo yêu cầu dịp Tết 2027 không vỡ tiến độ: tính số suất tối đa, mức cọc, duyệt mẫu, hạn chốt đơn và giao trước khi hãng vận chuyển nghỉ.
+- [Bán đồ gia dụng trên TikTok Shop: chọn sản phẩm dễ ra đơn](https://qhub.com.vn/kien-thuc/ban-do-gia-dung-tren-tiktok-shop-chon-san-pham/): Bán đồ gia dụng trên TikTok Shop: 5 tiêu chí chọn sản phẩm dễ ra đơn, bảng chấm điểm 100, phí ngành Nhà cửa đến 12/2026, ship theo kích thước và tỷ lệ vỡ.
 - [Bán phụ kiện điện thoại online: chọn mã hàng, biên lợi nhuận](https://qhub.com.vn/kien-thuc/ban-phu-kien-dien-thoai-online-chon-ma-hang/): Bán phụ kiện điện thoại online có lãi: chọn nhóm hàng, khớp đời máy, bảng tính lãi đơn 50.000đ sau phí TikTok Shop và Shopee, combo và hàng hợp quy.
 - [Bán hạt dinh dưỡng online: nguồn hàng, giấy tờ, mùa cao điểm Tết](https://qhub.com.vn/kien-thuc/ban-hat-dinh-duong-online-mua-tet/): Bán hạt dinh dưỡng online mùa Tết 2027: chọn nguồn nhập khẩu hay trong nước, giấy tờ tự công bố và nhãn, kiểm hạn dùng, độ ẩm, đóng hũ, định giá combo, video.
 - [Bán giày rep, túi like auth: vì sao bị khóa shop](https://qhub.com.vn/kien-thuc/ban-giay-rep-tui-like-auth-vi-sao-bi-khoa-shop/): Bán hàng rep có bị phạt không? Có: giày, túi rep, like auth mang nhãn hiệu người khác là hàng giả mạo nhãn hiệu, bị sàn khóa shop và có thể bị xử phạt.
@@ -682,6 +685,7 @@ Cách bán từng ngành hàng trên TikTok Shop, Shopee: thực phẩm, trà, m
 ## Livestream bán hàng
 Setup phòng live, kịch bản, host, chỉ số và những lỗi vi phạm cần tránh khi livestream bán hàng trên TikTok Shop, Shopee, Facebook.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/livestream/
+- [Từ cấm khi livestream bán hàng: danh sách dễ bị cắt sóng](https://qhub.com.vn/kien-thuc/tu-cam-khi-livestream-ban-hang/): Từ cấm khi livestream chia 4 nhóm: cam kết công dụng, so sánh nhất, nhắc giá kênh khác, dẫn khách ra ngoài sàn. Bảng câu thay thế, cách nhắc host và soát ghi âm.
 - [Câu chốt đơn livestream: 35 mẫu tạo thúc giục mà không nói sai](https://qhub.com.vn/kien-thuc/cau-chot-don-livestream/): Câu chốt đơn livestream hiệu quả nói rõ giá, ưu đãi, thời hạn và cách bấm mua. 35 mẫu chia 5 nhóm, kèm những câu thúc giục bị coi là gian dối cần tránh.
 - [Livestream dịp Tết 2027: có nên live đêm Giao thừa và mùng 1–3?](https://qhub.com.vn/kien-thuc/livestream-dip-tet-co-nen-live-giao-thua/): Livestream ngày Tết 2027 có nên làm? Lịch nghỉ vận chuyển, nhóm hàng còn bán được, kịch bản phiên Giao thừa, lì xì đúng luật, lương host và phiên mở hàng.
 - [Cách giữ chân người xem livestream: 30 câu nói và 6 kỹ thuật](https://qhub.com.vn/kien-thuc/cach-giu-chan-nguoi-xem-livestream/): Cách giữ chân người xem livestream bán hàng: 6 kỹ thuật, 30 câu nói mẫu dùng ngay, lưu ý mini game đúng luật và cách đọc chỉ số thời gian xem trung bình.
@@ -697,6 +701,7 @@ Setup phòng live, kịch bản, host, chỉ số và những lỗi vi phạm c�
 ## Affiliate & KOC
 Chạy affiliate, booking KOC cho thương hiệu và hướng dẫn làm affiliate cho nhà sáng tạo: hoa hồng, brief, hợp đồng, đo hiệu quả.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/affiliate-koc/
+- [Giá booking KOC 2026: KOC nano, micro nhận bao nhiêu một video](https://qhub.com.vn/kien-thuc/gia-booking-koc-2026/): Giá booking KOC 2026 tính theo lượt xem trung bình, ngách và quyền dùng video: bảng tham khảo KOC nano, micro, mid, ba hình thức trả phí, công thức chi phí mỗi đơn.
 - [KOC là gì? Khác KOL, KOS, influencer thế nào](https://qhub.com.vn/kien-thuc/koc-la-gi-khac-kol-kos/): KOC là gì, khác KOL, KOS và influencer ra sao: bảng so sánh quy mô, chi phí, mục tiêu, cách đo; shop nhỏ nên bắt đầu từ ai và phối các nhóm trong một chiến dịch.
 - [Quy định với KOC khi review sản phẩm 2026: gắn nhãn quảng cáo](https://qhub.com.vn/kien-thuc/quy-dinh-koc-review-san-pham-2026/): Quy định KOC review sản phẩm 2026: ai là người chuyển tải quảng cáo, 4 nghĩa vụ theo Luật Quảng cáo sửa đổi, cách gắn nhãn trên TikTok, Facebook và mức phạt.
 - [Làm affiliate TikTok kiếm được bao nhiêu: tính từ đơn và hoa hồng](https://qhub.com.vn/kien-thuc/lam-affiliate-tiktok-kiem-duoc-bao-nhieu/): Làm affiliate TikTok kiếm được bao nhiêu? Công thức tính từ số đơn, giá trị đơn, hoa hồng, đơn hoàn và thuế; bảng 3 kịch bản kênh 2.000, 20.000, 100.000 follow.
@@ -731,6 +736,7 @@ Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra m�
 ## Hiểu đúng & chọn mua trà thảo mộc
 Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-thao-moc/
+- [Trà thảo mộc cô đặc là gì? Khác trà túi lọc thế nào](https://qhub.com.vn/kien-thuc/tra-thao-moc-co-dac-la-gi/): Trà thảo mộc cô đặc là nước chiết đã cô lại, pha loãng khi uống. So với trà túi lọc: quy trình, đường, chất bảo quản, cất sau mở nắp, giá mỗi ly, tỷ lệ pha.
 - [Nên chọn trà túi lọc hay trà hòa tan? So sánh dễ hiểu](https://qhub.com.vn/kien-thuc/nen-chon-tra-tui-loc-hay-tra-hoa-tan/): Nên chọn trà túi lọc hay trà hòa tan? Bảng so sánh thành phần, đường, giá mỗi ly, cách pha, bảo quản; cách đọc nhãn trà hòa tan và câu hỏi tự kiểm tra trước khi mua.
 - [Trà túi lọc hết hạn sử dụng còn uống được không?](https://qhub.com.vn/kien-thuc/tra-tui-loc-het-han-su-dung-con-uong-duoc-khong/): Trà túi lọc hết hạn có uống được không? Không khuyến khích: quá hạn là hết cam kết chất lượng, hương giảm, dễ ẩm mốc. Cách đọc hạn dùng, tận dụng và xếp hộp.
 - [Trà thảo mộc pha sẵn để tủ lạnh được bao lâu?](https://qhub.com.vn/kien-thuc/tra-thao-moc-pha-san-de-tu-lanh-duoc-bao-lau/): Trà thảo mộc để tủ lạnh được bao lâu? Nên uống trong 24 giờ, tối đa khoảng 48 giờ nếu pha sạch, làm nguội nhanh, bình kín. Công thức bình 1 lít, bảng thời gian.
@@ -758,6 +764,7 @@ Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý,
 ## Thảo mộc Việt: chọn, dùng, bảo quản
 Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy và bảo quản tại nhà, ai cần thận trọng với từng vị.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/nguyen-lieu-thao-moc/
+- [Giảo cổ lam 5 lá hay 7 lá: phân biệt khi mua](https://qhub.com.vn/kien-thuc/giao-co-lam-5-la-hay-7-la-phan-biet/): Giảo cổ lam 5 lá hay 7 lá khác nhau ở số lá chét, chưa đủ để nói loại nào đắng hay ngọt hậu hơn. Bảng phân biệt 3, 5, 7 lá, vùng trồng, hàng trộn, cách mua.
 - [Cam thảo bắc, cam thảo nam, cam thảo dây: phân biệt khi mua](https://qhub.com.vn/kien-thuc/cam-thao-bac-cam-thao-nam-cam-thao-day-phan-biet/): Cam thảo bắc và cam thảo nam là hai cây khác nhau, cam thảo dây là cây thứ ba có hạt rất độc. Bảng nhận biết lát, màu, vị; lưu ý huyết áp, kali và nơi mua.
 - [Kỷ tử nhuộm màu, tẩm lưu huỳnh: thử bằng nước ấm thế nào](https://qhub.com.vn/kien-thuc/ky-tu-nhuom-mau-tam-luu-huynh-cach-thu/): Kỷ tử nhuộm màu thường làm nước ngâm đỏ đậm rất nhanh, kèm mùi hắc. 4 cách thử tại nhà bằng nước ấm, giới hạn SO2, nơi mua ít rủi ro và cách bảo quản.
 - [Táo đỏ loại nào ngon? Cách chọn táo đỏ khô, tránh táo tẩm đường](https://qhub.com.vn/kien-thuc/tao-do-kho-loai-nao-ngon-cach-chon/): Táo đỏ loại nào ngon: vỏ đỏ sẫm nhăn tự nhiên, thịt dày, ngọt thanh. Cách thử bẻ, ngửi, nếm, nhận biết táo tẩm đường, táo mốc, bảo quản và pha trà.
@@ -779,6 +786,9 @@ Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy v�
 ## Cách pha & công thức đồ uống
 Pha trà túi lọc đúng cách, trà lạnh, trà hoa quả, mocktail, trà sữa ít đường và món ăn dùng trà, làm được ngay ở nhà.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/cong-thuc-tra/
+- [Mời khách uống gì thay bia rượu ngày Tết: 8 đồ uống tự pha](https://qhub.com.vn/kien-thuc/uong-gi-thay-bia-ruou-ngay-tet/): Uống gì thay bia rượu ngày Tết: 8 đồ uống không cồn tự pha có định lượng ml, gram, phút, °C, cách mời khách lái xe khéo léo và bày ly sang như rượu.
+- [Trà hoa quả bao nhiêu calo? Ly tự pha và ly ngoài tiệm](https://qhub.com.vn/kien-thuc/tra-hoa-qua-bao-nhieu-calo/): Trà hoa quả bao nhiêu calo? Bảng ước tính theo size M, L và mức đường 0–100%, calo topping trân châu, thạch, cách tự tính và cách pha ly ít ngọt tại nhà.
+- [Punch trái cây nền trà cho tiệc tất niên: công thức tô lớn 3 lít](https://qhub.com.vn/kien-thuc/punch-tra-tiec-tat-nien/): Công thức punch trái cây nền trà tô 3 lít cho tiệc tất niên: 1,2 lít trà ủ đậm, 4 loại quả, soda thêm lúc phục vụ, khối đá lớn tan chậm, không cồn, đủ khoảng 20 ly.
 - [Trà mãng cầu tự làm: cách giã không đắng, không đục](https://qhub.com.vn/kien-thuc/tra-mang-cau/): Trà mãng cầu tự làm không đắng, không đục: chỉ giã nhẹ thịt quả, bỏ hạt, không giã vỏ. Công thức ly 500 ml, bình 1 lít, tỷ lệ trà, đường, đá và thời gian làm sẵn.
 - [Chọn bộ ấm chén pha trà đón Tết: chất liệu, dung tích, khử mùi](https://qhub.com.vn/kien-thuc/bo-am-chen-pha-tra/): Chọn bộ ấm chén pha trà đón Tết: nhà 4–6 người hợp ấm 300–500 ml; so sánh gốm Bát Tràng, sứ, thủy tinh, đất nung; cách khử mùi ấm mới và cất sau Tết.
 - [Trà ổi hồng tự làm: ép ổi hay ngâm lát ổi](https://qhub.com.vn/kien-thuc/tra-oi-hong/): Trà ổi hồng tự làm ly 500 ml: ép ổi hay ngâm lát ổi, thêm chanh, muối hồng bao nhiêu, ngọt mức nào, giữ màu hồng, rửa ổi và để tủ lạnh bao lâu.

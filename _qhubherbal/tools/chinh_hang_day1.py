@@ -270,7 +270,7 @@ Muốn tìm hiểu sâu hơn về nguyên liệu, bạn có thể đọc thêm {
 - ☐ NSX/HSD rõ ràng, còn hạn
 - ☐ Mua tại qhubherbal.com, {S['hotline']} hoặc gian hàng QHUB HERBAL chính thức
 
-Đủ 7 ô là bạn có thể yên tâm pha tách trà đầu tiên.
+Đủ 7 ô là bạn có thể yên tâm pha tách trà đầu tiên. Muốn đối chiếu nhanh hơn, hãy nhập 13 số mã vạch vào trang [Kiểm tra hàng QHUB HERBAL chính hãng](/chinh-hang/) – trang sẽ báo mã có hợp lệ và thuộc vị trà nào.
 
 ## Lời kết
 

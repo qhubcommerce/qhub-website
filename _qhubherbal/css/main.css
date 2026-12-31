@@ -1408,3 +1408,11 @@ body::before{background:repeating-conic-gradient(from 104deg at -6% -12%,rgba(25
 .power__in{display:inline-block;margin-top:10px;font-size:13.5px;font-weight:700;color:color-mix(in srgb,var(--c,#2f6b45) 85%,#000)}
 a.power__card:hover{transform:translateY(-3px);box-shadow:0 24px 40px -26px rgba(23,63,53,.55)}
 a.power__card{transition:transform .2s,box-shadow .2s}
+
+/* Trang kiểm tra chính hãng */
+.gtchk{background:#f4f9f4;border:1px solid rgba(23,63,53,.12);border-radius:18px;padding:18px 20px;margin:12px 0 24px}
+.gtchk label{display:block;font-weight:600;margin-bottom:8px}
+.gtchk__row{display:flex;gap:10px;flex-wrap:wrap}
+.gtchk__row input{flex:1 1 220px;font-size:20px;letter-spacing:.08em;padding:12px 14px;border:1.5px solid #c9d8cd;border-radius:12px;font-variant-numeric:tabular-nums}
+.gtchk__res{margin:12px 0 0;font-weight:600}
+.gtchk__res.is-ok{color:#1f6b3a}.gtchk__res.is-bad{color:#b1261a}.gtchk__res.is-warn{color:#8a6a1a}

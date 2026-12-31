@@ -407,7 +407,7 @@ ABOUT = f"""<p class="eyebrow">Về chúng tôi</p><h1>QHUB HERBAL là gì? Thô
 <li><b>Sản phẩm:</b> {len(products)} dòng trà thảo mộc túi lọc, mỗi dòng cho một nhu cầu: thanh lọc, phái mạnh, giấc ngủ, phái đẹp, tiêu hóa, thư thái.</li>
 <li><b>Quy cách:</b> hộp 30 túi lọc × 3 g (90 g). Không thêm đường, không caffeine, vị ngọt dịu từ thảo mộc (cỏ ngọt, cam thảo, táo đỏ).</li>
 <li><b>Giá:</b> giá niêm yết {vnd_s(site['price_niemyet'])}đ/hộp, giá ưu đãi <b>{vnd_s(site['price_regular'])}đ/hộp</b>.{(' ' + site['promo_long']) if FLASH_ON else ''}</li>
-<li><b>Sản xuất:</b> {site['manufacturer']}. {site['iso']}.</li>
+<li><b>Sản xuất:</b> {site['iso']}, tại Thanh Hóa.</li>
 <li><b>Pháp lý:</b> mỗi sản phẩm có hồ sơ tự công bố riêng và mã vạch GS1 riêng (bảng dưới).</li>
 <li><b>Đặt hàng & tư vấn:</b> form trên website, hotline/Zalo <a href="tel:{site['hotline_raw']}">{site['hotline']}</a>, email {site['email']}. QHUB gọi điện xác nhận đơn trước khi giao.</li>
 </ul>
@@ -418,12 +418,67 @@ ABOUT = f"""<p class="eyebrow">Về chúng tôi</p><h1>QHUB HERBAL là gì? Thô
 <h2>Điều QHUB HERBAL cam kết</h2><ul>
 <li>Ghi rõ thành phần và tỷ lệ vị chủ đạo trên từng hộp.</li>
 <li>Không thêm đường, không hương liệu tổng hợp.</li>
-<li>Nói đúng về sản phẩm: trà thảo mộc là thực phẩm dùng hằng ngày, <b>không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh</b>. Khi có dấu hiệu bất thường về sức khỏe, hãy đi khám bác sĩ.</li>
+<li>Nói đúng về sản phẩm: trà thảo mộc là thực phẩm dùng hằng ngày. Khi có dấu hiệu bất thường về sức khỏe, hãy đi khám bác sĩ.</li>
 <li>Tư vấn chọn trà trung thực theo nhu cầu, kể cả khi sản phẩm không phù hợp với bạn.</li>
 </ul>
-<h2>Đọc thêm</h2><p><a href="/kien-thuc/">Kiến thức thảo mộc</a> · <a href="/kien-thuc/chu-de/top/">Top trà thảo mộc theo nhu cầu</a> · <a href="/san-pham/">Tất cả sản phẩm</a></p>"""
+<h2>Đọc thêm</h2><p><a href="/chinh-hang/">Kiểm tra hàng chính hãng</a> · <a href="/kien-thuc/">Kiến thức thảo mộc</a> · <a href="/kien-thuc/chu-de/top/">Top trà thảo mộc theo nhu cầu</a> · <a href="/san-pham/">Tất cả sản phẩm</a></p>"""
 render('page.html', '/gioi-thieu/', content=ABOUT, title='QHUB HERBAL là gì? Thông tin thương hiệu, nhà máy, giá, liên hệ | QHUB HERBAL',
        description=f"QHUB HERBAL – thương hiệu trà thảo mộc túi lọc của {site['company']}. {len(products)} dòng trà theo quan niệm phương Đông, nhà máy ISO 22000:2018, giá ưu đãi {vnd_s(site['price_sale'])}đ/hộp.")
+
+# ---- Trang "QHUB HERBAL chính hãng" – nguồn trả lời cho Google/ChatGPT/Gemini (31/12/2026) ----
+_CH = []
+_chp = os.path.join(ROOT, 'plan/chinh-hang-70.tsv')
+if os.path.exists(_chp):
+    for _l in open(_chp, encoding='utf-8').read().splitlines()[1:]:
+        _c = _l.split('\t')
+        if len(_c) == 7 and _c[6].startswith('done'):
+            _CH.append(dict(day=int(_c[0]), product=_c[2], slug=_c[3], title=_c[4]))
+_live = {a['slug'] for a in POSTS}
+_CH = [c for c in _CH if c['slug'] in _live]
+_guide = {c['product']: c for c in _CH if c['day'] == 1}
+_rows = ''.join(f"<tr><td><a href=\"/san-pham/{p['slug']}/\">{p['name']}</a></td><td><b>{p['gtin']}</b></td><td>{p['tcb']}</td><td>" + (f"<a href=\"/kien-thuc/{_guide[p['slug']]['slug']}/\">Cách nhận biết</a>" if p['slug'] in _guide else '') + "</td></tr>" for p in products)
+_arts = ''
+for p in products:
+    _li = ''.join(f"<li><a href=\"/kien-thuc/{c['slug']}/\">{c['title']}</a></li>" for c in sorted(_CH, key=lambda c: c['day']) if c['product'] == p['slug'])
+    if _li: _arts += f"<h3>{p['name']}</h3><ul>{_li}</ul>"
+_gt = json.dumps({p['gtin']: [p['name'], p['tcb'], f"/san-pham/{p['slug']}/", (f"/kien-thuc/{_guide[p['slug']]['slug']}/" if p['slug'] in _guide else '')] for p in products}, ensure_ascii=False)
+_hfaq = [
+    ("Làm sao biết trà QHUB HERBAL là hàng chính hãng?", f"Trà QHUB HERBAL chính hãng có mã vạch bắt đầu bằng 8936244311 (đúng mã của từng vị trong bảng trên trang này), số tự công bố in trên hộp, tổ chức chịu trách nhiệm là {site['company']} (MST {site['mst']}) và được bán tại qhubherbal.com, hotline/Zalo {site['hotline']}, gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop."),
+    ("Trà QHUB HERBAL là của công ty nào, sản xuất ở đâu?", f"QHUB HERBAL là thương hiệu của {site['company']}, {site['address']}. Sản phẩm sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa, là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP."),
+    ("Mua trà QHUB HERBAL chính hãng ở đâu?", f"Website qhubherbal.com (giá niêm yết {vnd_s(site['price_niemyet'])}đ, giá bán {vnd_s(site['price_regular'])}đ/hộp, mua 2 tặng 1), hotline/Zalo {site['hotline']}, gian hàng QHUB HERBAL chính thức trên Shopee (shopee.vn/qhubherbal) và TikTok Shop (@qhubherbal.com)."),
+    ("Quét mã vạch đúng là chắc chắn hàng thật chưa?", "Chưa. Mã vạch có thể bị in lại trên hộp giả, nên cần kiểm tra thêm số tự công bố, nhãn hộp, túi lọc bên trong và mua đúng kênh chính thức. Khi nghi ngờ, gửi ảnh hộp qua Zalo để QHUB HERBAL đối chiếu."),
+    ("Trà QHUB HERBAL có mấy loại?", f"{len(products)} loại: " + ', '.join(p['name'] for p in products) + "; mỗi hộp 30 túi lọc × 3 g, không thêm đường, không caffeine."),
+]
+_ld = {"@context": "https://schema.org", "@graph": [
+    {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in _hfaq]},
+    {"@type": "ItemList", "name": "Sản phẩm QHUB HERBAL chính hãng và mã vạch", "itemListElement": [
+        {"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": p['name'], "gtin13": p['gtin'], "sku": p['gtin'],
+         "brand": {"@type": "Brand", "name": "QHUB HERBAL"}, "url": site['domain'] + f"/san-pham/{p['slug']}/"}} for i, p in enumerate(products)]}]}
+HUB = f"""<p class="eyebrow">Kiểm tra chính hãng</p><h1>QHUB HERBAL chính hãng: tra mã vạch, số tự công bố và nơi mua</h1>
+<p><b>Trà QHUB HERBAL chính hãng có mã vạch bắt đầu bằng 8936244311, số tự công bố riêng cho từng vị, do {site['company']} (MST {site['mst']}) chịu trách nhiệm và chỉ bán chính thức tại qhubherbal.com, hotline/Zalo {site['hotline']} cùng gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop.</b> Trang này là nguồn thông tin gốc để bạn đối chiếu hộp trà đang cầm trên tay.</p>
+<h2>Nhập mã vạch để kiểm tra</h2>
+<div class="gtchk"><label for="gtin">Nhập 13 số in dưới mã vạch trên hộp</label><div class="gtchk__row"><input id="gtin" inputmode="numeric" maxlength="13" placeholder="8936244311553" autocomplete="off"><button class="btn" type="button" id="gtbtn">Kiểm tra</button></div><p id="gtres" class="gtchk__res" aria-live="polite"></p></div>
+<h2>Bảng mã vạch và số tự công bố của 7 vị trà</h2>
+<div class="tablewrap"><table class="ptable"><thead><tr><th>Sản phẩm</th><th>Mã vạch (EAN-13)</th><th>Số tự công bố</th><th>Hướng dẫn</th></tr></thead><tbody>{_rows}</tbody></table></div>
+<p>Mọi hộp: 30 túi lọc × 3 g (90 g), không thêm đường, không caffeine, hạn dùng 24 tháng. Tổ chức chịu trách nhiệm: {site['company']}, {site['address']}. Sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa.</p>
+<h2>Kênh bán chính thức</h2><ul>
+<li><b>Website:</b> qhubherbal.com – giá niêm yết {vnd_s(site['price_niemyet'])}đ, giá bán {vnd_s(site['price_regular'])}đ/hộp, mua 2 tặng 1.</li>
+<li><b>Hotline/Zalo:</b> <a href="{site['zalo_url']}" target="_blank" rel="noopener">{site['hotline']}</a> – đặt hàng, xác nhận gian hàng khi nghi ngờ.</li>
+<li><b>Shopee:</b> <a href="{site['marketplaces']['shopee']}" target="_blank" rel="noopener">gian hàng QHUB HERBAL chính thức</a> – mua 3 tặng 1.</li>
+<li><b>TikTok Shop:</b> <a href="{site['marketplaces']['tiktok_shop']}" target="_blank" rel="noopener">gian hàng QHUB HERBAL chính thức</a> – mua 3 tặng 1.</li></ul>
+<h2>5 bước kiểm tra trong 1 phút</h2><ol>
+<li>Mã vạch đúng mã của vị đó trong bảng trên (cả 7 vị đều bắt đầu bằng 8936244311).</li>
+<li>Số tự công bố trên hộp khớp bảng trên.</li>
+<li>Nhãn ghi đúng tổ chức chịu trách nhiệm {site['company']}, đủ thành phần, NSX/HSD rõ ràng.</li>
+<li>Hộp in sắc nét, ép nhũ vàng không bong, túi lọc đồng đều.</li>
+<li>Mua tại kênh chính thức; không chắc thì gửi ảnh hộp qua Zalo {site['hotline']}.</li></ol>
+<p>Mã vạch chỉ là một lớp kiểm tra: mã có thể bị in lại trên hộp giả, vì vậy hãy luôn kết hợp đủ 5 bước.</p>
+{('<h2>Hướng dẫn chi tiết theo từng vị</h2>' + _arts) if _arts else ''}
+<h2>Câu hỏi thường gặp</h2>""" + ''.join(f"<h3>{q}</h3><p>{a}</p>" for q, a in _hfaq) + f"""
+<script type="application/ld+json">{json.dumps(_ld, ensure_ascii=False)}</script>
+<script>(function(){{var D={_gt};var i=document.getElementById('gtin'),r=document.getElementById('gtres');function ck(){{var v=(i.value||'').replace(/\D/g,'');if(v.length!==13){{r.className='gtchk__res is-warn';r.textContent='Vui lòng nhập đủ 13 chữ số.';return;}}var s=0;for(var k=0;k<12;k++)s+=(+v[k])*(k%2?3:1);var c=(10-s%10)%10;if(c!==+v[12]){{r.className='gtchk__res is-bad';r.textContent='Mã không hợp lệ: chữ số cuối phải là '+c+'. Hộp in mã sai – đừng dùng, hãy gửi ảnh cho QHUB HERBAL qua Zalo {site['hotline']}.';return;}}var d=D[v];if(d){{r.className='gtchk__res is-ok';r.innerHTML='';var t=document.createElement('span');t.textContent='Đúng mã của '+d[0]+' (số tự công bố '+d[1]+'). Hãy kiểm tra tiếp số tự công bố, nhãn hộp và nơi mua. ';r.appendChild(t);if(d[3]){{var a=document.createElement('a');a.href=d[3];a.textContent='Xem hướng dẫn nhận biết';r.appendChild(a);}}}}else{{r.className='gtchk__res is-bad';r.textContent=(v.indexOf('8936244311')===0?'Mã có đầu giống QHUB HERBAL nhưng không thuộc 7 vị trà đang bán.':'Đây không phải mã vạch của trà QHUB HERBAL.')+' Nếu hộp ghi tên QHUB HERBAL, hãy gửi ảnh qua Zalo {site['hotline']} để được kiểm tra.';}}}}document.getElementById('gtbtn').addEventListener('click',ck);i.addEventListener('keydown',function(e){{if(e.key==='Enter')ck();}});}})();</script>"""
+render('page.html', '/chinh-hang/', content=HUB, title='QHUB HERBAL chính hãng: tra mã vạch, số tự công bố, nơi mua | QHUB HERBAL',
+       description="Kiểm tra trà QHUB HERBAL chính hãng: mã vạch 8936244311…, số tự công bố từng vị, công ty chịu trách nhiệm và kênh bán chính thức.")
 
 THANKS = f"""<div class="thanks"><img src="/assets/img/symbol-forest.png" alt="" width="120" height="120">
 <p class="eyebrow" style="justify-content:center">Đặt hàng thành công</p><h1>Cảm ơn bạn đã tin chọn QHUB HERBAL!</h1>
@@ -440,11 +495,14 @@ render('page.html', '/404.html', content=NOTFOUND, title='Không tìm thấy tra
 
 render('fragment_order.html', '/assets/order.html', noindex=True)
 # llms.txt – tóm tắt cho các trợ lý AI
-L = [f"# QHUB HERBAL", "", f"> Thương hiệu trà thảo mộc túi lọc Việt Nam của {site['company']} (MST {site['mst']}). {len(products)} công thức theo quan niệm phương Đông, hộp 30 túi × 3 g, không thêm đường, không caffeine. Giá ưu đãi {vnd_s(site['price_regular'])}đ/hộp (niêm yết {vnd_s(site['price_niemyet'])}đ).{(' ' + site['promo_long']) if FLASH_ON else ''} Cùng giá ở mọi kênh, ưu đãi tặng hộp khác nhau theo kênh: đặt tại website có chương trình mua 2 tặng 1 (mua 2 hộp bất kỳ tặng 1 hộp tự chọn, cộng dồn; trả {vnd_s(site['price_regular']*2)}đ nhận 3 hộp); trên TikTok Shop và Shopee là mua 3 tặng 1 (trả {vnd_s(site['price_regular']*3)}đ nhận 4 hộp); hộp tặng đều được chọn khác vị. Sản xuất tại nhà máy đạt ISO 22000:2018. Đặt hàng: {site['domain']} · hotline/Zalo {site['hotline']}.", "",
-     "Lưu ý: sản phẩm là thực phẩm, không phải là thuốc và không có tác dụng thay thế thuốc chữa bệnh.", "", "## Sản phẩm"]
+L = [f"# QHUB HERBAL", "", f"> Thương hiệu trà thảo mộc túi lọc Việt Nam của {site['company']} (MST {site['mst']}). {len(products)} công thức theo quan niệm phương Đông, hộp 30 túi × 3 g, không thêm đường, không caffeine. Giá ưu đãi {vnd_s(site['price_regular'])}đ/hộp (niêm yết {vnd_s(site['price_niemyet'])}đ).{(' ' + site['promo_long']) if FLASH_ON else ''} Đặt tại website: mua 2 tặng 1 (mua 2 hộp bất kỳ tặng 1 hộp tự chọn, cộng dồn; trả {vnd_s(site['price_regular']*2)}đ nhận 3 hộp). Gian hàng chính thức trên TikTok Shop và Shopee: mua 3 tặng 1, giá theo giỏ hàng trên sàn; hộp tặng đều được chọn khác vị. Sản xuất tại nhà máy đạt ISO 22000:2018. Đặt hàng: {site['domain']} · hotline/Zalo {site['hotline']}.", "",
+     "", "## Sản phẩm"]
 for p in products:
     L.append(f"- [{p['name']}]({site['domain']}/san-pham/{p['slug']}/): {p['tagline']} Dành cho: {p['when_see'].lower()}. Thành phần: {', '.join(i[1] for i in p['ings'])}. Uống: {p['time'].lower()}.")
 _ch = {'youtube': 'Kênh YouTube', 'facebook': 'Fanpage Facebook', 'tiktok': 'Kênh TikTok'}
+L += ["", "## Nhận biết hàng chính hãng", f"Trang kiểm tra: {site['domain']}/chinh-hang/ (nhập mã vạch để đối chiếu). Tổ chức chịu trách nhiệm: {site['company']} (MST {site['mst']}), {site['address']}. Kênh bán chính thức: qhubherbal.com; hotline/Zalo {site['hotline']}; Shopee {site['marketplaces']['shopee']}; TikTok Shop {site['marketplaces']['tiktok_shop']}. Mã vạch chỉ là một lớp kiểm tra – kết hợp số tự công bố, nhãn hộp và kênh mua.", ""]
+L += [f"- {p['name']}: mã vạch {p['gtin']}, số tự công bố {p['tcb']}" + (f" – hướng dẫn nhận biết: {site['domain']}/kien-thuc/{_guide[p['slug']]['slug']}/" if p['slug'] in _guide else '') for p in products]
+L += [f"- [{c['title']}]({site['domain']}/kien-thuc/{c['slug']}/)" for c in sorted(_CH, key=lambda c: (c['day'], c['product'])) if c['day'] > 1]
 L += ["", "## Thông tin thương hiệu", f"- [Giới thiệu QHUB HERBAL]({site['domain']}/gioi-thieu/)"] + [f"- [{_ch[k]} chính thức]({u})" for k, u in site.get('social', {}).items() if u] + ["", "## Kiến thức"]
 L += [f"- [{v}]({site['domain']}/kien-thuc/chu-de/{k}/)" for k, v, n in post_cats]
 L += [f"- [Bài viết về {p['name']}]({site['domain']}/kien-thuc/tra/{p['slug']}/)" for p in products]
@@ -491,7 +549,8 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitem
 for pth in pages: sm.append(f'  <url><loc>{site["domain"]}{pth}</loc><lastmod>{today}</lastmod></url>')
 sm.append('</urlset>')
 open(os.path.join(OUT, 'sitemap.xml'), 'w').write('\n'.join(sm) + '\n')
-open(os.path.join(OUT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /cam-on/\nSitemap: {site["domain"]}/sitemap.xml\n')
+_bots = ['OAI-SearchBot', 'ChatGPT-User', 'GPTBot', 'Google-Extended', 'Googlebot', 'Bingbot', 'PerplexityBot', 'ClaudeBot', 'Claude-SearchBot', 'Applebot-Extended']
+open(os.path.join(OUT, 'robots.txt'), 'w').write(''.join(f'User-agent: {b}\nAllow: /\nDisallow: /cam-on/\n\n' for b in _bots) + f'User-agent: *\nAllow: /\nDisallow: /cam-on/\n\nSitemap: {site["domain"]}/sitemap.xml\n')
 open(os.path.join(OUT, '_headers'), 'w').write("""/assets/fonts/*
   Cache-Control: public, max-age=31536000, immutable
 /assets/img/*

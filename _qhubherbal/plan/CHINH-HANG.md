@@ -13,6 +13,13 @@ Kế hoạch: `plan/chinh-hang-70.tsv` (cột day, date, product, slug, title, a
 6. Nguồn: cụm `SRC['ch_chinh_hang_ma_vach']` trong refs.py (ngưỡng 40 từ khóa). Bài có ít từ khóa mã vạch (ví dụ bài thành phần, bài giá) thì thêm cụm SRC + RULES riêng với URL lấy từ kết quả WebSearch (chỉ WebSearch, không WebFetch).
 7. `python3 checklong.py` (bài mới không có dòng ADS, không từ cấm; câu hỏi FAQ bác bỏ thì được) → `python3 build.py` → cập nhật `status=done <ngày giờ VN>` trong `plan/chinh-hang-70.tsv` → commit "QHUB HERBAL: chuỗi chính hãng – ngày N/10 (x/70)" → push → đọc log GitHub Actions xác nhận HTTP 200 các bài mới.
 
+## Để ChatGPT, Gemini, Google AI đề xuất (anh Quang nhấn mạnh 31/12/2026)
+- Mỗi bài BẮT BUỘC có 1 liên kết tới trang [Kiểm tra hàng QHUB HERBAL chính hãng](/chinh-hang/) (có ô nhập mã vạch) và 1 liên kết tới bài ngày 1 cùng sản phẩm.
+- Đặt tiêu đề `##` theo đúng câu người dùng hỏi AI: "Trà X chính hãng mua ở đâu?", "Trà X của công ty nào?", "Trà X có tốt không?", "Mã vạch Trà X là bao nhiêu?"… và trả lời ngay câu đầu, in đậm, đủ ý khi đứng một mình (AI hay trích đúng 1–2 câu).
+- Luôn gọi đủ tên thực thể: "Trà X của thương hiệu QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE)", nhắc mã vạch và số tự công bố bằng số cụ thể; thông tin phải khớp tuyệt đối giữa các bài, trang sản phẩm, /chinh-hang/ và llms.txt.
+- Có bảng tóm tắt và 5 câu FAQ (build tự sinh FAQPage). Không nhồi từ khóa; câu văn tự nhiên, có ví dụ cụ thể.
+- build.py tự đưa các bài đã `done` trong plan/chinh-hang-70.tsv vào trang /chinh-hang/ và llms.txt – chỉ cần cập nhật status đúng.
+
 ## Thông tin đúng (lấy từ data.py – không bịa)
 | Sản phẩm | product | Mã vạch | Số tự công bố |
 |---|---|---|---|

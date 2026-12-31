@@ -9177,3 +9177,16 @@ SRC['ch_chinh_hang_ma_vach'] = [
 ]
 NEW_RULES_CH.append(('ch_chinh_hang_ma_vach', ['số kiểm tra', 'gs1', 'ean-13', '8936244311', 'mã quốc gia', 'tự công bố'], 40))
 RULES[:0] = NEW_RULES_CH
+
+# Ngày 2/10 (01/01/2027): cụm "số tự công bố" – URL lấy từ kết quả WebSearch
+NEW_RULES_CH2 = []
+SRC['ch_so_tu_cong_bo'] = [
+    ('Chính phủ Việt Nam – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (Điều 4–5: tự công bố sản phẩm, hồ sơ, trình tự)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Luật Minh Khuê – Trường hợp nào phải đăng ký bản công bố sản phẩm, trường hợp nào thì tự công bố sản phẩm?', 'https://luatminhkhue.vn/truong-hop-nao-phai-dang-ky-ban-cong-bo-san-pham-truong-hop-nao-thi-tu-cong-bo-san-pham.aspx'),
+    ('LuatVietnam – Phải đăng ký công bố sản phẩm dùng làm thực phẩm bảo vệ sức khỏe', 'https://luatvietnam.vn/tin-van-ban-moi/phai-dang-ky-cong-bo-san-pham-dung-lam-thuc-pham-bao-ve-suc-khoe-186-102141-article.html'),
+    ('Báo Pháp luật Việt Nam – Tiếp tục áp dụng Nghị định 15/2018/NĐ-CP về an toàn thực phẩm cho đến khi có quy định mới', 'https://baophapluat.vn/tiep-tuc-ap-dung-nghi-dinh-15-2018-nd-cp-ve-an-toan-thuc-pham-cho-den-khi-co-quy-dinh-moi.html'),
+    ('VCCI – Chính thức tạm ngưng hiệu lực Nghị định số 46/2026/NĐ-CP', 'https://www.vcci.com.vn/tin-tuc/chinh-thuc-tam-ngung-hieu-luc-nghi-dinh-so-46-2026-nd-cp'),
+    ('Dân Việt – Quốc hội thống nhất lùi thời điểm xem xét, thông qua 5 dự án luật, có Luật An toàn thực phẩm (sửa đổi)', 'https://danviet.vn/quoc-hoi-thong-nhat-lui-thoi-diem-xem-xet-thong-qua-5-du-an-luat-co-luat-an-toan-thuc-pham-sua-doi-d1476735.html'),
+]
+NEW_RULES_CH2.append(('ch_so_tu_cong_bo', ['tự công bố', '15/2018', 'bảo vệ sức khỏe', 'anh khoi', 'đăng ký bản công bố', 'nghị định 46', 'cấp phép'], 60))
+RULES[:0] = NEW_RULES_CH2

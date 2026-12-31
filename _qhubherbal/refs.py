@@ -9160,3 +9160,20 @@ SRC['n46_cay_song_doi_la_gi'] = [
 NEW_RULES46.append(('n46_cay_song_doi_la_gi', ['sống đời', 'kalanchoe', 'bryophyllum', 'bufadienolide', 'lá bỏng', 'thành nhân', 'bánh xèo', 'glycoside tim', 'sơ cứu bỏng', 'digoxin'], 40))
 
 RULES[:0] = NEW_RULES46
+
+# ===== Chuỗi "chính hãng – mã vạch" (31/12/2026 → 09/01/2027, plan/chinh-hang-70.tsv) – URL lấy từ kết quả WebSearch =====
+NEW_RULES_CH = []
+SRC['ch_chinh_hang_ma_vach'] = [
+    ('Bộ Khoa học và Công nghệ – Văn bản hợp nhất 15/VBHN-BKHCN quy định cấp, sử dụng và quản lý mã số mã vạch (mã quốc gia của Việt Nam là 893; mã doanh nghiệp 4–7 chữ số)', 'https://vbpl.moj.gov.vn/FileData/TW/Lists/vbpq/Attachments/59401/tvVanBanGoc_15.VBHN.BKHCN.pdf'),
+    ('TCVN 6939:2019 – Mã số vật phẩm – Mã số thương phẩm toàn cầu 13 chữ số (GTIN-13), số kiểm tra', 'https://thuvienphapluat.vn/TCVN/Linh-vuc-khac/TCVN-6939-2019-Ma-so-vat-pham-Ma-so-thuong-pham-toan-cau-13-chu-so-918518.aspx?tab=3'),
+    ('Chính phủ Việt Nam – Nghị định 13/2022/NĐ-CP sửa đổi Nghị định 132/2008/NĐ-CP và 74/2018/NĐ-CP (mã số mã vạch, truy xuất nguồn gốc)', 'https://thuvienphapluat.vn/van-ban/Thuong-mai/Nghi-dinh-13-2022-ND-CP-sua-doi-Nghi-dinh-132-2008-ND-CP-74-2018-ND-CP-501632.aspx'),
+    ('Chính phủ Việt Nam – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (thủ tục tự công bố sản phẩm)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+    ('Luật Minh Khuê – Check mã vạch có kiểm tra chính xác hàng giả, hàng thật không? (kiểm tra mã vạch là phương pháp tương đối)', 'https://luatminhkhue.vn/check-ma-vach-co-kiem-tra-chinh-xac-hang-gia-hang-that.aspx'),
+    ('Sài Gòn Giải Phóng – Quét mã vạch, ra... mù mờ (ứng dụng chỉ đọc dữ liệu doanh nghiệp cung cấp)', 'https://www.sggp.org.vn/quet-ma-vach-ra-mu-mo-post534363.html'),
+    ('VOV – Mẹo “soi” nhãn mác, tránh mua hàng hóa kém chất lượng (kết hợp mã vạch, bao bì, nguồn mua)', 'https://vov.vn/doi-song/meo-soi-nhan-mac-tranh-mua-hang-hoa-kem-chat-luong-post1343371.vov'),
+    ('VOV – Khi cả tem chống hàng giả cũng bị làm giả (vỏ thật ruột giả, tem và QR giả)', 'https://vov.vn/kinh-te/khi-ca-tem-chong-hang-gia-cung-bi-lam-gia-post1342076.vov'),
+    ('Báo Lào Cai – Đồng bộ trong quản lý nguồn gốc sản phẩm (mã số mã vạch bị lợi dụng hợp thức hóa hàng không rõ nguồn gốc)', 'https://baolaocai.vn/dong-bo-trong-quan-ly-nguon-goc-san-pham-post404035.html'),
+    ('Bộ Công Thương – Luật Bảo vệ quyền lợi người tiêu dùng năm 2023 chính thức có hiệu lực từ ngày 1/7/2024 (quyền được thông tin, khiếu nại, gồm giao dịch trên không gian mạng)', 'https://moit.gov.vn/tin-tuc/thong-bao/luat-bao-ve-quyen-loi-nguoi-tieu-dung-nam-2023-chinh-thuc-co-hieu-luc-tu-ngay-1-7-2024.html'),
+]
+NEW_RULES_CH.append(('ch_chinh_hang_ma_vach', ['số kiểm tra', 'gs1', 'ean-13', '8936244311', 'mã quốc gia', 'tự công bố'], 40))
+RULES[:0] = NEW_RULES_CH

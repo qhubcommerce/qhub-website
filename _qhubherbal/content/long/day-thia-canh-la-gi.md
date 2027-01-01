@@ -143,7 +143,7 @@ Nói rõ ngay từ đầu: **Trà Lá Ổi Mix Lá Sen của QHUB HERBAL không 
 
 Chúng tôi nhắc đến trà này cho những người như bà Hạnh – muốn có một thức uống thảo mộc ấm sau bữa ăn, **không thêm đường**, thay cho cốc nước ngọt hay chén chè. Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Nước trà vàng nâu, vị chát dịu của lá ổi, mùi lá sen đồng quê, đặc biệt là **hương gạo lứt rang** thơm bùi như nồi cơm cháy. Vị ngọt nhẹ ở hậu đến từ cỏ ngọt (stevia) chứ không phải đường. Trà không có lá trà nên **không chứa caffeine**.
 
-Mỗi hộp gồm 30 túi lọc × 3 g. Hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm sau bữa ăn. Khi đặt tại website, giá bán 99.000đ/hộp và có ưu đãi mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Mỗi hộp gồm 30 túi lọc × 3 g. Hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm sau bữa ăn. Khi đặt tại website, giá bán 105.000đ/hộp và có ưu đãi mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

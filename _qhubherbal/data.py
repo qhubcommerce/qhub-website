@@ -22,7 +22,7 @@ SITE = {
     "media": "https://qhubherbal-media.pages.dev",
     "media_img": "https://qhubherbal-img.pages.dev",
     "price_list": 140000,
-    "price_sale": 99000,
+    "price_sale": 105000,
     "promo": "Mua 2 tặng 1",
     "promo_long": "Mua 2 hộp bất kỳ, tặng thêm 1 hộp bạn tự chọn – mua 4 tặng 2, mua 6 tặng 3… Ưu đãi mua 2 tặng 1 chỉ áp dụng khi đặt hàng trực tiếp tại website qhubherbal.com (gian hàng Shopee, TikTok Shop áp dụng mua 3 tặng 1). Giá bán như nhau ở mọi kênh; ưu đãi website đã ở mức tối đa nên không áp dụng thêm mã giảm giá.",
     "video_youtube": "",
@@ -34,17 +34,20 @@ SITE = {
     "social": {"youtube": "https://www.youtube.com/@QHUBHERBAL", "facebook": "https://www.facebook.com/qhubherbalofficial", "tiktok": "https://www.tiktok.com/@qhubherbal.com"},
     # Gian hàng sàn: hiện ở footer ("Mua trên sàn") + khai báo sameAs (05/12/2026 anh Quang yêu cầu gắn link)
     "marketplaces": {"shopee": "https://shopee.vn/qhubherbal", "tiktok_shop": "https://www.tiktok.com/@qhubherbal.com"},
-    "promo_unit": 66000,
+    "promo_unit": 70000,
     "manufacturer": "Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi",
     "manufacturer_addr": "Số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa",
     "iso": "Nhà máy đạt chứng nhận ISO 22000:2018 (GL 0561/2025-FSMS · GLOBALCERT)",
     "disclaimer": "",  # 28/12/2026 anh Quang bỏ: trà là thực phẩm thường, không phải TPCN
 }
 
+# Giá ưu đãi 105.000đ/hộp – anh Quang chốt 01/01/2027, hạn đến hết 05/01/2027 (build tự ẩn dòng hạn sau ngày này; giá giữ nguyên đến khi anh quyết giá mới).
+SALE = {"end": "2027-01-05"}
+
 # Ưu đãi sốc cuối năm – anh Quang yêu cầu 15/12/2026. build.py tự bật trong [start, end] (giờ VN) và tự tắt sau đó.
 # Trong đợt: đồng giá mọi vị `price`; mua 1 hộp tính phí giao `ship_fee`; từ `freeship_qty` hộp miễn phí giao;
 # mua `buy` tặng `get` (cộng dồn: mua 6 tặng 2…). Giá gạch = giá bán thường SITE["price_sale"].
-# 17/12/2026: anh Quang dừng sớm (bán không hiệu quả), quay về 140.000đ → 99.000đ, mua 2 tặng 1.
+# 17/12/2026: anh Quang dừng sớm (bán không hiệu quả), quay về 140.000đ → 105.000đ, mua 2 tặng 1.
 FLASH = {"start": "2026-12-15", "end": "2026-12-16", "name": "Ưu đãi sốc cuối năm",
          "price": 59000, "ship_fee": 30000, "freeship_qty": 2, "buy": 3, "get": 1}
 
@@ -268,7 +271,7 @@ PRODUCTS = [
 ]
 
 FAQ = [
-  ("Chương trình mua 2 tặng 1 áp dụng thế nào?", "Cứ mua 2 hộp bất kỳ (có thể khác loại) là bạn được tặng thêm 1 hộp, tự chọn trong 7 loại. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3… Bạn chọn hộp tặng ngay trong form đặt hàng; tính ra chỉ khoảng 66.000đ một hộp. Ưu đãi mua 2 tặng 1 chỉ có khi đặt hàng trực tiếp tại website qhubherbal.com; trên gian hàng Shopee, TikTok Shop là mua 3 tặng 1 (cũng được chọn hộp tặng khác vị). Ưu đãi website đã ở mức tối đa nên không cộng thêm mã giảm giá."),
+  ("Chương trình mua 2 tặng 1 áp dụng thế nào?", "Cứ mua 2 hộp bất kỳ (có thể khác loại) là bạn được tặng thêm 1 hộp, tự chọn trong 7 loại. Cộng dồn: mua 4 tặng 2, mua 6 tặng 3… Bạn chọn hộp tặng ngay trong form đặt hàng; tính ra chỉ khoảng 70.000đ một hộp. Ưu đãi mua 2 tặng 1 chỉ có khi đặt hàng trực tiếp tại website qhubherbal.com; trên gian hàng Shopee, TikTok Shop là mua 3 tặng 1 (cũng được chọn hộp tặng khác vị). Ưu đãi website đã ở mức tối đa nên không cộng thêm mã giảm giá."),
   ("Trà QHUB HERBAL có phải là thuốc không?", "Không. Đây là thực phẩm – trà thảo mộc túi lọc đã được tự công bố theo quy định. Trà là người bạn chăm sóc hằng ngày, không phải là thuốc và không thay thế thuốc chữa bệnh."),
   ("Bao lâu thì tôi cảm nhận được?", "Thảo mộc làm việc từ tốn. QHUB mong bạn dùng đều đặn như một thói quen nhỏ, cùng giấc ngủ đủ, bữa ăn điều độ, vận động nhẹ nhàng – và lắng nghe cảm nhận của chính mình."),
   ("Phụ nữ có thai, cho con bú dùng được không?", "Không dùng Trà Ngày Dâu Về và Trà Nam Vương. Với các loại khác, bạn hãy hỏi ý kiến bác sĩ trước khi dùng nhé."),
@@ -311,7 +314,7 @@ TRUST = [
 _NV = next(p for p in PRODUCTS if p['slug'] == 'nam-vuong')
 _NV.update({
     "seo_title": "Trà Nam Vương – Trà thảo mộc cho nam giới, mua 2 tặng 1 | QHUB HERBAL",
-    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 99.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
+    "seo_desc": "Trà Nam Vương chính hãng QHUB HERBAL: 7 vị thảo mộc phương Đông (ba kích, nhục thung dung, nấm ngọc cẩu…) cho nam giới bận rộn. 105.000đ/hộp 30 túi, mua 2 tặng 1, miễn phí giao hàng, nhận hàng mới trả tiền.",
     # từ khóa để chọn bài viết liên quan nhất hiện dưới trang sản phẩm
     "rel_kw": ["nam vương", "nam giới", "đàn ông", "phái mạnh", "con trai", "ba kích", "nhục thung dung", "ngọc cẩu", "mú từn",
                "kim tiền thảo", "thận", "lưng", "gối", "chồng", "người cha", "quà", "sức bền", "phong độ", "trung niên", "tuổi 40"],
@@ -323,7 +326,7 @@ _NV.update({
                    "Giao tận nơi miễn phí toàn quốc, nhận hàng mới trả tiền"],
     },
     "faq": [
-        ("Trà Nam Vương giá bao nhiêu?", "Giá ưu đãi 99.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền."),
+        ("Trà Nam Vương giá bao nhiêu?", "Giá ưu đãi 105.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ). Đặt tại website qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Miễn phí giao hàng toàn quốc, nhận hàng mới trả tiền."),
         ("Mua Trà Nam Vương chính hãng ở đâu?", "Đặt trực tiếp trên website qhubherbal.com hoặc gọi/nhắn Zalo 0941 255 055. Trà còn bán tại gian hàng QHUB HERBAL trên Shopee và TikTok Shop (ưu đãi trên sàn là mua 3 tặng 1). Hộp chính hãng in số tự công bố 24/ANH KHOI/2026 và mã vạch 8936244311553."),
         ("Trà Nam Vương gồm những thành phần gì?", "Bảy vị thảo mộc: ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại và cỏ ngọt. Không thêm đường, không caffeine; vị ngọt nhẹ đến từ cỏ ngọt."),
         ("Uống Trà Nam Vương thế nào, lúc nào là hợp?", "Hãm 1 túi lọc với 200 ml nước sôi 95–100 °C trong 5 phút. Hợp uống buổi sáng hoặc đầu giờ chiều như một thói quen mỗi ngày; nên hạn chế uống sát giờ ngủ."),
@@ -350,7 +353,7 @@ NV_FLASH = {
                     "Ưu đãi sốc: mua 3 tặng 1 – biếu bố, tặng chồng, giữ một hộp cho mình, thêm một hộp tự chọn",
                     "Mua từ 2 hộp freeship toàn quốc, nhận hàng mới trả tiền"],
     "faq": {
-        0: ("Trà Nam Vương giá bao nhiêu?", "Từ 15/12 đến hết 31/12/2026, Trà Nam Vương (và cả 7 vị trà QHUB HERBAL) đồng giá ưu đãi sốc 59.000đ/hộp 30 túi lọc, giá thường 99.000đ. Mua 1 hộp phí giao hàng 30.000đ; mua từ 2 hộp miễn phí giao hàng; mua 3 hộp (177.000đ) được tặng thêm 1 hộp tự chọn. Nhận hàng mới trả tiền."),
+        0: ("Trà Nam Vương giá bao nhiêu?", "Từ 15/12 đến hết 31/12/2026, Trà Nam Vương (và cả 7 vị trà QHUB HERBAL) đồng giá ưu đãi sốc 59.000đ/hộp 30 túi lọc, giá thường 105.000đ. Mua 1 hộp phí giao hàng 30.000đ; mua từ 2 hộp miễn phí giao hàng; mua 3 hộp (177.000đ) được tặng thêm 1 hộp tự chọn. Nhận hàng mới trả tiền."),
         4: ("Một hộp Trà Nam Vương dùng được bao lâu?", "Mỗi hộp có 30 túi lọc. Nếu mỗi ngày dùng 1 túi, một hộp dùng được khoảng một tháng; mua 3 tặng 1 (4 hộp) đủ dùng đều đặn khoảng bốn tháng."),
     },
 }

@@ -114,7 +114,7 @@ Gặp trang bán hàng nào – kể cả trang tự nhận bán Trà Cà Gai �
 
 Số tự công bố chỉ là một lớp kiểm tra. Lớp dễ làm ngay tại chỗ là mã vạch: Trà Cà Gai – Diệp Hạ Châu dùng mã EAN-13 **8936244311522**, đầu 893 là mã Việt Nam, và cả 7 vị trà QHUB HERBAL đều bắt đầu bằng 8936244311. Cách đọc và tự tính số kiểm tra có trong bài [Trà Cà Gai – Diệp Hạ Châu chính hãng: cách nhận biết bằng mã vạch](/kien-thuc/tra-ca-gai-leo-chinh-hang-ma-vach/). Vì số in trên hộp về lý thuyết có thể bị sao chép, hãy kết hợp cả hai lớp với việc mua đúng kênh.
 
-Kênh chính thức của QHUB HERBAL: website qhubherbal.com, hotline/Zalo 0941 255 055, Shopee shopee.vn/qhubherbal, TikTok Shop @qhubherbal.com. Trên website, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (198.000đ nhận 3 hộp, hộp tặng chọn vị); trên Shopee, TikTok Shop là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Kênh chính thức của QHUB HERBAL: website qhubherbal.com, hotline/Zalo 0941 255 055, Shopee shopee.vn/qhubherbal, TikTok Shop @qhubherbal.com. Trên website, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (210.000đ nhận 3 hộp, hộp tặng chọn vị); trên Shopee, TikTok Shop là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
 
 ## Trà Cà Gai – Diệp Hạ Châu có tác dụng với gan không?
 

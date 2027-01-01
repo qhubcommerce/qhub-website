@@ -136,7 +136,7 @@ Ngoài chuyện ho, húng chanh trước hết là một loại rau thơm rất 
 
 Với người lớn sau một ngày dài, Trà Dưỡng Tâm An là một thức uống ấm cho khoảng nghỉ cuối ngày: hương hoa cúc dịu, chút đắng nhẹ của tâm sen, trà túi lọc **không caffeine, không thêm đường**. Pha 1 túi 3 g với khoảng 200 ml nước sôi, ủ 5 phút. Các vị trong công thức được phối theo quan niệm phương Đông về từng vị thảo mộc; đó là mô tả về vị thảo mộc, không phải tuyên bố về tác dụng của trà. Trước khi dùng, nên đọc bài [ai không nên uống Trà Dưỡng Tâm An](/kien-thuc/ai-khong-nen-uong-tra-duong-tam-an/), đặc biệt nếu bạn đang mang thai hoặc cho con bú – khi đó cần hỏi bác sĩ trước.
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp 30 gói (giá niêm yết 140.000đ); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp 30 gói (giá niêm yết 140.000đ); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

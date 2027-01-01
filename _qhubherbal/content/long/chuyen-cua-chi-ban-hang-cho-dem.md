@@ -167,7 +167,7 @@ Theo quan niệm phương Đông, lá xấu hổ tính hơi hàn, được dân 
 
 Nước trà vị thanh, thoảng đắng nhẹ của tâm sen, hương hoa cúc dịu, hậu ngọt nhẹ từ cỏ ngọt. Pha 1 túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút. Đây là thực phẩm thông thường, một bước trong nghi thức thư giãn, không thay cho lịch ngủ cố định hay việc đi khám. Xem chi tiết tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp tại website qhubherbal.com. **Mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp tại website qhubherbal.com. **Mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:xau-ho-tim-tam-sen]]
 

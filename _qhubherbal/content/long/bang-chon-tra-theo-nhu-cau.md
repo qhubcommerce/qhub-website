@@ -156,7 +156,7 @@ Cho mẹ, cô chọn **Trà Dưỡng Tâm An** (lạc tiên, tâm sen, đinh lă
 
 [[buy:duong-tam-an]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị – tiện để ghép một phần quà ba vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Vẫn phân vân chưa biết chọn vị nào? Nhắn Zalo 0941 255 055 để được tư vấn theo khẩu vị, kể cả khi trà không hợp với bạn.
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị – tiện để ghép một phần quà ba vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Vẫn phân vân chưa biết chọn vị nào? Nhắn Zalo 0941 255 055 để được tư vấn theo khẩu vị, kể cả khi trà không hợp với bạn.
 
 **Lưu ý:** phụ nữ có thai hoặc cho con bú, trẻ em, người đang dùng thuốc (nhất là thuốc chống đông, thuốc ngủ, thuốc an thần, thuốc điều trị bệnh mạn tính), người dị ứng phấn hoa hoặc cây họ Cúc, người có bệnh gan, thận, tim mạch nên hỏi ý kiến bác sĩ trước khi dùng. Lưu ý riêng của từng trà xem ở bảng tổng hợp phía trên. Ngưng dùng nếu có biểu hiện bất thường.
 

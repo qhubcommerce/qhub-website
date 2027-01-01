@@ -155,7 +155,7 @@ Hãng mô tả vị trà là *hương hoa cúc thanh nhẹ, vị đắng dịu c
 
 **Lưu ý khi dùng:** Người dị ứng họ Cúc, người đang dùng thuốc ngủ hoặc thuốc an thần: hỏi ý kiến bác sĩ trước khi dùng. Phụ nữ có thai, đang cho con bú cũng nên hỏi bác sĩ trước.
 
-Trên website qhubherbal.com: giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị). Trên Shopee và TikTok Shop: mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Trên website qhubherbal.com: giá niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị). Trên Shopee và TikTok Shop: mua 3 tặng 1, giá theo giỏ hàng trên sàn.
 
 [[buy:xau-ho-tim-tam-sen]]
 

@@ -148,7 +148,7 @@ Nhiều người thấy dễ ngồi xuống viết hơn khi có một nghi thứ
 
 Phần này giới thiệu sản phẩm của chúng tôi. **Trà Dưỡng Tâm An** của QHUB HERBAL là trà thảo mộc túi lọc, thực phẩm thông thường đã tự công bố, sản xuất bởi CÔNG TY TNHH QHUB COMMERCE. Thành phần gồm bốn vị theo nhãn: lạc tiên (Quân), tâm sen (Thần), đinh lăng (Tá), hoa cúc (Sứ) – những vị mà theo quan niệm phương Đông thường được dùng để dưỡng tâm, thanh tâm. Trà không caffeine, không thêm đường, hương hoa cúc dịu, vị thanh, hậu đắng nhẹ của tâm sen. Một gói 3 g hãm với nước sôi trong vài phút là đủ cho một khoảng viết buổi chiều. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; khi đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp; khi đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

@@ -161,7 +161,7 @@ Nước trà vàng nhạt, hương hoa cúc và cỏ cây dịu, chút đắng n
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng kèm mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng kèm mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** phụ nữ đang có kế hoạch mang thai, đang có thai hoặc cho con bú nên hỏi ý kiến bác sĩ trước khi dùng các loại trà thảo mộc. Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc chống lo âu hoặc thuốc điều trị bệnh mạn tính, người dị ứng hoa cúc hay cây họ Cúc cũng cần hỏi bác sĩ. Lạc tiên có thể gây buồn ngủ ở một số người, nên không uống trước khi lái xe. Theo quan niệm phương Đông, tâm sen tính hàn; người hay lạnh bụng, huyết áp thấp nên dùng vừa phải. Ngưng dùng nếu có biểu hiện bất thường.
 

@@ -218,7 +218,7 @@ Chúng tôi không tự chấm điểm cho sản phẩm của mình – bạn h�
 
 Công thức phối theo Quân – Thần – Tá – Sứ: cà gai leo là Quân, diệp hạ châu là Thần, xạ đen, an xoa, giảo cổ lam là Tá, cỏ ngọt là Sứ. Nước trà vàng nhạt, vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; hợp uống buổi sáng hoặc sau bữa ăn một lúc. Bạn có quyền hỏi chúng tôi bản tự công bố, phiếu kiểm nghiệm và chất liệu túi lọc trước khi mua – đó là những câu hỏi nên đặt cho mọi thương hiệu. Xem thêm tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** phụ nữ có thai hoặc cho con bú, người có bệnh gan, thận đang dùng thuốc, người đang dùng thuốc tiểu đường hoặc thuốc huyết áp nên hỏi ý kiến bác sĩ trước khi dùng. Diệp hạ châu, giảo cổ lam có tính mát: người hay lạnh bụng nên dùng vừa phải. Trẻ em muốn dùng cần hỏi bác sĩ. Ngưng dùng nếu có biểu hiện bất thường.
 

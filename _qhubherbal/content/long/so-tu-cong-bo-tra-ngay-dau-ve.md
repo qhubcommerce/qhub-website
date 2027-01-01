@@ -152,7 +152,7 @@ Phần lưu ý cũng là một lớp kiểm tra hàng thật: hộp làm giả h
 
 Với người tặng như Minh, lời khuyên đời thường: kèm tấm thiệp nhắc người nhận đọc phần lưu ý trước khi pha. Nếu người nhận đang mang thai, cho con bú hoặc đang dùng thuốc, hãy chọn món quà khác hoặc để họ hỏi bác sĩ trước.
 
-Về sản phẩm: Trà Ngày Dâu Về gồm 8 vị đúng nhãn – ích mẫu, mâm xôi, ngải cứu, cỏ máu, táo đỏ, gừng, cam thảo, thiên niên kiện – với vị ấm nồng của gừng, ngọt dịu của táo đỏ và cam thảo. Hộp 30 túi lọc × 3 g, không thêm đường, không lá chè, không caffeine. Trên qhubherbal.com: giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị). Gian hàng chính thức trên Shopee và TikTok Shop áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Xem thêm ở [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Về sản phẩm: Trà Ngày Dâu Về gồm 8 vị đúng nhãn – ích mẫu, mâm xôi, ngải cứu, cỏ máu, táo đỏ, gừng, cam thảo, thiên niên kiện – với vị ấm nồng của gừng, ngọt dịu của táo đỏ và cam thảo. Hộp 30 túi lọc × 3 g, không thêm đường, không lá chè, không caffeine. Trên qhubherbal.com: giá niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị). Gian hàng chính thức trên Shopee và TikTok Shop áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Xem thêm ở [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

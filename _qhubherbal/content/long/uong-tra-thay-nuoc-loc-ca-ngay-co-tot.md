@@ -146,7 +146,7 @@ Theo quan niệm phương Đông, cà gai leo vị hơi đắng, tính ấm nh�
 
 **Cách dùng gợi ý:** pha 1 túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp ủ 5–7 phút, uống ấm vào giữa buổi sáng hoặc đầu giờ chiều, cách bữa ăn chính. Mỗi ngày **1–2 túi** là đủ – tức 200–400 ml trong tổng lượng nước, phần còn lại vẫn là nước lọc. Không pha cả bình lớn để uống thay nước cả ngày.
 
-Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (được chọn hộp tặng khác vị). Trên TikTok Shop, Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
+Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (được chọn hộp tặng khác vị). Trên TikTok Shop, Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

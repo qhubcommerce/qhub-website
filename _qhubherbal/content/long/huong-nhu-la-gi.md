@@ -150,7 +150,7 @@ Gọi **115** nếu người bệnh co giật, khó thở nặng, lơ mơ.
 
 Nếu bạn thích mùi thơm thảo mộc như một phần của khoảnh khắc thư giãn cuối ngày, Trà Dưỡng Tâm An là một thức uống ấm nhẹ nhàng. Nước trà có mùi hoa cúc dịu, vị đắng thanh của tâm sen, **không thêm đường, không caffeine**. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút, uống chậm khi đã tắt bớt màn hình. Đây là nghi thức thư giãn, không phải cách xử lý căng thẳng, cảm lạnh hay mất ngủ, và trà không có tác dụng của hương nhu. Xem thành phần và cách pha tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp (niêm yết 140.000đ, 30 túi lọc × 3 g); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp (niêm yết 140.000đ, 30 túi lọc × 3 g); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

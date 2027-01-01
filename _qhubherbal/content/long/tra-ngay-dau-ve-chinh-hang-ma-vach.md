@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

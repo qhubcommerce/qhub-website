@@ -109,7 +109,7 @@ Nói cách khác, giấy tờ quyết định giới hạn của lời quảng c
 | "Đây là thực phẩm chức năng" | Sai | Nhãn thực phẩm bảo vệ sức khỏe phải ghi cụm đó và có Giấy tiếp nhận đăng ký; sản phẩm này là thực phẩm thông thường |
 | "Bác sĩ khuyên uống mỗi ngày" | Sai | Quảng cáo thực phẩm không được dùng danh nghĩa, hình ảnh nhân viên y tế |
 | "Hàng chính hãng, mã vạch 8936244311836" | Đúng nhưng chưa đủ | Mã đúng, nhưng mã vạch có thể bị chép; cần kết hợp số hồ sơ, nhãn và kênh bán |
-| "Giá website 99.000đ/hộp, mua 2 tặng 1" | Đúng với website | Trên Shopee, TikTok Shop chính thức là mua 3 tặng 1, giá theo giỏ hàng trên sàn |
+| "Giá website 105.000đ/hộp, mua 2 tặng 1" | Đúng với website | Trên Shopee, TikTok Shop chính thức là mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 
 Bảng không nhằm vào người bán hay thương hiệu cụ thể nào. Câu kiểm chứng được bằng nhãn là câu đáng tin; câu hứa kết quả, mượn danh cơ quan hay nghề y là câu cần đặt dấu hỏi.
 
@@ -134,7 +134,7 @@ Lý do thứ hai là nguyên tắc: lời giới thiệu phải kiểm chứng �
 - **Phụ nữ có thai, cho con bú** nên hỏi bác sĩ trước khi dùng.
 - **Người có bệnh mạn tính** hoặc đang điều trị theo bác sĩ nên hỏi ý kiến bác sĩ trước khi thêm trà thảo mộc vào thói quen hằng ngày.
 
-Cách pha: 1 túi lọc với khoảng 200 ml nước 95–100°C, đậy nắp ủ 5 phút. Hộp 30 túi × 3 g, không thêm đường, không lá chè, không caffeine, hạn dùng 24 tháng. Trên qhubherbal.com: giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn vị).
+Cách pha: 1 túi lọc với khoảng 200 ml nước 95–100°C, đậy nắp ủ 5 phút. Hộp 30 túi × 3 g, không thêm đường, không lá chè, không caffeine, hạn dùng 24 tháng. Trên qhubherbal.com: giá niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn vị).
 
 [[buy:duong-nhan]]
 

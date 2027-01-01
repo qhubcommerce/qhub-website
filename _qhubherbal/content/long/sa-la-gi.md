@@ -144,7 +144,7 @@ Nếu bạn hay khó ngủ, những thói quen nền tảng như giờ đi ngủ
 
 Trà Dưỡng Tâm An là dòng trà buổi tối của QHUB HERBAL, dành cho những ai muốn có thêm một lựa chọn thơm nhẹ, ấm áp khi ngồi lại cuối ngày. Hương hoa cúc thoang thoảng, chút đắng nhẹ của tâm sen ở đầu lưỡi; trà túi lọc **không caffeine, không thêm đường**, pha 1 túi 3 g với khoảng 200 ml nước sôi, ủ 5 phút. Các vị trong công thức được phối theo quan niệm phương Đông về từng vị thảo mộc; đó là mô tả về vị thảo mộc, không phải tuyên bố về tác dụng của trà. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp (30 gói × 3 g); đặt tại website có ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp (30 gói × 3 g); đặt tại website có ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

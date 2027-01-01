@@ -164,7 +164,7 @@ Bài "Hoarseness in Adults" của Hiệp hội Bác sĩ Gia đình Hoa Kỳ (AAF
 
 Đây là thức uống ấm cho những giờ nghỉ sau một ngày nói nhiều. Nước trà vàng nhạt, thơm hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen, **không caffeine**. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, để nguội bớt rồi uống từng ngụm nhỏ – vừa là cách nhắc mình uống thêm nước, vừa là vài phút im lặng cho riêng mình. Theo quan niệm phương Đông, các vị trong công thức thường được dùng để thanh tâm; đó là mô tả về từng vị thảo mộc, không phải tuyên bố về tác dụng của tách trà. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Đặt tại website qhubherbal.com, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Đặt tại website qhubherbal.com, giá bán 105.000đ/hộp (giá niêm yết 140.000đ), có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

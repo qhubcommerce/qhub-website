@@ -165,7 +165,7 @@ Về từng vị thảo mộc: theo quan niệm phương Đông, lạc tiên v�
 
 [[buy:duong-tam-an]]
 
-Tại website qhubherbal.com, Trà Dưỡng Tâm An có giá niêm yết 140.000đ, giá bán 99.000đ/hộp (30 gói × 3 g), mua 2 tặng 1 khi đặt tại website và được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Thành phần chi tiết xem tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
+Tại website qhubherbal.com, Trà Dưỡng Tâm An có giá niêm yết 140.000đ, giá bán 105.000đ/hộp (30 gói × 3 g), mua 2 tặng 1 khi đặt tại website và được chọn hộp tặng khác vị; miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Thành phần chi tiết xem tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
 **Lưu ý:** người dị ứng với cây họ Cúc (cúc, cúc vạn thọ, hoa cúc La Mã…) không nên dùng. Phụ nữ có thai, đang cho con bú, trẻ em và người đang dùng thuốc ngủ, thuốc an thần hoặc thuốc điều trị bệnh mạn tính nên hỏi ý kiến bác sĩ trước khi uống. Ngưng dùng nếu có biểu hiện bất thường.
 

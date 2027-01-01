@@ -22,7 +22,7 @@
           {{ price(site, True) }}
         </div>
         <div class="hero__promo"><span class="promo-tag">{{ site.promo }}</span> <span>{{ site.promo_desc }} – chỉ <b>{{ vnd(site.promo_unit) }}/hộp</b></span>
-          <span class="hero__cd">{% if site.flash %}Kết thúc sau <b data-cd>{{ site.flash.d2 }}</b>{% else %}Ưu đãi <b>chỉ có khi đặt tại website</b>{% endif %}</span></div>
+          <span class="hero__cd">{% if site.flash %}Kết thúc sau <b data-cd>{{ site.flash.d2 }}</b>{% elif site.sale_end %}Giá ưu đãi đến hết {{ site.sale_end.d }} · còn <b data-cd>{{ site.sale_end.d }}</b>{% else %}Ưu đãi <b>chỉ có khi đặt tại website</b>{% endif %}</span></div>
         <div class="hero__cta">
           <a class="btn btn--lg btn--buy btn--wiggle" href="#dat-hang" data-scroll-order>Đặt hàng · {{ site.promo }}</a>
           <a class="btn btn--lg btn--ghost" href="#chon-tra">Tìm trà hợp với tôi</a>

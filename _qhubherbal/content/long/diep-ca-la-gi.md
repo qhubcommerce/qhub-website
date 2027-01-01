@@ -149,7 +149,7 @@ Trung tâm Kiểm soát và Phòng ngừa Dịch bệnh Hoa Kỳ (CDC) cảnh b�
 
 Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút; có thể pha thêm lần hai cho vị nhạt hơn. Trà không có tác dụng của rau diếp cá, không thay được rau xanh trong bữa ăn và không thay thuốc. Xem chi tiết thành phần tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ca-gai-diep-ha-chau]]
 

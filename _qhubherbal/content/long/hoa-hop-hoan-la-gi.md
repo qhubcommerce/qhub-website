@@ -124,7 +124,7 @@ Với mất ngủ mạn tính, Hội Bác sĩ Nội khoa Hoa Kỳ (American Coll
 
 Nước trà màu vàng hổ phách, thơm nhẹ mùi hoa cúc, vị hơi đắng thanh của tâm sen, hậu ngọt dịu từ cỏ ngọt; **không thêm đường, không caffeine**. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút, có thể uống vào buổi tối như một nghi thức thư giãn: tắt bớt màn hình, ngồi yên với tách trà ấm. Trà không có tác dụng giải uất hay tác dụng nào của hoa hợp hoan, không phải là cách xử lý buồn bã, trầm cảm hay mất ngủ, và không thay được thuốc hay trị liệu bác sĩ chỉ định. Xem chi tiết thành phần tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:xau-ho-tim-tam-sen]]
 

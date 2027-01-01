@@ -5,7 +5,7 @@ desc: Cách nhận biết Trà Cà Gai – Diệp Hạ Châu chính hãng: mã v
 - Mã vạch Trà Cà Gai – Diệp Hạ Châu chính hãng là bao nhiêu? :: Mã vạch EAN-13 của Trà Cà Gai – Diệp Hạ Châu QHUB HERBAL là 8936244311522. Đầu 893 là mã Việt Nam do GS1 cấp, chữ số cuối 2 là số kiểm tra tính được từ 12 số trước.
 - Số tự công bố của trà cà gai leo QHUB HERBAL là gì? :: Số hồ sơ tự công bố là 35/ANH KHOI/2026, in trên hộp. Sản phẩm là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP.
 - Trà cà gai leo QHUB HERBAL có những vị gì? :: 6 vị: cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt; không thêm đường, không lá chè, không caffeine.
-- Mua trà cà gai leo chính hãng QHUB HERBAL ở đâu? :: Tại website qhubherbal.com (99.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055, hoặc gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
+- Mua trà cà gai leo chính hãng QHUB HERBAL ở đâu? :: Tại website qhubherbal.com (105.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055, hoặc gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
 - Trà cà gai leo nào cũng giống nhau phải không? :: Không. Mỗi hãng có công thức, nguyên liệu và nhà máy khác nhau. Muốn đúng sản phẩm của QHUB HERBAL, hãy đối chiếu tên đầy đủ, 6 vị trên nhãn, mã vạch 8936244311522 và số 35/ANH KHOI/2026.
 +++
 Chị Hạnh, 38 tuổi, kế toán ở Thủ Đức, đi siêu thị thấy cả một kệ “trà cà gai leo”: gói giấy, hộp nhựa, túi zip, giá từ vài chục đến vài trăm nghìn. Chồng chị hay đi tiếp khách nên chị muốn tìm một loại trà cà gai leo có nguồn gốc rõ ràng để anh uống thay nước. Vấn đề là chị không biết dựa vào đâu để tin.
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

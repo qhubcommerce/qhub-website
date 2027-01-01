@@ -137,7 +137,7 @@ Trong năm vị kể trên, **Trà Lá Ổi Mix Lá Sen** của QHUB HERBAL ch�
 
 Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Theo cấu trúc Quân – Thần – Tá – Sứ, lá ổi làm Quân, lá sen làm Thần, giảo cổ lam và gạo lứt rang làm Tá, cỏ ngọt làm Sứ – điều hòa vị chát của lá ổi bằng một hậu ngọt nhẹ. Trà **không thêm đường**, không có lá chè nên không chứa caffeine. Nước trà màu vàng nâu, mùi gạo rang thơm bùi; pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút.
 
-Giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Khi đặt tại website qhubherbal.com có ưu đãi **mua 2 tặng 1** – trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không cộng dồn với mã giảm giá hay voucher. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Khi đặt tại website qhubherbal.com có ưu đãi **mua 2 tặng 1** – trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không cộng dồn với mã giảm giá hay voucher. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

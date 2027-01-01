@@ -130,7 +130,7 @@ Khi chị Hà tìm một loại trà để thay chai trà đào buổi chiều, 
 
 Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt** – lá ổi làm Quân, lá sen làm Thần, giảo cổ lam và gạo lứt rang làm Tá, cỏ ngọt làm Sứ. Trà **không thêm đường**; hậu ngọt nhẹ đến từ cỏ ngọt và giảo cổ lam. Không có lá chè nên trà không chứa caffeine, hợp cho cả ly buổi chiều. Nước trà vàng nâu, mùi gạo rang thơm bùi, thoảng hương lá sen, vị chát dịu. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút; uống nóng hoặc pha bình để nguội đều được.
 
-Giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website qhubherbal.com có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không cộng dồn với mã giảm giá hay voucher. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website qhubherbal.com có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không cộng dồn với mã giảm giá hay voucher. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:la-oi-mix-la-sen]]
 

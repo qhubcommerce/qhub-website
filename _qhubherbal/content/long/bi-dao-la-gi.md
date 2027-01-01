@@ -163,7 +163,7 @@ Bí đao là món ăn, không phải cách xử lý các triệu chứng sau. H�
 
 Nước trà màu vàng nâu, thơm mùi gạo lứt rang, vị chát nhẹ của lá ổi, hương lá sen thanh, hậu ngọt dịu từ cỏ ngọt. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút, uống ấm sau bữa ăn hoặc để nguội uống mát. Trà là một thức uống thanh mát sau bữa ăn; trà không có tác dụng của bí đao, không làm thon dáng và không thay được chế độ ăn uống, vận động hợp lý. Xem chi tiết thành phần tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

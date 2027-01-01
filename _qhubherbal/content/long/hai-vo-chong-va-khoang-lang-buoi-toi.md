@@ -151,7 +151,7 @@ Cách pha: 1 túi với khoảng 200 ml nước vừa sôi, đậy nắp 5 phút
 
 [[buy:duong-tam-an]]
 
-Tại website qhubherbal.com, Trà Dưỡng Tâm An có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, Trà Dưỡng Tâm An có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** phụ nữ có thai hoặc đang cho con bú, trẻ em, người đang dùng thuốc ngủ, thuốc an thần hoặc thuốc chống trầm cảm, và người dị ứng với cây họ Cúc nên hỏi bác sĩ trước khi dùng. Tâm sen có tính hàn theo quan niệm phương Đông, người hay lạnh bụng, huyết áp thấp nên dùng lượng vừa phải. Lần đầu dùng nên thử vào buổi tối, không lái xe ngay sau khi uống. Ngưng dùng nếu có biểu hiện bất thường.
 

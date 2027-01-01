@@ -150,7 +150,7 @@ Khó tiêu thỉnh thoảng sau một bữa no thường tự hết. Theo NIDDK 
 
 Đây là một thức uống thanh mát sau bữa ăn, trà túi lọc, không caffeine, là thực phẩm thông thường chứ không phải thuốc hay một vị "tiêu thực". Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút, uống ấm sau bữa ăn khoảng 30 phút như một thói quen thư thả. Trà không có tác dụng của mạch nha, không thay được việc điều chỉnh ăn uống hay đi khám khi khó tiêu kéo dài. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp (30 gói × 3 g), giá niêm yết 140.000đ; đặt tại website có ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp (30 gói × 3 g), giá niêm yết 140.000đ; đặt tại website có ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

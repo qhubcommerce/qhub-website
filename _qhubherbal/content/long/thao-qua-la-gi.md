@@ -130,7 +130,7 @@ Gia vị không thay được việc thăm khám. Hãy đi khám nếu bạn có
 
 Sau một bát phở đậm đà hay bữa cơm nhiều gia vị, có người thích kết thúc bằng một tách trà dịu nhẹ thay cho nước ngọt. Trà có vị chát nhẹ của lá ổi, hương lá sen thanh, mùi **gạo lứt rang** thơm bùi và hậu ngọt dịu từ cỏ ngọt; trà túi lọc, không caffeine, không thêm đường. Đây là một thức uống thanh mát sau bữa ăn, là thực phẩm thông thường chứ không phải thuốc và không có công năng của thảo quả. Pha 1 túi 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút, uống ấm. Đọc thêm về hương vị này trong bài [gạo lứt rang là gì](/kien-thuc/gao-lut-rang-la-gi/), hoặc xem [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp (30 gói × 3 g), giá niêm yết 140.000đ; đặt tại website có ưu đãi mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp (30 gói × 3 g), giá niêm yết 140.000đ; đặt tại website có ưu đãi mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

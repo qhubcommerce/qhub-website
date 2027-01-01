@@ -153,7 +153,7 @@ Công thức đúng nhãn gồm **xấu hổ tím 30%, tâm sen 10%, lạc tiên
 
 Nước trà vàng nhạt, **thơm hương hoa cúc**, vị đắng thanh của tâm sen và hậu ngọt dịu của cỏ ngọt; **không thêm đường, không caffeine**. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống chậm sau bữa tối, cách giờ ngủ khoảng một tiếng để hạn chế dậy đi tiểu đêm. Trà là thực phẩm, không có tác dụng an thần hay làm ngủ ngon, và không thay được việc thăm khám khi mất ngủ kéo dài. Xem thành phần tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, chọn được hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp 30 túi lọc (giá niêm yết 140.000đ); đặt tại website được mua 2 tặng 1, chọn được hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:xau-ho-tim-tam-sen]]
 

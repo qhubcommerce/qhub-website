@@ -188,7 +188,7 @@ Về từng vị, nói đúng phạm vi kinh nghiệm dân gian:
 
 [[buy:la-oi-mix-la-sen]]
 
-Giá trên qhubherbal.com: niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn vị). Shopee và TikTok Shop: mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Giá trên qhubherbal.com: niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn vị). Shopee và TikTok Shop: mua 3 tặng 1, giá theo giỏ hàng trên sàn.
 
 ## Lời kết
 

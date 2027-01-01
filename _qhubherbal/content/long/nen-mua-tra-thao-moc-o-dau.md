@@ -4,7 +4,7 @@ desc: Nên mua trà thảo mộc ở đâu để yên tâm chất lượng? So s
 - Mua trà thảo mộc ở chợ, tiệm thuốc bắc có an toàn không? :: Không phải hàng ở chợ nào cũng kém, nhưng thảo mộc bán cân thường không có nhãn, khó biết đúng loài, nơi trồng, cách phơi sấy và không ai chịu trách nhiệm về dư lượng hay nấm mốc. Nếu mua, chọn hàng khô, sạch, không mùi mốc, hỏi rõ nguồn gốc; người đang dùng thuốc nên hỏi bác sĩ trước.
 - Gian hàng Mall trên Shopee, TikTok Shop có chắc chắn là hàng thật không? :: Gian hàng chính hãng (Mall) có điều kiện xét duyệt và cam kết riêng của sàn nên đáng tin hơn gian hàng thường, nhưng không phải bảo đảm tuyệt đối. Hãy đối chiếu đường dẫn gian hàng với danh sách kênh bán trên website chính thức của thương hiệu và đặt hàng, thanh toán trong ứng dụng.
 - Có nên mua trà thảo mộc qua livestream không? :: Có thể, nếu người bán là kênh chính thức của thương hiệu và bạn đặt hàng qua giỏ hàng của sàn. Hãy cảnh giác khi người livestream quảng cáo trà như thuốc, hối thúc chốt đơn, đề nghị chuyển khoản riêng hoặc sản phẩm không có nhãn rõ ràng.
-- Giá trà có giống nhau ở mọi kênh không? :: Không nhất thiết. Giá và chương trình ưu đãi có thể khác nhau theo kênh. Ví dụ với QHUB HERBAL, đặt tại website qhubherbal.com giá bán 99.000đ/hộp và được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+- Giá trà có giống nhau ở mọi kênh không? :: Không nhất thiết. Giá và chương trình ưu đãi có thể khác nhau theo kênh. Ví dụ với QHUB HERBAL, đặt tại website qhubherbal.com giá bán 105.000đ/hộp và được mua 2 tặng 1; trên TikTok Shop, Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
 +++
 Chị Hoàng Thị Thanh, 45 tuổi, giáo viên tiểu học ở Thái Nguyên, có một "dự án" nhỏ cho mùa đông này: thay bình nước ngọt trên bàn trà nhà mình bằng trà thảo mộc. Chồng chị hay tiếp khách cuối tuần, mẹ chồng 72 tuổi uống nước lá cả ngày, còn cậu con trai lớp 11 thì nghiện trà sữa. Chị muốn mua một ít trà túi lọc cho tiện. Câu hỏi tưởng đơn giản hóa ra khó: **mua ở đâu?**
 
@@ -148,7 +148,7 @@ Với gia đình hay tiếp khách như nhà chị Thanh, **Trà Cà Gai – Di�
 
 [[buy:ca-gai-diep-ha-chau]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 **Lưu ý:** phụ nữ có thai hoặc đang cho con bú, trẻ em, người đang dùng thuốc và người mẫn cảm với bất kỳ thành phần nào nên hỏi ý kiến bác sĩ trước khi dùng. Theo quan niệm phương Đông, diệp hạ châu, giảo cổ lam có tính mát; người hay lạnh bụng nên dùng vừa phải. Ngưng dùng nếu có biểu hiện bất thường.
 

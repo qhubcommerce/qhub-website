@@ -176,7 +176,7 @@ Nếu gia đình muốn tìm một loại trà túi lọc tiện cho ông bà, *
 
 Nước trà màu vàng nâu, vị chát dịu của lá ổi, hương lá sen thanh, mùi gạo lứt rang thơm bùi và hậu ngọt nhẹ từ cỏ ngọt. Đây là thức uống thanh mát sau bữa ăn cho những ai quen vị trà lá ổi mà muốn tiện hơn nồi nước đun – không phải sản phẩm dành cho mục đích sức khỏe nào. Túi lọc 3 g giúp kiểm soát lượng dùng dễ hơn so với nước lá đun đặc. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

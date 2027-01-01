@@ -149,7 +149,7 @@ Trà có hương hoa cúc dịu, thân vị thanh của lạc tiên, hậu vị 
 
 Một điều cần nói thẳng với những người như Ngân Hà: **vì công thức có hoa cúc thuộc họ Cúc, người dị ứng với cây họ Cúc không nên tự dùng Trà Dưỡng Tâm An** mà cần hỏi bác sĩ trước.
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

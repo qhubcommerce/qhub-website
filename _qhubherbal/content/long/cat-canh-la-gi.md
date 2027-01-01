@@ -178,7 +178,7 @@ Trang thông tin về ho của NHS cũng khuyên đi khám khi ho kéo dài trê
 
 Đây là thức uống dành cho những giờ nghỉ giữa ngày bận rộn. Nước trà vàng nhạt, thơm hương hoa cúc dịu, vị thanh của lạc tiên, hậu đắng nhẹ của tâm sen, **không caffeine**. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm, chậm rãi như năm phút dành riêng cho mình sau một buổi nói chuyện nhiều. Theo quan niệm phương Đông, các vị trong công thức thường được dùng để thanh tâm; đó là mô tả về từng vị thảo mộc, không phải lời hứa về tác dụng của tách trà. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Đặt tại website qhubherbal.com, giá bán 99.000đ/hộp (giá niêm yết 140.000đ), có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Đặt tại website qhubherbal.com, giá bán 105.000đ/hộp (giá niêm yết 140.000đ), có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

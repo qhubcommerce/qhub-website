@@ -172,7 +172,7 @@ Theo quan niệm phương Đông, lá ổi vị ngọt chát, tính bình, thư�
 
 [[buy:la-oi-mix-la-sen]]
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán **99.000đ/hộp** (30 gói × 3 g); **mua 2 tặng 1** khi đặt tại website, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán **105.000đ/hộp** (30 gói × 3 g); **mua 2 tặng 1** khi đặt tại website, được chọn hộp tặng khác vị. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 **Lưu ý:** lá ổi chứa tanin có tính làm se – **người đang bị táo bón nên tạm ngưng**; nếu nhật ký của bạn cho thấy nhiều ngày phân loại 1–2, hãy để ý điều này. Người đang dùng thuốc điều trị bệnh mạn tính, phụ nữ có thai, đang cho con bú và trẻ em nên hỏi ý kiến bác sĩ trước khi uống thường xuyên. Ngưng dùng nếu có biểu hiện bất thường.
 

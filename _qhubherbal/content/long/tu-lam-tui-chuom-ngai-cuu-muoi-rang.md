@@ -160,7 +160,7 @@ Có những buổi tối, nghi thức chăm sóc bản thân chỉ gồm vài th
 
 Công thức theo nhãn gồm 8 vị: **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo**. Mỗi túi lọc 3 g, pha với khoảng 150–200 ml nước sôi, đợi 5–7 phút. Nước trà có mùi gừng cay nhẹ, hương ngải thoang thoảng – gần với mùi bếp rang muối của bà – và hậu ngọt của táo đỏ, cam thảo. Đây là thức uống thảo mộc cho một khoảnh khắc thư thả; Trà Ngày Dâu Về là thực phẩm, không thay thế việc đi khám hay thuốc bác sĩ kê khi cơn đau bất thường.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp (30 gói × 3 g). Khi đặt tại website qhubherbal.com: **mua 2 tặng 1** – trả 198.000đ nhận 3 hộp, tính ra khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá hay voucher. Trên TikTok Shop và Shopee: mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Xem thêm thông tin tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Giá niêm yết 140.000đ, giá bán 105.000đ/hộp (30 gói × 3 g). Khi đặt tại website qhubherbal.com: **mua 2 tặng 1** – trả 210.000đ nhận 3 hộp, tính ra khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá hay voucher. Trên TikTok Shop và Shopee: mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD). Xem thêm thông tin tại [trang sản phẩm Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 [[buy:ngay-dau-ve]]
 

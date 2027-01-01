@@ -136,7 +136,7 @@ Một bông hoa đẹp, quen thuộc vẫn cần được dùng có chừng mự
 
 Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp hãm 5 phút. Trà không có tác dụng của hoa đậu biếc, không phải là thuốc và không thay được lời khuyên của bác sĩ. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/) hoặc bài [Trà Dưỡng Tâm An có vị gì, cách pha](/kien-thuc/tra-duong-tam-an-co-vi-gi-cach-pha/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

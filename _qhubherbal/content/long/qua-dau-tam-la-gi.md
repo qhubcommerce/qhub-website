@@ -158,7 +158,7 @@ Bài [thiếu máu ở phụ nữ](/kien-thuc/thieu-mau-o-phu-nu/) có thêm th�
 
 Nếu bạn tìm một thức uống thảo mộc ấm cho những ngày đèn đỏ, **không caffeine, không thêm đường**, đây là một lựa chọn để thay cốc siro ngọt hay chén rượu. Theo quan niệm phương Đông, ích mẫu và cỏ máu là những vị quen dùng cho phụ nữ, ngải cứu và gừng có tính ấm, táo đỏ và cam thảo cho vị ngọt dịu. Đó là mô tả về từng vị thảo mộc, không phải công dụng của trà. Nước trà màu hổ phách, thơm hương gừng, thoảng mùi ngải cứu, hậu ngọt nhẹ. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp hãm 5 phút, uống ấm. Trà là thực phẩm thông thường, không chứa sắt bổ sung, không thay viên sắt hay việc khám khi nghi thiếu máu. Xem thành phần chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

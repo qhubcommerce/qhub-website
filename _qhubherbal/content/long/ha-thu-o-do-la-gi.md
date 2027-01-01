@@ -151,7 +151,7 @@ Công thức đúng nhãn gồm **ích mẫu, ngải cứu, cỏ máu, gừng, t
 
 Nước trà màu hổ phách, thơm hương gừng, thoảng mùi ngải cứu, ngọt dịu từ táo đỏ và cam thảo; **không thêm đường, không caffeine**. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm vào buổi chiều hay tối. Trà là thực phẩm, không có tác dụng làm đen tóc hay bảo vệ gan, không thay việc đi khám khi có triệu chứng. Xem thành phần tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

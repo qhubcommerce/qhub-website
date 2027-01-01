@@ -6,7 +6,7 @@ desc: Cách nhận biết Trà Dưỡng Nhan chính hãng: mã vạch 8936244311
 - Số tự công bố Trà Dưỡng Nhan là gì? :: Số hồ sơ tự công bố là 39/ANH KHOI/2026, in trên hộp; sản phẩm là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP.
 - Trà Dưỡng Nhan QHUB HERBAL có những vị gì? :: 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt; không thêm đường, không caffeine.
 - Chè dưỡng nhan tự trộn có phải Trà Dưỡng Nhan QHUB HERBAL không? :: Không. Trà Dưỡng Nhan QHUB HERBAL là trà túi lọc đóng hộp 30 túi × 3 g, có số tự công bố 39/ANH KHOI/2026 và mã vạch 8936244311836.
-- Mua Trà Dưỡng Nhan chính hãng ở đâu? :: Website qhubherbal.com (99.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
+- Mua Trà Dưỡng Nhan chính hãng ở đâu? :: Website qhubherbal.com (105.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
 +++
 Vy, 27 tuổi, thiết kế đồ họa ở Hải Phòng, mê các loại trà hoa. Gõ “trà dưỡng nhan”, cô thấy hàng loạt túi “chè dưỡng nhan” tự trộn, ảnh đẹp nhưng không nhãn mác, không hạn dùng. Cô muốn một hộp trà hoa thơm để uống mỗi chiều ở văn phòng, nhưng phải là thứ cô biết rõ ai làm ra.
 
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

@@ -5,7 +5,7 @@ desc: Cách nhận biết Trà Xấu Hổ Tím – Tâm Sen chính hãng: mã v�
 - Mã vạch Trà Xấu Hổ Tím – Tâm Sen chính hãng là bao nhiêu? :: Mã vạch EAN-13 của Trà Xấu Hổ Tím – Tâm Sen QHUB HERBAL là 8936244311539. Đầu 893 là mã Việt Nam; chữ số cuối 9 là số kiểm tra.
 - Số tự công bố của trà xấu hổ tím QHUB HERBAL là gì? :: Số hồ sơ tự công bố là 28/ANH KHOI/2026, in trên hộp; sản phẩm là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP.
 - Trà xấu hổ tím QHUB HERBAL gồm những vị gì? :: 6 vị: xấu hổ tím 30%, tâm sen 10%, đinh lăng, lạc tiên, hoa cúc vàng, cỏ ngọt; không thêm đường, không caffeine.
-- Mua trà xấu hổ tím chính hãng ở đâu? :: Tại website qhubherbal.com (99.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop.
+- Mua trà xấu hổ tím chính hãng ở đâu? :: Tại website qhubherbal.com (105.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop.
 - Cây xấu hổ phơi khô bán theo ký có phải là trà này không? :: Không. Đó là nguyên liệu đơn vị, không phải sản phẩm Trà Xấu Hổ Tím – Tâm Sen 6 vị đóng hộp 30 túi lọc của QHUB HERBAL.
 +++
 Minh, 29 tuổi, lập trình viên ở Đà Nẵng, hay làm việc đến khuya và muốn có một tách trà ấm không caffeine trước giờ đi ngủ. Một người đồng nghiệp gợi ý trà xấu hổ tím. Minh lên sàn tìm thì thấy có loại là cây xấu hổ phơi khô bán theo ký, có loại đóng túi lọc, có loại chỉ ghi “trà xấu hổ” mà không rõ hãng.
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

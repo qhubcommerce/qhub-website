@@ -129,7 +129,7 @@ Những người **không nên** uống rượu ngâm sâm đại hành (và m�
 
 Nước trà vàng nâu, vị đắng nhẹ và thanh của thảo mộc, chát mộc, hậu ngọt dịu từ cỏ ngọt. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút, uống ấm sau bữa ăn. Trà không có tác dụng của sâm đại hành, không có tác dụng lên men gan và không thay thế thuốc hay chỉ định của bác sĩ. Nếu muốn hiểu thêm về vị chính của công thức, xem bài [cà gai leo là gì](/kien-thuc/ca-gai-leo-la-gi/), hoặc xem chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ca-gai-diep-ha-chau]]
 

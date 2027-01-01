@@ -222,7 +222,7 @@ Cách pha: 1 túi 3 g với khoảng 200 ml nước vừa sôi, đậy nắp 5�
 
 [[buy:ngay-dau-ve]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 **Lưu ý:** không dùng khi đang mang thai, nghi có thai hoặc đang cho con bú. Người ra kinh nhiều, người đang dùng thuốc chống đông hoặc chống kết tập tiểu cầu phải hỏi bác sĩ trước khi dùng. Người tăng huyết áp, bệnh tim, gan, thận hoặc đang dùng thuốc khác nên hỏi ý kiến bác sĩ (công thức có cam thảo). Trẻ em và thanh thiếu niên muốn dùng cần hỏi bác sĩ. Ngưng dùng nếu có biểu hiện bất thường.
 

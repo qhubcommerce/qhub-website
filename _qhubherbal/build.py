@@ -42,7 +42,9 @@ if FLASH_ON:
         _nv['faq'] = [data.NV_FLASH['faq'].get(i, q) for i, q in enumerate(_nv['faq'])]
     data.FAQ = [(("Ưu đãi sốc cuối năm áp dụng thế nào?", site['promo_long'] + " Hộp tặng chọn ngay trong form đặt hàng."))
                 if 'mua 2 tặng 1 áp dụng' in q[0] else q for q in data.FAQ]
-print('FLASH', 'BẬT' if FLASH_ON else 'tắt', VN_TODAY)
+SALE_ON = (not FLASH_ON) and VN_TODAY <= data.SALE['end']
+site['sale_end'] = dict(d=data.SALE['end'][8:10] + '/' + data.SALE['end'][5:7], iso=data.SALE['end'] + 'T23:59:59+07:00') if SALE_ON else None
+print('FLASH', 'BẬT' if FLASH_ON else 'tắt', '| hạn giá ưu đãi', 'BẬT' if SALE_ON else 'tắt', VN_TODAY)
 bys = {p['slug']: p for p in products}
 cats = []
 for p in products:
@@ -228,7 +230,7 @@ for p in products:
         "image": [site['domain'] + f"/assets/img/products/{p['slug']}.webp", site['domain'] + f"/assets/img/products/{p['slug']}-3d.webp"],
         "description": p['intro'], "gtin13": p['gtin'], "sku": p['gtin'], "category": "Trà thảo mộc túi lọc",
         "offers": {"@type": "Offer", "priceCurrency": "VND", "price": site['price_sale'], "availability": "https://schema.org/InStock",
-                   "itemCondition": "https://schema.org/NewCondition", "priceValidUntil": FL['end'] if FLASH_ON else f"{NOW.year + 1}-12-31",
+                   "itemCondition": "https://schema.org/NewCondition", "priceValidUntil": FL['end'] if FLASH_ON else (data.SALE['end'] if SALE_ON else f"{NOW.year + 1}-12-31"),
                    "priceSpecification": [{"@type": "UnitPriceSpecification", "price": site['price_sale'], "priceCurrency": "VND", "validFrom": FL['start'] if FLASH_ON else "2026-11-11"},
                                           {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice", "price": site['price_list'], "priceCurrency": "VND"}],
                    "url": site['domain'] + f"/san-pham/{p['slug']}/", "seller": {"@type": "Organization", "name": site['company']},

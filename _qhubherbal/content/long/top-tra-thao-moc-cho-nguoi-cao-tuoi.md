@@ -178,7 +178,7 @@ Với những ông bà quen một tách trà ấm vào buổi chiều tối, QHU
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Tại website qhubherbal.com, mỗi hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, mỗi hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý chung:** các loại trà trên là thực phẩm, không phải thuốc, không thay thế thuốc ông bà đang dùng. Người đang táo bón tạm ngưng Trà Lá Ổi Mix Lá Sen. Người đang dùng thuốc tiểu đường, huyết áp, chống đông, chống kết tập tiểu cầu, thuốc ức chế miễn dịch, người thiếu máu đang uống viên sắt, người bệnh gan thận, phụ nữ có thai, mẹ cho con bú cần hỏi bác sĩ trước khi dùng. Trẻ em không tự ý dùng. Ngưng dùng nếu có biểu hiện bất thường.
 

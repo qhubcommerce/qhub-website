@@ -143,7 +143,7 @@ Nếu bạn thích một thức uống ấm cho khoảng lặng buổi tối mà
 
 Mỗi túi lọc 3 g đã định lượng sẵn, hãm với khoảng 200 ml nước sôi trong 5–7 phút, nước vàng nhạt, thơm mùi cúc, vị đắng nhẹ rồi ngọt hậu, **không chứa caffeine, không thêm đường**. Một tách ấm khoảng 30–60 phút trước giờ ngủ có thể là một phần của nghi thức thư giãn buổi tối, bên cạnh việc tắt màn hình và giảm ánh sáng.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá). Trên TikTok Shop và Shopee áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
+Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị, không áp dụng kèm mã giảm giá). Trên TikTok Shop và Shopee áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 
 [[buy:xau-ho-tim-tam-sen]]
 

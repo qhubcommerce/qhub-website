@@ -166,7 +166,7 @@ Theo quan niệm phương Đông, lá sen vị đắng, tính mát, được dù
 
 [[buy:la-oi-mix-la-sen]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thêm tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 **Lưu ý:** người đang táo bón nên tạm ngưng vì lá ổi có tanin. Người đang dùng thuốc tiểu đường, thuốc huyết áp, phụ nữ có thai hoặc cho con bú nên hỏi bác sĩ trước khi dùng. Trẻ em muốn dùng thì hỏi bác sĩ; với trẻ, nước lọc vẫn là đồ uống chính. Ngưng dùng nếu có biểu hiện bất thường.
 

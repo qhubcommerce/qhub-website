@@ -184,7 +184,7 @@ Nếu bạn cần một loại trà không caffeine, pha nhanh, cho ngăn "thả
 
 Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Đông khách thì pha 4–5 túi trong bình giữ nhiệt 1 lít. Vì lá ổi có tanin, mà tanin có thể làm giảm hấp thu sắt không phải heme từ thực vật, nên uống **cách bữa ăn giàu sắt khoảng 1–2 giờ**.
 
-Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
+Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thêm tại [trang sản phẩm](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

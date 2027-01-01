@@ -167,7 +167,7 @@ Thành phần theo nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, g�
 
 Nước trà màu vàng nâu, mùi lá sen và gạo rang dịu, vị chát nhẹ, hậu ngọt. Pha 1 túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút; có thể pha bình 3–4 túi với 1 lít nước rồi để nguội, dùng trong ngày. Hộp 30 gói × 3 g. Trà là thực phẩm thông thường, không có tác dụng lên dạ dày, trào ngược hay bất kỳ bệnh lý nào. Xem chi tiết tại [trang sản phẩm Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp**. **Mua 2 tặng 1 khi đặt tại website**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp**. **Mua 2 tặng 1 khi đặt tại website**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

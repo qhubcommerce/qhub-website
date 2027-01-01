@@ -147,7 +147,7 @@ Chị Ngân in checklist này đính kèm tờ trình để phòng mua hàng tic
 - ☐ Khi nhận hàng: kiểm tra ngẫu nhiên vài hộp khớp số hồ sơ, mã vạch
 - ☐ Thiệp hoặc tin nhắn tặng quà có kèm lưu ý đối tượng (mục dưới)
 
-Về giá: tại website, Trà Dưỡng Tâm An niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị). Shopee và TikTok Shop áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Bài này không nêu mức chiết khấu sỉ nào ngoài các chương trình trên; với đơn khoảng 20 phần quà, hãy nhắn Zalo 0941 255 055 hỏi cách áp chương trình trước khi chốt ngân sách.
+Về giá: tại website, Trà Dưỡng Tâm An niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị). Shopee và TikTok Shop áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Bài này không nêu mức chiết khấu sỉ nào ngoài các chương trình trên; với đơn khoảng 20 phần quà, hãy nhắn Zalo 0941 255 055 hỏi cách áp chương trình trước khi chốt ngân sách.
 
 ## Trà Dưỡng Tâm An có vị gì, ai cần lưu ý trước khi dùng?
 

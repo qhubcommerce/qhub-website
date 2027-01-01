@@ -161,7 +161,7 @@ Về từng vị, theo quan niệm phương Đông: xấu hổ tím (trinh nữ)
 
 Khác với vị ngọt mật ong của rooibos, nước Trà Xấu Hổ Tím – Tâm Sen vàng nhạt, thơm hương hoa cúc, đắng thanh của tâm sen và hậu ngọt nhẹ từ cỏ ngọt. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống chậm như một nghi thức thư giãn cuối ngày. Trà là thực phẩm, không làm ngủ ngon và không thay được việc đi khám khi mất ngủ kéo dài. Xem thành phần tại [trang Trà Xấu Hổ Tím – Tâm Sen](/san-pham/xau-ho-tim-tam-sen/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc × 3 g; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị), miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc × 3 g; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị), miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:xau-ho-tim-tam-sen]]
 

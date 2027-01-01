@@ -127,7 +127,7 @@ Dữ liệu an toàn của bạch thược trên người chủ yếu đến t�
 
 Chúng tôi nhắc đến trà này chỉ như một thức uống ấm cho những ngày đèn đỏ: nước trà màu hổ phách, thơm hương gừng, vị ngọt dịu của táo đỏ và cam thảo, thoảng mùi ngải cứu, **không thêm đường, không caffeine**. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp hãm 5 phút, cầm tách trong tay lúc nghỉ trưa hay buổi tối. Trà là thực phẩm thông thường: không có tác dụng của bạch thược hay của bất kỳ bài thuốc nào, và không thay thế thuốc hay việc khám phụ khoa. Xem thành phần chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

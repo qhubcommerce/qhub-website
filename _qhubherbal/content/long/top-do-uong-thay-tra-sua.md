@@ -177,7 +177,7 @@ Nếu bạn muốn một nền trà không caffeine, không thêm đường đ�
 
 Cách ủ lạnh: hãm 2–3 túi lọc 3 g với 300 ml nước sôi trong 7 phút, vớt túi, thêm 400 ml nước nguội, để tủ lạnh 3–4 giờ; khi uống thêm vài lát chanh hoặc cam. Dùng trong 24 giờ. Vì lá ổi có tanin, nên uống **cách bữa ăn giàu sắt khoảng 1–2 giờ**.
 
-Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

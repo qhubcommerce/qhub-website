@@ -6,7 +6,7 @@ desc: Cách nhận biết Trà Lá Ổi Mix Lá Sen chính hãng: mã vạch 893
 - Số tự công bố trà lá ổi QHUB HERBAL là gì? :: Số hồ sơ tự công bố là 46/ANH KHOI/2026, in trên hộp; sản phẩm là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP.
 - Trà búp ổi QHUB HERBAL có những vị gì? :: 5 vị: lá ổi (búp ổi non) 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt; không thêm đường, không caffeine.
 - Trà lá ổi QHUB HERBAL có giúp giảm cân không? :: Không. QHUB HERBAL không hứa hẹn tác dụng về cân nặng cho trà này. Đây là thức uống thảo mộc thanh mát dùng hằng ngày; cân nặng phụ thuộc chế độ ăn, vận động và tư vấn của bác sĩ.
-- Mua trà lá ổi chính hãng ở đâu? :: Tại website qhubherbal.com (99.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop.
+- Mua trà lá ổi chính hãng ở đâu? :: Tại website qhubherbal.com (105.000đ/hộp, mua 2 tặng 1), hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee, TikTok Shop.
 +++
 Cô Thu, 52 tuổi, nội trợ ở Biên Hòa, nghe hàng xóm khen trà búp ổi nên lên mạng tìm mua. Kết quả hiện ra đủ loại: búp ổi sấy khô đóng túi nilon, trà lá ổi túi lọc, trà lá ổi kèm những lời hứa hẹn nghe rất kêu. Cô Thu chỉ muốn một loại trà có nhãn mác đàng hoàng, uống sau bữa cơm cho dễ chịu.
 
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

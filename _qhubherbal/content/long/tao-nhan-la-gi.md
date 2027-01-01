@@ -157,7 +157,7 @@ Nếu bạn đang tìm một thức uống thảo mộc ấm, không caffeine ch
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/xau-ho-tim-tam-sen/).
 
 **Lưu ý khi dùng:** đây là thực phẩm, không thay thế thuốc hay hướng dẫn của bác sĩ. Phụ nữ có thai, cho con bú và trẻ em không nên dùng. Người đang dùng thuốc ngủ hoặc thuốc an thần, thuốc huyết áp, thuốc tim mạch, người huyết áp thấp cần hỏi ý kiến bác sĩ trước khi dùng. Người dị ứng cây họ Cúc không nên dùng. Vận động viên thi đấu nên tránh vì tâm sen chứa higenamine, chất nằm trong danh mục cấm của WADA. Ngưng dùng nếu có biểu hiện bất thường.
 

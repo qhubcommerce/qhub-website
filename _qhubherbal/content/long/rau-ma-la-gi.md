@@ -166,7 +166,7 @@ Nước trà màu vàng nâu, vị đắng nhẹ, thanh, hậu ngọt dịu từ
 
 [[buy:ca-gai-diep-ha-chau]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang sản phẩm](/san-pham/ca-gai-diep-ha-chau/).
 
 **Lưu ý:** phụ nữ có thai hoặc cho con bú, trẻ em, người đang dùng thuốc (nhất là thuốc kháng virus viêm gan, thuốc an thần, thuốc tiểu đường, huyết áp, chống đông), người có bệnh gan, thận đang theo dõi nên hỏi ý kiến bác sĩ trước khi dùng. Theo quan niệm phương Đông, diệp hạ châu, giảo cổ lam có tính mát: người hay lạnh bụng nên dùng vừa phải. Ngưng dùng nếu có biểu hiện bất thường.
 

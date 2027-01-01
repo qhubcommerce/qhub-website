@@ -155,7 +155,7 @@ Nước trà vàng nhạt, hương hoa cúc thanh nhẹ, vị đắng dịu củ
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp tại website qhubherbal.com. **Mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 105.000đ/hộp tại website qhubherbal.com. **Mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** **phụ nữ đang cho con bú cần hỏi ý kiến bác sĩ trước khi dùng**; chưa hỏi thì không dùng. Phụ nữ có thai cũng cần hỏi bác sĩ. **Không cho trẻ em, đặc biệt là trẻ sơ sinh và trẻ nhỏ, uống trà.** Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc huyết áp hoặc thuốc khác, người dị ứng cây họ Cúc cần hỏi bác sĩ. Theo quan niệm phương Đông, tâm sen tính hàn; người huyết áp thấp, hay lạnh bụng nên dùng vừa phải. Ngưng dùng nếu có biểu hiện bất thường.
 

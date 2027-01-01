@@ -136,7 +136,7 @@ Phần lớn cảm lạnh tự khỏi trong khoảng 7–10 ngày. Theo Trung t�
 
 Đây là dòng trà buổi tối của QHUB HERBAL: hương hoa cúc dịu, chút đắng nhẹ của tâm sen, trà túi lọc **không caffeine, không thêm đường**, pha 1 túi 3 g với khoảng 200 ml nước sôi, ủ 5 phút – một nghi thức ấm áp khi cả nhà quây quần sau bữa cơm tối. Các vị trong công thức được phối theo quan niệm phương Đông về từng vị thảo mộc; đó là mô tả về vị thảo mộc, không phải tuyên bố về tác dụng của trà. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Tại website qhubherbal.com, giá bán 99.000đ/hộp 30 gói (giá niêm yết 140.000đ); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá bán 105.000đ/hộp 30 gói (giá niêm yết 140.000đ); đặt tại website có ưu đãi mua 2 tặng 1, được chọn hộp tặng khác vị, không áp dụng cùng mã giảm giá. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

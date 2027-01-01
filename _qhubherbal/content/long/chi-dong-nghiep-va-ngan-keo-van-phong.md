@@ -148,7 +148,7 @@ Theo quan niệm phương Đông, ích mẫu và ngải cứu là hai vị quen 
 
 [[buy:ngay-dau-ve]]
 
-Tại website qhubherbal.com, Trà Ngày Dâu Về có giá niêm yết 140.000đ, giá bán 99.000đ/hộp (30 gói × 3 g); **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Thành phần chi tiết xem tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Tại website qhubherbal.com, Trà Ngày Dâu Về có giá niêm yết 140.000đ, giá bán 105.000đ/hộp (30 gói × 3 g); **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị). Miễn phí ship toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Thành phần chi tiết xem tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 **Lưu ý:** không dùng khi đang mang thai, nghi có thai hoặc đang cho con bú. Người ra kinh nhiều, người đang dùng thuốc chống đông hoặc thuốc chống kết tập tiểu cầu phải hỏi ý kiến bác sĩ trước khi dùng. Người tăng huyết áp, bệnh tim, gan, thận nên hỏi bác sĩ vì công thức có cam thảo. Không tự ý cho trẻ em, thiếu niên dưới 18 tuổi dùng. Ngưng dùng nếu có biểu hiện bất thường.
 

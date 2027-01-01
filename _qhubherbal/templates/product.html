@@ -104,7 +104,7 @@
     <div class="gal">{% for g, alt in p.gallery %}<a href="{{ g }}" data-lb><img src="{{ g }}" alt="{{ alt }}" width="900" height="900" loading="lazy"></a>{% endfor %}{% if p.gallery|length % 4 %}
       <a class="gal__cta" href="#dat-hang" data-order="{{ p.slug }}" data-qty="{{ site.promo_qty }}" style="--t: {{ p.tint }}">
         <img src="/assets/img/products/{{ p.slug }}-scene.webp" alt="" width="900" height="900" loading="lazy">
-        <span class="gal__cta-in"><span class="promo-tag">{{ site.promo }}</span><b>{{ p.pain_q }}</b><small>{% if site.flash %}Ưu đãi sốc {{ vnd(site.price_sale) }}/hộp · đến hết {{ site.flash.d2 }}{% else %}Chỉ áp dụng khi đặt tại website{% endif %}</small><span class="btn btn--sm btn--buy">Đặt {{ p.short }} ngay</span></span>
+        <span class="gal__cta-in"><span class="promo-tag">{{ site.promo }}</span><b>{{ p.pain_q }}</b><small>{% if site.flash %}Ưu đãi sốc {{ vnd(site.price_sale) }}/hộp · đến hết {{ site.flash.d2 }}{% elif site.sale_end %}Giá ưu đãi {{ vnd(site.price_sale) }}/hộp đến hết {{ site.sale_end.d }}{% else %}Chỉ áp dụng khi đặt tại website{% endif %}</small><span class="btn btn--sm btn--buy">Đặt {{ p.short }} ngay</span></span>
       </a>{% endif %}</div>
     <p class="fineprint center">Ảnh mang tính minh họa. Thông tin chính xác in trên bao bì sản phẩm.</p>
   </div>

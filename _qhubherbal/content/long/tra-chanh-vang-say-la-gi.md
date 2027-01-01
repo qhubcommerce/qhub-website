@@ -147,7 +147,7 @@ Công thức đúng nhãn gồm bốn vị: **lạc tiên, tâm sen, đinh lăng
 
 Nước trà màu vàng nhạt, hương hoa cúc dịu, vị thanh của lạc tiên và hậu đắng nhẹ của tâm sen; trà **không có lá chè nên không chứa caffeine, không thêm đường**. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống chậm vào buổi chiều hoặc sau bữa tối như một khoảng nghỉ. Trà là thực phẩm, không có tác dụng với dạ dày hay men răng, và không thay được việc đi khám khi có triệu chứng kéo dài. Xem thành phần tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

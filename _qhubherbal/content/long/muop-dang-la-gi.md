@@ -133,7 +133,7 @@ Cũng theo quan niệm phương Đông, vì tính hàn nên người tỳ vị h
 
 Nói rõ ngay: **Trà Lá Ổi Mix Lá Sen của QHUB HERBAL không chứa mướp đắng (khổ qua)**. Trà không có tác dụng về đường huyết, không thay thế thuốc hay chế độ ăn mà bác sĩ hướng dẫn. Chúng tôi nhắc tới trà ở đây cho những ai, như gia đình chú Tư, muốn thay ly nước ngọt hay trà đường sau bữa cơm bằng một thức uống thảo mộc thanh mát, không thêm đường.
 
-Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Theo kinh nghiệm dân gian, lá ổi có vị chát nhẹ, lá sen thơm thanh, gạo lứt rang cho mùi thơm bùi; vị ngọt dịu đến từ cỏ ngọt chứ không từ đường. Trà **không thêm đường, không caffeine**, uống được cả khi ấm lẫn khi nguội. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút. Đặt tại website, giá bán 99.000đ/hộp và áp dụng mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Theo kinh nghiệm dân gian, lá ổi có vị chát nhẹ, lá sen thơm thanh, gạo lứt rang cho mùi thơm bùi; vị ngọt dịu đến từ cỏ ngọt chứ không từ đường. Trà **không thêm đường, không caffeine**, uống được cả khi ấm lẫn khi nguội. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút. Đặt tại website, giá bán 105.000đ/hộp và áp dụng mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

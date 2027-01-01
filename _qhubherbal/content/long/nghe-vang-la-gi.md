@@ -157,7 +157,7 @@ Khi đi khám, **mang theo hộp sản phẩm** hoặc chụp ảnh nhãn, kể 
 
 Nói rõ trước: **Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL không chứa nghệ, không chứa curcumin, không chứa trà xanh**. Trà Cà Gai – Diệp Hạ Châu không có tác dụng mát gan hay bảo vệ gan, không thay thế việc khám và theo dõi gan. Chúng tôi nhắc đến trà này cho những ai đang muốn bỏ thói quen "uống nghệ cho mát" và tìm một thức uống thảo mộc ấm, không thêm đường, không caffeine để uống vào buổi chiều hay buổi tối.
 
-Công thức đúng nhãn gồm **cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt**. Trong đó cà gai leo giữ vai trò Quân, diệp hạ châu là Thần, các vị còn lại là Tá, cỏ ngọt là Sứ tạo hậu vị ngọt nhẹ tự nhiên. Nếu muốn tìm hiểu từng vị, bạn có thể đọc bài [cà gai leo là gì](/kien-thuc/ca-gai-leo-la-gi/). Nước trà màu vàng nâu, vị hơi đắng nhẹ rồi ngọt hậu. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút. Trên website, giá bán 99.000đ/hộp và mua 2 tặng 1 khi đặt tại website. Xem chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
+Công thức đúng nhãn gồm **cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam và cỏ ngọt**. Trong đó cà gai leo giữ vai trò Quân, diệp hạ châu là Thần, các vị còn lại là Tá, cỏ ngọt là Sứ tạo hậu vị ngọt nhẹ tự nhiên. Nếu muốn tìm hiểu từng vị, bạn có thể đọc bài [cà gai leo là gì](/kien-thuc/ca-gai-leo-la-gi/). Nước trà màu vàng nâu, vị hơi đắng nhẹ rồi ngọt hậu. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút. Trên website, giá bán 105.000đ/hộp và mua 2 tặng 1 khi đặt tại website. Xem chi tiết tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
 [[buy:ca-gai-diep-ha-chau]]
 

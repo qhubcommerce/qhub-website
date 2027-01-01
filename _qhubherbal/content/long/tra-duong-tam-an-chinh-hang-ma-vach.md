@@ -5,7 +5,7 @@ desc: Cách nhận biết Trà Dưỡng Tâm An chính hãng: mã vạch 8936244
 - Mã vạch Trà Dưỡng Tâm An chính hãng là bao nhiêu? :: Mã vạch EAN-13 của Trà Dưỡng Tâm An QHUB HERBAL là 8936244311577. Đầu 893 là mã Việt Nam; chữ số cuối 7 là số kiểm tra.
 - Số tự công bố Trà Dưỡng Tâm An là gì? :: Số hồ sơ tự công bố là 36/ANH KHOI/2026, in trên hộp; sản phẩm là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP.
 - Trà Dưỡng Tâm An gồm những vị gì? :: 4 vị: lạc tiên, tâm sen, đinh lăng, hoa cúc; không thêm đường, không caffeine.
-- Vì sao có shop bán Trà Dưỡng Tâm An rẻ hơn nhiều? :: Giá tại website là 99.000đ/hộp (mua 2 tặng 1). Shop bán thấp bất thường mà không thuộc chương trình của hãng thì nên nhắn Zalo 0941 255 055 để xác nhận trước khi mua.
+- Vì sao có shop bán Trà Dưỡng Tâm An rẻ hơn nhiều? :: Giá tại website là 105.000đ/hộp (mua 2 tặng 1). Shop bán thấp bất thường mà không thuộc chương trình của hãng thì nên nhắn Zalo 0941 255 055 để xác nhận trước khi mua.
 - Mua Trà Dưỡng Tâm An chính hãng ở đâu? :: Website qhubherbal.com, hotline/Zalo 0941 255 055 hoặc gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
 +++
 Ngọc, 33 tuổi, trưởng nhóm marketing ở quận 3, được bạn tặng một hộp Trà Dưỡng Tâm An và rất thích vị cúc dịu của nó. Khi muốn mua thêm, cô thấy trên sàn có shop bán rẻ hơn hẳn nhưng ảnh sản phẩm mờ, tên shop lạ. Ngọc tự hỏi: rẻ hơn thì có sao không?
@@ -34,7 +34,7 @@ Dưỡng Tâm An là công thức 4 vị gọn gàng nhất của QHUB HERBAL: l
 
 Hàng giả, hàng nhái không chỉ là chuyện của mỹ phẩm hay sữa. Báo chí đã nhiều lần phản ánh tình trạng cơ sở làm ăn bất chính thu gom vỏ bao bì thật rồi trà trộn ruột giả, in cả tem và mã QR giả để tạo lòng tin. Với một hộp trà thảo mộc, rủi ro không chỉ là mất tiền: bạn không biết thứ mình pha mỗi ngày được làm từ nguyên liệu gì, ở đâu, có được kiểm soát an toàn thực phẩm hay không.
 
-Giá rẻ bất thường là lời cảnh báo đầu tiên. Giá bán tại website là 99.000đ/hộp, mua 2 tặng 1; một shop bán thấp hơn nhiều mà không phải chương trình của hãng thì nên hỏi lại qua Zalo 0941 255 055 trước khi đặt.
+Giá rẻ bất thường là lời cảnh báo đầu tiên. Giá bán tại website là 105.000đ/hộp, mua 2 tặng 1; một shop bán thấp hơn nhiều mà không phải chương trình của hãng thì nên hỏi lại qua Zalo 0941 255 055 trước khi đặt.
 
 ## Giải mã dãy số 8936244311577 trên hộp Trà Dưỡng Tâm An
 
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

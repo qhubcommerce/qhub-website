@@ -129,7 +129,7 @@ Chứng nhận ISO 22000 của cơ sở sản xuất (do tổ chức chứng nh�
 
 Mẹo khi tra: chụp ảnh rõ, đủ sáng (ảnh mờ dễ đọc nhầm 24 thành 21); đọc chậm từng phần số – ký hiệu – năm; kiểm tra luôn cặp mã vạch (mã EAN-13 đầu 893 là mã Việt Nam, cả 7 vị QHUB HERBAL đều bắt đầu bằng 8936244311). Và đừng dừng ở giấy tờ: kênh mua chính thức vẫn là lớp chặn rủi ro từ đầu.
 
-Kênh chính thức của Trà Nam Vương: website qhubherbal.com (giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 – trả 198.000đ nhận 3 hộp, hộp tặng chọn vị), hotline/Zalo 0941 255 055, gian hàng QHUB HERBAL chính thức trên Shopee (shopee.vn/qhubherbal) và TikTok Shop (@qhubherbal.com) – mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Kênh chính thức của Trà Nam Vương: website qhubherbal.com (giá niêm yết 140.000đ, giá bán 105.000đ/hộp, mua 2 tặng 1 – trả 210.000đ nhận 3 hộp, hộp tặng chọn vị), hotline/Zalo 0941 255 055, gian hàng QHUB HERBAL chính thức trên Shopee (shopee.vn/qhubherbal) và TikTok Shop (@qhubherbal.com) – mua 3 tặng 1, giá theo giỏ hàng trên sàn.
 
 ## Vì sao quà biếu cho người lớn tuổi càng nên đọc số hồ sơ?
 

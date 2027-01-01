@@ -142,7 +142,7 @@ Nếu bạn tìm một thức uống thảo mộc ấm, không caffeine, không 
 
 Nước trà vàng nâu, thơm mùi gạo lứt rang, thoảng hương lá sen, vị chát dịu, hậu ngọt nhẹ. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm sau bữa ăn. Xem thành phần đầy đủ tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

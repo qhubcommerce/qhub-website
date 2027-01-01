@@ -152,7 +152,7 @@ Công thức đúng nhãn gồm **cà gai leo 40%, diệp hạ châu 15%, xạ �
 
 Nước trà vàng nâu, vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; **không thêm đường, không caffeine**. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm vào buổi chiều hoặc sau bữa tối như một khoảng nghỉ nhẹ nhàng. Trà là thực phẩm, không có tác dụng làm ngủ ngon hay bù sắt. Xem thành phần tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ca-gai-diep-ha-chau]]
 

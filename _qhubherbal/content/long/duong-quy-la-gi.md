@@ -158,7 +158,7 @@ Trà Ngày Dâu Về là một thức uống ấm, vị gừng nhẹ quyện ng�
 
 [[buy:ngay-dau-ve]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày. Xem thành phần chi tiết tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
 **Lưu ý:** **không dùng khi mang thai, nghi có thai hoặc đang cho con bú.** Người ra kinh nhiều, người đang dùng thuốc chống đông (như warfarin) hoặc chống kết tập tiểu cầu phải hỏi ý kiến bác sĩ trước khi dùng. Công thức có cam thảo, nên người tăng huyết áp, bệnh tim, bệnh thận hoặc đang dùng thuốc khác cũng nên hỏi bác sĩ. Ngưng dùng nếu thấy biểu hiện bất thường.
 

@@ -144,7 +144,7 @@ Hãy đi khám, thay vì tìm thêm một loại nước ép khác, khi:
 
 Nói rõ trước: **Trà Lá Ổi Mix Lá Sen của QHUB HERBAL không chứa cần tây**, không phải nước ép, không có tác dụng thải độc và không thay thế được việc ăn rau. Chúng tôi nhắc tới trà ở đây cho những ai, như chị Thư, đang tìm một thói quen uống thanh mát thay cho cốc nước ngọt hay trà sữa sau bữa ăn – mà không phải ép mình uống nửa lít nước rau lúc bụng đói.
 
-Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Theo kinh nghiệm dân gian, lá ổi có vị chát, lá sen thơm nhẹ, còn gạo lứt rang tạo mùi thơm bùi như nước gạo rang của các bà các mẹ. Nước trà màu vàng nâu, hậu ngọt nhẹ từ cỏ ngọt, **không thêm đường, không caffeine**. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm hoặc để nguội. Khi đặt tại website, giá bán 99.000đ/hộp và áp dụng mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
+Công thức đúng nhãn gồm **lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang và cỏ ngọt**. Theo kinh nghiệm dân gian, lá ổi có vị chát, lá sen thơm nhẹ, còn gạo lứt rang tạo mùi thơm bùi như nước gạo rang của các bà các mẹ. Nước trà màu vàng nâu, hậu ngọt nhẹ từ cỏ ngọt, **không thêm đường, không caffeine**. Hộp 30 túi lọc × 3 g; hãm 1 túi với khoảng 200 ml nước sôi trong 5–7 phút, uống ấm hoặc để nguội. Khi đặt tại website, giá bán 105.000đ/hộp và áp dụng mua 2 tặng 1. Xem chi tiết tại [trang Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/).
 
 [[buy:la-oi-mix-la-sen]]
 

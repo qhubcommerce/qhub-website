@@ -179,7 +179,7 @@ Nhiều gia đình Việt có thói quen pha ấm trà sau bữa cơm. Nếu b�
 
 Cần nói rõ: đây là thực phẩm, **không phải sản phẩm để xử lý chứng đầy bụng hay khó tiêu**, và không thay cho việc điều chỉnh cách ăn hay đi khám. Vì công thức có lá ổi là vị chủ, người đầy bụng do táo bón không nên chọn loại trà này.
 
-Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống ấm sau bữa ăn 20–30 phút. Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Cách pha: 1 túi lọc 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút, uống ấm sau bữa ăn 20–30 phút. Mỗi hộp 30 gói × 3 g. Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị; không áp dụng chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:la-oi-mix-la-sen]]
 

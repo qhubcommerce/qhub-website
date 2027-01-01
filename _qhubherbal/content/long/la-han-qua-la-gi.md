@@ -142,7 +142,7 @@ Hãy đi khám thay vì chỉ đổi chất tạo ngọt nếu bạn:
 
 Nếu bạn đang tập bớt ngọt như chú Lực, một tách trà thảo mộc ấm buổi tối có thể thay cho ly nước ngọt hay ly chè. Trà Dưỡng Tâm An **không thêm đường, không caffeine**, có mùi hoa cúc dịu và vị đắng thanh nhẹ của tâm sen – một hương vị để lưỡi quen dần với đồ uống không ngọt. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5–7 phút, uống chậm như một nghi thức thư giãn cuối ngày. Trà là thực phẩm, không có tác dụng của la hán quả, không phải cách kiểm soát đường huyết hay cân nặng. Xem chi tiết tại [trang Trà Dưỡng Tâm An](/san-pham/duong-tam-an/).
 
-Đặt tại website qhubherbal.com: giá bán 99.000đ/hộp (niêm yết 140.000đ, 30 túi lọc × 3 g), mua 2 tặng 1 – trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Đặt tại website qhubherbal.com: giá bán 105.000đ/hộp (niêm yết 140.000đ, 30 túi lọc × 3 g), mua 2 tặng 1 – trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:duong-tam-an]]
 

@@ -152,7 +152,7 @@ Phút thứ năm của chuỗi thư giãn là lúc cầm một cốc nước ấ
 
 Công thức theo nhãn gồm **ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện, cam thảo**. Nước trà màu nâu hổ phách, mùi gừng cay nhẹ, vị thảo mộc đậm và hậu ngọt của táo đỏ, cam thảo; hãm khoảng 5–7 phút với 150–200 ml nước sôi. Đây là thức uống cho một nhịp nghỉ ngắn giữa giờ, không thay thế thuốc giảm đau, chườm ấm hay việc đi khám khi cơn đau bất thường.
 
-Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp (khoảng 66.000đ/hộp), được chọn hộp tặng khác vị, không cộng dồn mã giảm giá hay voucher. Trên TikTok Shop và Shopee áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
+Giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp (khoảng 70.000đ/hộp), được chọn hộp tặng khác vị, không cộng dồn mã giảm giá hay voucher. Trên TikTok Shop và Shopee áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 
 [[buy:ngay-dau-ve]]
 

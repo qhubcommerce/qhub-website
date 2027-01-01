@@ -5,7 +5,7 @@ desc: Cách nhận biết Trà Nam Vương chính hãng: mã vạch 893624431155
 - Mã vạch Trà Nam Vương chính hãng là bao nhiêu? :: Mã vạch EAN-13 của Trà Nam Vương QHUB HERBAL là 8936244311553, in ở mặt bên hộp. Đầu 893 là mã quốc gia Việt Nam do GS1 cấp; chữ số cuối 3 là số kiểm tra, bạn có thể tự tính lại để thấy khớp.
 - Số tự công bố của Trà Nam Vương là gì? :: Trà Nam Vương có số hồ sơ tự công bố 24/ANH KHOI/2026, in trên hộp. Đây là thực phẩm thông thường tự công bố theo Nghị định 15/2018/NĐ-CP, không phải thực phẩm bảo vệ sức khỏe.
 - Trà Nam Vương là của công ty nào? :: Trà Nam Vương là sản phẩm thương hiệu QHUB HERBAL của CÔNG TY TNHH QHUB COMMERCE (MST 5400570349), sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa.
-- Mua Trà Nam Vương chính hãng ở đâu? :: Đặt tại website qhubherbal.com (giá 99.000đ/hộp, mua 2 tặng 1), gọi hoặc nhắn Zalo 0941 255 055, hoặc mua tại gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
+- Mua Trà Nam Vương chính hãng ở đâu? :: Đặt tại website qhubherbal.com (giá 105.000đ/hộp, mua 2 tặng 1), gọi hoặc nhắn Zalo 0941 255 055, hoặc mua tại gian hàng QHUB HERBAL chính thức trên Shopee và TikTok Shop.
 - Quét mã vạch ra đúng tên là chắc chắn hàng thật chưa? :: Chưa. Mã vạch có thể bị in lại trên hộp giả. Hãy kiểm tra thêm số tự công bố, tên tổ chức chịu trách nhiệm, chất lượng in, túi lọc bên trong và quan trọng nhất là mua đúng kênh chính thức.
 +++
 Anh Tuấn, 41 tuổi, kỹ sư xây dựng ở Hà Đông, định mua hai hộp Trà Nam Vương biếu bố vợ dịp Tết. Gõ tên trà lên mạng, anh thấy cả chục kết quả: hộp màu khác nhau, giá chênh nhau gần gấp đôi, có shop còn ghi “Nam Vương Trà” chứ không phải “Trà Nam Vương”. Anh nhắn hỏi một người bạn làm bán lẻ, câu trả lời gọn lỏn: “Lật hộp lên, đọc mã vạch với số tự công bố, đối chiếu với hãng là biết.”
@@ -119,7 +119,7 @@ Mở hộp, bạn thấy các túi lọc được đóng gói đồng đều, m�
 
 | Kênh | Thông tin | Ưu đãi |
 |---|---|---|
-| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 99.000đ/hộp; mua 2 tặng 1 (trả 198.000đ nhận 3 hộp), hộp tặng tự chọn vị |
+| Website | qhubherbal.com | Giá niêm yết 140.000đ, giá bán 105.000đ/hộp; mua 2 tặng 1 (trả 210.000đ nhận 3 hộp), hộp tặng tự chọn vị |
 | Hotline/Zalo | 0941 255 055 | Đặt hàng, tư vấn, xác nhận gian hàng khi nghi ngờ |
 | Shopee | Gian hàng QHUB HERBAL chính thức (shopee.vn/qhubherbal) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng QHUB HERBAL chính thức (@qhubherbal.com) | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |

@@ -113,7 +113,7 @@ Những dấu hiệu này có thể liên quan đến lạc nội mạc tử cun
 
 Chúng tôi nhắc đến Trà Ngày Dâu Về như một thức uống ấm cho những ngày nhạy cảm, **không thêm đường, không caffeine**. Nước trà nâu đỏ, mùi gừng ấm lên trước, thoảng hương ngải cứu hơi hăng, hậu vị ngọt dịu của cam thảo và táo đỏ. Pha 1 túi lọc 3 g với khoảng 200 ml nước sôi, hãm 5 phút, để nguội bớt rồi uống. Trà không có tác dụng giảm đau bụng kinh, không thay thế thuốc hay việc khám phụ khoa. Xem chi tiết thành phần tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 99.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, **giá bán 105.000đ/hộp** (30 gói × 3 g). Đặt tại website có ưu đãi **mua 2 tặng 1**: trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; ưu đãi không áp dụng cùng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

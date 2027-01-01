@@ -144,7 +144,7 @@ Trà Xấu Hổ Tím – Tâm Sen chỉ là một thức uống thảo mộc bu�
 
 [[buy:xau-ho-tim-tam-sen]]
 
-Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 99.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
+Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000đ, giá bán 105.000đ/hộp; **mua 2 tặng 1 khi đặt tại website** (trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, được chọn hộp tặng khác vị; không áp dụng cùng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng (COD), đổi trả trong 7 ngày.
 
 **Lưu ý:** không dùng cho trẻ em; phụ nữ có thai, cho con bú cần hỏi bác sĩ, không tự dùng. Người dị ứng cây họ Cúc không nên dùng. Người đang dùng thuốc ngủ, thuốc an thần, thuốc chống trầm cảm, thuốc huyết áp hoặc tim mạch, người huyết áp thấp cần hỏi ý kiến bác sĩ trước khi dùng; không uống cùng rượu bia. Vận động viên thi đấu không dùng vì tâm sen có higenamine. Người dạ dày nhạy cảm nên uống sau bữa ăn và ngưng nếu thấy khó chịu. Không ngưng hay giảm thuốc đang được kê để thay bằng trà.
 

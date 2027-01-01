@@ -269,8 +269,8 @@
 
 // ===== Đồng hồ đếm ngược Ưu đãi sốc (QH.end) – thời gian thật đến hạn chót, không giả lập =====
 (function () {
-  if (!window.QH || !QH.end) return;
-  var end = new Date(QH.end).getTime(); if (isNaN(end)) return;
+  if (!window.QH || !(QH.end || QH.cdEnd)) return;
+  var end = new Date(QH.end || QH.cdEnd).getTime(); if (isNaN(end)) return;
   var one = document.querySelectorAll('[data-cd]'), many = document.querySelectorAll('[data-cdx]');
   if (!one.length && !many.length) return;
   var p2 = function (x) { return (x < 10 ? '0' : '') + x; };

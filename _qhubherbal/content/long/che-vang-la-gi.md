@@ -153,7 +153,7 @@ Theo quan niệm phương Đông, ích mẫu là vị quen dùng trong thảo m�
 
 Nước trà màu hổ phách, thơm hương gừng và ngải cứu, ngọt dịu từ táo đỏ, cam thảo; **không thêm đường, không caffeine**. Hãm 1 túi lọc 3 g với khoảng 200 ml nước sôi trong 5–7 phút, cầm tách trong tay lúc nghỉ trưa hay một buổi chiều gió mùa. Trà là thực phẩm, không có tác dụng gọi sữa hay làm sạch sản dịch, không thay việc đi khám sau sinh. Xem thành phần tại [trang Trà Ngày Dâu Về](/san-pham/ngay-dau-ve/); đọc thêm [Trà Ngày Dâu Về khi đang cho con bú](/kien-thuc/tra-ngay-dau-ve-khi-dang-cho-con-bu/).
 
-Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
+Tại website qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp 30 túi lọc; đặt tại website được mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, chọn được hộp tặng khác vị). Miễn phí giao hàng toàn quốc, thanh toán khi nhận hàng, đổi trả trong 7 ngày.
 
 [[buy:ngay-dau-ve]]
 

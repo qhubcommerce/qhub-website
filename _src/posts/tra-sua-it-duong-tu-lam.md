@@ -86,7 +86,7 @@ Trà Dưỡng Nhan có thành phần gồm 9 vị: lá sen, tía tô, hoa hồng
 
 Khi pha với sữa, hương hoa hồng và hoa nhài vẫn nổi lên trên nền sữa, thành một ly "trà hoa sữa" thơm nhẹ. Vì cỏ ngọt đã cho một chút vị ngọt, đội mình thấy mức 30% thường đã vừa miệng. Đây là đồ uống cho buổi chiều, lúc muốn nhâm nhi một thứ có vị; trà là thực phẩm thông thường, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Đặt tại qhub.com.vn hoặc qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Đặt tại qhub.com.vn hoặc qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
 
 ## Sữa tươi, sữa đặc hay sữa hạt: chọn loại nào cho ly ít đường?
 

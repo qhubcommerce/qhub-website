@@ -160,7 +160,7 @@ Cách nhiều anh em trong đội làm: đến nhà, biếu hộp trà, rồi xi
 
 Trà Nam Vương là thực phẩm thông thường, không phải thuốc. Đội mình chỉ giới thiệu nó như một món quà và một thức uống để nâng chén, không gán tác dụng sức khỏe nào, và đây không phải thứ để "giải rượu" hay để lái xe sau khi đã uống.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website qhub.com.vn và qhubherbal.com là 99.000đ/hộp. Website đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác. Cần quà Tết số lượng cho đối tác, khách hàng của doanh nghiệp, anh chị nhắn Zalo hoặc gọi hotline 0856 510 113 để được báo giá.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website qhub.com.vn và qhubherbal.com là 105.000đ/hộp. Website đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác. Cần quà Tết số lượng cho đối tác, khách hàng của doanh nghiệp, anh chị nhắn Zalo hoặc gọi hotline 0856 510 113 để được báo giá.
 
 ### Ai cần thận trọng?
 

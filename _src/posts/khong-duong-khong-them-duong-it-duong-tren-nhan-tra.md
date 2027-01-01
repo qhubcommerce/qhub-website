@@ -148,7 +148,7 @@ Vì sao đội mình ghi "không thêm đường" mà không ghi "không đườ
 
 Hương trà nghiêng về hoa hồng, hoa nhài, hậu ngọt thanh. Cách pha theo nhãn: 1 túi, khoảng 200 ml nước sôi 95–100 °C, đậy nắp, hãm 5 phút. Đây có thể là nghi thức năm phút cho bản thân buổi chiều, hoặc món quà nhỏ cho mẹ, cho bạn gái. Trà là thực phẩm thông thường, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Đặt tại qhub.com.vn hoặc qhubherbal.com được mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Các vị khác có ở trang [QHUB HERBAL](/qhub-herbal.html).
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Đặt tại qhub.com.vn hoặc qhubherbal.com được mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, bạn được chọn hộp tặng khác vị. Các vị khác có ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 ### Ai cần thận trọng?
 

@@ -156,7 +156,7 @@ Thứ tự đội đã làm:
 5. **Công khai, nộp hồ sơ**, lưu biên nhận.
 6. **Dùng một bộ thông tin** cho website, TikTok Shop, Shopee: cùng tên, thành phần, mã vạch, số tự công bố.
 
-Vì hồ sơ chỉ ghi thành phần và quy cách, trang bán chỉ nói hương hoa, vị ngọt dịu, cách pha và dịp tặng quà, không gán tác dụng sức khỏe cho sản phẩm. Trên website qhub.com.vn, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, đang mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn; ở mọi kênh khách được chọn hộp tặng khác vị.
+Vì hồ sơ chỉ ghi thành phần và quy cách, trang bán chỉ nói hương hoa, vị ngọt dịu, cách pha và dịp tặng quà, không gán tác dụng sức khỏe cho sản phẩm. Trên website qhub.com.vn, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, đang mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, không chồng mã giảm giá). Trên TikTok Shop và Shopee là mua 3 tặng 1, trả 315.000đ nhận 4 hộp; ở mọi kênh khách được chọn hộp tặng khác vị.
 
 ## 5 lỗi hay gặp khi tự công bố sản phẩm
 

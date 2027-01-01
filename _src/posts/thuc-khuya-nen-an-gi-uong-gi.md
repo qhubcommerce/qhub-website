@@ -149,7 +149,7 @@ Cách pha theo nhãn: 1 túi với khoảng 200 ml nước 95–100 °C, đậy 
 
 Đây là thức uống ấm để nhâm nhi, một thực phẩm thông thường, không phải thuốc. Trà không bù được giấc ngủ, không làm bạn tỉnh táo hơn, và không thay được việc ngủ đủ, ăn uống điều độ.
 
-Trên website qhubherbal.com và qhub.com.vn, mỗi hộp giá niêm yết 140.000đ, giá bán 99.000đ, đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng cùng mã giảm giá khác. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
+Trên website qhubherbal.com và qhub.com.vn, mỗi hộp giá niêm yết 140.000đ, giá bán 105.000đ, đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng cùng mã giảm giá khác. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
 
 ### Ai cần thận trọng?
 

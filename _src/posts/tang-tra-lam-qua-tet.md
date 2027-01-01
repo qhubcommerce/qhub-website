@@ -145,7 +145,7 @@ Nếu người nhận là bố, chú bác, sếp hay đối tác nam quen uống
 
 Đây là một thức uống quen tay và một món quà biếu gọn gàng, không phải thuốc. Khi tặng, bạn chỉ cần giới thiệu đúng như vậy: một vị trà mới để thử, hợp thì uống tiếp.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép vị cho nhiều người nhận trong cùng một đơn.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép vị cho nhiều người nhận trong cùng một đơn.
 
 Nếu công ty bạn cần quà Tết số lượng lớn hoặc muốn in logo lên hộp, QHUB HERBAL có nhận đơn quà doanh nghiệp. Bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 

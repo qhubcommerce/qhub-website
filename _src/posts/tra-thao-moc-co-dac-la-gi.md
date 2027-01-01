@@ -11,7 +11,7 @@ summary:
   - "Trà thảo mộc cô đặc là nước chiết từ thảo mộc đã được cô bớt nước thành dạng lỏng sánh (siro, cao lỏng) hoặc dạng cao đặc, khi uống pha loãng theo tỷ lệ trên nhãn; trà túi lọc là nguyên liệu khô cắt nhỏ, bạn tự hãm."
   - "Sản phẩm cô đặc dạng lỏng muốn để lâu sau khi mở thường dựa vào đường, chất bảo quản được phép theo Thông tư 24/2019/TT-BYT (như natri benzoat INS 211, kali sorbat INS 202) hoặc bảo quản lạnh; nhãn bắt buộc ghi tên hoặc mã INS của phụ gia."
   - "Tỷ lệ pha 1:4 nghĩa là 1 phần cô đặc với 4 phần nước: ly 200 ml cần 40 ml cô đặc và 160 ml nước; giá mỗi ly bằng giá chai chia số ly pha được."
-  - "Theo giá website tháng 12/2026, Trà Lá Ổi Mix Lá Sen túi lọc khoảng 3.300đ/gói khi mua một hộp 99.000đ, khoảng 2.200đ/gói khi mua 2 tặng 1 (198.000đ nhận 90 gói)."
+  - "Theo giá website tháng 12/2026, Trà Lá Ổi Mix Lá Sen túi lọc khoảng 3.500đ/gói khi mua một hộp 105.000đ, khoảng 2.300đ/gói khi mua 2 tặng 1 (210.000đ nhận 90 gói)."
 faq:
   - q: "Trà thảo mộc cô đặc là gì?"
     a: "Là nước chiết từ thảo mộc đã được cô bớt nước để thành dạng lỏng sánh hoặc dạng cao, đóng chai, hũ hoặc gói. Khi dùng, bạn pha loãng với nước nóng hoặc nước lạnh theo tỷ lệ in trên nhãn. Phần bã thảo mộc đã được lọc bỏ từ nhà máy."
@@ -22,7 +22,7 @@ faq:
   - q: "Pha trà cô đặc tỷ lệ 1:5 là thế nào?"
     a: "1:5 nghĩa là 1 phần trà cô đặc với 5 phần nước. Ly 240 ml cần khoảng 40 ml cô đặc và 200 ml nước. Nếu nhãn ghi theo thìa, ví dụ 1 thìa canh (khoảng 15 ml) với 150 ml nước, thì tỷ lệ là 1:10."
   - q: "Trà cô đặc và trà túi lọc, loại nào rẻ hơn mỗi ly?"
-    a: "Phải tính bằng giá chai chia số ly pha được, rồi so với giá hộp trà túi lọc chia số gói. Theo giá website tháng 12/2026, một gói Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL khoảng 3.300đ khi mua một hộp, khoảng 2.200đ khi mua 2 tặng 1. Với trà cô đặc, bạn dùng công thức trong bài để tự tính theo giá và tỷ lệ pha in trên chai."
+    a: "Phải tính bằng giá chai chia số ly pha được, rồi so với giá hộp trà túi lọc chia số gói. Theo giá website tháng 12/2026, một gói Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL khoảng 3.500đ khi mua một hộp, khoảng 2.300đ khi mua 2 tặng 1. Với trà cô đặc, bạn dùng công thức trong bài để tự tính theo giá và tỷ lệ pha in trên chai."
 sources:
   - title: "Thông tư 24/2019/TT-BYT quy định về quản lý và sử dụng phụ gia thực phẩm – Caselaw Việt Nam"
     url: "https://caselaw.vn/van-ban-phap-luat/331141-thong-tu-so-24-2019-tt-byt-ngay-30-08-2019-cua-bo-truong-bo-y-te-quy-dinh-ve-quan-ly-va-su-dung-phu-gia-thuc-pham"
@@ -134,7 +134,7 @@ Trà túi lọc thì đơn giản hơn: hộp chưa pha để nơi khô ráo, đ
 
 **Ví dụ giả định cho trà cô đặc** (không phải giá một sản phẩm cụ thể): chai 500 ml giá 180.000đ, nhãn ghi pha 1:4. Ly 200 ml dùng 40 ml, chai pha được khoảng 12 ly, mỗi ly khoảng 15.000đ. Cùng chai đó nếu pha 1:10 thì được khoảng 27 ly, mỗi ly khoảng 6.700đ. Vì vậy hai chai cùng giá có thể chênh giá mỗi ly gấp đôi chỉ vì tỷ lệ pha. Đây là ước tính minh họa; bạn thay giá và tỷ lệ của chai mình đang xem vào công thức.
 
-**Ví dụ thật cho trà túi lọc**, theo giá trên website qhub.com.vn và qhubherbal.com tháng 12/2026: một hộp Trà Lá Ổi Mix Lá Sen 30 gói giá 99.000đ, tức khoảng 3.300đ/gói. Khi mua 2 tặng 1 trên website (trả 198.000đ, nhận 3 hộp, 90 gói), giá khoảng 2.200đ/gói.
+**Ví dụ thật cho trà túi lọc**, theo giá trên website qhub.com.vn và qhubherbal.com tháng 12/2026: một hộp Trà Lá Ổi Mix Lá Sen 30 gói giá 105.000đ, tức khoảng 3.500đ/gói. Khi mua 2 tặng 1 trên website (trả 210.000đ, nhận 3 hộp, 90 gói), giá khoảng 2.300đ/gói.
 
 ## Bảng so sánh trà thảo mộc cô đặc và trà túi lọc
 
@@ -173,7 +173,7 @@ Nếu bạn thích sự tiện của trà cô đặc nhưng muốn biết rõ th
 
 Theo nhãn, Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt và cỏ ngọt, không thêm đường, không có lá chè. Mỗi hộp 30 gói × 3 g; pha 1 gói với khoảng 200 ml nước 95–100 °C, hãm khoảng 5 phút. Nước trà màu vàng nâu, mùi lá xanh nhẹ, hương gạo rang và hậu ngọt nhẹ từ cỏ ngọt, hợp làm thức uống thanh mát sau bữa ăn.
 
-Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
+Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, bạn được chọn hộp tặng khác vị.
 
 ## Lỗi hay gặp khi dùng trà cô đặc
 

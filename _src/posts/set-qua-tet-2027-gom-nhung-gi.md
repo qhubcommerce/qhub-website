@@ -20,7 +20,7 @@ faq:
   - q: "Ghép set quà Tết thế nào để không bị trùng?"
     a: "Mỗi món nên thuộc một nhóm hàng khác nhau: đồ uống, đồ ăn vặt, đồ khô hoặc đặc sản, đồ dùng, đồ trang trí. Tránh hai món cùng là bánh, hoặc hai loại đồ uống cùng vị. Nếu có hai đồ uống thì nên khác hẳn nhau, ví dụ một trà, một cà phê."
   - q: "Set quà Tết có trà thì nên chọn mấy vị?"
-    a: "Hai đến ba vị là đủ để cả nhà người nhận có lựa chọn: một vị thanh để mời khách sau bữa cỗ, một vị cho buổi tối, một vị hương hoa. Trên website QHUB HERBAL đang có chương trình mua 2 tặng 1, trả 198.000đ nhận 3 hộp và được chọn hộp tặng khác vị."
+    a: "Hai đến ba vị là đủ để cả nhà người nhận có lựa chọn: một vị thanh để mời khách sau bữa cỗ, một vị cho buổi tối, một vị hương hoa. Trên website QHUB HERBAL đang có chương trình mua 2 tặng 1, trả 210.000đ nhận 3 hộp và được chọn hộp tặng khác vị."
   - q: "Nên đặt set quà Tết 2027 trước ngày nào?"
     a: "Mùng 1 Tết Đinh Mùi là thứ Bảy 06/02/2027. Quà gửi đi tỉnh xa nên đặt và gửi trong nửa đầu tháng 1/2027; quà trao tay nội thành nên chuẩn bị xong trước 23 tháng Chạp, tức thứ Bảy 30/01/2027."
   - q: "QHUB HERBAL có nhận làm set quà Tết số lượng lớn, in logo không?"
@@ -139,8 +139,8 @@ Nếu bạn chọn trà cho vai trò món dùng hằng ngày, đội mình gợi
 
 Mỗi hộp 30 gói × 3 g túi lọc, giá niêm yết 140.000đ. Ưu đãi hiện tại khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** giá bán 99.000đ/hộp, chương trình mua 2 tặng 1, tức trả 198.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, nên bạn có ngay combo 3 vị ở trên. Miễn phí giao hàng, không cộng thêm mã giảm giá khác.
-- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** giá bán 105.000đ/hộp, chương trình mua 2 tặng 1, tức trả 210.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, nên bạn có ngay combo 3 vị ở trên. Miễn phí giao hàng, không cộng thêm mã giảm giá khác.
+- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 Bạn có thể chia mỗi set một hộp, hoặc gói cả 3 hộp vào một set biếu ông bà. Trà là thực phẩm thông thường, không phải thuốc, nên khi tặng bạn chỉ cần giới thiệu đây là trà thảo mộc túi lọc tiện pha, có thể mời khách ngày Tết.
 

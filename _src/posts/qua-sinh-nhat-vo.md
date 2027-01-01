@@ -165,7 +165,7 @@ Nếu anh chọn gợi ý số 2, một hộp trà hương hoa kèm chiếc cố
 
 Món quà ở đây không nằm ở công dụng gì, mà ở **năm phút cho bản thân**: một tách trà ấm, một góc yên tĩnh, điện thoại để xa. Anh có thể pha tách đầu tiên cho vợ ngay tối sinh nhật: 1 gói 3 g, khoảng 200–250 ml nước sôi, ủ chừng 5 phút (cách pha chi tiết có trong bài [cách pha trà túi lọc](/kien-thuc/cach-pha-tra-tui-loc/)). Mỗi hộp 30 gói × 3 g, đủ cho vợ một tháng "năm phút".
 
-Giá bán trên website là 99.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Giá bán trên website là 105.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

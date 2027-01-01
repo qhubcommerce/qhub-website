@@ -154,7 +154,7 @@ Trong thực đơn trên, [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duo
 
 Nói thật với bạn: đây là sản phẩm **không thêm đường**, mình không gọi là "không đường", vì táo đỏ và kỷ tử có đường tự nhiên. Cỏ ngọt là chất tạo ngọt không phải đường; như đã nói ở trên, WHO khuyên không dùng chất tạo ngọt không đường để kiểm soát cân nặng. Vì vậy mình chỉ xem ly trà này là một nghi thức năm phút cho bản thân, giúp bạn quen dần với vị nhạt hơn, không phải mẹo hay giải pháp gì cả. Trà là thực phẩm thông thường, không phải thuốc.
 
-Mỗi hộp có giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, bạn xem chương trình mua 3 tặng 1 và giá theo giỏ hàng trên sàn.
+Mỗi hộp có giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, bạn xem chương trình mua 3 tặng 1 và trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

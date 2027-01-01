@@ -178,7 +178,7 @@ Checklist trợ live trước giờ lên sóng:
 Từ các phiên live đội QHUB từng vận hành, mấy bài học lặp lại nhiều nhất:
 
 - **Câu chốt có giờ kết thúc thật hiệu quả hơn câu dọa hết hàng.** Người xem quen live đã nghe «còn 3 suất» quá nhiều, họ không còn tin. Một mốc giờ cụ thể, nói trước và giữ đúng, tạo uy tín cho cả những phiên sau.
-- **Nói đúng chính sách theo kênh.** Với thương hiệu trà QHUB HERBAL của chính đội mình, ưu đãi trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn, khác với chương trình trên website. Host phải đọc đúng chương trình của kênh đang live, không lẫn sang kênh khác.
+- **Nói đúng chính sách theo kênh.** Với thương hiệu trà QHUB HERBAL của chính đội mình, ưu đãi trên TikTok Shop và Shopee là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, khác với chương trình trên website. Host phải đọc đúng chương trình của kênh đang live, không lẫn sang kênh khác.
 - **Đọc đơn thật, không đọc đơn bịa.** Đọc tên rút gọn của một đơn vừa vào thật tạo hiệu ứng tốt hơn mọi câu thúc giục. Không đọc số điện thoại, địa chỉ.
 
 Lỗi hay gặp nhất là **host tự ý hứa thêm quà hoặc giảm thêm** khi phiên chậm đơn. Trợ live không kịp cài, khách đặt về không có quà, khiếu nại kéo dài cả tuần. Quy tắc của đội mình: ưu đãi phải có trong kịch bản đã duyệt, cài xong mới được nói.

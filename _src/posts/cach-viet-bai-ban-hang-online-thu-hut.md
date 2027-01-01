@@ -150,9 +150,9 @@ Với thực phẩm thông thường, câu này sai từ gốc: gán công dụn
 
 QHUB HERBAL là thương hiệu trà thảo mộc túi lọc do đội QHUB xây. Trà là thực phẩm thông thường, nên khi viết cho [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html), đội mình chỉ nói thành phần, cách pha, khoảnh khắc dùng, không gán công dụng sức khỏe nào cho sản phẩm:
 
-> Cuối ngày, bạn có năm phút cho riêng mình không? Một túi trà, 200 ml nước sôi, hãm 5 phút. Trà Dưỡng Tâm An gồm lạc tiên, tâm sen, đinh lăng, hoa cúc vàng, không thêm đường. Hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhubherbal.com, giá bán 99.000đ, đang mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác. Bấm «Đặt hàng» để chọn vị.
+> Cuối ngày, bạn có năm phút cho riêng mình không? Một túi trà, 200 ml nước sôi, hãm 5 phút. Trà Dưỡng Tâm An gồm lạc tiên, tâm sen, đinh lăng, hoa cúc vàng, không thêm đường. Hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhubherbal.com, giá bán 105.000đ, đang mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác. Bấm «Đặt hàng» để chọn vị.
 
-Trên TikTok Shop và Shopee, chương trình của thương hiệu là mua 3 tặng 1, giá theo giỏ hàng trên sàn, nên bài ở mỗi kênh ghi đúng ưu đãi của kênh đó. Bài vẫn đủ 5 phần, chỉ là phần "giải quyết" nói về khoảnh khắc dùng chứ không hứa công dụng.
+Trên TikTok Shop và Shopee, chương trình của thương hiệu là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, nên bài ở mỗi kênh ghi đúng ưu đãi của kênh đó. Bài vẫn đủ 5 phần, chỉ là phần "giải quyết" nói về khoảnh khắc dùng chứ không hứa công dụng.
 
 ## Lỗi hay gặp khi viết bài bán hàng online
 

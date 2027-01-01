@@ -163,7 +163,7 @@ Nếu bạn thích vị ấm của táo đỏ và gừng nhưng không muốn t�
 
 Trên nhãn, thành phần gồm 8 vị: **ích mẫu, mâm xôi, ngải cứu, cỏ máu, táo đỏ, gừng, cam thảo, thiên niên kiện**, theo hồ sơ tự công bố số 32/ANH KHOI/2026. Gừng, ngải cứu, táo đỏ là những vị mà theo quan niệm phương Đông có tính ấm; cam thảo cho hậu ngọt dịu. Trà không thêm đường, mỗi túi 3 g, hộp 30 túi. Cách pha theo nhãn: 1 túi, khoảng 200 ml nước sôi 95–100 °C, hãm 5 phút, uống khi còn ấm. Vị này cũng hợp làm món quà nhỏ cho mẹ, vợ hay người thương.
 
-Giá niêm yết 140.000đ, giá bán trên website qhub.com.vn và qhubherbal.com là 99.000đ/hộp. Đặt trên website đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, bạn được chọn hộp tặng khác vị; các vị còn lại xem ở trang [QHUB HERBAL](/qhub-herbal.html).
+Giá niêm yết 140.000đ, giá bán trên website qhub.com.vn và qhubherbal.com là 105.000đ/hộp. Đặt trên website đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, bạn được chọn hộp tặng khác vị; các vị còn lại xem ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 Lưu ý theo nhãn: không dùng cho người mẫn cảm với bất kỳ thành phần nào; không dùng khi có thai, nghi có thai hoặc cho con bú; người tăng huyết áp, bệnh tim, gan, thận hay đang dùng thuốc hỏi ý kiến bác sĩ. Trà là thực phẩm thông thường, không phải thuốc.
 

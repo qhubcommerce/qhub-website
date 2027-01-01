@@ -169,7 +169,7 @@ Câu chuyển giữa hai sản phẩm phải làm hai việc: **đóng phần đ
 
 ### Nếu shop bán trà thảo mộc
 
-Khung trên dùng được cho ngành thực phẩm, chỉ cần đổi lời host. Ví dụ với [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html), thương hiệu trà do chính đội QHUB xây: nhịp trải nghiệm 6 phút là pha trà trực tiếp, một túi lọc với khoảng 200 ml nước sôi, hãm năm phút, cho người xem thấy màu nước và nghe tả hương vị. Host chỉ nói thành phần (lạc tiên, tâm sen, đinh lăng, hoa cúc), quy cách hộp 30 gói × 3 g, cách pha và ưu đãi đúng kênh. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng được chọn vị khác. Host không nói trà giúp ngủ, giúp khỏe hay bất kỳ công dụng nào; ai hỏi thì trả lời: "Trà là thực phẩm thông thường, mình chỉ chia sẻ được thành phần, hương vị và cách pha thôi nha."
+Khung trên dùng được cho ngành thực phẩm, chỉ cần đổi lời host. Ví dụ với [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html), thương hiệu trà do chính đội QHUB xây: nhịp trải nghiệm 6 phút là pha trà trực tiếp, một túi lọc với khoảng 200 ml nước sôi, hãm năm phút, cho người xem thấy màu nước và nghe tả hương vị. Host chỉ nói thành phần (lạc tiên, tâm sen, đinh lăng, hoa cúc), quy cách hộp 30 gói × 3 g, cách pha và ưu đãi đúng kênh. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng được chọn vị khác. Host không nói trà giúp ngủ, giúp khỏe hay bất kỳ công dụng nào; ai hỏi thì trả lời: "Trà là thực phẩm thông thường, mình chỉ chia sẻ được thành phần, hương vị và cách pha thôi nha."
 
 ## Lỗi hay gặp khi một người live 60 phút
 

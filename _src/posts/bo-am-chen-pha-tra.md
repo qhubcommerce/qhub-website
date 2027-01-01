@@ -128,7 +128,7 @@ Các bước: tráng ấm bằng nước sôi để ấm nóng đều, cho túi 
 
 Trà Nam Vương là thực phẩm thông thường, một thức uống để mời khách, ngồi cùng nhau ngày Tết, không phải thuốc.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác.
 
 ## Ai cần thận trọng và khi nào nên hỏi bác sĩ?
 

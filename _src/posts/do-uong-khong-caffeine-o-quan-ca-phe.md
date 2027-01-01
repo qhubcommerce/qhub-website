@@ -185,7 +185,7 @@ Các ngưỡng này dành cho người khỏe mạnh, không phải "mức nên 
 
 Đội mình hay gợi ý [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html) cho nhu cầu này. Mỗi túi gồm 4 vị: lạc tiên, tâm sen, đinh lăng, hoa cúc vàng, không có lá chè, cà phê hay cacao, nên không có caffeine từ những nguyên liệu này. Hương hoa cúc thoang thoảng, vị thanh của tâm sen, hãm 5–7 phút với khoảng 150–200 ml nước sôi là được một tách ấm. Một tách trà ấm buổi tối là nghi thức nghỉ ngơi nhẹ nhàng sau ngày dài; đây là thực phẩm thông thường, không phải thuốc. Sản phẩm có hồ sơ tự công bố số 36/ANH KHOI/2026, mỗi hộp 30 gói × 3 g. Người dị ứng họ Cúc, phụ nữ mang thai, cho con bú, trẻ em, người đang dùng thuốc nên hỏi bác sĩ trước khi dùng.
 
-Trên website, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Khi mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Bạn có thể xem cả 7 vị ở [trang QHUB HERBAL](/qhub-herbal.html).
+Trên website, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Khi mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Bạn có thể xem cả 7 vị ở [trang QHUB HERBAL](/qhub-herbal.html).
 
 ## Việc cần làm ngay tuần này
 

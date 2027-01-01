@@ -22,7 +22,7 @@ faq:
   - q: "Có cần quay video khi mở hộp quà mua online không?"
     a: "Nên quay. Video liền mạch từ lúc hộp còn nguyên băng keo đến lúc lấy hết hàng ra là bằng chứng rõ nhất nếu hàng móp, thiếu, sai mẫu hay hết hạn. Nhiều người bán và sàn yêu cầu hình ảnh hoặc video khi xử lý yêu cầu trả hàng."
   - q: "Hộp trà QHUB HERBAL có ưu đãi gì dịp Tết?"
-    a: "Trên website qhubherbal.com và qhub.com.vn, giá 99.000đ/hộp, mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn."
+    a: "Trên website qhubherbal.com và qhub.com.vn, giá 105.000đ/hộp, mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp."
   - q: "Đặt quà Tết số lượng lớn cho công ty thì liên hệ thế nào?"
     a: "QHUB HERBAL nhận đơn quà Tết, quà doanh nghiệp số lượng lớn và in logo. Bạn gọi hoặc nhắn Zalo 0856 510 113, gửi số lượng, ngày cần nhận và yêu cầu in để nhận báo giá cụ thể."
 sources:
@@ -162,8 +162,8 @@ Nếu bạn đang tìm một món quà gọn, để được lâu, dễ gửi xa
 
 Trà là thực phẩm thông thường, không phải thuốc; khi tặng, bạn chỉ cần giới thiệu đây là trà thảo mộc túi lọc tiện pha để mời khách. Hộp có giá niêm yết 140.000đ. Ưu đãi hiện tại khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** giá bán 99.000đ/hộp, chương trình mua 2 tặng 1, tức trả 198.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá khác.
-- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** giá bán 105.000đ/hộp, chương trình mua 2 tặng 1, tức trả 210.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, không cộng thêm mã giảm giá khác.
+- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Hộp tặng cũng được chọn vị khác.
 
 Thời gian giao phụ thuộc hãng vận chuyển, nên bạn đặt theo bảng mốc ở trên. Bạn có thể xem cả bảy vị ở [trang QHUB HERBAL](/qhub-herbal.html), hoặc đọc bài [quà Tết tặng sếp](/kien-thuc/qua-tet-tang-sep/) để chọn cách tặng cho đúng mực.
 

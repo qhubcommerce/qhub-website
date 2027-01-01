@@ -182,7 +182,7 @@ Nếu sau khi uống nước ép hay trà để lâu mà bị đau bụng, nôn,
 
 ### Mua nền trà ở đâu
 
-Hộp Trà Lá Ổi Mix Lá Sen gồm 30 túi × 3 g, không thêm đường, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, miễn phí giao, không áp dụng chồng thêm mã giảm giá, hộp tặng được chọn vị khác. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Hộp Trà Lá Ổi Mix Lá Sen gồm 30 túi × 3 g, không thêm đường, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá, hộp tặng được chọn vị khác. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Việc cần làm ngay tuần này
 

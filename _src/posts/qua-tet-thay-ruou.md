@@ -11,7 +11,7 @@ summary:
   - "Món thay chai rượu trong hộp quà Tết nên là một món chính có chiều cao và hộp cứng như trà hộp, cà phê đặc sản, chai nước ép hay hũ mật ong, đi kèm hai ba món phụ như hạt rang mộc, đặc sản vùng miền và thiệp viết tay."
   - "Năm 2023, WHO khu vực châu Âu tuyên bố không có mức uống rượu nào an toàn cho sức khỏe; Luật Trật tự, an toàn giao thông đường bộ số 36/2024/QH15, hiệu lực từ 01/01/2025, cấm lái xe khi trong máu hoặc hơi thở có nồng độ cồn."
   - "Khi biếu người kiêng rượu, không hỏi lý do, không nhắc chuyện bỏ rượu; chỉ nói món quà để cả nhà cùng dùng trong mấy ngày Tết."
-  - "Trà Nam Vương chính hãng QHUB HERBAL giá bán 99.000đ/hộp trên website, có ưu đãi mua 2 tặng 1, trả 198.000đ nhận 3 hộp."
+  - "Trà Nam Vương chính hãng QHUB HERBAL giá bán 105.000đ/hộp trên website, có ưu đãi mua 2 tặng 1, trả 210.000đ nhận 3 hộp."
 faq:
   - q: "Quà Tết thay rượu nên tặng gì cho sang?"
     a: "Chọn một món chính có hộp cứng, đứng được trên mặt hộp quà: trà hộp, cà phê đặc sản đóng túi van hoặc lon, chai nước ép không thêm đường, hũ mật ong. Thêm hai ba món phụ như hạt rang mộc, đặc sản vùng miền, một bộ chén nhỏ, và một tấm thiệp viết tay. Cái sang nằm ở cách phối và trình bày, không ở giá chai rượu."
@@ -135,10 +135,10 @@ Thành phần in trên hộp gồm bảy vị: ba kích, nhục thung dung, nấ
 
 Trong hộp quà, bạn dựng hộp trà đứng ở vị trí trước đây đặt chai rượu, thêm một hũ hạt rang mộc và một bộ chén nhỏ là đủ một phần quà biếu tươm tất. Muốn có thêm món để đãi khách ngày Tết, bài [mocktail trà thảo mộc cho tiệc Tết](/kien-thuc/mocktail-tra-thao-moc-tet/) có sáu công thức không cồn.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi khác nhau theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 Nếu cần đặt quà Tết số lượng lớn cho nhân viên, đối tác, hoặc hộp quà có in logo doanh nghiệp, bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá. Nên đặt sớm vì sát Tết các hãng vận chuyển thường quá tải.
 

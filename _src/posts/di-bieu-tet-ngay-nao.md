@@ -159,10 +159,10 @@ Cần thêm câu chúc cho thiệp, bạn xem bài [lời chúc tặng quà Tế
 
 Ông, bố, chú bác, sếp nam là những người hay ngồi ấm trà tiếp khách ngày Tết. Với nhóm này, đội mình hay gợi ý [Trà Nam Vương chính hãng QHUB HERBAL](/tra-nam-vuong.html). Thành phần in trên hộp gồm ba kích, nhục thung dung, nấm ngọc cẩu, kim tiền thảo, dứa dại, mú từn và cỏ ngọt. Nước trà có vị rễ củ ngọt ấm, hương thảo mộc khô, không có caffeine, pha mời khách buổi chiều cũng tiện. Mỗi hộp 30 gói × 3 g túi lọc. Trà là thực phẩm thông thường, đội mình chỉ giới thiệu nó như một thức uống để nâng chén mời khách đầu năm.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi khác nhau theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 Nếu bạn cần quà Tết số lượng lớn cho đối tác, nhân viên hoặc hộp quà in logo doanh nghiệp, QHUB HERBAL có nhận đơn; bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá. Các vị khác trong bộ sưu tập xem tại [trang QHUB HERBAL](/qhub-herbal.html).
 

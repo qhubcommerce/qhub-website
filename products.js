@@ -1,7 +1,7 @@
 /* QHUB HERBAL — dữ liệu sản phẩm dùng chung cho trang chủ, trang thương hiệu và trang chi tiết */
 window.QHUB_HERBAL = {
   priceOld: 140000,
-  price: 99000,
+  price: 105000,
   giftEvery: 2,
   shipFee: 0,
   freeShipMin: 1,

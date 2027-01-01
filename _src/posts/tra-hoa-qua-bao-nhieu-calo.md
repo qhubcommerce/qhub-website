@@ -165,7 +165,7 @@ Về hương vị, nước trà có mùi hoa hồng, hoa nhài khá rõ, hậu n
 
 **Cách pha nền cho một ly 500 ml:** 2 túi lọc (2 × 3 g) với khoảng 200 ml nước 95–100 °C, hãm khoảng 5 phút, vớt túi, để nguội. Cho 100 g quả vào ly, giã nhẹ, rót nền trà, thêm 0–10 ml siro tùy khẩu vị và đá. Uống nóng hằng ngày thì pha 1 túi với khoảng 200 ml nước theo hướng dẫn trên hộp.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp và đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác. Đây là thực phẩm thông thường để pha uống, không phải thuốc.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp và đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác. Đây là thực phẩm thông thường để pha uống, không phải thuốc.
 
 ## Ai cần thận trọng?
 

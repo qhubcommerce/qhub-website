@@ -186,7 +186,7 @@ Nếu sau khi uống thấy ngứa, nổi mẩn, đau bụng thì ngừng; khó 
 
 Nếu muốn dùng đúng nền trà trong bài, Trà Dưỡng Nhan chính hãng QHUB HERBAL có 9 vị in trên hộp: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo và cỏ ngọt; không thêm đường, không caffeine. Hương hoa dịu, vị ngọt nhẹ từ cỏ ngọt, nên khi ghép với cam, dứa, chanh dây thì cần rất ít siro. Trà không chứa trái cây; quả trong công thức là phần bạn tự thêm. Mỗi hộp 30 túi × 3 g, đủ cho 15 ly theo công thức trên. Một ly pha trong năm phút là nghi thức nhỏ cho riêng mình.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ mỗi hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, được chọn hộp tặng khác vị, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn, cũng được chọn hộp tặng khác vị.
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ mỗi hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp, cũng được chọn hộp tặng khác vị.
 
 ## Việc cần làm ngay tuần này
 

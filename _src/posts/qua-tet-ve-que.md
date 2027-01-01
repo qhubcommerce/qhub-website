@@ -157,10 +157,10 @@ Cách pha theo nhãn là 1 túi với khoảng 200 ml nước 95–100 °C, hãm
 
 Một hộp 30 túi đủ khoảng 6 lít nước trà. Ví dụ nhà có 10 người, mỗi bữa cỗ pha một bình 2 lít, ba ngày Tết hai bữa mỗi ngày là khoảng 60 túi, tức hai hộp. Vì thế combo 3 hộp là con số vừa cho một nhà đông người, còn dư để biếu thêm.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi khác nhau theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Bạn nhập địa chỉ ở quê để hàng giao thẳng về nhà ông bà.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Bạn nhập địa chỉ ở quê để hàng giao thẳng về nhà ông bà.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 Nếu cả nhà muốn đặt quà Tết số lượng lớn, hoặc công ty cần hộp quà in logo gửi về quê cho nhân viên, QHUB HERBAL có nhận đơn; bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá. Các vị khác xem tại [trang QHUB HERBAL](/qhub-herbal.html).
 

@@ -170,7 +170,7 @@ Nếu bạn muốn một loại trà túi lọc để uống trong khung nhịn 
 
 Cách pha đội mình hay dùng: 1 túi với khoảng 200 ml nước sôi để nguội bớt, hãm 5 phút, uống ấm. Vị thơm nhẹ của hoa cúc, hơi đắng của tâm sen, hợp với một khoảng nghỉ giữa buổi khi chưa đến giờ ăn. Người dị ứng họ Cúc không nên dùng vì có hoa cúc. Trà là thực phẩm thông thường, không có tác dụng cho cân nặng hay đường huyết.
 
-Trên website qhub.com.vn và qhubherbal.com, trà có giá niêm yết 140.000đ, giá bán 99.000đ/hộp, đang mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1 với giá theo giỏ hàng trên sàn. Các vị khác bạn xem ở trang [QHUB HERBAL](/qhub-herbal.html).
+Trên website qhub.com.vn và qhubherbal.com, trà có giá niêm yết 140.000đ, giá bán 105.000đ/hộp, đang mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không áp dụng chồng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1 với trả 315.000đ nhận 4 hộp. Các vị khác bạn xem ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 ## Việc nên làm ngay tuần này
 

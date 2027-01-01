@@ -103,7 +103,7 @@ Cách pha tại bàn làm việc:
 | Hãm | Khoảng 5 phút, đậy nắp | Không bóp túi để nước không gắt |
 | Uống | Để ấm còn khoảng 50–60 °C | Uống từng ngụm trong lúc nghỉ |
 
-Mỗi hộp có 30 túi lọc × 3 g, đủ một tách mỗi ngày làm việc trong khoảng sáu tuần. Giá niêm yết 140.000đ/hộp; trên website qhub.com.vn và qhubherbal.com giá bán 99.000đ/hộp, đang mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không chồng thêm mã giảm giá). Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Trà là thực phẩm thông thường, không phải thuốc, ở đây chỉ là một lựa chọn đồ uống không đường thay ly trà sữa.
+Mỗi hộp có 30 túi lọc × 3 g, đủ một tách mỗi ngày làm việc trong khoảng sáu tuần. Giá niêm yết 140.000đ/hộp; trên website qhub.com.vn và qhubherbal.com giá bán 105.000đ/hộp, đang mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không chồng thêm mã giảm giá). Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Trà là thực phẩm thông thường, không phải thuốc, ở đây chỉ là một lựa chọn đồ uống không đường thay ly trà sữa.
 
 ## Ngủ trưa ngắn bao lâu là vừa?
 

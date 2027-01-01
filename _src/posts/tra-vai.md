@@ -167,7 +167,7 @@ Theo tài liệu sau thu hoạch của Đại học California, Davis, vải há
 
 Trong công thức này, [Trà Dưỡng Nhan](/tra-duong-nhan.html) chỉ là phần nền hương vị. Thành phần trên nhãn gồm 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt. Mở túi là thấy mùi hoa hồng, hoa nhài; vị ngọt dịu từ cỏ ngọt và táo đỏ; không thêm đường, không caffeine. Đội mình hay gọi một ly trà vải pha từ nền này là "nghi thức năm phút cho bản thân" lúc chiều muộn: hãm trà, chờ nguội, thả vải, ngồi uống chậm. Vải là nguyên liệu mua thêm, không có trong trà. Trà là thực phẩm thông thường, không phải thuốc; đội mình không gán cho ly trà vải hay cho sản phẩm bất kỳ công dụng sức khỏe nào.
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

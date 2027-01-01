@@ -175,7 +175,7 @@ Thạch rau câu trà là món tráng miệng ngày Tết, không thay thế thu
 
 ### Gợi ý trà cho lớp trà
 
-Mỗi hộp Trà Xấu Hổ Tím – Tâm Sen có 30 túi lọc × 3 g, một khuôn thạch 1 lít dùng 6 túi. Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác. Phần trà còn lại trong hộp, bạn pha một tách ấm uống cùng [bánh mứt Tết](/kien-thuc/banh-mut-tet-uong-tra-gi/).
+Mỗi hộp Trà Xấu Hổ Tím – Tâm Sen có 30 túi lọc × 3 g, một khuôn thạch 1 lít dùng 6 túi. Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác. Phần trà còn lại trong hộp, bạn pha một tách ấm uống cùng [bánh mứt Tết](/kien-thuc/banh-mut-tet-uong-tra-gi/).
 
 ## Việc cần làm ngay tuần này
 

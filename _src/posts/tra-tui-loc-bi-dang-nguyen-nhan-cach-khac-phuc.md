@@ -176,9 +176,9 @@ Hướng dẫn trên nhãn: 1 túi với khoảng 200 ml nước 95–100 °C, h
 
 Theo quan niệm phương Đông, tâm sen và lạc tiên là những vị quen thuộc trong các bài thanh tâm của người xưa. Đó là kinh nghiệm dân gian về từng vị thảo mộc, chưa phải bằng chứng khoa học và không phải công dụng của sản phẩm. Trà là thực phẩm thông thường, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không cộng thêm mã giảm giá.
 
-Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Khi nào nên đổi sang vị khác thay vì cố chỉnh?
 

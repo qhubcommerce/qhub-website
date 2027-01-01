@@ -164,7 +164,7 @@ Món gửi xa nên nhẹ (cước rẻ hơn), bền (không sợ vỡ, không h�
 
 Ví dụ là hộp [Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL](/tra-la-oi-mix-la-sen.html). Theo trang sản phẩm, thành phần gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt và cỏ ngọt. Mỗi hộp 30 gói túi lọc × 3 g, tức phần trà bên trong chỉ khoảng 90 g, hộp giấy gọn nên dễ xếp nhiều hộp trong một thùng. Vị trà thanh, thoảng hương ngũ cốc từ gạo lứt, hợp làm thức uống ấm sau những bữa cỗ nhiều món ngày Tết, pha bằng nước sôi khoảng 3–5 phút là dùng được.
 
-Giá bán trên website là 99.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Giá bán trên website là 105.000đ/hộp (giá niêm yết 140.000đ). Website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Nếu anh chị cần **quà số lượng lớn hoặc in logo** cho danh sách khách hàng nhiều tỉnh, QHUB HERBAL có nhận đơn quà Tết, quà doanh nghiệp và in logo. Anh chị liên hệ **hotline/Zalo 0856 510 113**, gửi số lượng, ngày cần nhận và danh sách tỉnh để nhận báo giá; quy trình đặt chi tiết có trong bài [quà Tết doanh nghiệp số lượng lớn](/kien-thuc/qua-tet-doanh-nghiep-so-luong-lon/).
 

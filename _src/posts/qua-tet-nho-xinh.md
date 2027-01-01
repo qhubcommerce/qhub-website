@@ -9,7 +9,7 @@ date: 2026-12-22
 updated: 2026-12-22
 summary:
   - "Quà Tết nhỏ xinh cho bạn bè, khách quen thường nằm trong khoảng 20.000–50.000đ mỗi phần; cái làm món quà đáng nhớ là cách gói và tấm thẻ viết tên, không phải giá."
-  - "Chia từ 3 hộp trà mua 2 tặng 1 trên website (trả 198.000đ, được 90 gói) thành 15 túi, mỗi túi 6 gói, thì phần trà là 13.200đ mỗi túi; cộng túi, kẹo, nhãn, mỗi phần khoảng 25.000–35.000đ."
+  - "Chia từ 3 hộp trà mua 2 tặng 1 trên website (trả 210.000đ, được 90 gói) thành 15 túi, mỗi túi 6 gói, thì phần trà là 14.000đ mỗi túi; cộng túi, kẹo, nhãn, mỗi phần khoảng 25.000–35.000đ."
   - "Khi chia nhỏ thực phẩm để tặng, giữ nguyên từng gói trà như lúc lấy ra khỏi hộp, không xé túi lọc, và kèm thông tin chép từ nhãn gốc: tên sản phẩm, thành phần, hạn dùng, cách pha, đơn vị chịu trách nhiệm."
   - "Nội dung ghi nhãn hàng hóa nhiều năm theo Nghị định 43/2017/NĐ-CP sửa đổi bởi Nghị định 111/2021/NĐ-CP; từ 23/01/2026 làm theo Nghị định 37/2026/NĐ-CP. Các quy định này hướng tới hàng hóa lưu thông, bán ra; tặng cá nhân không phải bán, nhưng kèm thông tin nhãn là cách tử tế với người nhận."
 faq:
@@ -20,7 +20,7 @@ faq:
   - q: "Tặng quà chia nhỏ có phải ghi nhãn theo luật không?"
     a: "Quy định ghi nhãn hàng hóa hướng tới hàng lưu thông, kinh doanh. Tặng cá nhân không phải là bán, nên không đặt ra nghĩa vụ như với người bán hàng; tuy vậy, kèm thông tin nhãn gốc giúp người nhận biết thành phần, hạn dùng. Nếu bạn định bán lại các phần chia nhỏ, đó là kinh doanh thực phẩm và cần tìm hiểu kỹ quy định hoặc hỏi cơ quan chức năng."
   - q: "Một hộp trà 30 gói chia được bao nhiêu phần quà mini?"
-    a: "Chia 3 gói mỗi phần được 10 phần, 5 gói được 6 phần, 6 gói được 5 phần. Với hộp giá 99.000đ, phần trà là 9.900đ nếu chia 3 gói, 16.500đ nếu chia 5 gói."
+    a: "Chia 3 gói mỗi phần được 10 phần, 5 gói được 6 phần, 6 gói được 5 phần. Với hộp giá 105.000đ, phần trà là 10.500đ nếu chia 3 gói, 17.500đ nếu chia 5 gói."
   - q: "Hũ thủy tinh đựng quà Tết có nên dùng không?"
     a: "Dùng được nếu bạn trao tận tay. Hũ thủy tinh trông xinh nhưng dễ vỡ khi gửi xa; gửi qua đơn vị vận chuyển thì đổi sang hũ nhựa trong hoặc túi giấy có cửa sổ. Trong hũ chỉ đựng các gói trà còn nguyên, không đổ trà rời."
   - q: "Tết Đinh Mùi 2027 là ngày nào để chuẩn bị quà mini?"
@@ -42,7 +42,7 @@ sources:
     url: "https://medlineplus.gov/druginfo/natural/1025.html"
 ---
 
-**Quà Tết nhỏ xinh cho bạn bè, khách quen nên nằm trong khoảng 20.000–50.000đ mỗi phần, gói trong túi giấy mini hoặc hũ nhỏ, kèm một tấm thẻ có tên người nhận và thông tin chép từ nhãn gốc của món bên trong.** Cách làm tiết kiệm nhất là mua theo hộp hoặc theo combo rồi chia ra: ví dụ 3 hộp trà 30 gói chia thành 15 túi, mỗi túi 6 gói, phần trà chỉ khoảng 13.200đ mỗi túi. Bài này có 5 ý tưởng quà mini, bảng tính giá mỗi phần, mẹo dán nhãn tự in và vài điều cần giữ khi chia nhỏ thực phẩm.
+**Quà Tết nhỏ xinh cho bạn bè, khách quen nên nằm trong khoảng 20.000–50.000đ mỗi phần, gói trong túi giấy mini hoặc hũ nhỏ, kèm một tấm thẻ có tên người nhận và thông tin chép từ nhãn gốc của món bên trong.** Cách làm tiết kiệm nhất là mua theo hộp hoặc theo combo rồi chia ra: ví dụ 3 hộp trà 30 gói chia thành 15 túi, mỗi túi 6 gói, phần trà chỉ khoảng 14.000đ mỗi túi. Bài này có 5 ý tưởng quà mini, bảng tính giá mỗi phần, mẹo dán nhãn tự in và vài điều cần giữ khi chia nhỏ thực phẩm.
 
 Mùng 1 Tết Đinh Mùi là thứ Bảy 06/02/2027, theo VTC News. Quà mini thường làm số lượng nhiều: cả nhóm bạn đại học, khách quen của tiệm, phụ huynh cùng lớp con, hàng xóm cả dãy trọ. Vì vậy cần một "công thức" lặp lại được, gói nhanh, giá đều.
 
@@ -103,13 +103,13 @@ Công thức đội mình dùng:
 > Giá phần trà mỗi túi = (tổng tiền trà ÷ tổng số gói) × số gói mỗi túi
 > Giá mỗi phần = giá phần trà + vỏ gói + kẹo + nhãn, thẻ + ruy băng
 
-Mỗi hộp trà QHUB HERBAL có 30 gói × 3 g, giá bán trên website 99.000đ. Website đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, tức 90 gói.
+Mỗi hộp trà QHUB HERBAL có 30 gói × 3 g, giá bán trên website 105.000đ. Website đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, tức 90 gói.
 
 **Ví dụ 1 – 3 hộp, 15 túi, mỗi túi 6 gói:**
 
 | Khoản | Mỗi túi |
 | --- | --- |
-| Trà: 198.000đ ÷ 90 gói × 6 gói | 13.200đ |
+| Trà: 210.000đ ÷ 90 gói × 6 gói | 14.000đ |
 | Túi kraft mini | Khoảng 3.000đ |
 | 3 viên kẹo có nhãn | Khoảng 5.000–8.000đ |
 | Nhãn dán và thẻ in sẵn | Khoảng 2.000–4.000đ |
@@ -120,13 +120,13 @@ Mỗi hộp trà QHUB HERBAL có 30 gói × 3 g, giá bán trên website 99.000�
 
 | Mua | Tổng gói | Gói mỗi phần | Số phần | Phần trà mỗi phần |
 | --- | --- | --- | --- | --- |
-| 1 hộp (99.000đ) | 30 | 3 | 10 | 9.900đ |
-| 1 hộp (99.000đ) | 30 | 5 | 6 | 16.500đ |
-| 3 hộp mua 2 tặng 1 (198.000đ) | 90 | 3 | 30 | 6.600đ |
-| 3 hộp mua 2 tặng 1 (198.000đ) | 90 | 5 | 18 | 11.000đ |
-| 3 hộp mua 2 tặng 1 (198.000đ) | 90 | 6 | 15 | 13.200đ |
+| 1 hộp (105.000đ) | 30 | 3 | 10 | 10.500đ |
+| 1 hộp (105.000đ) | 30 | 5 | 6 | 17.500đ |
+| 3 hộp mua 2 tặng 1 (210.000đ) | 90 | 3 | 30 | 7.000đ |
+| 3 hộp mua 2 tặng 1 (210.000đ) | 90 | 5 | 18 | 11.700đ |
+| 3 hộp mua 2 tặng 1 (210.000đ) | 90 | 6 | 15 | 14.000đ |
 
-Hộp tặng được chọn vị khác, nên bạn có thể làm túi "mix" mỗi túi hai vị cho người nhận thử. Mua trên TikTok Shop hoặc Shopee thì có chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn; bạn tính lại theo đúng số tiền trong giỏ.
+Hộp tặng được chọn vị khác, nên bạn có thể làm túi "mix" mỗi túi hai vị cho người nhận thử. Mua trên TikTok Shop hoặc Shopee thì có chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp; bạn tính lại theo đúng số tiền trong giỏ.
 
 Cần vài trăm phần, hoặc muốn in logo tiệm, công ty lên hộp, QHUB HERBAL có nhận đơn quà Tết số lượng lớn; bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 
@@ -170,10 +170,10 @@ Nếu muốn ghi chi tiết cách pha cho người nhận, bạn tham khảo bà
 
 Trong các ví dụ trên, đội mình dùng [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html) vì hương hoa hồng, hoa nhài dễ chịu với nhiều người, vị ngọt dịu từ cỏ ngọt, không thêm đường, không caffeine. Gói trà túi lọc 3 g nhẹ và phẳng, xếp vừa túi mini, bao lì xì hay hũ nhỏ. Trà là thực phẩm thông thường, không phải thuốc; trong túi quà, nó chỉ là một nghi thức năm phút pha trà đầu năm mình gửi tặng người nhận.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp (90 gói), hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp (90 gói), hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Sát Tết đơn vị vận chuyển thường quá tải; bài [đặt trà online trước Tết 2027](/kien-thuc/dat-tra-online-truoc-tet-2027-lich-van-chuyen/) có lưu ý về lịch nghỉ vận chuyển.
 

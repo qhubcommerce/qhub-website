@@ -182,10 +182,10 @@ Khi rót nước, mùi hoa hồng và hoa nhài lên trước, sau đó là vị
 
 Trà là thực phẩm thông thường, không phải thuốc. Đội mình chỉ giới thiệu nó như một lựa chọn đồ uống không caffeine, có hương hoa, vị ngọt dịu, và hợp làm quà.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi khác nhau theo kênh:
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

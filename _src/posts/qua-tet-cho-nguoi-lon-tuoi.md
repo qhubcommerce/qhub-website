@@ -11,7 +11,7 @@ summary:
   - "Quà Tết cho người lớn tuổi nên qua được ba phép thử: ông bà tự mở được không cần kéo, đọc được nhãn không cần kính lúp, và dùng được ngay mà không phải hỏi con cháu."
   - "WHO khuyến nghị người trưởng thành ăn dưới 5 g muối mỗi ngày và giữ đường tự do dưới 10% tổng năng lượng, nên giỏ quà toàn mứt, bánh ngọt, lạp xưởng, khô mặn không phải lựa chọn tử tế cho ông bà."
   - "Ông bà đang dùng thuốc huyết áp, tiểu đường, chống đông nên hỏi bác sĩ trước khi thêm bất kỳ đồ uống thảo mộc nào; NCCIH lưu ý thảo mộc có thể tương tác với thuốc."
-  - "Một hộp Trà Xấu Hổ Tím – Tâm Sen QHUB HERBAL giá bán trên website 99.000đ; website có ưu đãi mua 2 tặng 1, trả 198.000đ nhận 3 hộp."
+  - "Một hộp Trà Xấu Hổ Tím – Tâm Sen QHUB HERBAL giá bán trên website 105.000đ; website có ưu đãi mua 2 tặng 1, trả 210.000đ nhận 3 hộp."
 faq:
   - q: "Quà Tết cho người lớn tuổi nên chọn gì?"
     a: "Chọn món dễ mở, dễ đọc, dễ dùng hằng ngày: đồ giữ ấm như tất len, khăn, áo cardigan cúc to; đồ an toàn trong nhà như dép đế chống trượt, đèn ngủ cảm biến; hộp chia thuốc theo ngày; trà túi lọc không thêm đường. Tránh giỏ quà nhiều bánh ngọt, mứt và đồ mặn."
@@ -163,10 +163,10 @@ Theo quan niệm phương Đông, tâm sen và lạc tiên là những vị quen
 
 **Mẹo cho ông bà dễ pha:** đọc hướng dẫn pha in trên hộp (lượng nước, thời gian ủ), rồi chép lại bằng chữ to lên tấm thẻ kèm trong hộp. Lần đầu bạn pha cùng ông bà một tách; nếu thấy đậm thì châm thêm nước ấm cho vị nhẹ hơn.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Ưu đãi khác nhau theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Nếu cần mua số lượng nhiều làm quà biếu cho các cụ trong họ hoặc quà doanh nghiệp có in logo, bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá. Nên đặt sớm vì sát Tết các hãng vận chuyển thường quá tải. Cách chọn trà cho ông bà theo khẩu vị và thói quen, bạn xem thêm bài [mua trà cho ông bà: chọn thế nào](/kien-thuc/mua-tra-cho-ong-ba-chon-the-nao/).
 

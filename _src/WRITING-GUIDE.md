@@ -107,11 +107,11 @@ Người đọc là người mua trà, không phải chủ shop. Mục tiêu: tr
 ## Bài có nhắc tới QHUB HERBAL (thương hiệu trà do chính QHUB xây)
 - QHUB HERBAL là ví dụ THẬT duy nhất được dùng làm "kinh nghiệm của đội QHUB". Không bịa doanh số, số đơn, số khách hay đánh giá; chỉ kể quy trình đội đã làm (chọn sản phẩm, tự công bố, bao bì, mã vạch, ảnh, kênh bán, chính sách ưu đãi theo kênh).
 - Hiện có 7 sản phẩm, mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, **giá bán 105.000đ** (anh Quang xác nhận lại 01/01/2027: giá 105.000đ là giá đúng; mức 99.000đ chỉ là giá bộ phận sale thỉnh thoảng đưa ra khi chào khách, KHÔNG viết 99.000đ vào bài). Ưu đãi khác nhau theo kênh:
-  - **Website qhubherbal.com và qhub.com.vn: mua 2 tặng 1** – khách trả 210.000đ, nhận 3 hộp, không chồng thêm mã giảm giá. Không viết "đúng 50%" hay "sát trần khuyến mại". Không tự thêm "miễn phí giao hàng" khi chưa được xác nhận.
+  - **Website qhubherbal.com và qhub.com.vn: mua 2 tặng 1** – khách trả 210.000đ, nhận 3 hộp, miễn phí giao hàng (theo trang /chinh-sach.html), không chồng thêm mã giảm giá. Không viết "đúng 50%" hay "sát trần khuyến mại".
   - **TikTok Shop và Shopee: mua 3 tặng 1** – khách trả 315.000đ, nhận 4 hộp.
   - Ở mọi kênh, khách được chọn hộp tặng khác vị.
   - Chương trình "Ưu đãi sốc cuối năm" 59.000đ đã dừng ngày 16/12/2026; không nhắc lại trong bài mới.
-  - Bài viết trong khoảng 17/12–31/12/2026 có thể còn giá 99.000đ/198.000đ: khi sửa thì đưa về 105.000đ/210.000đ/315.000đ và tính lại mọi con số liên quan (phí, %, lãi), không thay số máy móc.
+  - Ngày 01/01/2027 đã đưa toàn bộ bài viết, trang sản phẩm, trang chính sách và products.js trên qhub.com.vn về giá 105.000đ; nếu còn sót con số 99.000đ/198.000đ thì sửa về 105.000đ/210.000đ/315.000đ và tính lại mọi con số liên quan (giá mỗi gói 3.500đ, khoảng 2.300đ khi mua 2 tặng 1…).
   - KHÔNG viết "mua 2 tặng 1" khi nói về sàn, KHÔNG viết "một chính sách cho mọi kênh". Ví dụ tính phí sàn với đơn combo thì dùng mua 3 tặng 1 (4 hộp, 315.000đ).
 - Khi nhắc tên sản phẩm, link tới trang sản phẩm trên qhub.com.vn:
   - Trà Cà Gai – Diệp Hạ Châu `/tra-ca-gai-diep-ha-chau.html` · Trà Nam Vương `/tra-nam-vuong.html` · Trà Xấu Hổ Tím – Tâm Sen `/tra-xau-ho-tim-tam-sen.html` · Trà Ngày Dâu Về `/tra-ngay-dau-ve.html` · Trà Lá Ổi Mix Lá Sen `/tra-la-oi-mix-la-sen.html` · Trà Dưỡng Tâm An `/tra-duong-tam-an.html`

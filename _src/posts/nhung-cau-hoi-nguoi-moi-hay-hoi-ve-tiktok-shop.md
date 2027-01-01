@@ -85,7 +85,7 @@ Chi tiết từng loại có trong bài [shop cá nhân, hộ kinh doanh hay doa
 | Phí vận chuyển trả hàng | Có cập nhật | 07/12/2026 | Theo BigSeller; mức cụ thể xem Seller Center |
 | Affiliate, Voucher Xtra | Shop tự chọn | – | Chỉ mất khi tham gia |
 
-**Hỏi: Một đơn thực tế bị trừ bao nhiêu?** Lấy ví dụ combo mua 3 tặng 1 của [QHUB HERBAL](/qhub-herbal.html), thương hiệu trà do chính đội QHUB xây. Trên TikTok Shop, khách trả 3 × 105.000 = 315.000 đồng và nhận 4 hộp. Phí giao dịch 6% là 18.900 đồng, phí xử lý 3.000 đồng, cộng lại 21.900 đồng. Nếu giả định hoa hồng ở mức mặc định 14% thì thêm 44.100 đồng, tổng khoảng 66.000 đồng, tức gần 21% giá bán. Đây là con số trước giá vốn, quảng cáo, affiliate và thuế. Mức hoa hồng thật của ngành trà túi lọc anh chị phải xem trong Seller Center.
+**Hỏi: Một đơn thực tế bị trừ bao nhiêu?** Lấy ví dụ combo mua 3 tặng 1 của [QHUB HERBAL](/qhub-herbal.html), thương hiệu trà do chính đội QHUB xây. Trên TikTok Shop, khách trả 3 × 105.000 = 315.000 đồng và nhận 4 hộp. Phí giao dịch 6% là 18.900 đồng, phí xử lý 3.000 đồng, cộng lại 21.900 đồng. Nếu giả định hoa hồng ở mức mặc định 14% thì thêm 44.100 đồng, tổng khoảng 70.000 đồng, tức gần 21% giá bán. Đây là con số trước giá vốn, quảng cáo, affiliate và thuế. Mức hoa hồng thật của ngành trà túi lọc anh chị phải xem trong Seller Center.
 
 **Hỏi: Vì sao đơn giá thấp dễ lỗ?** Vì phí xử lý 3.000 đồng là cố định. Với đơn 50.000 đồng, riêng khoản này đã là 6%. Với đơn 315.000 đồng, nó chưa tới 1%. Đó là lý do nhiều shop chuyển sang bán combo.
 

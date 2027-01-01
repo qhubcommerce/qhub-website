@@ -182,7 +182,7 @@ Hãm chung nhiều túi ra vị đậm hơn, nên bình lớn dùng ít túi hơ
 
 Trong công thức này, [Trà Xấu Hổ Tím – Tâm Sen chính hãng QHUB HERBAL](/tra-xau-ho-tim-tam-sen.html) chỉ là phần nền hương vị: dịu hương cúc, thanh vị tâm sen, hậu ngọt nhẹ từ cỏ ngọt, không caffeine. Sả, cam, đào là nguyên liệu bạn mua thêm, không có trong trà. Đội mình không gán cho ly trà đào cam sả hay cho sản phẩm bất kỳ công dụng sức khỏe nào; trà là thực phẩm thông thường, không phải thuốc. 
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

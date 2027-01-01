@@ -136,7 +136,7 @@ Lấy hộp [Trà Cà Gai – Diệp Hạ Châu chính hãng QHUB HERBAL](/tra-c
 
 Hộp không ghi công dụng sức khỏe nào. Những gì đội QHUB nói về vị này chỉ là thành phần, vị thảo mộc đậm, ngọt hậu nhẹ từ cỏ ngọt, cách pha một túi với khoảng 200 ml nước sôi, chờ khoảng 5 phút. Bạn muốn xem bản tự công bố thì cứ nhắn hỏi khi đặt hàng.
 
-Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ/hộp và đang có ưu đãi mua 2 tặng 1, hộp tặng chọn vị khác. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ/hộp và đang có ưu đãi mua 2 tặng 1, hộp tặng chọn vị khác. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Ai cần thận trọng khi uống trà thảo mộc?
 

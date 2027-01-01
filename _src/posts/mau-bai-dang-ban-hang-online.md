@@ -83,7 +83,7 @@ Một nguyên tắc chung cho mọi mẫu: câu quan trọng nhất nằm ở 1�
 - Ảnh: sản phẩm đóng hộp quà, ảnh có thiệp viết tay.
 - Độ dài: 80–150 chữ.
 
-**Ví dụ điền thật với sản phẩm của đội QHUB.** "Trà Dưỡng Nhan chính hãng QHUB HERBAL có 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, hương hoa, vị ngọt dịu, hợp làm quà cho chị em." Trên website, giá 99.000đ/hộp và đang mua 2 tặng 1: trả 198.000đ nhận 3 hộp. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Bài đăng chỉ nói hương vị, thành phần, dịp tặng, không gán công dụng sức khỏe. Trang sản phẩm: [Trà Dưỡng Nhan](/tra-duong-nhan.html).
+**Ví dụ điền thật với sản phẩm của đội QHUB.** "Trà Dưỡng Nhan chính hãng QHUB HERBAL có 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt, không thêm đường, không caffeine. Hộp 30 gói × 3 g, hương hoa, vị ngọt dịu, hợp làm quà cho chị em." Trên website, giá 105.000đ/hộp và đang mua 2 tặng 1: trả 210.000đ nhận 3 hộp. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Bài đăng chỉ nói hương vị, thành phần, dịp tặng, không gán công dụng sức khỏe. Trang sản phẩm: [Trà Dưỡng Nhan](/tra-duong-nhan.html).
 
 ## Nhóm 2: Mẫu bài phản hồi khách (mẫu 5–7)
 

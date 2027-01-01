@@ -146,7 +146,7 @@ Hàng xá không nhãn ở chợ không hẳn là hàng xấu, nhưng nếu có 
 
 Với trà phối sẵn có kỷ tử, bạn không nhìn thấy từng quả, nên đọc nhãn là việc chính: thành phần, nơi sản xuất, số tự công bố, hạn dùng. Ví dụ [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html) có kỷ tử nằm trong 9 vị theo nhãn: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo và cỏ ngọt, theo hồ sơ tự công bố số 39/ANH KHOI/2026. Kỷ tử, táo đỏ và cỏ ngọt góp vị ngọt dịu, hương hoa hồng, hoa nhài nổi lên khi hãm, không thêm đường, không caffeine. Đội mình hay pha một túi 3 g với khoảng 200 ml nước nóng như một nghi thức năm phút cho bản thân giữa ngày, hoặc làm món quà nhỏ.
 
-Hộp gồm 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Hộp gồm 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Bảo quản kỷ tử ở ngăn mát thế nào cho khỏi mốc?
 

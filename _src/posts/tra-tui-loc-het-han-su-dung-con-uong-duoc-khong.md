@@ -163,7 +163,7 @@ Cách đọc thông tin trên hộp:
 - **Bảo quản** nơi khô ráo, thoáng mát, tránh ánh nắng trực tiếp; sau khi mở, đóng kín nắp hộp và ghi ngày mở.
 - **Pha** mỗi túi với khoảng 200 ml nước vừa sôi, đậy nắp, hãm vài phút tùy khẩu vị.
 
-Hộp có giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Dù mua ở kênh nào, bạn vẫn nên tính lượng uống để không phải xếp hộp nằm chờ quá lâu.
+Hộp có giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không áp dụng chồng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Dù mua ở kênh nào, bạn vẫn nên tính lượng uống để không phải xếp hộp nằm chờ quá lâu.
 
 ## Ai cần thận trọng khi uống trà thảo mộc?
 

@@ -75,7 +75,7 @@ Quả và đá đều làm loãng ly, nên cốt trà phải đậm hơn khi u�
 
 **Ví dụ cốt trà đội mình hay dùng:** [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html). Thành phần in trên hộp gồm bốn vị: lạc tiên, tâm sen, đinh lăng và hoa cúc; không có lá trà, không có cỏ ngọt. Khi uống nóng, đội mình cảm nhận hương hoa cúc dịu, vị thanh, hậu hơi đắng của tâm sen. Hậu đắng nhẹ đó hợp với quả chua ngọt như cam, quýt, lê, táo, dứa. Trà không chứa trái cây; quả trong bài là phần bạn tự thêm.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn, cũng được chọn hộp tặng khác vị.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp, cũng được chọn hộp tặng khác vị.
 
 Bạn cũng có thể dùng trà đen, trà xanh hay trà hoa có sẵn làm cốt; chỉ nhớ trà đen, trà xanh có caffeine, nên buổi tối hợp với cốt không caffeine hơn.
 

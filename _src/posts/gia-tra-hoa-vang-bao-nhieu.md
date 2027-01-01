@@ -11,7 +11,7 @@ summary:
   - "Giá trà hoa vàng chênh lớn vì bốn yếu tố: dạng sản phẩm (hoa nguyên bông, lá, túi lọc), nguồn (hoa rừng hay hoa trồng), kích cỡ và độ nguyên của bông, vùng trồng."
   - "Theo các bài báo xuất hiện trong kết quả tìm kiếm tháng 12/2026, hoa trà hoa vàng sấy khô thường được đưa tin ở mức khoảng 15–20 triệu đồng/kg, tức 15.000–20.000đ cho mỗi gram."
   - "Muốn so giá công bằng, hãy quy về giá mỗi gram, mỗi bông và mỗi ấm pha được, thay vì nhìn giá gói; hàng rẻ bất thường so với mặt bằng nên hỏi kỹ loài, nguồn và độ ẩm."
-  - "Nếu chỉ muốn một tách trà hoa thơm mỗi ngày, có thể so với một hộp trà hoa túi lọc khác loại, ví dụ Trà Dưỡng Nhan (không có hoa vàng) khoảng 3.300đ mỗi gói trên website."
+  - "Nếu chỉ muốn một tách trà hoa thơm mỗi ngày, có thể so với một hộp trà hoa túi lọc khác loại, ví dụ Trà Dưỡng Nhan (không có hoa vàng) khoảng 3.500đ mỗi gói trên website."
 faq:
   - q: "Giá trà hoa vàng bao nhiêu 1kg?"
     a: "Theo các bài báo xuất hiện trong kết quả tìm kiếm tháng 12/2026, hoa trà hoa vàng sấy khô thường được nhắc ở mức khoảng 15–20 triệu đồng/kg. Lá và trà túi lọc có hoa vàng thường có giá mỗi gram thấp hơn hoa nguyên bông, nhưng khác nhau nhiều theo người bán. Giá thay đổi theo mùa vụ và năm, nên bạn hỏi lại người bán trước khi mua."
@@ -137,10 +137,10 @@ Nhiều bạn tìm trà hoa vàng vì muốn có một tách trà hoa thơm, mà
 
 | Cách tính | Hoa trà hoa vàng sấy khô (ví dụ minh họa) | Trà Dưỡng Nhan (giá website từ 17/12/2026) |
 | --- | --- | --- |
-| Giá tham khảo | 15.000–20.000đ/g | 99.000đ/hộp 30 gói × 3 g |
-| Chi phí mỗi lần pha | 30.000–40.000đ/ấm (2 g) | Khoảng 3.300đ/gói |
-| Chi phí mỗi tách | 7.500–10.000đ (ấm 4 tách) | Khoảng 3.300đ (1 gói pha một tách theo hướng dẫn trên hộp) |
-| Khi mua theo ưu đãi | Tùy người bán | Mua 2 tặng 1 trên website: khoảng 2.200đ/gói |
+| Giá tham khảo | 15.000–20.000đ/g | 105.000đ/hộp 30 gói × 3 g |
+| Chi phí mỗi lần pha | 30.000–40.000đ/ấm (2 g) | Khoảng 3.500đ/gói |
+| Chi phí mỗi tách | 7.500–10.000đ (ấm 4 tách) | Khoảng 3.500đ (1 gói pha một tách theo hướng dẫn trên hộp) |
+| Khi mua theo ưu đãi | Tùy người bán | Mua 2 tặng 1 trên website: khoảng 2.300đ/gói |
 
 Hai loại này khác nhau về nguyên liệu, hương vị và mục đích dùng, nên bảng chỉ giúp bạn hình dung ngân sách, không phải so cái nào hơn. Nhiều người vẫn giữ một hũ hoa vàng nhỏ cho dịp đãi khách, còn ngày thường thì pha trà túi lọc cho tiện.
 
@@ -192,6 +192,6 @@ Trà hoa vàng là đồ uống, nhưng không phải ai cũng hợp. Bạn nên
 2. Hỏi 2–3 người bán giá theo gram, tên loài, vùng trồng, ngày sấy; đối chiếu với mặt bằng 15–20 triệu đồng/kg hoa sấy khô mà báo chí từng nhắc, và nhớ giá có thể đã khác.
 3. Mua 10–20 g để thử, cân thử một bông, tính giá mỗi bông và mỗi ấm theo công thức ở trên.
 4. Nếu đang mang thai, cho con bú hay dùng thuốc, hỏi bác sĩ trước khi uống.
-5. Nếu bạn chỉ cần một tách trà hoa thơm mỗi ngày, so thêm chi phí mỗi tách với một hộp trà hoa túi lọc, ví dụ [Trà Dưỡng Nhan](/tra-duong-nhan.html): 99.000đ/hộp 30 gói trên website, chương trình mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng). Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+5. Nếu bạn chỉ cần một tách trà hoa thơm mỗi ngày, so thêm chi phí mỗi tách với một hộp trà hoa túi lọc, ví dụ [Trà Dưỡng Nhan](/tra-duong-nhan.html): 105.000đ/hộp 30 gói trên website, chương trình mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác). Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Muốn đọc thêm về cách chọn, bảo quản các vị thảo mộc khác, bạn xem chuyên mục [thảo mộc Việt: chọn, dùng, bảo quản](/kien-thuc/chu-de/nguyen-lieu-thao-moc/).

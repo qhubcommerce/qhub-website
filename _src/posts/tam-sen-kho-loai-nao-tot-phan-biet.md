@@ -191,9 +191,9 @@ Nếu bạn thích vị đắng nhẹ của tâm sen nhưng ngại tự mua, t�
 
 Thành phần in trên hộp gồm sáu vị: **xấu hổ tím 30%, tâm sen 10%, lạc tiên, đinh lăng, hoa cúc vàng và cỏ ngọt.** Khi pha nóng, bạn sẽ thấy hương hoa cúc dịu, vị thanh, hậu hơi đắng của tâm sen, cuối cùng là vị ngọt nhẹ từ cỏ ngọt mà không cần thêm đường. Tâm sen ở đây chỉ chiếm một phần mười, đủ để có hậu đắng mà không gắt như khi pha tâm sen nguyên chất. Mỗi hộp 30 gói × 3 g, xé ra là pha. Trà là thực phẩm thông thường, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn, ưu đãi là mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn, ưu đãi là mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
 
-Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác. Bạn xem đủ bảy vị ở trang [QHUB HERBAL](/qhub-herbal.html).
+Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác. Bạn xem đủ bảy vị ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 Lưu ý riêng cho hộp này: trà có hoa cúc vàng và cỏ ngọt, đều thuộc họ Cúc. Người dị ứng cây họ Cúc, cùng các nhóm cần thận trọng ở mục trên, nên hỏi bác sĩ trước khi dùng.
 

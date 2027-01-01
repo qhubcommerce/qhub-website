@@ -135,7 +135,7 @@ Lấy [Trà Ngày Dâu Về chính hãng QHUB HERBAL](/tra-ngay-dau-ve.html) là
 
 Khi pha, bạn sẽ nhận ra hương gừng ấm, vị ngọt nhẹ của táo đỏ và cam thảo. Trà là thực phẩm thông thường, không phải thuốc. Vì có ích mẫu và ngải cứu, **phụ nữ mang thai không nên dùng**; người đang cho con bú, đang dùng thuốc nên hỏi bác sĩ trước.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác. TikTok Shop và Shopee có chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Nếu mua nhiều hộp, bạn nhớ áp dụng cách bảo quản ở trên cho những hộp chưa mở.
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác. TikTok Shop và Shopee có chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Nếu mua nhiều hộp, bạn nhớ áp dụng cách bảo quản ở trên cho những hộp chưa mở.
 
 ### Ai cần thận trọng với trà thảo mộc nói chung?
 

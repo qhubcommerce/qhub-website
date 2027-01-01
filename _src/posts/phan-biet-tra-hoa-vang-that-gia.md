@@ -169,7 +169,7 @@ Danh sách đầy đủ hơn có trong bài [trà hoa vàng ai không nên uốn
 
 **Một gợi ý trà hoa khác.** Xin nói rõ: **trà hoa vàng không có trong bất kỳ vị trà nào của QHUB HERBAL.** Nếu điều bạn tìm chỉ là một tách trà hoa ấm mỗi ngày, có thành phần ghi rõ trên nhãn, bạn có thể cân nhắc [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html). Thành phần in trên hộp gồm bốn vị: lạc tiên, tâm sen, đinh lăng và hoa cúc; không thêm đường, không caffeine. Đội mình cảm nhận hương hoa cúc dịu, vị thanh, hậu hơi đắng của tâm sen. Người dị ứng cây họ Cúc nên tránh vì trà có hoa cúc; NCCIH (Trung tâm Sức khỏe Bổ sung và Tích hợp Quốc gia Mỹ) ghi nhận người dị ứng các cây họ Cúc có thể phản ứng với hoa cúc.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Việc cần làm ngay tuần này
 

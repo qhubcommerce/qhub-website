@@ -96,7 +96,7 @@ Giá đồ dùng dưới đây là ước lượng theo mặt bằng chung, bạ
 
 | Ngân sách | Quà dùng chung cả nhà | Quà riêng cho mẹ | Gợi ý ghép |
 | --- | --- | --- | --- |
-| Dưới 300.000đ | Hộp bánh hoặc mứt ít ngọt cho khay Tết | Dép đi trong nhà êm, khăn len | 3 hộp trà khi mua 2 tặng 1 trên website (198.000đ): 1 hộp cho mẹ, 1 hộp bày khay, 1 hộp vị khác cho bố |
+| Dưới 300.000đ | Hộp bánh hoặc mứt ít ngọt cho khay Tết | Dép đi trong nhà êm, khăn len | 3 hộp trà khi mua 2 tặng 1 trên website (210.000đ): 1 hộp cho mẹ, 1 hộp bày khay, 1 hộp vị khác cho bố |
 | 300.000–700.000đ | Bộ chén mới cho bàn nước | Áo khoác nhẹ, túi đi chợ đẹp | Hộp trà kèm thiệp viết tay và khăn quàng |
 | 700.000–2.000.000đ | Chăn ga mới, nồi chiên, ấm siêu tốc | Ghế tựa, gối tựa lưng cho góc xem ti vi | Bộ ấm chén tốt kèm trà cho cả nhà, khăn lụa riêng cho mẹ |
 | Trên 2.000.000đ | Máy lọc nước, bếp mới mẹ mong từ lâu | Chuyến đi chùa, du xuân gần cùng con cháu | Món lớn cho cả nhà, món nhỏ bạn tự tay gói cho mẹ |
@@ -113,7 +113,7 @@ Nếu mẹ chồng có thói quen ngồi uống nước buổi chiều, thích m
 
 Món quà này hợp với ý "quà riêng cho mẹ": năm phút buổi chiều mẹ ngồi xuống, pha một tách cho mình, sau những ngày Tết bận rộn lo cho cả nhà. Đây là một thức uống hương hoa và một món quà gọn gàng, không phải thuốc. Bạn giới thiệu với mẹ đúng như vậy: một vị trà mới để mẹ thử, hợp thì uống tiếp.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép một vị cho bố chồng trong cùng đơn.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép một vị cho bố chồng trong cùng đơn.
 
 ## Mẹ đang dùng thuốc hoặc dị ứng: ai cần thận trọng?
 

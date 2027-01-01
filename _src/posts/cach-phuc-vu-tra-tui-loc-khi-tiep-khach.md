@@ -169,7 +169,7 @@ Bố của một đồng nghiệp anh Minh đến chúc Tết. Chị Lan hỏi b
 
 Trà là thực phẩm thông thường, không phải thuốc. Bạn hãy xem Trà Nam Vương là một lựa chọn hương vị cho ngăn trà không có lá chè trên khay.
 
-Mỗi hộp có giá niêm yết 140.000đ, giá bán trên website 99.000đ. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn, cũng được chọn hộp tặng khác vị. Công ty cần quà Tết số lượng lớn hoặc in logo, liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
+Mỗi hộp có giá niêm yết 140.000đ, giá bán trên website 105.000đ. Đặt trên website qhubherbal.com hoặc qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, cũng được chọn hộp tặng khác vị. Công ty cần quà Tết số lượng lớn hoặc in logo, liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 
 ## Checklist trước khi khách đến và lỗi hay gặp
 

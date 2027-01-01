@@ -128,7 +128,7 @@ Nếu bố chồng có thói quen pha trà buổi sáng hay ngồi bàn chuyện
 
 Đây là một thức uống quen tay mỗi ngày và một món quà biếu gọn gàng, không phải thuốc. Bạn giới thiệu với bố đúng như vậy: một vị trà mới để bố thử, hợp thì uống tiếp.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép thêm một vị cho mẹ chồng trong cùng đơn.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác, nên bạn có thể ghép thêm một vị cho mẹ chồng trong cùng đơn.
 
 ## Ai cần thận trọng và khi nào nên hỏi bác sĩ?
 

@@ -156,8 +156,8 @@ Với khách nữ, anh chị có thể chọn [Trà Dưỡng Nhan](/tra-duong-nh
 
 **Ưu đãi theo từng kênh:**
 
-- Trên website qhubherbal.com và qhub.com.vn: giá bán 99.000đ/hộp (giá niêm yết 140.000đ), chương trình mua 2 tặng 1, tức trả 198.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá khác.
-- Trên TikTok Shop và Shopee: chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+- Trên website qhubherbal.com và qhub.com.vn: giá bán 105.000đ/hộp (giá niêm yết 140.000đ), chương trình mua 2 tặng 1, tức trả 210.000đ nhận 3 hộp. Hộp tặng được chọn vị khác, không cộng thêm mã giảm giá khác.
+- Trên TikTok Shop và Shopee: chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 **Quà tri ân số lượng lớn, in logo.** QHUB HERBAL nhận đơn quà Tết, quà doanh nghiệp số lượng lớn và có in logo. Anh chị liên hệ hotline/Zalo **0856 510 113**, gửi số lượng dự kiến, ngày cần nhận và yêu cầu in để đội mình báo giá cụ thể. Đơn càng sớm thì càng có thời gian duyệt mẫu và gửi đi kịp trước Tết.
 

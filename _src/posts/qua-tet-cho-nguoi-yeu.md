@@ -85,7 +85,7 @@ Không có mức chuẩn. Bảng dưới là gợi ý của đội QHUB cho ngư
 | Trên 1 năm, đã ra mắt | Món người ấy mong từ lâu, quà handmade | Hộp quà chỉn chu cho bố mẹ | 800.000–2.000.000đ |
 | Sắp cưới | Quà riêng kèm thư tay | Quà cho bố mẹ và ông bà, hỏi kỹ người yêu | Theo thỏa thuận của hai bạn |
 
-Các con số chỉ là khoảng tham khảo theo mặt bằng giá chung, không phải số liệu khảo sát. Với hộp trà, ví dụ trên website QHUB HERBAL đang bán 99.000đ một hộp, mua 2 tặng 1: trả 198.000đ nhận 3 hộp. Cách chia gọn: một hộp cho người yêu, hai hộp gửi bố mẹ người ấy, mỗi hộp một vị.
+Các con số chỉ là khoảng tham khảo theo mặt bằng giá chung, không phải số liệu khảo sát. Với hộp trà, ví dụ trên website QHUB HERBAL đang bán 105.000đ một hộp, mua 2 tặng 1: trả 210.000đ nhận 3 hộp. Cách chia gọn: một hộp cho người yêu, hai hộp gửi bố mẹ người ấy, mỗi hộp một vị.
 
 ## Quà handmade: món nhỏ mà ấm áp
 
@@ -138,7 +138,7 @@ Một hộp trà là món quà gọn, để được lâu, cả nhà cùng dùng
 
 **Cách pha:** 1 túi lọc với khoảng 200 ml nước sôi 95–100 °C, hãm 5 phút. Thích nhạt thì hãm thêm nước lần hai. Mỗi hộp 30 túi × 3 g.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác, nên một đơn có thể gồm Dưỡng Nhan cho người yêu và vị khác cho bố mẹ người ấy. Trà là thực phẩm thông thường, không phải thuốc; bạn giới thiệu với người nhận đúng như vậy.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác, nên một đơn có thể gồm Dưỡng Nhan cho người yêu và vị khác cho bố mẹ người ấy. Trà là thực phẩm thông thường, không phải thuốc; bạn giới thiệu với người nhận đúng như vậy.
 
 ### Ai cần thận trọng khi nhận quà trà thảo mộc?
 

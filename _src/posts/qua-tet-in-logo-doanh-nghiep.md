@@ -158,7 +158,7 @@ Cách ghép phần quà:
 
 QHUB HERBAL nhận đơn quà Tết, quà doanh nghiệp số lượng lớn và có in logo. Giá, số lượng tối thiểu, thời gian thực hiện phụ thuộc số lượng, kiểu in và ngày cần nhận, nên đội mình báo riêng từng đơn: anh chị liên hệ **hotline/Zalo 0856 510 113**, gửi mẫu yêu cầu ở mục trên để nhận báo giá. Đơn gửi sớm thì càng có thời gian duyệt mẫu kỹ.
 
-Nếu chỉ cần vài hộp lẻ để biếu, anh chị tham khảo giá bán lẻ: mỗi hộp niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Nếu chỉ cần vài hộp lẻ để biếu, anh chị tham khảo giá bán lẻ: mỗi hộp niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Trà là thực phẩm thông thường, không phải thuốc. Khi tặng, anh chị chỉ giới thiệu hương vị, thành phần và cách pha. Thiệp nên có thêm một dòng nhỏ: người đang mang thai, cho con bú, đang dùng thuốc thường xuyên hoặc có cơ địa dị ứng nên hỏi bác sĩ trước khi dùng trà thảo mộc; trà không dành làm đồ uống cho trẻ nhỏ.
 

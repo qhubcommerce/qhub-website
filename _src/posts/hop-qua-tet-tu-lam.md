@@ -11,7 +11,7 @@ summary:
   - "Hộp quà Tết tự làm thường tiết kiệm ở phần vỏ hộp và công gói; với ví dụ trong bài, phụ kiện cho một hộp khoảng 50.000–130.000đ (giá tham khảo tháng 12/2026), và bạn biết rõ từng món bên trong."
   - "Kích thước hộp tính từ món to nhất: cộng khoảng 1 cm khe mỗi bên cho chiều dài, chiều rộng và khoảng 1,5–3 cm cho chiều cao để có chỗ lót rơm giấy và đóng nắp không bị cấn."
   - "Món nặng, cứng nằm dưới hoặc dựng đứng ở giữa; món nhẹ, dễ móp lên trên; mọi món ăn phải còn nguyên bao gói, có nhãn và còn hạn dùng dài sau Tết."
-  - "Một hộp trà cho phái nữ có thể dựng quanh Trà Dưỡng Nhan QHUB HERBAL: website có ưu đãi mua 2 tặng 1, trả 198.000đ nhận 3 hộp, đủ chia làm ba phần quà."
+  - "Một hộp trà cho phái nữ có thể dựng quanh Trà Dưỡng Nhan QHUB HERBAL: website có ưu đãi mua 2 tặng 1, trả 210.000đ nhận 3 hộp, đủ chia làm ba phần quà."
 faq:
   - q: "Hộp quà Tết tự làm có rẻ hơn mua sẵn không?"
     a: "Thường rẻ hơn ở phần vỏ hộp, phụ kiện và công gói, vì bạn mua phụ kiện theo giá lẻ hoặc giá sỉ và tự đóng. Theo ví dụ trong bài, phụ kiện cho một hộp khoảng 50.000–130.000đ, giá tham khảo tháng 12/2026. Lợi ích lớn hơn là bạn tự chọn được từng món, biết rõ nhãn và hạn dùng."
@@ -168,9 +168,9 @@ Hộp này hợp để tặng mẹ, chị em, bạn gái, đồng nghiệp nữ:
 | 1 khăn tay hoặc khăn lụa nhỏ | Món dùng lâu | Gấp phẳng, đặt tầng trên |
 | Thiệp viết tay | Lời chúc riêng | Đặt trên cùng |
 
-**Tính chi phí trà theo ưu đãi:** giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, khoảng 66.000đ/hộp, miễn phí giao hàng, không cộng thêm mã giảm giá. Hộp tặng được chọn vị khác, ví dụ 2 hộp Dưỡng Nhan và 1 hộp [Trà Dưỡng Tâm An](/tra-duong-tam-an.html). Ba hộp trà đủ làm ba phần quà riêng.
+**Tính chi phí trà theo ưu đãi:** giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, khoảng 70.000đ/hộp, không cộng thêm mã giảm giá. Hộp tặng được chọn vị khác, ví dụ 2 hộp Dưỡng Nhan và 1 hộp [Trà Dưỡng Tâm An](/tra-duong-tam-an.html). Ba hộp trà đủ làm ba phần quà riêng.
 
-Trên TikTok Shop và Shopee, QHUB HERBAL áp dụng mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác.
+Trên TikTok Shop và Shopee, QHUB HERBAL áp dụng mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác.
 
 Nếu bạn cần nhiều hộp quà cùng mẫu cho công ty, hội nhóm, hoặc muốn in logo, QHUB HERBAL có nhận đơn quà Tết số lượng lớn. Bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 

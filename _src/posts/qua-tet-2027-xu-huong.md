@@ -140,8 +140,8 @@ Trà là thực phẩm thông thường, không phải thuốc. Khi tặng, bạ
 
 Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. Ưu đãi hiện tại khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** giá bán 99.000đ/hộp, chương trình mua 2 tặng 1, trả 198.000đ nhận 3 hộp; hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn; hộp tặng cũng được chọn vị khác.
+- **Website qhubherbal.com và qhub.com.vn:** giá bán 105.000đ/hộp, chương trình mua 2 tặng 1, trả 210.000đ nhận 3 hộp; hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp; hộp tặng cũng được chọn vị khác.
 
 Bảy vị trà còn lại của thương hiệu có ở trang [QHUB HERBAL](/qhub-herbal.html). Quà Tết số lượng lớn hoặc cần in logo, bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 

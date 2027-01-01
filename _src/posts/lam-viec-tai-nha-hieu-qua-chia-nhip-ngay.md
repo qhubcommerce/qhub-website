@@ -164,7 +164,7 @@ Nếu bạn muốn có một vị riêng cho mốc 13:00 trong lịch mẫu, đ�
 
 Theo quan niệm phương Đông, tâm sen và lạc tiên là những vị quen mặt trong các bài trà thảo mộc truyền thống; đó là kinh nghiệm dân gian về từng vị, chưa phải bằng chứng khoa học. Trà là thực phẩm thông thường, không phải thuốc. Bạn dùng nó đúng như một thức uống ấm cho năm phút rời màn hình, không hơn.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác; bạn xem đủ các vị ở [trang QHUB HERBAL](/qhub-herbal.html).
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác; bạn xem đủ các vị ở [trang QHUB HERBAL](/qhub-herbal.html).
 
 ### Ai cần thận trọng và khi nào nên hỏi bác sĩ?
 

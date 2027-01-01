@@ -179,9 +179,9 @@ Cốt chanh dây mật ong giúp bạn pha một ly trong 2 phút: hãm trà, ch
 
 Trà Cà Gai – Diệp Hạ Châu chính hãng QHUB HERBAL có thành phần in trên hộp: cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam, cỏ ngọt. Không có lá chè nên không có caffeine, không thêm đường. Vị thảo mộc đậm, hơi đắng nhẹ, hậu ngọt nhờ cỏ ngọt. Khi gặp vị chua thơm của chanh dây và chút mật ong, phần đắng nhẹ ấy làm ly trà có chiều sâu hơn nước chanh dây thông thường; vì trà đã có hậu ngọt của cỏ ngọt, bạn có thể bớt mật ong. Cách pha in trên hộp: 1 túi lọc với khoảng 200 ml nước 95–100 °C, hãm 5 phút. Trà là thực phẩm thông thường, không phải thuốc; trong bài này nó chỉ là nền vị.
 
-Mỗi hộp 30 gói × 3 g. Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
+Mỗi hộp 30 gói × 3 g. Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không cộng thêm mã giảm giá.
 
-Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ### Ai cần thận trọng?
 

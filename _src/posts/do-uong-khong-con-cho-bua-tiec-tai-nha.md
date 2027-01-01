@@ -157,13 +157,13 @@ Giá dưới đây là **giá tham khảo tháng 12/2026, tùy nơi bán**, sát
 | Giấy cứng làm thẻ, băng dính | 5 thẻ | Khoảng 10.000–20.000đ |
 | **Tổng** |  | **Khoảng 180.000–305.000đ**, tức 18.000–30.500đ mỗi khách |
 
-Cách tính tiền trà: giá bán trên website 99.000đ/hộp 30 túi, tức 3.300đ/túi, 15 túi là 49.500đ. Khi mua ưu đãi trên website (trả 198.000đ, nhận 3 hộp, 90 túi), mỗi túi khoảng 2.200đ, 15 túi khoảng 33.000đ. Mua thêm ly dùng một lần thì cộng khoảng 20.000–50.000đ. Nói thật, tự pha không rẻ hơn nước ngọt đóng chai quá nhiều; khác biệt là bạn tự quyết lượng đường.
+Cách tính tiền trà: giá bán trên website 105.000đ/hộp 30 túi, tức 3.500đ/túi, 15 túi là 52.500đ. Khi mua ưu đãi trên website (trả 210.000đ, nhận 3 hộp, 90 túi), mỗi túi khoảng 2.300đ, 15 túi khoảng 35.000đ. Mua thêm ly dùng một lần thì cộng khoảng 20.000–50.000đ. Nói thật, tự pha không rẻ hơn nước ngọt đóng chai quá nhiều; khác biệt là bạn tự quyết lượng đường.
 
 ## Gợi ý Trà Lá Ổi Mix Lá Sen cho mâm nướng và ai cần thận trọng
 
 Với tiệc nhiều món nướng, đội mình hay pha bình Trà Lá Ổi Mix Lá Sen của QHUB HERBAL. Thành phần in trên hộp: lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt, cỏ ngọt; không có lá chè, không caffeine, không thêm đường. Vị có hương gạo lứt rang, chát nhẹ, hậu ngọt từ cỏ ngọt, pha lạnh với vài lát chanh là một thức uống thanh mát sau bữa ăn, hợp mâm nướng. Trà là thực phẩm thông thường, không phải thuốc.
 
-Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn, hộp tặng cũng được chọn vị khác. Các vị khác bạn xem ở trang [QHUB HERBAL](/qhub-herbal.html).
+Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Đặt trên website qhubherbal.com hoặc qhub.com.vn có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp, hộp tặng cũng được chọn vị khác. Các vị khác bạn xem ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 ### Ai cần thận trọng?
 

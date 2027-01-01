@@ -145,7 +145,7 @@ Vì có tâm sen, ấm trà này ghép tự nhiên với mứt sen, và đủ nh
 
 **Cách pha cho khay mứt:** 2 túi lọc cho ấm 450–500 ml, nước 95–100 °C, đậy nắp hãm 5 phút, vớt túi ra để vị không đắng dần. Muốn thanh hơn cho mứt gừng, mứt dừa rất ngọt thì dùng 2 túi cho 550 ml.
 
-Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác.
+Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác.
 
 ### Ai cần thận trọng?
 

@@ -162,7 +162,7 @@ Cam thảo góp hậu ngọt dịu cho nước trà; trà không thêm đường
 
 **Lưu ý in trên nhãn** khớp đúng với phần an toàn ở trên: không dùng khi có thai, nghi có thai hoặc cho con bú; người tăng huyết áp, bệnh tim, gan, thận hay đang dùng thuốc hỏi ý kiến bác sĩ; không dùng cho người mẫn cảm với bất kỳ thành phần nào. Trẻ dưới 12 tuổi không nên uống trà thảo mộc.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ, đang mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác; các vị còn lại xem ở trang [QHUB HERBAL](/qhub-herbal.html).
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ, đang mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác; các vị còn lại xem ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 ## Lỗi hay gặp khi mua và dùng cam thảo
 

@@ -164,7 +164,7 @@ Cần lưu ý: nếu bạn đang có thoát vị đĩa đệm, chấn thương c
 
 Với khoảng nghỉ 13:50 và 16:35 trong bảng lịch, đội mình hay pha [Trà Dưỡng Tâm An chính hãng QHUB HERBAL](/tra-duong-tam-an.html). Công thức có 4 vị: lạc tiên, tâm sen, đinh lăng, hoa cúc vàng, không có lá chè nên không có caffeine từ nguyên liệu. Nước trà có hương hoa cúc nhẹ, hậu vị tâm sen thoảng đắng, uống ấm trong lúc đứng nhìn ra cửa sổ là vừa vặn cho một khoảng nghỉ 5 phút. Theo quan niệm phương Đông, tâm sen và lạc tiên thường được xếp vào nhóm vị dùng với ý "thanh tâm"; đó là kinh nghiệm truyền thống về từng vị thảo mộc, chưa phải bằng chứng khoa học về sản phẩm.
 
-Mỗi hộp 30 gói × 3 g, pha 1 túi lọc với khoảng 200 ml nước 95–100 °C, hãm 5 phút, đúng bằng một khoảng nghỉ. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ/hộp, chương trình mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, được chọn hộp tặng khác vị, không chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn, cũng được chọn hộp tặng khác vị. Các bài khác cùng chủ đề, bạn xem ở mục [trà theo nhu cầu](/kien-thuc/chu-de/tra-theo-nhu-cau/).
+Mỗi hộp 30 gói × 3 g, pha 1 túi lọc với khoảng 200 ml nước 95–100 °C, hãm 5 phút, đúng bằng một khoảng nghỉ. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ/hộp, chương trình mua 2 tặng 1: trả 210.000đ nhận 3 hộp, được chọn hộp tặng khác vị, không chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, cũng được chọn hộp tặng khác vị. Các bài khác cùng chủ đề, bạn xem ở mục [trà theo nhu cầu](/kien-thuc/chu-de/tra-theo-nhu-cau/).
 
 ## Ai cần thận trọng và khi nào nên đi khám?
 

@@ -158,7 +158,7 @@ Cách pha: một túi 3 g với khoảng 150–200 ml nước sôi, hãm 5–7 p
 - Người đang dùng thuốc, nhất là thuốc phải uống dài ngày: hỏi bác sĩ trước khi dùng bất kỳ loại trà thảo mộc nào.
 - Có dấu hiệu bất thường sau khi uống như phát ban, khó chịu: ngừng dùng và đi khám.
 
-Trên website, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Cả 7 vị có ở [trang QHUB HERBAL](/qhub-herbal.html).
+Trên website, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Cả 7 vị có ở [trang QHUB HERBAL](/qhub-herbal.html).
 
 ## Việc cần làm ngay tuần này
 

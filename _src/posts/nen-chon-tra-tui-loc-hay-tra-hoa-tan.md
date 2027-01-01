@@ -10,7 +10,7 @@ updated: 2026-12-28
 summary:
   - "Trà túi lọc chứa nguyên liệu khô thật (lá, hoa, rễ cắt nhỏ), thường không thêm đường; trà hòa tan tiện hơn, tan ngay, nhưng nhiều loại có đường, maltodextrin, bột kem và hương liệu."
   - "WHO khuyến nghị giữ đường tự do dưới 10% tổng năng lượng, lý tưởng dưới 5%, khoảng 25 g mỗi ngày; uống trà hòa tan có đường mỗi ngày thì nên nhìn dòng đường trên bảng dinh dưỡng."
-  - "Giá mỗi ly tính bằng giá hộp chia số gói: Trà Cà Gai – Diệp Hạ Châu trên website khoảng 2.200đ/túi khi mua 2 tặng 1 (198.000đ cho 90 túi), 3.300đ/túi nếu mua lẻ một hộp 99.000đ."
+  - "Giá mỗi ly tính bằng giá hộp chia số gói: Trà Cà Gai – Diệp Hạ Châu trên website khoảng 2.300đ/túi khi mua 2 tặng 1 (210.000đ cho 90 túi), 3.500đ/túi nếu mua lẻ một hộp 105.000đ."
   - "Không loại nào hơn hẳn: người cần nhanh, mang đi xa hợp trà hòa tan không đường; người muốn uống hằng ngày, ít đường, thích vị mộc hợp trà túi lọc."
 faq:
   - q: "Trà túi lọc và trà hòa tan khác nhau thế nào?"
@@ -20,7 +20,7 @@ faq:
   - q: "Maltodextrin trong trà hòa tan là gì, có đáng lo không?"
     a: "Maltodextrin là bột carbohydrate làm từ tinh bột ngô, gạo, khoai hoặc sắn được thủy phân một phần, dùng để độn, làm chất mang giúp bột tan đều. Đây là phụ gia được phép dùng trong thực phẩm. Điểm cần biết là theo Healthline, chỉ số đường huyết của maltodextrin khá cao, nên người cần kiểm soát đường huyết nên hỏi bác sĩ và hạn chế dùng nhiều."
   - q: "Một ly trà túi lọc giá bao nhiêu?"
-    a: "Lấy giá hộp chia số túi. Ví dụ Trà Cà Gai – Diệp Hạ Châu chính hãng QHUB HERBAL trên website giá 99.000đ một hộp 30 túi, tức 3.300đ/túi; khi mua 2 tặng 1, bạn trả 198.000đ nhận 90 túi, khoảng 2.200đ/túi. Trên TikTok Shop và Shopee giá theo giỏ hàng trên sàn."
+    a: "Lấy giá hộp chia số túi. Ví dụ Trà Cà Gai – Diệp Hạ Châu chính hãng QHUB HERBAL trên website giá 105.000đ một hộp 30 túi, tức 3.500đ/túi; khi mua 2 tặng 1, bạn trả 210.000đ nhận 90 túi, khoảng 2.300đ/túi. Trên TikTok Shop và Shopee trả 315.000đ nhận 4 hộp."
   - q: "Trẻ em có nên uống trà túi lọc thảo mộc hay trà hòa tan không?"
     a: "Đội QHUB không khuyến khích trẻ dưới 12 tuổi uống trà thảo mộc. Trà hòa tan có đường cũng góp thêm đường tự do vào khẩu phần của trẻ. Nước lọc và sữa vẫn là lựa chọn quen thuộc cho trẻ; muốn cho trẻ dùng thức uống mới, bạn hỏi bác sĩ nhi."
 sources:
@@ -128,7 +128,7 @@ Nếu câu cuối có "có", hãy đọc kỹ phần thận trọng bên dưới
 
 **Cách pha:** 1 túi với khoảng 200 ml nước sôi 95–100 °C, đậy nắp, hãm 5 phút rồi nhấc túi ra. Muốn nhạt hơn thì hãm ngắn lại hoặc thêm nước; chi tiết từng bước có trong bài [cách pha trà túi lọc](/kien-thuc/cach-pha-tra-tui-loc/), còn thời gian hãm cho từng loại xem bài [pha trà túi lọc trong bao lâu](/kien-thuc/pha-tra-tui-loc-trong-bao-lau/).
 
-**Giá mỗi ly (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ một hộp, tức 3.300đ một túi. Website đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, 90 túi, khoảng 2.200đ một túi, miễn phí giao hàng, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác.
+**Giá mỗi ly (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ một hộp, tức 3.500đ một túi. Website đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, 90 túi, khoảng 2.300đ một túi, không áp thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác.
 
 Đây là một thức uống thảo mộc thông thường để nhâm nhi, không phải thuốc. Đội mình giới thiệu nó vì hương vị, thành phần rõ ràng và cách pha gọn, không vì công dụng nào với sức khỏe.
 

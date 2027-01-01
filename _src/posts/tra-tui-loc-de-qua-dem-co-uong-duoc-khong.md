@@ -139,9 +139,9 @@ Thành phần in trên hộp: cà gai leo 40%, diệp hạ châu 15%, xạ đen,
 | Bình mát cất tủ lạnh | 2 túi | 200 ml nước sôi, thêm 300 ml nước đun sôi để nguội | Hãm 5 phút, vớt túi, làm nguội nhanh, cất tủ | Trong 24 giờ |
 | Bình 1 lít cho cả nhà | 4–5 túi | 1.000 ml nước sôi | Hãm 5–7 phút, vớt túi, chia ra cốc | Trong 2 giờ, phần dư cất tủ lạnh ngay |
 
-Mỗi hộp 30 gói × 3 g. Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
+Mỗi hộp 30 gói × 3 g. Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không cộng thêm mã giảm giá.
 
-Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Trên TikTok Shop và Shopee, ưu đãi là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Ai cần thận trọng và khi nào hỏi bác sĩ?
 

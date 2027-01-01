@@ -169,7 +169,7 @@ Một vài lưu ý pha: nước quá sôi làm trà xanh chát và hương nhài
 
 Đội QHUB có một vị trà dùng hoa nhài, nên mình nói rõ để bạn khỏi hiểu nhầm. [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html) gồm 9 vị ghi trên nhãn: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt; không thêm đường, không caffeine vì không có lá chè. Trong công thức này, hoa nhài cùng hoa hồng góp phần hương hoa thơm dịu khi rót nước nóng; hậu vị ngọt nhẹ đến từ cỏ ngọt. Đội mình không gán cho hoa nhài hay cho sản phẩm bất kỳ công dụng sức khỏe nào. Trà là thực phẩm thông thường, không phải thuốc; bạn có thể xem nó như một nghi thức năm phút cho bản thân hoặc một món quà nhỏ.
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu bạn mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Người dị ứng họ Cúc lưu ý: công thức có hoa cúc và cỏ ngọt, đều thuộc họ Cúc.
 

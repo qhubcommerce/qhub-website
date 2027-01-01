@@ -111,7 +111,7 @@ Câu 14 vừa gọi tên vừa hứa mốc tiếp theo, gộp hai kỹ thuật t
 19. "Mình thử kéo mạnh luôn để cả nhà thấy độ chắc, hàng đang bán y chang cái này."
 20. "Demo xong mình gắn lại sản phẩm lên đầu giỏ hàng, ai thấy ưng thì bấm vào là thấy liền."
 
-Khi giới thiệu [Trà Ngày Dâu Về chính hãng QHUB HERBAL](/tra-ngay-dau-ve.html), host của đội chỉ nói về cách pha, màu nước, hương vị và cách làm quà, không nói công dụng sức khỏe. Ưu đãi trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn, nên host đọc đúng như vậy, không mượn ưu đãi của website.
+Khi giới thiệu [Trà Ngày Dâu Về chính hãng QHUB HERBAL](/tra-ngay-dau-ve.html), host của đội chỉ nói về cách pha, màu nước, hương vị và cách làm quà, không nói công dụng sức khỏe. Ưu đãi trên TikTok Shop và Shopee là mua 3 tặng 1, trả 315.000đ nhận 4 hộp, nên host đọc đúng như vậy, không mượn ưu đãi của website.
 
 ## Kỹ thuật 5 và 6: so sánh trước – sau và mini game, làm sao cho đúng luật?
 

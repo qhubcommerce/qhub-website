@@ -10,7 +10,7 @@ updated: 2026-12-21
 summary:
   - "Không có một tỷ lệ phần trăm chung cho chi phí mua quà Tết tặng khách hàng; cách an toàn là đặt trần ngân sách cho từng nhóm khách theo lợi nhuận gộp nhóm đó mang lại trong năm, rồi mới chọn quà."
   - "Chi phí một phần quà luôn lớn hơn giá món quà: cộng thêm hộp, túi, thiệp, in logo, phí giao từng điểm và khoảng 5% dự phòng hàng hỏng, giao lại."
-  - "Ví dụ phần quà trà: Trà Nam Vương giá bán trên website 99.000đ/hộp; website đang mua 2 tặng 1, trả 198.000đ nhận 3 hộp; đặt số lượng lớn hoặc in logo thì gọi 0856 510 113 để nhận báo giá."
+  - "Ví dụ phần quà trà: Trà Nam Vương giá bán trên website 105.000đ/hộp; website đang mua 2 tặng 1, trả 210.000đ nhận 3 hộp; đặt số lượng lớn hoặc in logo thì gọi 0856 510 113 để nhận báo giá."
   - "Giữ đủ hóa đơn mua vào đứng tên công ty, chứng từ chuyển khoản với hóa đơn từ 5 triệu đồng, danh sách người nhận và biên bản giao; cách lập hóa đơn biếu tặng, hạch toán thì hỏi kế toán theo quy định hiện hành."
 faq:
   - q: "Doanh nghiệp nhỏ nên chi bao nhiêu cho quà Tết khách hàng?"
@@ -22,7 +22,7 @@ faq:
   - q: "Tặng trà thảo mộc cho khách hàng có cần lưu ý gì không?"
     a: "Có. Trà thảo mộc là thực phẩm, không phải thuốc. Người đang mang thai, cho con bú, người có bệnh thận hay bệnh mạn tính, người đang dùng thuốc nên hỏi bác sĩ trước khi dùng; trà không dành cho trẻ em. Thiệp nên ghi một dòng nhắc nhỏ như vậy."
   - q: "Mua Trà Nam Vương làm quà Tết cho khách hàng thì giá bao nhiêu?"
-    a: "Giá niêm yết 140.000đ/hộp, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng. Đặt số lượng lớn hoặc cần in logo, anh chị liên hệ hotline/Zalo 0856 510 113 để nhận báo giá."
+    a: "Giá niêm yết 140.000đ/hộp, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác. Đặt số lượng lớn hoặc cần in logo, anh chị liên hệ hotline/Zalo 0856 510 113 để nhận báo giá."
 sources:
   - title: "Tips: How Herbs Can Interact With Medicines – NCCIH (NIH)"
     url: "https://nccih.nih.gov/health/tips/tips-how-herbs-can-interact-with-medicines"
@@ -77,11 +77,11 @@ Hai bước kiểm tra trước khi chốt: **dòng tiền** (tổng chi quà r�
 
 ## Bảng ngân sách 3 hạng quà Tết cho khách hàng
 
-Có trần mỗi phần rồi, anh chị ghép quà theo ba hạng. Bảng dưới lấy ví dụ phần quà là trà, tính theo giá bán lẻ trên website (mua 2 tặng 1, trả 198.000đ nhận 3 hộp, quy ra khoảng 66.000đ/hộp). Các khoản hộp, thiệp, phí giao là **giả định** để minh họa, mỗi nơi một giá.
+Có trần mỗi phần rồi, anh chị ghép quà theo ba hạng. Bảng dưới lấy ví dụ phần quà là trà, tính theo giá bán lẻ trên website (mua 2 tặng 1, trả 210.000đ nhận 3 hộp, quy ra khoảng 70.000đ/hộp). Các khoản hộp, thiệp, phí giao là **giả định** để minh họa, mỗi nơi một giá.
 
 | Khoản | Hạng 1 – đối tác lớn | Hạng 2 – khách mua đều | Hạng 3 – khách nhỏ chọn lọc |
 | --- | --- | --- | --- |
-| Quà chính | 3 hộp trà khác vị: 198.000đ | 1 hộp trà: khoảng 66.000đ | 1 hộp trà: khoảng 66.000đ |
+| Quà chính | 3 hộp trà khác vị: 210.000đ | 1 hộp trà: khoảng 70.000đ | 1 hộp trà: khoảng 70.000đ |
 | Món kèm | Đặc sản khô: 300.000đ | Không | Không |
 | Hộp cứng hoặc túi | Hộp cứng có chèn: 60.000đ | Túi giấy: 10.000đ | Túi giấy: 10.000đ |
 | Thiệp | Viết tay: 10.000đ | In tên: 5.000đ | In sẵn: 3.000đ |
@@ -119,7 +119,7 @@ Gợi ý ghép theo ba hạng ở trên:
 - **Hạng 1:** 3 hộp trà, trong đó 1 hộp Nam Vương và 2 hộp vị khác để cả nhà người nhận cùng dùng, kèm một món đặc sản, hộp cứng và thiệp viết tay.
 - **Hạng 2 và 3:** 1 hộp Nam Vương trong túi giấy, thiệp in tên người nhận.
 
-Về giá bán lẻ: mỗi hộp niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Về giá bán lẻ: mỗi hộp niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Nếu anh chị cần quà Tết số lượng lớn hoặc muốn in logo doanh nghiệp lên đai, thiệp, QHUB HERBAL nhận đơn quà doanh nghiệp; giá và lịch thực hiện báo riêng từng đơn, anh chị liên hệ **hotline/Zalo 0856 510 113** để nhận báo giá.
 

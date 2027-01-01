@@ -11,7 +11,7 @@ summary:
   - "Chi phí uống trà sữa mỗi tháng tính nhanh bằng công thức: số ly mỗi tuần × giá một ly × 4 tuần; ví dụ 5 ly mỗi tuần, ly 25.000đ là khoảng 500.000đ mỗi tháng."
   - "Theo báo chí năm 2026, thị trường có cả ly trà sữa giá rẻ khoảng 7.000đ lẫn đồ uống tầm trung khoảng 20.000–30.000đ; ngoài giá ly còn phí giao hàng, topping thêm, size lớn và đồ ăn kèm."
   - "WHO khuyến nghị giữ đường tự do dưới 10% tổng năng lượng, lý tưởng dưới 5% (khoảng 25 g mỗi ngày); theo ước tính của đội QHUB, một ly size M mức 100% đường có thể đã có 20–30 g đường từ syrup."
-  - "Một gói trà túi lọc như Trà Dưỡng Nhan có giá khoảng 3.300đ trên website (khoảng 2.200đ khi mua 2 tặng 1 trên website); thay dần 1–2 ly mỗi tuần dễ giữ hơn bỏ hẳn."
+  - "Một gói trà túi lọc như Trà Dưỡng Nhan có giá khoảng 3.500đ trên website (khoảng 2.300đ khi mua 2 tặng 1 trên website); thay dần 1–2 ly mỗi tuần dễ giữ hơn bỏ hẳn."
 faq:
   - q: "Một tháng uống trà sữa tốn bao nhiêu tiền?"
     a: "Lấy số ly mỗi tuần nhân giá một ly rồi nhân 4. Uống 2 ly mỗi tuần với giá 25.000đ là khoảng 200.000đ mỗi tháng; 5 ly là 500.000đ; gần như ngày nào cũng 2 ly (10 ly mỗi tuần) là 1.000.000đ. Cộng thêm phí giao hàng và topping nếu có."
@@ -20,7 +20,7 @@ faq:
   - q: "Một ly trà sữa có bao nhiêu gram đường?"
     a: "Không có con số chung vì mỗi quán đặt lượng syrup khác nhau. Theo cách ước tính của đội QHUB, ly size M mức 100% đường có thể có khoảng 20–30 g đường chỉ riêng từ syrup, chưa tính topping và sữa đặc. Mức đó đã xấp xỉ 25 g, ngưỡng lý tưởng cho cả ngày theo WHO."
   - q: "Tự pha trà túi lọc mang đi làm tốn bao nhiêu mỗi tháng?"
-    a: "Lấy số tách mỗi tuần nhân giá mỗi gói rồi nhân 4. Với gói trà khoảng 3.300đ, 5 tách mỗi tuần tốn khoảng 66.000đ mỗi tháng; nếu mua theo chương trình mua 2 tặng 1 trên website, khoảng 2.200đ mỗi gói thì còn khoảng 44.000đ. Chi phí bình giữ nhiệt chỉ mất một lần."
+    a: "Lấy số tách mỗi tuần nhân giá mỗi gói rồi nhân 4. Với gói trà khoảng 3.500đ, 5 tách mỗi tuần tốn khoảng 70.000đ mỗi tháng; nếu mua theo chương trình mua 2 tặng 1 trên website, khoảng 2.300đ mỗi gói thì còn khoảng 47.000đ. Chi phí bình giữ nhiệt chỉ mất một lần."
   - q: "Có nên bỏ hẳn trà sữa không?"
     a: "Không cần. Trà sữa vẫn là một niềm vui nhỏ. Cách dễ giữ là thay dần 1–2 ly mỗi tuần bằng trà tự pha, gọi size nhỏ hơn, hạ mức đường từng nấc, và giữ lại ly bạn thật sự thích cho cuối tuần."
 sources:
@@ -38,7 +38,7 @@ sources:
     url: "https://nccih.nih.gov/health/tips/tips-how-herbs-can-interact-with-medicines"
 ---
 
-**Chi phí uống trà sữa mỗi tháng tính nhanh bằng công thức: số ly mỗi tuần × giá một ly × 4 tuần.** Ví dụ bạn uống 5 ly mỗi tuần, mỗi ly 25.000đ, thì một tháng tốn khoảng 500.000đ, chưa tính phí giao hàng và topping. Nếu thay số ly đó bằng trà túi lọc tự pha, mỗi gói khoảng 3.300đ, cùng 20 tách một tháng chỉ khoảng 66.000đ.
+**Chi phí uống trà sữa mỗi tháng tính nhanh bằng công thức: số ly mỗi tuần × giá một ly × 4 tuần.** Ví dụ bạn uống 5 ly mỗi tuần, mỗi ly 25.000đ, thì một tháng tốn khoảng 500.000đ, chưa tính phí giao hàng và topping. Nếu thay số ly đó bằng trà túi lọc tự pha, mỗi gói khoảng 3.500đ, cùng 20 tách một tháng chỉ khoảng 66.000đ.
 
 Bài này không nhằm bảo bạn bỏ trà sữa. Trà sữa là món nhiều người thích, uống vui, có lúc là cái cớ để rủ đồng nghiệp đi dạo. Đội QHUB chỉ muốn bạn nhìn rõ con số, cả tiền lẫn lượng đường, để tự chọn mức hợp với mình.
 
@@ -68,11 +68,11 @@ Quy ra năm (nhân 52 tuần) với ly 25.000đ: 2 ly mỗi tuần là khoảng 
 
 **So với trà túi lọc tự pha cùng số tách:**
 
-| Thói quen | Số tách mỗi tháng | Gói 3.300đ (giá website) | Gói khoảng 2.200đ (mua 2 tặng 1 trên website) |
+| Thói quen | Số tách mỗi tháng | Gói 3.500đ (giá website) | Gói khoảng 2.300đ (mua 2 tặng 1 trên website) |
 | --- | --- | --- | --- |
-| Thỉnh thoảng | 8 tách | Khoảng 26.400đ | Khoảng 17.600đ |
-| Thường xuyên | 20 tách | Khoảng 66.000đ | Khoảng 44.000đ |
-| Mỗi ngày 2 tách | 40 tách | Khoảng 132.000đ | Khoảng 88.000đ |
+| Thỉnh thoảng | 8 tách | Khoảng 28.000đ | Khoảng 18.700đ |
+| Thường xuyên | 20 tách | Khoảng 70.000đ | Khoảng 47.000đ |
+| Mỗi ngày 2 tách | 40 tách | Khoảng 140.000đ | Khoảng 93.300đ |
 
 Hai món này khác nhau về trải nghiệm: trà sữa béo, ngọt, có topping; trà thảo mộc túi lọc nhẹ, thơm, không thêm đường. Bảng chỉ để bạn thấy khoảng chênh khi thay một phần số ly, không phải để so món nào ngon hơn.
 
@@ -122,7 +122,7 @@ Cắt hẳn thường khó giữ. Đội mình gợi ý lộ trình 6 tuần, th
 | Tuần 5 | Gọi size nhỏ hơn, giữ một loại topping | Giảm tiền và đường mỗi ly |
 | Tuần 6 | Giữ 1–2 ly bạn thật sự thích làm "phần thưởng" cuối tuần | Có thói quen bền, không thấy bị cấm đoán |
 
-Ví dụ với người đang ở mức 5 ly mỗi tuần, ly 25.000đ: sau tuần 4 còn 3 ly, chi phí tháng từ khoảng 500.000đ xuống khoảng 300.000đ, cộng thêm 8 gói trà khoảng 26.400đ (giá 3.300đ/gói). Tổng cộng còn khoảng 326.400đ, bớt được hơn 170.000đ mỗi tháng.
+Ví dụ với người đang ở mức 5 ly mỗi tuần, ly 25.000đ: sau tuần 4 còn 3 ly, chi phí tháng từ khoảng 500.000đ xuống khoảng 300.000đ, cộng thêm 8 gói trà khoảng 28.000đ (giá 3.500đ/gói). Tổng cộng còn khoảng 328.000đ, bớt được hơn 170.000đ mỗi tháng.
 
 **Checklist để lộ trình không bị gãy:**
 
@@ -145,7 +145,7 @@ Muốn thay được ly trà sữa buổi chiều, tách trà tự pha phải ti
 
 Nếu bạn mới pha trà túi lọc lần đầu, bài [cách pha trà túi lọc](/kien-thuc/cach-pha-tra-tui-loc/) có bảng nhiệt độ nước và thời gian ngâm cho từng loại.
 
-**Gợi ý một vị để bắt đầu.** Nếu bạn thích hương hoa, có thể thử [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html). Mỗi hộp 30 gói × 3 g, thành phần in trên hộp gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo và cỏ ngọt; không thêm đường, không caffeine. Hương hoa hồng, hoa nhài và vị ngọt dịu hợp với năm phút nghỉ tay giữa buổi chiều. Giá trên website là 99.000đ/hộp (giá niêm yết 140.000đ), khoảng 3.300đ mỗi gói. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn. Xem thêm các vị khác ở trang [QHUB HERBAL](/qhub-herbal.html).
+**Gợi ý một vị để bắt đầu.** Nếu bạn thích hương hoa, có thể thử [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html). Mỗi hộp 30 gói × 3 g, thành phần in trên hộp gồm lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo và cỏ ngọt; không thêm đường, không caffeine. Hương hoa hồng, hoa nhài và vị ngọt dịu hợp với năm phút nghỉ tay giữa buổi chiều. Giá trên website là 105.000đ/hộp (giá niêm yết 140.000đ), khoảng 3.500đ mỗi gói. Trên website qhubherbal.com và qhub.com.vn đang có chương trình mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không cộng thêm mã giảm giá. Trên TikTok Shop và Shopee là chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Xem thêm các vị khác ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 ## Ai cần thận trọng khi chuyển sang trà thảo mộc?
 

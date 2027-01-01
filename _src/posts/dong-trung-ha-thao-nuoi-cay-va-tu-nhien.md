@@ -152,7 +152,7 @@ Bạn có thể bắt gặp đông trùng hạ thảo trên nhãn trà túi lọ
 
 Thứ bạn cảm nhận rõ khi pha là hương hoa hồng, hoa nhài và vị ngọt dịu từ táo đỏ, kỷ tử, cỏ ngọt; trà không thêm đường, không caffeine. Đội mình hay pha 1 túi 3 g với khoảng 200 ml nước 95–100 °C, hãm khoảng 5 phút, như một nghi thức năm phút cho bản thân giữa ngày, hoặc chọn làm món quà nhỏ. Trà có hoa cúc, nên người dị ứng họ Cúc cần đọc kỹ thành phần.
 
-Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp và đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng, không chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Xem thêm các vị khác ở trang [QHUB HERBAL](/qhub-herbal.html).
+Mỗi hộp 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp và đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác, không chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Xem thêm các vị khác ở trang [QHUB HERBAL](/qhub-herbal.html).
 
 Nếu bạn quan tâm đến các vị khác trong công thức, đội mình đã viết bài [chọn táo đỏ khô](/kien-thuc/tao-do-kho-loai-nao-ngon-cach-chon/) và [thử kỷ tử nhuộm màu, tẩm lưu huỳnh](/kien-thuc/ky-tu-nhuom-mau-tam-luu-huynh-cach-thu/). Các bài khác về nguyên liệu nằm trong chủ đề [nguyên liệu thảo mộc](/kien-thuc/chu-de/nguyen-lieu-thao-moc/).
 

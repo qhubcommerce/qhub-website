@@ -184,7 +184,7 @@ QHUB HERBAL là thương hiệu trà túi lọc thảo mộc do chính đội QH
 
 Những câu đội mình không bao giờ nói trên live: trà giúp ngủ ngon, mát gan, giảm cân, đẹp da, bổ thận. Khi khách hỏi "uống có hết mất ngủ không", host trả lời: "Trà là đồ uống thường ngày thôi ạ, không phải thuốc. Nếu anh chị đang có vấn đề sức khỏe thì nên hỏi bác sĩ nha."
 
-Về giá, QHUB HERBAL để mỗi kênh một chính sách: trên TikTok Shop và Shopee là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Vì vậy trong phiên live trên sàn, host chỉ nói ưu đãi của sàn đó, không nhắc giá hay ưu đãi của website, không so "ở đây rẻ hơn chỗ kia". Một câu đơn giản: "Phiên này mua 3 tặng 1, hộp tặng chọn vị khác được, giá anh chị xem ngay trên giỏ hàng."
+Về giá, QHUB HERBAL để mỗi kênh một chính sách: trên TikTok Shop và Shopee là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Vì vậy trong phiên live trên sàn, host chỉ nói ưu đãi của sàn đó, không nhắc giá hay ưu đãi của website, không so "ở đây rẻ hơn chỗ kia". Một câu đơn giản: "Phiên này mua 3 tặng 1, hộp tặng chọn vị khác được, giá anh chị xem ngay trên giỏ hàng."
 
 ## Lỗi hay gặp khi soạn danh sách từ cấm khi livestream
 

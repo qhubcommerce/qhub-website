@@ -158,7 +158,7 @@ Nếu người nhận là mẹ, chị gái, vợ hay một người con gái b�
 
 Cách pha đơn giản, hợp người lớn tuổi: một túi với khoảng 200 ml nước sôi 95–100 °C, hãm 5 phút rồi uống khi còn ấm. Không cần ấm chén hay dụng cụ gì thêm.
 
-Ưu đãi khác nhau theo kênh. Trên website qhub.com.vn và qhubherbal.com, giá niêm yết 140.000đ, giá bán 99.000đ/hộp, đang có mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở kênh nào bạn cũng được chọn hộp tặng khác vị. Nếu gửi cho nhiều người ở nhiều tỉnh, bạn hỏi trước để chia đơn giao thẳng từng địa chỉ.
+Ưu đãi khác nhau theo kênh. Trên website qhub.com.vn và qhubherbal.com, giá niêm yết 140.000đ, giá bán 105.000đ/hộp, đang có mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở kênh nào bạn cũng được chọn hộp tặng khác vị. Nếu gửi cho nhiều người ở nhiều tỉnh, bạn hỏi trước để chia đơn giao thẳng từng địa chỉ.
 
 ## Ai cần thận trọng khi nhận quà là trà thảo mộc?
 

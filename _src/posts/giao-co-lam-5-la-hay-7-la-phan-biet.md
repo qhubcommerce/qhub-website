@@ -186,7 +186,7 @@ Nếu bạn muốn uống giảo cổ lam dạng dễ uống, không phải tự
 
 Về hương vị: nước trà màu vàng nâu, mùi lá xanh của lá ổi và lá sen, hương ngũ cốc rang của gạo lứt; vị đắng nhẹ của giảo cổ lam được cỏ ngọt làm dịu, nên dễ uống hơn giảo cổ lam đơn. Mỗi hộp 30 gói × 3 g; pha 1 túi với khoảng 200 ml nước 95–100 °C, hãm khoảng 5 phút. Hợp làm thức uống thanh mát sau bữa ăn hoặc mang theo khi đi làm.
 
-Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, miễn phí giao hàng, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác. Đây là thực phẩm thông thường, không phải thuốc.
+Giá niêm yết 140.000đ/hộp. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp, đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Trên TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác. Đây là thực phẩm thông thường, không phải thuốc.
 
 ## Lỗi hay gặp khi mua giảo cổ lam
 

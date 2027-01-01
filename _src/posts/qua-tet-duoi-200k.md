@@ -9,8 +9,8 @@ date: 2026-12-22
 updated: 2026-12-22
 summary:
   - "Dưới 200k vẫn làm được quà Tết tử tế nếu chọn một món chính dùng được sau Tết, thêm một món nhỏ ăn trong Tết và chừa khoảng 15.000–25.000đ cho túi giấy, thiệp viết tay."
-  - "Một hộp trà QHUB HERBAL 30 gói giá bán trên website 99.000đ, kèm túi và thiệp là khoảng 115.000–125.000đ; website có ưu đãi mua 2 tặng 1, trả 198.000đ nhận 3 hộp để chia cho 3 người."
-  - "Trên TikTok Shop và Shopee, ưu đãi trà QHUB HERBAL là mua 3 tặng 1, giá theo giỏ hàng trên sàn; ở mọi kênh hộp tặng được chọn khác vị."
+  - "Một hộp trà QHUB HERBAL 30 gói giá bán trên website 105.000đ, kèm túi và thiệp là khoảng 120.000–130.000đ; website có ưu đãi mua 2 tặng 1, trả 210.000đ nhận 3 hộp để chia cho 3 người."
+  - "Trên TikTok Shop và Shopee, ưu đãi trà QHUB HERBAL là mua 3 tặng 1, trả 315.000đ nhận 4 hộp; ở mọi kênh hộp tặng được chọn khác vị."
   - "Quà gửi đồng nghiệp, hàng xóm nên tránh đồ dễ vỡ và đồ nhanh hỏng như bánh tươi, giò chả, trái cây chín, vì người nhận thường để dành sau Tết."
 faq:
   - q: "Quà Tết dưới 200k nên mua gì cho đồng nghiệp?"
@@ -18,7 +18,7 @@ faq:
   - q: "Tặng quà Tết cho hàng xóm bao nhiêu tiền là vừa?"
     a: "Phần lớn mọi người chọn khoảng 100.000–150.000đ cho hàng xóm. Quan trọng là món cả nhà dùng được, như một hộp trà để mời khách ngày Tết kèm hũ mứt nhỏ, hơn là món đắt tiền. Mang sang tận nhà trước 23 tháng Chạp và chúc vài câu là đủ ấm."
   - q: "Mua số lượng để chia quà Tết có lợi không?"
-    a: "Có, nếu bạn cần nhiều phần giống nhau. Ví dụ trên website qhubherbal.com, mua 2 tặng 1 trả 198.000đ nhận 3 hộp trà, tức khoảng 66.000đ mỗi hộp, đủ cho 3 phần quà; mỗi phần thêm túi giấy và thiệp vẫn dưới 100.000đ."
+    a: "Có, nếu bạn cần nhiều phần giống nhau. Ví dụ trên website qhubherbal.com, mua 2 tặng 1 trả 210.000đ nhận 3 hộp trà, tức khoảng 70.000đ mỗi hộp, đủ cho 3 phần quà; mỗi phần thêm túi giấy và thiệp vẫn dưới 100.000đ."
   - q: "Quà Tết dưới 200k có nên tặng đồ ăn tươi không?"
     a: "Không nên. Bánh tươi, giò chả, trái cây chín hỏng nhanh, trong khi nhà nào ngày Tết cũng nhiều đồ ăn. Món khô có nhãn rõ ràng, hạn dùng còn xa như trà, hạt, mứt đóng hộp an toàn hơn."
   - q: "Tết Đinh Mùi 2027 là ngày nào, nên tặng quà trước bao lâu?"
@@ -36,7 +36,7 @@ sources:
     url: "https://medlineplus.gov/druginfo/natural/1025.html"
 ---
 
-**Quà Tết dưới 200k hoàn toàn có thể tử tế: chọn một món chính người nhận dùng được sau Tết, thêm một món nhỏ ăn trong mấy ngày Tết, và chừa khoảng 15.000–25.000đ cho túi giấy, thiệp viết tay.** Ví dụ đơn giản nhất: một hộp trà túi lọc 30 gói giá 99.000đ, kèm túi và thiệp là khoảng 115.000–125.000đ, vẫn còn chỗ cho một hũ mứt nhỏ. Bên dưới là 8 gợi ý có giá tham khảo, bảng chọn theo người nhận và vài câu chúc mẫu để bạn viết vào thiệp.
+**Quà Tết dưới 200k hoàn toàn có thể tử tế: chọn một món chính người nhận dùng được sau Tết, thêm một món nhỏ ăn trong mấy ngày Tết, và chừa khoảng 15.000–25.000đ cho túi giấy, thiệp viết tay.** Ví dụ đơn giản nhất: một hộp trà túi lọc 30 gói giá 105.000đ, kèm túi và thiệp là khoảng 120.000–130.000đ, vẫn còn chỗ cho một hũ mứt nhỏ. Bên dưới là 8 gợi ý có giá tham khảo, bảng chọn theo người nhận và vài câu chúc mẫu để bạn viết vào thiệp.
 
 Mùng 1 Tết Đinh Mùi rơi vào thứ Bảy 06/02/2027, theo VTC News và Thư Viện Pháp Luật. Tính từ hôm nay (22/12/2026) còn khoảng 6 tuần. Quà dưới 200k thường là quà cho người ở gần mình: đồng nghiệp cùng phòng, hàng xóm, bạn bè, bác bảo vệ tòa nhà, cô giáo của con. Số người nhiều nên mỗi phần cần gọn, đều tay, không phô trương.
 
@@ -64,14 +64,14 @@ Giá trà là giá bán trên website QHUB HERBAL từ 17/12/2026. Giá các mó
 
 | # | Gợi ý | Thành phần | Giá ước tính | Hợp với ai |
 | --- | --- | --- | --- | --- |
-| 1 | Hộp trà kèm thiệp | 1 hộp trà 30 gói (99.000đ) + túi giấy + thiệp | Khoảng 115.000–125.000đ | Đồng nghiệp, cô giáo, hàng xóm |
+| 1 | Hộp trà kèm thiệp | 1 hộp trà 30 gói (105.000đ) + túi giấy + thiệp | Khoảng 120.000–130.000đ | Đồng nghiệp, cô giáo, hàng xóm |
 | 2 | Trà và mứt | 1 hộp trà + 1 hũ mứt gừng hoặc mứt dừa nhỏ (khoảng 40.000–60.000đ) + túi | Khoảng 155.000–180.000đ | Hàng xóm, bạn bè có gia đình |
 | 3 | Hạt và bánh | 1 hũ hạt bí hoặc hướng dương (khoảng 50.000–90.000đ) + 1 hộp bánh quy nhỏ (khoảng 40.000–70.000đ) + túi | Khoảng 110.000–180.000đ | Phòng ban, nhóm bạn đông người |
 | 4 | Cốc giữ nhiệt và trà | 1 cốc giữ nhiệt inox loại nhỏ (khoảng 80.000–150.000đ) + vài gói trà lấy từ hộp có sẵn | Khoảng 100.000–170.000đ | Đồng nghiệp hay ngồi bàn, bạn đi làm xa |
 | 5 | Nến thơm hộp thiếc | 1 nến thơm hộp thiếc nhỏ (khoảng 60.000–120.000đ) + thiệp | Khoảng 70.000–130.000đ | Bạn thân, đồng nghiệp nữ thân thiết |
 | 6 | Đặc sản quê | 1–2 hộp bánh kẹo đặc sản có nhãn (bánh đậu xanh, kẹo dừa, chè lam, khoảng 40.000–80.000đ mỗi hộp) + túi | Khoảng 60.000–180.000đ | Bạn bè ở tỉnh khác, đồng nghiệp xa quê |
 | 7 | Cây để bàn | 1 chậu sen đá hoặc cây nhỏ trong chậu nhựa, gỗ (khoảng 50.000–120.000đ) + thiệp | Khoảng 60.000–130.000đ | Đồng nghiệp, hàng xóm thích cây |
-| 8 | Chia combo cho 3 người | Mua 2 tặng 1 trên website: 198.000đ được 3 hộp, mỗi người 1 hộp + túi + thiệp + vài viên kẹo | Khoảng 85.000–100.000đ mỗi phần | Ba người cùng phòng, ba nhà hàng xóm |
+| 8 | Chia combo cho 3 người | Mua 2 tặng 1 trên website: 210.000đ được 3 hộp, mỗi người 1 hộp + túi + thiệp + vài viên kẹo | Khoảng 90.000–105.000đ mỗi phần | Ba người cùng phòng, ba nhà hàng xóm |
 
 Vài ghi chú cho từng gợi ý:
 
@@ -107,13 +107,13 @@ Ví dụ với trà QHUB HERBAL trên website qhubherbal.com, đang có ưu đã
 
 | Khoản | Số tiền |
 | --- | --- |
-| 3 hộp trà (trả 198.000đ, nhận 3 hộp) | Khoảng 66.000đ mỗi hộp |
+| 3 hộp trà (trả 210.000đ, nhận 3 hộp) | Khoảng 70.000đ mỗi hộp |
 | Túi giấy kraft có quai | Khoảng 5.000–10.000đ |
 | Thiệp hoặc thẻ viết tay | Khoảng 3.000–10.000đ |
 | Vài viên kẹo hoặc một gói mứt nhỏ có nhãn | Khoảng 10.000–15.000đ |
 | **Tổng mỗi phần** | **Khoảng 85.000–100.000đ** |
 
-Hộp tặng được chọn vị khác, nên ba người nhận có thể mỗi người một vị. Nếu cần 4 phần, bạn xem thêm ưu đãi mua 3 tặng 1 trên TikTok Shop hoặc Shopee, giá theo giỏ hàng trên sàn.
+Hộp tặng được chọn vị khác, nên ba người nhận có thể mỗi người một vị. Nếu cần 4 phần, bạn xem thêm ưu đãi mua 3 tặng 1 trên TikTok Shop hoặc Shopee, trả 315.000đ nhận 4 hộp.
 
 Khi cần nhiều hơn, ví dụ quà cho cả công ty, có in logo, QHUB HERBAL có nhận đơn số lượng lớn; bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 
@@ -161,10 +161,10 @@ Mùa Tết năm nào cơ quan an toàn thực phẩm cũng ra văn bản nhắc 
 
 Trong 8 gợi ý trên, món chính đội mình hay chọn cho đồng nghiệp nữ, bạn bè và hàng xóm là [Trà Dưỡng Nhan chính hãng QHUB HERBAL](/tra-duong-nhan.html). Thành phần trên nhãn gồm 9 vị: lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt. Trà không thêm đường, không caffeine; mở túi là thấy mùi hoa hồng, hoa nhài, vị ngọt dịu từ cỏ ngọt. Mỗi hộp 30 túi lọc × 3 g, hợp làm một nghi thức năm phút pha trà mỗi chiều, hoặc để nhà người nhận mời khách những ngày đầu năm. Trà là thực phẩm thông thường, không phải thuốc.
 
-Giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp, nên một hộp kèm túi giấy và thiệp vẫn nằm gọn trong 200k. Ưu đãi khác nhau theo kênh:
+Giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp, nên một hộp kèm túi giấy và thiệp vẫn nằm gọn trong 200k. Ưu đãi khác nhau theo kênh:
 
-- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá.
-- **TikTok Shop và Shopee:** mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+- **Website qhubherbal.com và qhub.com.vn:** mua 2 tặng 1, trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá.
+- **TikTok Shop và Shopee:** mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Bạn nên đặt sớm vì sát Tết các hãng vận chuyển thường quá tải và nghỉ lấy hàng trước Tết vài ngày.
 

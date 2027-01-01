@@ -143,7 +143,7 @@ Nếu phòng chọn gợi ý thứ nhất, đội QHUB gợi ý [Trà Dưỡng N
 
 Khi trao, bạn chỉ cần giới thiệu đúng như vậy: một hộp trà hương hoa, không caffeine, để chị pha buổi chiều. Đừng nói kiểu "tặng chị để đẹp da", vì trà là thực phẩm thông thường, không phải món làm đẹp, và câu đó lại thành nhận xét ngoại hình.
 
-**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ, đang mua 2 tặng 1: bạn trả 198.000đ, nhận 3 hộp, miễn phí giao hàng, không áp thêm mã giảm giá. Riêng TikTok Shop và Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn. Ở mọi kênh, hộp tặng được chọn vị khác, nên cả phòng có thể giữ một hộp pha chung ở văn phòng.
+**Giá và ưu đãi (tháng 12/2026):** giá niêm yết 140.000đ một hộp. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ, đang mua 2 tặng 1: bạn trả 210.000đ, nhận 3 hộp, không áp thêm mã giảm giá. Riêng TikTok Shop và Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp. Ở mọi kênh, hộp tặng được chọn vị khác, nên cả phòng có thể giữ một hộp pha chung ở văn phòng.
 
 Nếu công ty bạn cần quà Tết số lượng lớn hoặc muốn in logo lên hộp, QHUB HERBAL có nhận đơn quà doanh nghiệp. Bạn liên hệ hotline/Zalo 0856 510 113 để nhận báo giá.
 

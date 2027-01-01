@@ -161,7 +161,7 @@ Nhiều bài khác về từng loại nguyên liệu trà, cách chọn và lưu
 
 Nếu bạn đang tìm một thức uống nhẹ để pha sau bữa cơm và muốn đổi vị so với atiso, có thể thử [Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL](/tra-la-oi-mix-la-sen.html). Đây là **một lựa chọn khác**, không phải trà atiso: công thức trên nhãn gồm 5 vị lá ổi, lá sen, giảo cổ lam, gạo lứt, cỏ ngọt, **không có atiso**. Vị trà thanh, thoảng mùi lá sen và mùi gạo lứt rang, hậu ngọt nhẹ từ cỏ ngọt. Trà là thực phẩm thông thường, không phải thuốc, đội mình không gán cho sản phẩm công dụng sức khỏe nào.
 
-Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 99.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 198.000đ nhận 3 hộp, hộp tặng được chọn vị khác, miễn phí giao hàng, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Mỗi hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán trên website 105.000đ/hộp. Trên website qhubherbal.com và qhub.com.vn đang có ưu đãi mua 2 tặng 1: trả 210.000đ nhận 3 hộp, hộp tặng được chọn vị khác, không cộng thêm mã giảm giá. Nếu mua trên TikTok Shop hoặc Shopee, chương trình ở đó là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 Lưu ý: trà có cỏ ngọt (họ Cúc), nên người dị ứng họ Cúc cần cân nhắc. Phụ nữ mang thai, cho con bú, người đang dùng thuốc thường xuyên nên hỏi bác sĩ trước; đội QHUB không khuyến khích trẻ dưới 12 tuổi uống trà thảo mộc.
 

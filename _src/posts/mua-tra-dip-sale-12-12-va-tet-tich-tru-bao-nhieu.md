@@ -11,7 +11,7 @@ summary:
   - "Số hộp nên mua = số người uống × số túi mỗi người mỗi tuần × số tuần định dùng, chia cho số túi trong một hộp; gia đình uống đều mua đủ cho 2–3 tháng là vừa."
   - "Hạn dùng còn lại khi nhận hàng phải dài hơn thời gian bạn định uống hết cộng thêm vài tháng dự phòng; hộp chưa mở cất nơi khô, mát, tránh nắng và hơi nóng từ bếp."
   - "Phần quà Tết tính riêng: mỗi người nhận một hộp, cộng 1–2 hộp dự phòng; quà gửi tỉnh xa nên đặt trước khoảng 20/01/2027 vì mùng 1 Tết là thứ Bảy 06/02/2027."
-  - "So giá bằng giá mỗi gói: trên website QHUB HERBAL, hộp lẻ 99.000đ khoảng 3.300đ/gói, còn chương trình mua 2 tặng 1 trả 198.000đ nhận 3 hộp, khoảng 2.200đ/gói."
+  - "So giá bằng giá mỗi gói: trên website QHUB HERBAL, hộp lẻ 105.000đ khoảng 3.500đ/gói, còn chương trình mua 2 tặng 1 trả 210.000đ nhận 3 hộp, khoảng 2.300đ/gói."
 faq:
   - q: "Mua trà dịp sale nên mua bao nhiêu hộp là vừa?"
     a: "Tính theo số túi cả nhà uống mỗi tuần và hạn dùng còn lại trên hộp. Với gia đình uống đều, mua đủ cho 2–3 tháng là hợp lý: đủ để hưởng ưu đãi, chưa đến mức để lâu mất mùi. Ví dụ hai người, mỗi người 5 túi mỗi tuần, dùng 3 tháng cần khoảng 130 túi, tức 5 hộp loại 30 gói."
@@ -142,13 +142,13 @@ Con số "giảm 30%" trên ảnh không nói hết. Cách so chắc chắn là 
 
 | Cách mua trên website | Bạn trả | Nhận được | Giá mỗi hộp | Giá mỗi gói |
 | --- | --- | --- | --- | --- |
-| Mua lẻ 1 hộp | 99.000đ | 1 hộp | 99.000đ | Khoảng 3.300đ |
-| Mua 2 tặng 1 | 198.000đ | 3 hộp | Khoảng 66.000đ | Khoảng 2.200đ |
-| Mua 2 tặng 1, hai lần | 396.000đ | 6 hộp | Khoảng 66.000đ | Khoảng 2.200đ |
+| Mua lẻ 1 hộp | 105.000đ | 1 hộp | 105.000đ | Khoảng 3.500đ |
+| Mua 2 tặng 1 | 210.000đ | 3 hộp | Khoảng 70.000đ | Khoảng 2.300đ |
+| Mua 2 tặng 1, hai lần | 420.000đ | 6 hộp | Khoảng 70.000đ | Khoảng 2.300đ |
 
-Với chương trình trên website, hộp tặng được chọn vị khác, miễn phí giao hàng và không cộng thêm mã giảm giá khác. Vậy nhà hai người uống đều trong 3 tháng (cần 5 hộp theo bảng ở trên) có thể lấy 6 hộp với 396.000đ. Nếu mua lẻ từng hộp theo giá bán 99.000đ, 6 hộp là 594.000đ; tính theo giá niêm yết là 840.000đ. Hộp thứ sáu dư ra có thể làm một phần quà, hoặc chọn là một vị khác để đổi vị.
+Với chương trình trên website, hộp tặng được chọn vị khác và không cộng thêm mã giảm giá khác. Vậy nhà hai người uống đều trong 3 tháng (cần 5 hộp theo bảng ở trên) có thể lấy 6 hộp với 420.000đ. Nếu mua lẻ từng hộp theo giá bán 105.000đ, 6 hộp là 630.000đ; tính theo giá niêm yết là 840.000đ. Hộp thứ sáu dư ra có thể làm một phần quà, hoặc chọn là một vị khác để đổi vị.
 
-**Trên TikTok Shop và Shopee**, QHUB HERBAL chạy chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn và có thể khác website; hộp tặng cũng được chọn vị khác. Bạn bỏ đủ số hộp vào giỏ, áp mã của sàn, cộng phí giao, rồi chia cho 4 hộp × 30 gói theo công thức trên để so với cách mua trên website.
+**Trên TikTok Shop và Shopee**, QHUB HERBAL chạy chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp và có thể khác website; hộp tặng cũng được chọn vị khác. Bạn bỏ đủ số hộp vào giỏ, áp mã của sàn, cộng phí giao, rồi chia cho 4 hộp × 30 gói theo công thức trên để so với cách mua trên website.
 
 **Ba bẫy khi so giá:**
 

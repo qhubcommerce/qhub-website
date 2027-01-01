@@ -158,7 +158,7 @@ Shop trả lời rõ ràng, có thông tin nhà cung cấp giấy lọc là dấ
 
 Đội QHUB cũng khuyên bạn hỏi y như vậy với trà của chính đội mình. Nếu bạn quan tâm chất liệu túi lọc của QHUB HERBAL, bạn có thể hỏi trực tiếp qua hotline/Zalo **0856 510 113**, giống như nên hỏi mọi thương hiệu trà túi lọc khác.
 
-Nếu bạn muốn thử một vị trà thảo mộc túi lọc cho những buổi sau bữa ăn, đội mình gợi ý [Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL](/tra-la-oi-mix-la-sen.html). Thành phần in trên hộp gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt và cỏ ngọt; vị thanh, thoảng mùi gạo lứt rang, không thêm đường. Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. Trên website qhubherbal.com và qhub.com.vn, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp, hộp tặng chọn vị khác, miễn phí giao hàng). Trên TikTok Shop và Shopee đang có chương trình mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Nếu bạn muốn thử một vị trà thảo mộc túi lọc cho những buổi sau bữa ăn, đội mình gợi ý [Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL](/tra-la-oi-mix-la-sen.html). Thành phần in trên hộp gồm lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt và cỏ ngọt; vị thanh, thoảng mùi gạo lứt rang, không thêm đường. Mỗi hộp 30 gói × 3 g, giá niêm yết 140.000đ. Trên website qhubherbal.com và qhub.com.vn, giá bán 105.000đ/hộp, mua 2 tặng 1 (trả 210.000đ nhận 3 hộp, hộp tặng chọn vị khác). Trên TikTok Shop và Shopee đang có chương trình mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Hiểu lầm và lỗi hay gặp quanh chuyện vi nhựa trong túi trà
 

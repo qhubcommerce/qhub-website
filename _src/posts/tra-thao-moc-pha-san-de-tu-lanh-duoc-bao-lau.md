@@ -142,7 +142,7 @@ Nhưng nhớ: mắt và mũi không phát hiện được mọi loại vi khuẩ
 
 Nếu cần một vị dễ uống cho cả nhà trong bữa cơm, bạn có thể thử [Trà Lá Ổi Mix Lá Sen chính hãng QHUB HERBAL](/tra-la-oi-mix-la-sen.html). Mỗi túi 3 g gồm 5 vị theo nhãn: lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt và cỏ ngọt. Trà có vị thanh mát, thơm hương ngũ cốc từ gạo lứt, ngọt nhẹ từ cỏ ngọt nên không cần thêm đường, uống lạnh trong bữa cơm khá hợp. Nhãn ghi cách pha nóng là 1 túi với 200 ml nước 95–100 °C, hãm 5 phút. Để pha bình lạnh 1 lít, bạn dùng đúng công thức ở trên: 5 túi, 400 ml nước sôi, hãm 7 phút, vớt túi, thêm 600 ml nước chín nguội, làm nguội nhanh rồi cất tủ. Một bình như vậy rót được khoảng 5 cốc 200 ml, vừa cho một gia đình ba bốn người trong bữa trưa và bữa tối, khỏi phải để sang ngày thứ ba.
 
-Hộp gồm 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 99.000đ/hộp và đang có ưu đãi mua 2 tặng 1: bạn trả 198.000đ nhận 3 hộp, miễn phí giao, không áp dụng chồng thêm mã giảm giá. Hộp tặng được chọn vị khác. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, giá theo giỏ hàng trên sàn.
+Hộp gồm 30 túi × 3 g, giá niêm yết 140.000đ. Trên website qhub.com.vn và qhubherbal.com, giá bán 105.000đ/hộp và đang có ưu đãi mua 2 tặng 1: bạn trả 210.000đ nhận 3 hộp, không áp dụng chồng thêm mã giảm giá. Hộp tặng được chọn vị khác. Nếu mua trên TikTok Shop hoặc Shopee, chương trình là mua 3 tặng 1, trả 315.000đ nhận 4 hộp.
 
 ## Ai cần thận trọng với trà thảo mộc pha sẵn?
 

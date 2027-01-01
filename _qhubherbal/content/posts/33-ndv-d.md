@@ -213,7 +213,7 @@ products: ngay-dau-ve
 
 ## Kiểm tra hộp trà
 
-- Thông tin: CÔNG TY TNHH QHUB COMMERCE phân phối, nhà máy Anh Khôi sản xuất.
+- Thông tin: CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm về sản phẩm.
 - Số tự công bố 32/ANH KHOI/2026.
 - Mã vạch 8936244311560.
 - NSX, HSD in ở đáy hộp.

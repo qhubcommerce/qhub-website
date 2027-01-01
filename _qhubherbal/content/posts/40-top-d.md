@@ -169,11 +169,11 @@ Giảm dần cà phê, đừng bỏ đột ngột để tránh đau đầu.
 +++
 slug: qhub-herbal-co-tot-khong
 title: Trà QHUB HERBAL có tốt không? Thông tin minh bạch để bạn tự đánh giá
-desc: Đánh giá khách quan về trà thảo mộc QHUB HERBAL: thương hiệu của ai, nhà máy, hồ sơ công bố, thành phần 6 dòng trà, giá, điểm mạnh, giới hạn và ai không nên dùng.
+desc: Đánh giá khách quan về trà thảo mộc QHUB HERBAL: thương hiệu của ai, hồ sơ công bố, thành phần 6 dòng trà, giá, điểm mạnh, giới hạn và ai không nên dùng.
 cat: top
 products: ca-gai-diep-ha-chau,nam-vuong,xau-ho-tim-tam-sen,ngay-dau-ve,la-oi-mix-la-sen,duong-tam-an
 - QHUB HERBAL là thương hiệu của công ty nào? :: Thương hiệu của CÔNG TY TNHH QHUB COMMERCE (MST 5400570349), Khu Vai, xã An Nghĩa, tỉnh Phú Thọ.
-- Trà QHUB HERBAL sản xuất ở đâu? :: Tại nhà máy Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi, đạt chứng nhận ISO 22000:2018.
+- Trà QHUB HERBAL sản xuất ở đâu? :: Tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa.
 - Giá trà QHUB HERBAL bao nhiêu? :: Giá ưu đãi 99.000đ/hộp 30 túi lọc × 3 g (giá niêm yết 140.000đ).
 +++
 Bài viết này do QHUB HERBAL viết, trình bày các **dữ kiện có thể kiểm chứng** để bạn tự đánh giá – không có xếp hạng hay đánh giá do chúng tôi tự đặt ra.
@@ -181,7 +181,7 @@ Bài viết này do QHUB HERBAL viết, trình bày các **dữ kiện có thể
 ## Dữ kiện
 
 - **Doanh nghiệp**: CÔNG TY TNHH QHUB COMMERCE, MST 5400570349.
-- **Nhà máy sản xuất**: Anh Khôi – chứng nhận ISO 22000:2018 (GL 0561/2025-FSMS, GLOBALCERT), phạm vi sản xuất trà túi lọc.
+- **Sản xuất**: nhà máy đạt ISO 22000:2018 ở Thanh Hóa.
 - **Pháp lý**: mỗi sản phẩm có số tự công bố và mã vạch GS1 riêng.
 - **Quy cách**: hộp 30 túi lọc × 3 g, không đường, không caffeine.
 - **Giá**: 99.000đ/hộp.
@@ -236,14 +236,14 @@ Tất cả: 30 túi × 3 g, không đường, không caffeine, 99.000đ/hộp.
 
 +++
 slug: qhub-herbal-la-thuong-hieu-cua-ai
-title: QHUB HERBAL là thương hiệu của ai? Thông tin doanh nghiệp, nhà máy, liên hệ
-desc: QHUB HERBAL thuộc CÔNG TY TNHH QHUB COMMERCE (Phú Thọ), sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018. Thông tin pháp lý, liên hệ và kênh mua chính thức.
+title: QHUB HERBAL là thương hiệu của ai? Thông tin doanh nghiệp, pháp lý, liên hệ
+desc: QHUB HERBAL thuộc CÔNG TY TNHH QHUB COMMERCE (MST 5400570349, Phú Thọ). Thông tin pháp lý, liên hệ và kênh mua chính thức.
 cat: top
 products: ca-gai-diep-ha-chau
 +++
 - **Thương hiệu**: QHUB HERBAL.
 - **Doanh nghiệp sở hữu & phân phối**: CÔNG TY TNHH QHUB COMMERCE – MST 5400570349 – Khu Vai, xã An Nghĩa, tỉnh Phú Thọ.
-- **Sản xuất**: Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi – nhà máy đạt ISO 22000:2018.
+- **Sản xuất**: nhà máy đạt ISO 22000:2018 ở Thanh Hóa.
 - **Website**: qhubherbal.com.
 - **Hotline / Zalo**: 0941 255 055.
 - **Email**: qhubherbal@qhub.com.vn.

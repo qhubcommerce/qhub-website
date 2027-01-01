@@ -151,7 +151,7 @@ Khi đi khám, mang theo mẫu ba kích hoặc chai rượu và bao bì (nếu c
 
 Nếu bạn thích hương vị rễ củ núi rừng của ba kích nhưng không muốn tự mua dược liệu trôi nổi hay ngâm rượu, **Trà Nam Vương** của QHUB HERBAL là một thức uống có ba kích trong công thức, ở dạng túi lọc tiện pha. Công thức phối bảy vị theo cách Quân – Thần – Tá – Sứ: **ba kích và nhục thung dung** là vị Quân; **nấm ngọc cẩu và mú từn** là vị Thần; **kim tiền thảo và dứa dại** là vị Tá, theo quan niệm phương Đông mang tính mát để hòa lại nhóm vị tính ấm; **cỏ ngọt** là vị Sứ cho hậu vị ngọt nhẹ.
 
-Sản phẩm được sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018, số tự công bố 24/ANH KHOI/2026, thành phần ghi rõ trên nhãn. Nước trà màu hổ phách, vị ngọt ấm, chát nhẹ; không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc và không phải thực phẩm chức năng.
+Sản phẩm được sản xuất tại nhà máy đạt ISO 22000:2018, số tự công bố 24/ANH KHOI/2026, thành phần ghi rõ trên nhãn. Nước trà màu hổ phách, vị ngọt ấm, chát nhẹ; không có lá trà nên không chứa caffeine, không cồn, không thêm đường. Pha một túi 3 g với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Đây là thực phẩm thông thường đã tự công bố, không phải thuốc và không phải thực phẩm chức năng.
 
 Giá niêm yết 140.000đ, giá bán 99.000đ/hộp 30 gói × 3 g. Đặt tại website qhubherbal.com được mua 2 tặng 1 (có thể chọn hộp tặng khác vị); trên TikTok Shop và Shopee là mua 3 tặng 1. Miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng (COD).
 

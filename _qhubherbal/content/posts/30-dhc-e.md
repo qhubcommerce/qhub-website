@@ -47,7 +47,7 @@ Sản phẩm tốt **không quảng cáo chữa bệnh**, có khuyến cáo rõ 
 
 - Cà gai leo **40%**, diệp hạ châu **15%**, cùng xạ đen, an xoa, giảo cổ lam, cỏ ngọt.
 - Số tự công bố **35/ANH KHOI/2026**, mã vạch GS1 riêng.
-- Nhà máy Anh Khôi đạt **ISO 22000:2018**.
+- Sản xuất tại nhà máy đạt **ISO 22000:2018**.
 - Không thêm đường, không caffeine.
 - Hộp 30 túi × 3 g, **99.000đ** (niêm yết 140.000đ).
 

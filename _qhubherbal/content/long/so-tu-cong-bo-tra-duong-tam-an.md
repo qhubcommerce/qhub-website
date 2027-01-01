@@ -25,7 +25,7 @@ Bảng để chép thẳng vào tờ trình mua hàng:
 | Số hồ sơ tự công bố | 36/ANH KHOI/2026 |
 | Mã vạch EAN-13 | 8936244311577 |
 | Tổ chức chịu trách nhiệm (in trên nhãn) | CÔNG TY TNHH QHUB COMMERCE – MST 5400570349 – Khu Vai, xã An Nghĩa, tỉnh Phú Thọ |
-| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Thành phần trên nhãn | Lạc tiên, tâm sen, đinh lăng, hoa cúc |
 | Quy cách, hạn dùng | 30 túi lọc × 3 g (90 g); không thêm đường, không lá chè, không caffeine; HSD 24 tháng |
 

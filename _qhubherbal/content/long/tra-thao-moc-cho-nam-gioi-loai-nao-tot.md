@@ -128,7 +128,7 @@ Với trà túi lọc khoảng 2–3 g, 1–2 túi mỗi ngày là đủ cho ng�
 Chúng tôi không tự xếp sản phẩm của mình lên đầu danh sách nào. Thay vào đó, đây là thông tin về **Trà Nam Vương** của QHUB HERBAL để bạn tự đối chiếu với các tiêu chí ở trên, như với mọi sản phẩm khác.
 
 - **Thành phần:** ba kích, nhục thung dung, nấm ngọc cẩu, mú từn, kim tiền thảo, dứa dại, cỏ ngọt – phối theo cách Quân – Thần – Tá – Sứ. Ba kích và nhục thung dung là vị Quân; nấm ngọc cẩu và mú từn là vị Thần; kim tiền thảo và dứa dại là vị Tá; cỏ ngọt là vị Sứ cho hậu vị ngọt nhẹ. Theo quan niệm phương Đông, ba kích và nhục thung dung là những vị tính ấm thường được xếp vào nhóm ôn bổ, còn kim tiền thảo và dứa dại có tính mát để cân bằng – đây là tính vị truyền thống của từng vị thảo mộc.
-- **Pháp lý:** thực phẩm thông thường đã tự công bố (số tự công bố 24/ANH KHOI/2026), sản xuất tại nhà máy Anh Khôi đạt chứng nhận ISO 22000:2018. Sản phẩm không phải thuốc, không phải thực phẩm chức năng.
+- **Pháp lý:** thực phẩm thông thường đã tự công bố (số tự công bố 24/ANH KHOI/2026), sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018. Sản phẩm không phải thuốc, không phải thực phẩm chức năng.
 - **Caffeine và đường:** không có lá trà nên không chứa caffeine; không thêm đường, vị ngọt nhẹ đến từ cỏ ngọt.
 - **Cách dùng:** túi lọc 3 g, hãm với khoảng 200 ml nước sôi, đậy nắp 5–7 phút. Nước màu hổ phách, vị ngọt ấm, chát nhẹ ở cuối. Hợp lý nhất là một tách vào buổi sáng hoặc đầu giờ chiều, thay cho ly cà phê hay nước ngọt.
 - **Điều sản phẩm không làm:** Trà Nam Vương là thức uống, không có tác dụng thay đổi hormone hay chức năng tình dục, không thay thế việc đi khám và dùng thuốc theo chỉ định.

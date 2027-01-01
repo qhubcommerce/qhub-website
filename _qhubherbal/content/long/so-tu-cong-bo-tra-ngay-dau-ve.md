@@ -25,7 +25,7 @@ Nói theo kiểu của Minh: con số này là định danh của hồ sơ đứ
 | Cơ chế pháp lý | Tự công bố theo Nghị định 15/2018/NĐ-CP |
 | Số hồ sơ tự công bố | 32/ANH KHOI/2026 |
 | Mã vạch EAN-13 | 8936244311560 |
-| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 (GLOBALCERT) tại Thanh Hóa |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Quy cách | Hộp 30 túi lọc × 3 g (90 g), hạn sử dụng 24 tháng |
 | Giấy phép của Bộ Y tế | Không áp dụng cho thực phẩm thông thường |
 

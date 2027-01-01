@@ -22,7 +22,7 @@ Tối đó chị đưa anh xem bốn ảnh chụp màn hình: "Cái ghi số t�
 | Loại hồ sơ | Bản tự công bố sản phẩm, Mẫu số 01 Phụ lục I, Nghị định 15/2018/NĐ-CP |
 | Nhóm sản phẩm | Thực phẩm thông thường (đã qua chế biến, bao gói sẵn) |
 | Tổ chức chịu trách nhiệm (in trên nhãn) | CÔNG TY TNHH QHUB COMMERCE – MST 5400570349 – Khu Vai, xã An Nghĩa, tỉnh Phú Thọ |
-| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Mã vạch | 8936244311522 |
 | Thành phần trên nhãn | Cà gai leo 40%, xạ đen, diệp hạ châu 15%, an xoa, giảo cổ lam, cỏ ngọt |
 | Quy cách | 30 túi lọc × 3 g (90 g), hạn dùng 24 tháng |
@@ -93,14 +93,13 @@ Biết mình đang cầm loại nào thì câu hỏi "có công dụng gì" tự
 
 **Vì với thực phẩm thông thường tự công bố, không có cơ quan nào thẩm định hay cấp giấy phép cho sản phẩm; nói "Bộ Y tế cấp phép" hay "Bộ Y tế chứng nhận" cho Trà Cà Gai – Diệp Hạ Châu là mô tả sai bản chất hồ sơ.** Cách nói đúng: thực phẩm thông thường đã tự công bố theo Nghị định 15/2018/NĐ-CP, số hồ sơ 35/ANH KHOI/2026, do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm.
 
-Câu "được Bộ Y tế chứng nhận" thường đến từ ba nhầm lẫn: coi việc nộp hồ sơ là "được duyệt", trong khi cơ quan tiếp nhận chỉ lưu trữ và đăng tải; coi "chỉ tiêu theo quy định của Bộ Y tế" là "Bộ Y tế kiểm nghiệm"; và coi chứng nhận ISO 22000:2018 của nhà máy – do tổ chức chứng nhận GLOBALCERT đánh giá hệ thống quản lý an toàn thực phẩm – là giấy phép của Bộ cho sản phẩm.
+Câu "được Bộ Y tế chứng nhận" thường đến từ ba nhầm lẫn: coi việc nộp hồ sơ là "được duyệt", trong khi cơ quan tiếp nhận chỉ lưu trữ và đăng tải; coi "chỉ tiêu theo quy định của Bộ Y tế" là "Bộ Y tế kiểm nghiệm"; và coi chứng nhận ISO 22000 (chứng nhận hệ thống quản lý an toàn thực phẩm của cơ sở sản xuất, do tổ chức chứng nhận cấp) là giấy phép của Bộ cho sản phẩm.
 
 | Cách nói sai | Cách nói đúng |
 |---|---|
 | "Được Bộ Y tế cấp phép" | "Thực phẩm thông thường đã tự công bố, số hồ sơ 35/ANH KHOI/2026" |
 | "Bộ Y tế kiểm định chất lượng" | "Hồ sơ tự công bố theo quy định kèm phiếu kiểm nghiệm an toàn thực phẩm của phòng kiểm nghiệm được chỉ định hoặc đạt ISO 17025" |
 | "Thực phẩm chức năng cà gai leo" | "Trà thảo mộc túi lọc – thực phẩm thông thường" |
-| "Nhà máy đạt chuẩn Bộ Y tế" | "Sản xuất tại nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa" |
 
 Gặp trang bán hàng nào – kể cả trang tự nhận bán Trà Cà Gai – Diệp Hạ Châu – ghi "Bộ Y tế chứng nhận", đó là thông tin sai về hồ sơ và là lý do để kiểm tra kỹ nơi bán.
 

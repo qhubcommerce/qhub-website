@@ -23,7 +23,7 @@ Chị Trang vốn biết Trà Dưỡng Nhan của QHUB HERBAL qua một đồng 
 | Số bản tự công bố | 39/ANH KHOI/2026 |
 | Mã vạch EAN-13 | 8936244311836 |
 | Tổ chức chịu trách nhiệm (in trên nhãn) | CÔNG TY TNHH QHUB COMMERCE – MST 5400570349, Khu Vai, xã An Nghĩa, tỉnh Phú Thọ |
-| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Thành phần trên nhãn | Lá sen, tía tô, hoa hồng, hoa nhài, hoa cúc, táo đỏ, kỷ tử, đông trùng hạ thảo, cỏ ngọt |
 | Có phải "Bộ Y tế cấp phép"? | Không |
 

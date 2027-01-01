@@ -157,7 +157,7 @@ Thảo mộc, dù ở dạng nào, không thay thế cho việc theo dõi sức 
 
 Nếu bạn thuộc nhóm "bận rộn, cần mang đi làm, muốn mỗi lần uống như nhau", **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL là một lựa chọn ở dạng túi lọc. Mỗi túi phối sẵn sáu vị thảo mộc: **cà gai leo (40%)** làm vị chính, **diệp hạ châu (15%)**, xạ đen, an xoa, giảo cổ lam và **cỏ ngọt** điều vị, nên vị đắng của cà gai leo được làm dịu, hậu ngọt nhẹ mà không thêm đường.
 
-Trà được sản xuất tại nhà máy Anh Khôi, có hồ sơ tự công bố sản phẩm; bao bì ghi rõ thành phần, ngày sản xuất và hạn dùng. Cách pha đơn giản: một túi với 150–200 ml nước sôi, đậy nắp 5–7 phút. Bạn có thể xem thành phần và hương vị chi tiết trong bài [Review Trà Cà Gai – Diệp Hạ Châu](/kien-thuc/review-tra-ca-gai-diep-ha-chau/).
+Trà được sản xuất tại nhà máy đạt ISO 22000:2018, có hồ sơ tự công bố sản phẩm; bao bì ghi rõ thành phần, ngày sản xuất và hạn dùng. Cách pha đơn giản: một túi với 150–200 ml nước sôi, đậy nắp 5–7 phút. Bạn có thể xem thành phần và hương vị chi tiết trong bài [Review Trà Cà Gai – Diệp Hạ Châu](/kien-thuc/review-tra-ca-gai-diep-ha-chau/).
 
 Cần nói rõ: Trà Cà Gai – Diệp Hạ Châu là thực phẩm thông thường, không phải thuốc, không có tác dụng thay thế nước sắc theo thang của thầy thuốc hay thay thế việc khám và theo dõi bệnh gan. Điểm khác biệt của trà so với dược liệu tự sắc chỉ là **sự tiện lợi và lượng dùng ổn định** mỗi lần pha. Giá niêm yết 140.000đ, giá bán 99.000đ mỗi hộp; mua 2 tặng 1 khi đặt tại website, miễn phí giao hàng toàn quốc, đổi trả trong 7 ngày, thanh toán khi nhận hàng.
 

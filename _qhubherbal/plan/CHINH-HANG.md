@@ -31,7 +31,8 @@ Kế hoạch: `plan/chinh-hang-70.tsv` (cột day, date, product, slug, title, a
 | Trà Dưỡng Tâm An | duong-tam-an | 8936244311577 | 36/ANH KHOI/2026 |
 | Trà Dưỡng Nhan | duong-nhan | 8936244311836 | 39/ANH KHOI/2026 |
 
-- Tổ chức chịu trách nhiệm: CÔNG TY TNHH QHUB COMMERCE, MST 5400570349, Khu Vai, xã An Nghĩa, tỉnh Phú Thọ. Sản xuất tại nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa – **không nêu tên công ty sản xuất** (anh Quang 28/12/2026); ký hiệu "ANH KHOI" chỉ xuất hiện trong số tự công bố.
+- Tổ chức chịu trách nhiệm: CÔNG TY TNHH QHUB COMMERCE, MST 5400570349, Khu Vai, xã An Nghĩa, tỉnh Phú Thọ. Sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa – **không nêu tên công ty sản xuất** (anh Quang 28/12/2026); ký hiệu "ANH KHOI" chỉ xuất hiện trong số tự công bố.
+- **Không viết nhiều về nhà máy** (anh Quang 01/01/2027, áp dụng mọi bài): mỗi bài nhắc nơi sản xuất tối đa 1 câu/1 dòng bảng ngắn "nhà máy đạt ISO 22000:2018 ở Thanh Hóa" (hoặc không nhắc); không nêu tên, địa chỉ, số chứng nhận, tổ chức chứng nhận của nhà máy; không viết mục, đoạn hay bảng riêng về nhà máy. Thông tin pháp lý tập trung vào tổ chức chịu trách nhiệm (QHUB COMMERCE), số tự công bố, mã vạch, kênh mua.
 - Quy cách: hộp 30 túi lọc × 3 g (90 g), không thêm đường, không lá chè, không caffeine, HSD 24 tháng. Pha 1 túi + 200 ml nước 95–100°C, ủ 5 phút.
 - Kênh chính thức: qhubherbal.com; hotline/Zalo 0941 255 055; Shopee shopee.vn/qhubherbal; TikTok Shop @qhubherbal.com. Không chắc gian hàng nào → khuyên nhắn Zalo xác nhận.
 - Giá website: niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (198.000đ nhận 3 hộp, hộp tặng chọn vị). Sàn: mua 3 tặng 1, giá theo giỏ hàng trên sàn – không nêu số giá sàn, không viết "cùng giá mọi kênh", không viết "đúng 50%/sát trần".

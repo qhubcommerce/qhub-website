@@ -742,7 +742,7 @@
 
 ## Đêm 49
 
-- **Cà Gai – Diệp Hạ Châu** · QHUB HERBAL là thương hiệu của ai? Thông tin doanh nghiệp, nhà máy, liên hệ 
+- **Cà Gai – Diệp Hạ Châu** · QHUB HERBAL là thương hiệu của ai? Thông tin doanh nghiệp, pháp lý, liên hệ 
 - **Cà Gai – Diệp Hạ Châu** · Trà thảo mộc Việt Nam hay nhập khẩu: nên chọn loại nào? 
 - **Nam Vương** · Người lính về hưu và bài thể dục mỗi sáng *(mới)*
 - **Nam Vương** · Anh thợ điện và đôi chân lạnh mùa đông *(mới)*

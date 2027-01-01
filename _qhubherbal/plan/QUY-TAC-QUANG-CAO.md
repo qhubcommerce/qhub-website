@@ -26,6 +26,9 @@ Nghiên cứu về vị thảo mộc (ống nghiệm, động vật, chiết xu�
 ## R8. Giá & khuyến mại phải đúng theo kênh (17/11/2026)
 Website qhubherbal.com (anh Quang chốt 17/12/2026): giá niêm yết 140.000đ, giá bán 99.000đ/hộp, mua 2 tặng 1 (trả 198.000đ nhận 3 hộp; không chồng thêm mã giảm giá/voucher, không hứa thêm quà; KHÔNG viết "đúng 50%"/"sát trần khuyến mại"). TikTok Shop/Shopee: mua 3 tặng 1, giá trên sàn có thể khác website – không nêu con số giá sàn, chỉ nói "giá theo giỏ hàng trên sàn". Mọi kênh được chọn hộp tặng khác vị. Không viết "một chính sách cho mọi kênh".
 
+## R9. Nhà máy sản xuất (anh Quang 28/12/2026 và 01/01/2027 – áp dụng mọi bài)
+Không nêu tên, địa chỉ, số chứng nhận hay tổ chức chứng nhận của công ty/nhà máy sản xuất. Mỗi bài nhắc nơi sản xuất của trà QHUB tối đa 1 câu ngắn ("sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa") hoặc không nhắc; không viết mục/đoạn/bảng riêng về nhà máy. Câu trả lời FAQ cho câu hỏi "sản xuất ở đâu" dùng đúng câu ngắn đó. Ký hiệu "ANH KHOI" chỉ xuất hiện trong số tự công bố, không giải nghĩa. Nhắc chung về nhà máy như một tiêu chí chọn trà (không nói về nhà máy của QHUB) thì được.
+
 ## Tự kiểm tra trước khi đăng (bắt buộc với mọi bài mới)
 1. `python3 checklong.py`: dòng `ADS …` không được có ở bài mới (cảnh báo câu nhắc tên sản phẩm kèm công dụng sức khỏe, từ tuyệt đối, "trà an thần", nhân viên y tế/Bộ Y tế bảo chứng); danh sách từ cấm phía trên cũng phải sạch ở bài mới.
 2. Đọc lại thủ công: đoạn giới thiệu sản phẩm, đoạn có [[buy:…]], phần "Lời kết", tiêu đề, desc, FAQ – áp dụng R1–R7.
@@ -33,5 +36,6 @@ Website qhubherbal.com (anh Quang chốt 17/12/2026): giá niêm yết 140.000đ
 4. Vị thảo mộc KHÔNG có trong công thức trà: không nói hay ngụ ý vị đó có trong trà.
 
 ## Lịch sử
+- 01/01/2027: bỏ tên, địa chỉ, số chứng nhận nhà máy khỏi toàn bộ bài qhubherbal.com (30 file bài dài/ngắn), rút các đoạn/mục viết về nhà máy còn tối đa 1 câu; thêm R9.
 - 13/11/2026: rà soát toàn bộ 122 bài dài + 297 bài ngắn + kế hoạch: sửa 193 dòng ở 107 file (chủ yếu R1 – gán công dụng cho sản phẩm, R4 – kết quả sức khỏe của nhân vật gắn với trà; trong đó 18 tiêu đề, 13 mô tả), đổi 21 tiêu đề trong kế hoạch; thêm kiểm tra `ADS` vào checklong.py.
 - Còn chờ anh Quang quyết: các khẩu hiệu/lợi ích trên trang sản phẩm (data.py → benefits, tagline: "Thanh nhiệt, mát gan", "Thanh lọc cơ thể", "Dưỡng tâm, an thần", "Dễ vào giấc tự nhiên", "Mạnh gân cốt, lưng gối", "Bồi bổ sức bền", "Làm ấm bụng dưới", "Hoạt huyết, dưỡng huyết", "Nhẹ bụng sau bữa ăn", "Kiện tỳ, tiêu thực", "Dưỡng huyết, điều hòa khí huyết", "Thanh lọc từ bên trong", "Để mỗi giấc ngủ là một lần tái tạo") – là công dụng gán cho sản phẩm, chỉ giữ nếu khớp bản tự công bố.

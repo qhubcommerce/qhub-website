@@ -213,7 +213,7 @@ Chúng tôi không tự chấm điểm cho sản phẩm của mình – bạn h�
 | Thành phần | Cà gai leo 40%, xạ đen, diệp hạ châu 15%, an xoa, giảo cổ lam, cỏ ngọt |
 | Caffeine, đường | Không có lá chè nên không caffeine; không thêm đường |
 | Quy cách | Hộp 30 gói × 3 g; hạn dùng 24 tháng kể từ ngày sản xuất, số lô, NSX, HSD in ở đáy hộp |
-| Nơi sản xuất | Nhà máy Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi, đạt ISO 22000:2018 (GLOBALCERT, số GL 0561/2025-FSMS) |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Thương hiệu | QHUB HERBAL – CÔNG TY TNHH QHUB COMMERCE |
 
 Công thức phối theo Quân – Thần – Tá – Sứ: cà gai leo là Quân, diệp hạ châu là Thần, xạ đen, an xoa, giảo cổ lam là Tá, cỏ ngọt là Sứ. Nước trà vàng nhạt, vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt; hợp uống buổi sáng hoặc sau bữa ăn một lúc. Bạn có quyền hỏi chúng tôi bản tự công bố, phiếu kiểm nghiệm và chất liệu túi lọc trước khi mua – đó là những câu hỏi nên đặt cho mọi thương hiệu. Xem thêm tại [trang Trà Cà Gai – Diệp Hạ Châu](/san-pham/ca-gai-diep-ha-chau/).

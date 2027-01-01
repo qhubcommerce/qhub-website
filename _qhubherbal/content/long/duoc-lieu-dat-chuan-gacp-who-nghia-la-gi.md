@@ -144,7 +144,7 @@ Hãy đi khám sớm nếu sau khi dùng thảo mộc bạn thấy: vàng da, v�
 
 ## Về Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL
 
-Để minh bạch với người đọc: **Trà Cà Gai – Diệp Hạ Châu là trà thảo mộc túi lọc, là thực phẩm thông thường đã tự công bố** (số tự công bố 35/ANH KHOI/2026), sản xuất tại nhà máy Anh Khôi (Thanh Hóa). QHUB HERBAL **không quảng cáo** nguyên liệu của sản phẩm này là dược liệu đạt GACP-WHO. Nếu bạn muốn biết thêm về nguồn gốc từng vị, bạn có thể liên hệ trực tiếp với QHUB HERBAL để hỏi – đó cũng chính là thói quen mà bài viết này khuyến khích với mọi sản phẩm thảo mộc.
+Để minh bạch với người đọc: **Trà Cà Gai – Diệp Hạ Châu là trà thảo mộc túi lọc, là thực phẩm thông thường đã tự công bố** (số tự công bố 35/ANH KHOI/2026), sản xuất tại nhà máy ở Thanh Hóa. QHUB HERBAL **không quảng cáo** nguyên liệu của sản phẩm này là dược liệu đạt GACP-WHO. Nếu bạn muốn biết thêm về nguồn gốc từng vị, bạn có thể liên hệ trực tiếp với QHUB HERBAL để hỏi – đó cũng chính là thói quen mà bài viết này khuyến khích với mọi sản phẩm thảo mộc.
 
 Thành phần đúng nhãn gồm **cà gai leo 40%** (vị Quân), **diệp hạ châu 15%** (vị Thần), cùng **xạ đen, an xoa, giảo cổ lam** (vị Tá) và **cỏ ngọt** (vị Sứ), phối theo nguyên tắc Quân – Thần – Tá – Sứ của thảo mộc truyền thống. Nước trà có vị đắng nhẹ, thanh, hậu ngọt dịu từ cỏ ngọt, không thêm đường. Mỗi hộp 30 gói × 3 g, hãm một gói với nước sôi khoảng 5–7 phút; nhiều người chọn một tách ấm buổi sáng hoặc sau bữa ăn nhiều dầu mỡ như một thức uống thanh mát.
 

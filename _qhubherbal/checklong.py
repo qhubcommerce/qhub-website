@@ -37,3 +37,12 @@ for f in sorted(glob.glob('content/long/*.md')):
                 elif CLAIM.search(s) and not OKCTX.search(s):
                     print('ADS', f.split('/')[-1], i, '| gán công dụng cho sản phẩm |', s.strip()[:160]); ads += 1
 print('ads-warnings', ads)
+
+# ---- R9: không nêu tên/địa chỉ/số chứng nhận nhà máy (anh Quang 28/12/2026, 01/01/2027) ----
+NM = re.compile(r'((nhà máy|Công ty[^.]{0,60}|Sản xuất|sản xuất) Anh Khôi|GL 0561|GLOBALCERT|Diễn Thành|Hợp Tiến)')
+nm = 0
+for f in sorted(glob.glob('content/long/*.md')) + sorted(glob.glob('content/posts/*.md')):
+    for i, line in enumerate(open(f, encoding='utf-8').read().split('\n'), 1):
+        if NM.search(line):
+            print('NHAMAY', f.split('/')[-1], i, '|', line.strip()[:160]); nm += 1
+print('nhamay-warnings', nm)

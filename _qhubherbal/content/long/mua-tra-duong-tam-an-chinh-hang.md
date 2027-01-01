@@ -17,7 +17,7 @@ Bài viết này trả lời ba câu hỏi Yến đặt ra: mua Trà Dưỡng T�
 
 **Trà Dưỡng Tâm An chính hãng được bán qua năm kênh chính thức của QHUB HERBAL: website qhubherbal.com, website công ty qhub.com.vn, gian hàng Shopee shopee.vn/qhubherbal, TikTok Shop @qhubherbal.com, và Hotline/Zalo 0941 255 055.** Giá niêm yết là 140.000đ/hộp 30 gói × 3 g; ưu đãi khác nhau theo đợt và theo kênh, vì vậy hãy xem giá và ưu đãi hiện hành tại trang sản phẩm hoặc gian hàng nơi bạn đặt.
 
-Sản phẩm do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm, sản xuất tại nhà máy của Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi (Thanh Hóa), nhà máy đạt chứng nhận ISO 22000:2018. Ngoài các kênh trên, nếu bạn thấy Trà Dưỡng Tâm An ở nơi khác, hãy gọi hotline để hỏi trước khi mua.
+Sản phẩm do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm. Ngoài các kênh trên, nếu bạn thấy Trà Dưỡng Tâm An ở nơi khác, hãy gọi hotline để hỏi trước khi mua.
 
 | Kênh | Địa chỉ | Thanh toán | Ghi chú |
 |---|---|---|---|
@@ -148,7 +148,7 @@ Tìm đúng hộp trà là việc nhỏ; điều quan trọng hơn là nhận ra
 
 ## Trà Dưỡng Tâm An: thông tin để đối chiếu khi mua
 
-**[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/)** là dòng trà buổi tối của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 36/ANH KHOI/2026, mã vạch 8936244311577, sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt ISO 22000:2018. Thành phần gồm bốn vị: lạc tiên, tâm sen, đinh lăng và hoa cúc; không thêm đường, không caffeine. Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên và hậu đắng nhẹ của tâm sen, hợp làm tách trà ấm sau bữa tối hay một khoảng nghỉ năm phút giữa ngày.
+**[Trà Dưỡng Tâm An](/san-pham/duong-tam-an/)** là dòng trà buổi tối của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 36/ANH KHOI/2026, mã vạch 8936244311577, sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa. Thành phần gồm bốn vị: lạc tiên, tâm sen, đinh lăng và hoa cúc; không thêm đường, không caffeine. Nước trà có hương hoa cúc dịu, vị thanh của lạc tiên và hậu đắng nhẹ của tâm sen, hợp làm tách trà ấm sau bữa tối hay một khoảng nghỉ năm phút giữa ngày.
 
 Hộp 30 gói túi lọc × 3 g, giá niêm yết 140.000đ/hộp. Ưu đãi khác nhau theo đợt và theo kênh, bạn xem giá và ưu đãi hiện hành tại trang sản phẩm. Đặt tại website được thanh toán khi nhận hàng (COD) và đổi trả trong 7 ngày.
 

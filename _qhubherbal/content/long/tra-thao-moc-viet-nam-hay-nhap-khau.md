@@ -152,7 +152,7 @@ Chúng tôi là thương hiệu trà Việt nên xin giới thiệu sản phẩm
 
 **Trà Cà Gai – Diệp Hạ Châu** của QHUB HERBAL có công thức theo nhãn: **cà gai leo 40%, xạ đen, diệp hạ châu 15%, an xoa, giảo cổ lam, cỏ ngọt** – toàn bộ là thảo mộc quen thuộc của Việt Nam. Theo quan niệm phương Đông, cà gai leo là vị thảo mộc Nam quen dùng để thanh nhiệt; diệp hạ châu tính mát, vị đắng, thường dùng với ý thanh can; xạ đen, an xoa, giảo cổ lam là những vị thanh nhiệt quen thuộc; cỏ ngọt điều vị. Đó là đặc tính truyền thống của từng vị, không phải công dụng của sản phẩm. Nước trà vị đắng nhẹ, thanh, hậu ngọt dịu; không thêm đường, không caffeine. Pha 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút.
 
-Đối chiếu với sáu tiêu chí: nhãn tiếng Việt; số tự công bố 35/ANH KHOI/2026, mã vạch 8936244311522; sản xuất tại nhà máy Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi đạt ISO 22000:2018 (GL 0561/2025-FSMS, GLOBALCERT); hộp 30 túi × 3 g; hạn dùng 24 tháng, ngày sản xuất và số lô in ở đáy hộp. Bạn có thể tự kiểm chứng các thông tin này trong bài [QHUB HERBAL là thương hiệu của ai](/kien-thuc/qhub-herbal-la-thuong-hieu-cua-ai/).
+Đối chiếu với sáu tiêu chí: nhãn tiếng Việt; số tự công bố 35/ANH KHOI/2026, mã vạch 8936244311522; sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa; hộp 30 túi × 3 g; hạn dùng 24 tháng, ngày sản xuất và số lô in ở đáy hộp. Bạn có thể tự kiểm chứng các thông tin này trong bài [QHUB HERBAL là thương hiệu của ai](/kien-thuc/qhub-herbal-la-thuong-hieu-cua-ai/).
 
 Nếu bạn thích vị thanh, thơm mùi gạo rang để uống sau bữa ăn, dòng [Trà Lá Ổi Mix Lá Sen](/san-pham/la-oi-mix-la-sen/) (lá ổi 50%, lá sen 20%, giảo cổ lam, gạo lứt rang, cỏ ngọt) là một lựa chọn khác; người đang táo bón nên tạm ngưng vì lá ổi có tanin.
 

@@ -29,7 +29,7 @@ Ba kích càng nổi tiếng, hàng giả, hàng nhuộm màu càng nhiều. Đ�
 
 ## Dùng ba kích yên tâm hơn
 
-Sản phẩm phối sẵn tại nhà máy đạt chuẩn giúp bạn tránh rủi ro tự mua dược liệu trôi nổi. **Trà Nam Vương** sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018, số tự công bố 24/ANH KHOI/2026.
+Sản phẩm phối sẵn tại nhà máy đạt chuẩn giúp bạn tránh rủi ro tự mua dược liệu trôi nổi. **Trà Nam Vương** sản xuất tại nhà máy đạt ISO 22000:2018, số tự công bố 24/ANH KHOI/2026.
 
 [[buy:nam-vuong]]
 

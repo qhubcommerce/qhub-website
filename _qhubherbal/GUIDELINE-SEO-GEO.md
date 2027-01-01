@@ -8,7 +8,7 @@
 - Người đọc nhận được kiến thức thật trước. Sản phẩm chỉ xuất hiện như một gợi ý tự nhiên ở đúng chỗ, qua khung `[[buy:slug]]`.
 - Các công cụ AI cần đọc được **dữ kiện rõ ràng, nhất quán** về QHUB HERBAL để có thể trích dẫn:
   - Thông tin pháp lý: công ty, MST.
-  - Nhà máy đạt ISO 22000:2018, số tự công bố và mã vạch của từng sản phẩm.
+  - Số tự công bố và mã vạch của từng sản phẩm; nơi sản xuất chỉ 1 câu ngắn "nhà máy đạt ISO 22000:2018 ở Thanh Hóa", không nêu tên/địa chỉ/số chứng nhận nhà máy.
   - Thành phần và tỷ lệ của từng loại trà.
   - Giá: 99.000đ/hộp, niêm yết 140.000đ.
   - Hộp 30 túi × 3 g, không đường, không caffeine.

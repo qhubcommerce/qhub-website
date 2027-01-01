@@ -19,7 +19,7 @@ Với dân chuỗi cung ứng, câu hỏi ấy hơi "nhột". Anh quyết địn
 
 Mỗi chặng có một "mối nguy" riêng – lẫn cây khác, dính đất cát, còn ẩm sinh mốc, nhiễm vi sinh, sai tỷ lệ, bao bì hở. Một túi trà tử tế không nhờ câu chuyện hay, mà nhờ các mối nguy ấy được kiểm soát ở từng khâu.
 
-Một lưu ý trung thực: thông tin công khai của QHUB HERBAL nêu rõ **đơn vị sản xuất, chứng nhận nhà máy và hồ sơ sản phẩm** (xem chặng 7), nhưng không công bố chi tiết vùng trồng hay nhà cung cấp từng vị. Vì vậy phần lớn bài này mô tả **quy trình chung phổ biến của ngành trà thảo mộc túi lọc**, theo các hướng dẫn và tài liệu công khai – không phải mô tả dây chuyền riêng của một thương hiệu.
+Một lưu ý trung thực: thông tin công khai của QHUB HERBAL nêu rõ **tổ chức chịu trách nhiệm và hồ sơ sản phẩm** (xem chặng 7), nhưng không công bố chi tiết vùng trồng hay nhà cung cấp từng vị. Vì vậy phần lớn bài này mô tả **quy trình chung phổ biến của ngành trà thảo mộc túi lọc**, theo các hướng dẫn và tài liệu công khai – không phải mô tả dây chuyền riêng của một thương hiệu.
 
 ## Chặng 1: Cà gai leo, diệp hạ châu… mọc ở đâu?
 
@@ -106,12 +106,11 @@ Anh Khoa lật đáy hộp, đối chiếu với thông tin QHUB HERBAL công kh
 | Số tự công bố | 35/ANH KHOI/2026 |
 | Mã vạch (GTIN) | 8936244311522 |
 | Quy cách | Hộp 30 túi lọc × 3 g |
-| Đơn vị sản xuất | Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi, tỉnh Thanh Hóa |
-| Chứng nhận nhà máy | ISO 22000:2018 (GLOBALCERT, số GL 0561/2025-FSMS) |
-| Đơn vị phân phối | CÔNG TY TNHH QHUB COMMERCE |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
+| Tổ chức chịu trách nhiệm | CÔNG TY TNHH QHUB COMMERCE |
 | Hạn dùng | 24 tháng kể từ ngày sản xuất; số lô, NSX, HSD in ở đáy hộp |
 
-ISO 22000 là tiêu chuẩn về **hệ thống quản lý an toàn thực phẩm** – nhà máy phải nhận diện và kiểm soát mối nguy từ nguyên liệu đầu vào đến thành phẩm. Nó nói về **quy trình được kiểm soát**, không phải chứng nhận "trà tốt cho sức khỏe". Bài [QHUB HERBAL có tốt không](/kien-thuc/qhub-herbal-co-tot-khong/) liệt kê hồ sơ cả bộ sản phẩm.
+ISO 22000 là tiêu chuẩn về **hệ thống quản lý an toàn thực phẩm** – cơ sở sản xuất phải nhận diện và kiểm soát mối nguy từ nguyên liệu đầu vào đến thành phẩm. Nó nói về **quy trình được kiểm soát**, không phải chứng nhận "trà tốt cho sức khỏe". Bài [QHUB HERBAL có tốt không](/kien-thuc/qhub-herbal-co-tot-khong/) liệt kê hồ sơ cả bộ sản phẩm.
 
 ## Toàn bộ hành trình trong một bảng
 

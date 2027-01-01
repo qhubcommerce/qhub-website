@@ -167,7 +167,7 @@ Kỷ tử không thay được việc khám mắt và khám bệnh. Hãy đi kh�
 
 ## Kỷ tử trong Trà Dưỡng Nhan
 
-Nếu bạn thích vị ngọt dịu của kỷ tử trong một tách trà, **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị: **hoa hồng và kỷ tử** giữ vai trò Quân; **táo đỏ** và **đông trùng hạ thảo** (loại *Cordyceps militaris* nuôi trồng – xem bài [Đông trùng hạ thảo là gì?](/kien-thuc/dong-trung-ha-thao-la-gi/)) là Thần; **hoa nhài, tía tô, lá sen, hoa cúc vàng** là Tá; **cỏ ngọt** là Sứ. Trà **không thêm đường** – vị ngọt đến từ táo đỏ, kỷ tử và cỏ ngọt – và **không có lá chè nên không chứa caffeine**. Hộp 30 túi lọc × 3 g; mỗi lần pha 1 túi với 200 ml nước 95–100 °C, ủ 5 phút. Gợi ý uống vào buổi sáng muộn hoặc giữa chiều, thay cho ly trà sữa. Sản phẩm tự công bố số 39/ANH KHOI/2026, sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt chứng nhận ISO 22000:2018. Xem chi tiết tại [trang sản phẩm Trà Dưỡng Nhan](/san-pham/duong-nhan/).
+Nếu bạn thích vị ngọt dịu của kỷ tử trong một tách trà, **Trà Dưỡng Nhan** của QHUB HERBAL phối 9 vị: **hoa hồng và kỷ tử** giữ vai trò Quân; **táo đỏ** và **đông trùng hạ thảo** (loại *Cordyceps militaris* nuôi trồng – xem bài [Đông trùng hạ thảo là gì?](/kien-thuc/dong-trung-ha-thao-la-gi/)) là Thần; **hoa nhài, tía tô, lá sen, hoa cúc vàng** là Tá; **cỏ ngọt** là Sứ. Trà **không thêm đường** – vị ngọt đến từ táo đỏ, kỷ tử và cỏ ngọt – và **không có lá chè nên không chứa caffeine**. Hộp 30 túi lọc × 3 g; mỗi lần pha 1 túi với 200 ml nước 95–100 °C, ủ 5 phút. Gợi ý uống vào buổi sáng muộn hoặc giữa chiều, thay cho ly trà sữa. Sản phẩm tự công bố số 39/ANH KHOI/2026, sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa. Xem chi tiết tại [trang sản phẩm Trà Dưỡng Nhan](/san-pham/duong-nhan/).
 
 [[buy:duong-nhan]]
 

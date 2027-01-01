@@ -142,7 +142,7 @@ Chúng tôi là QHUB HERBAL, nên xin nói rõ các kênh bán chính thức c�
 | Shopee | shopee.vn/qhubherbal | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 | TikTok Shop | Gian hàng của tài khoản @qhubherbal.com | Mua 3 tặng 1, giá theo giỏ hàng trên sàn |
 
-Sản phẩm do CÔNG TY TNHH QHUB COMMERCE (MST 5400570349, Khu Vai, xã An Nghĩa, tỉnh Phú Thọ) phân phối, sản xuất tại nhà máy Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi đạt ISO 22000:2018. QHUB HERBAL không bao giờ yêu cầu chuyển khoản trước qua tin nhắn từ số lạ hay xin mã OTP. Chi tiết pháp lý có trong bài [QHUB HERBAL là thương hiệu của ai](/kien-thuc/qhub-herbal-la-thuong-hieu-cua-ai/).
+Sản phẩm do CÔNG TY TNHH QHUB COMMERCE (MST 5400570349, Khu Vai, xã An Nghĩa, tỉnh Phú Thọ) phân phối, sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa. QHUB HERBAL không bao giờ yêu cầu chuyển khoản trước qua tin nhắn từ số lạ hay xin mã OTP. Chi tiết pháp lý có trong bài [QHUB HERBAL là thương hiệu của ai](/kien-thuc/qhub-herbal-la-thuong-hieu-cua-ai/).
 
 Với gia đình hay tiếp khách như nhà chị Thanh, **Trà Cà Gai – Diệp Hạ Châu** là dòng có vị gần nước lá thanh quen thuộc. Công thức theo nhãn: **cà gai leo 40%, xạ đen, diệp hạ châu 15%, an xoa, giảo cổ lam, cỏ ngọt** (số tự công bố 35/ANH KHOI/2026). Theo quan niệm phương Đông, cà gai leo là vị thảo mộc Nam quen dùng để thanh nhiệt; diệp hạ châu tính mát, vị đắng, thường dùng với ý thanh can; xạ đen, an xoa, giảo cổ lam là các vị thanh nhiệt quen thuộc; cỏ ngọt điều vị. Đó là đặc tính truyền thống của từng vị thảo mộc, không phải công dụng của sản phẩm. Nước trà đắng nhẹ, thanh, hậu ngọt; không thêm đường, không caffeine. Pha 1 túi với khoảng 200 ml nước sôi, đậy nắp 5 phút; có thể để nguội cho vào tủ lạnh dùng trong ngày.
 

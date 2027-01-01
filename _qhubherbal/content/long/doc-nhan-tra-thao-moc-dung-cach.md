@@ -168,7 +168,7 @@ Không có hộp trà nào thay cho việc khám bệnh. Hãy đi khám nếu:
 | 2 | Cà gai leo 40%, diệp hạ châu 15%, xạ đen, an xoa, giảo cổ lam, cỏ ngọt | Cà gai leo đứng đầu và có tỷ lệ; không có đường, không có lá trà; vị ngọt từ cỏ ngọt |
 | 3 | 30 gói × 3 g (90 g) | Mỗi gói có khoảng 1,2 g cà gai leo và 0,45 g diệp hạ châu |
 | 4 | NSX, HSD, số lô in ở đáy hộp; hạn dùng 24 tháng kể từ ngày sản xuất | Kiểm tra số in phun ở đáy hộp khi nhận hàng |
-| 5 | Sản xuất tại Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi (Thanh Hóa), nhà máy có chứng nhận ISO 22000:2018 | ISO 22000 là chứng nhận hệ thống quản lý an toàn thực phẩm của nhà máy |
+| 5 | Sản xuất tại nhà máy có chứng nhận ISO 22000:2018 ở Thanh Hóa | ISO 22000 là chứng nhận hệ thống quản lý an toàn thực phẩm của nhà máy |
 | 6 | Số tự công bố 35/ANH KHOI/2026; mã vạch 8936244311522 | Sản phẩm tự công bố theo quy định – không phải "Bộ Y tế cấp phép" |
 | 7 | Bảo quản nơi khô ráo, thoáng mát, tránh ánh nắng; khuyến cáo phụ nữ có thai, cho con bú, trẻ em và người đang dùng thuốc hỏi ý kiến bác sĩ | Đọc kỹ dòng cảnh báo trước khi dùng cho người thân |
 

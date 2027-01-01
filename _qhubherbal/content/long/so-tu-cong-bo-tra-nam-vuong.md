@@ -112,9 +112,9 @@ Nếu bạn bán lại Trà Nam Vương, có thể giới thiệu ngắn gọn v
 |---|---|
 | “Thực phẩm thông thường, đã tự công bố, số hồ sơ 24/ANH KHOI/2026.” | “Trà được Bộ Y tế cấp phép.” |
 | “Tổ chức chịu trách nhiệm là CÔNG TY TNHH QHUB COMMERCE, in trên nhãn.” | “Bộ Y tế chứng nhận an toàn.” |
-| “Sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa.” | “Sản phẩm thuộc diện thực phẩm chức năng.” |
+| “Tổ chức chịu trách nhiệm: CÔNG TY TNHH QHUB COMMERCE.” | “Sản phẩm thuộc diện thực phẩm chức năng.” |
 
-Chứng nhận ISO 22000:2018 là chứng nhận hệ thống quản lý an toàn thực phẩm do tổ chức chứng nhận (GLOBALCERT) cấp cho nhà máy, cũng không phải giấy phép của Bộ Y tế cho sản phẩm – đừng gộp hai thứ này trong lời giới thiệu.
+Chứng nhận ISO 22000 của cơ sở sản xuất (do tổ chức chứng nhận cấp) cũng không phải giấy phép của Bộ Y tế cho sản phẩm – đừng gộp hai thứ này trong lời giới thiệu.
 
 ## Tra số tự công bố Trà Nam Vương ở đâu?
 

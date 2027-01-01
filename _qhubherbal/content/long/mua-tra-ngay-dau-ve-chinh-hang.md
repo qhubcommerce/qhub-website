@@ -17,7 +17,7 @@ Bài viết này trả lời lần lượt: mua ở đâu cho đúng hàng, nhì
 
 **Trà Ngày Dâu Về chính hãng được bán qua ba kênh: website qhubherbal.com, gian hàng chính thức của QHUB HERBAL trên TikTok Shop và trên Shopee. Ngoài ra có hotline/Zalo 0941 255 055 để hỏi thông tin hoặc đối chiếu hộp trà.** Giá bán là 99.000đ/hộp (giá niêm yết 140.000đ) ở mọi kênh; chỉ có ưu đãi tặng hộp là khác nhau giữa website và sàn.
 
-Sản phẩm do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm, được sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt chứng nhận ISO 22000:2018. Bài này không liệt kê cửa hàng hay đại lý bán lẻ nào, vì các kênh chính thức được công bố là ba kênh trên. Nếu bạn thấy Trà Ngày Dâu Về ở một nơi khác, hãy gọi hotline để hỏi trước khi mua.
+Sản phẩm do CÔNG TY TNHH QHUB COMMERCE chịu trách nhiệm. Bài này không liệt kê cửa hàng hay đại lý bán lẻ nào, vì các kênh chính thức được công bố là ba kênh trên. Nếu bạn thấy Trà Ngày Dâu Về ở một nơi khác, hãy gọi hotline để hỏi trước khi mua.
 
 | Kênh | Giá bán | Ưu đãi tặng hộp | Thanh toán | Giao hàng, đổi trả |
 |---|---|---|---|---|
@@ -179,7 +179,7 @@ Một hộp trà, dù chính hãng, không thay cho việc thăm khám. Hãy đi
 
 ## Trà Ngày Dâu Về: thông tin để đối chiếu khi mua
 
-**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 32/ANH KHOI/2026, mã vạch 8936244311560, sản xuất tại nhà máy Anh Khôi (Thanh Hóa) đạt ISO 22000:2018. Thành phần gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo; không thêm đường, không caffeine. Nước trà có vị ấm của gừng, mùi thảo mộc của ngải cứu và hậu ngọt nhẹ của cam thảo, táo đỏ.
+**Trà Ngày Dâu Về** là trà thảo mộc túi lọc của QHUB HERBAL (CÔNG TY TNHH QHUB COMMERCE), thực phẩm thông thường đã tự công bố số 32/ANH KHOI/2026, mã vạch 8936244311560, sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa. Thành phần gồm ích mẫu, ngải cứu, cỏ máu, gừng, táo đỏ, mâm xôi, thiên niên kiện và cam thảo; không thêm đường, không caffeine. Nước trà có vị ấm của gừng, mùi thảo mộc của ngải cứu và hậu ngọt nhẹ của cam thảo, táo đỏ.
 
 Hộp 30 túi lọc × 3 g, giá niêm yết 140.000đ, giá bán 99.000đ/hộp; ưu đãi tặng hộp khác nhau theo kênh. Đặt tại website qhubherbal.com được **mua 2 tặng 1** (trả 198.000đ nhận 3 hộp, không cộng thêm mã giảm giá); trên TikTok Shop và Shopee là mua 3 tặng 1. Hộp tặng được chọn khác vị. Miễn phí giao hàng toàn quốc, đổi trả 7 ngày, thanh toán khi nhận hàng.
 

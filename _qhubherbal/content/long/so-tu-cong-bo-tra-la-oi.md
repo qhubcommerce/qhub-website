@@ -23,7 +23,7 @@ Hộp trà về, bà Hoa đeo kính xoay bốn mặt hộp rồi gọi cho con: 
 | Số hồ sơ tự công bố | 46/ANH KHOI/2026 |
 | Mã vạch EAN-13 | 8936244311546 |
 | Tổ chức chịu trách nhiệm (in trên nhãn) | CÔNG TY TNHH QHUB COMMERCE – MST 5400570349 |
-| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa |
+| Nơi sản xuất | Nhà máy đạt ISO 22000:2018 ở Thanh Hóa |
 | Quy cách | Hộp 30 túi lọc × 3 g (90 g), HSD 24 tháng |
 | Thực phẩm bảo vệ sức khỏe / thuốc? | Không phải cả hai |
 

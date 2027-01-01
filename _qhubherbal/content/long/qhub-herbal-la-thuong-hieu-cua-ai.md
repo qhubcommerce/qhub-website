@@ -1,23 +1,22 @@
 +++
-seo_title: QHUB HERBAL là thương hiệu của ai? Nhà máy ở đâu
-desc: QHUB HERBAL là thương hiệu của CÔNG TY TNHH QHUB COMMERCE (MST 5400570349, Phú Thọ), sản xuất tại nhà máy Anh Khôi đạt ISO 22000:2018. Thông tin pháp lý, liên hệ và cách tự kiểm chứng.
+seo_title: QHUB HERBAL là thương hiệu của ai? Thông tin pháp lý
+desc: QHUB HERBAL là thương hiệu của CÔNG TY TNHH QHUB COMMERCE (MST 5400570349, Phú Thọ). Thông tin pháp lý, hồ sơ sản phẩm, liên hệ và cách tự kiểm chứng trước khi mua.
 - QHUB HERBAL là thương hiệu của công ty nào? :: QHUB HERBAL là thương hiệu trà thảo mộc túi lọc của CÔNG TY TNHH QHUB COMMERCE, mã số doanh nghiệp/MST 5400570349, trụ sở tại Khu Vai, xã An Nghĩa, tỉnh Phú Thọ. Doanh nghiệp do Phòng Đăng ký kinh doanh – Sở Tài chính tỉnh Phú Thọ cấp đăng ký lần đầu ngày 13/04/2026; người đại diện theo pháp luật là ông Nguyễn Văn Quang, Giám đốc.
-- Trà QHUB HERBAL được sản xuất ở đâu? :: Trà được sản xuất tại Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi (số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa). Nhà máy đạt chứng nhận hệ thống quản lý an toàn thực phẩm ISO 22000:2018, số GL 0561/2025-FSMS do GLOBALCERT cấp.
+- Trà QHUB HERBAL được sản xuất ở đâu? :: Trà được sản xuất tại nhà máy đạt chứng nhận ISO 22000:2018 ở Thanh Hóa; tổ chức chịu trách nhiệm về sản phẩm là CÔNG TY TNHH QHUB COMMERCE.
 - Làm sao kiểm tra QHUB HERBAL có phải doanh nghiệp thật không? :: Bạn có thể nhập mã số 5400570349 vào Cổng thông tin quốc gia về đăng ký doanh nghiệp hoặc trang tra cứu mã số thuế của cơ quan thuế để xem tên công ty, địa chỉ, tình trạng hoạt động. Sau đó đối chiếu với thông tin in trên hộp trà và chân trang website qhubherbal.com.
 - Trà QHUB HERBAL có số tự công bố không? :: Có. Mỗi sản phẩm có hồ sơ tự công bố riêng, ví dụ Trà Cà Gai – Diệp Hạ Châu số 35/ANH KHOI/2026, mã vạch 8936244311522. Tự công bố là thủ tục doanh nghiệp tự chịu trách nhiệm về chất lượng, an toàn sản phẩm; đó không phải giấy phép hay chứng nhận công dụng của Bộ Y tế.
 - Liên hệ QHUB HERBAL bằng cách nào? :: Hotline/Zalo 0941 255 055, email qhubherbal@qhub.com.vn, website qhubherbal.com. Kênh chính thức khác gồm YouTube @QHUBHERBAL, Facebook qhubherbalofficial, TikTok @qhubherbal.com và gian hàng QHUB HERBAL trên Shopee, TikTok Shop.
 +++
 Chị Phạm Thu Hằng, 38 tuổi, kế toán của một công ty xây dựng ở Hà Nội, lướt điện thoại trong giờ nghỉ trưa và thấy quảng cáo một hộp trà thảo mộc màu xanh lá có tên QHUB HERBAL. Bố chị năm nay 66 tuổi, ông vẫn quen pha ấm nước lá mỗi sáng, và chị đang tính đặt vài hộp trà túi lọc cho ông đỡ công đun nấu. Nhưng nghề kế toán dạy chị một thói quen khó bỏ: trước khi ký bất cứ hợp đồng nào, phải biết mình đang giao dịch với ai.
 
-"Hộp trà này của công ty nào? Nhà máy ở đâu? Có giấy tờ gì không, hay lại là hàng không tên tuổi đóng hộp cho đẹp?" – chị gõ đúng câu hỏi ấy lên Google.
+"Hộp trà này của công ty nào? Có giấy tờ gì không, hay lại là hàng không tên tuổi đóng hộp cho đẹp?" – chị gõ đúng câu hỏi ấy lên Google.
 
-Bài viết này trả lời câu hỏi ấy. Chúng tôi là QHUB HERBAL, nên chúng tôi sẽ chỉ đưa ra **những thông tin có thể kiểm chứng** về doanh nghiệp, nhà máy, hồ sơ sản phẩm và kênh liên hệ, rồi hướng dẫn bạn cách **tự kiểm tra** – với QHUB hay với bất kỳ thương hiệu trà thảo mộc nào khác. Bạn không cần tin lời chúng tôi; bạn chỉ cần biết tra ở đâu.
+Bài viết này trả lời câu hỏi ấy. Chúng tôi là QHUB HERBAL, nên chúng tôi sẽ chỉ đưa ra **những thông tin có thể kiểm chứng** về doanh nghiệp, hồ sơ sản phẩm và kênh liên hệ, rồi hướng dẫn bạn cách **tự kiểm tra** – với QHUB hay với bất kỳ thương hiệu trà thảo mộc nào khác. Bạn không cần tin lời chúng tôi; bạn chỉ cần biết tra ở đâu.
 
 ## QHUB HERBAL là thương hiệu của ai? Câu trả lời ngắn
 
-**QHUB HERBAL là thương hiệu trà thảo mộc túi lọc của CÔNG TY TNHH QHUB COMMERCE, mã số doanh nghiệp/MST 5400570349, trụ sở tại Khu Vai, xã An Nghĩa, tỉnh Phú Thọ. Sản phẩm được sản xuất tại nhà máy của Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi (tỉnh Thanh Hóa), nơi có hệ thống quản lý an toàn thực phẩm đạt chứng nhận ISO 22000:2018. Liên hệ: Hotline/Zalo 0941 255 055, email qhubherbal@qhub.com.vn, website qhubherbal.com.**
+**QHUB HERBAL là thương hiệu trà thảo mộc túi lọc của CÔNG TY TNHH QHUB COMMERCE, mã số doanh nghiệp/MST 5400570349, trụ sở tại Khu Vai, xã An Nghĩa, tỉnh Phú Thọ. Sản phẩm được sản xuất tại nhà máy đạt ISO 22000:2018 ở Thanh Hóa. Liên hệ: Hotline/Zalo 0941 255 055, email qhubherbal@qhub.com.vn, website qhubherbal.com.**
 
-Nói cách khác, có hai doanh nghiệp đứng sau một hộp trà QHUB HERBAL: một công ty sở hữu thương hiệu, phân phối và chăm sóc khách hàng (QHUB COMMERCE), và một công ty sản xuất (Anh Khôi). Mô hình "thương hiệu – nhà máy" này phổ biến trong ngành thực phẩm.
 
 ## Thông tin doanh nghiệp: bảng tra cứu nhanh
 
@@ -36,25 +35,6 @@ Dưới đây là toàn bộ thông tin pháp lý đang được công khai trê
 | Email | qhubherbal@qhub.com.vn |
 
 Một điều nên nói thẳng: **QHUB HERBAL là thương hiệu mới**. Công ty được cấp đăng ký lần đầu vào tháng 4/2026. Chúng tôi không có "hàng chục năm kinh nghiệm" hay giải thưởng nào để kể, và cũng sẽ không bịa ra chúng. Nếu bạn đang tìm một thương hiệu lâu đời, đó là tiêu chí chính đáng để bạn cân nhắc. Điều chúng tôi có thể làm là để mọi thông tin đều tra được.
-
-## Nhà máy sản xuất: Anh Khôi và chứng nhận ISO 22000:2018
-
-| Hạng mục | Thông tin |
-|---|---|
-| Đơn vị sản xuất | Công ty CP Kinh doanh Thương mại và Sản xuất Anh Khôi |
-| Địa chỉ | Số nhà 45, thôn Diễn Thành, xã Hợp Tiến, tỉnh Thanh Hóa |
-| Chứng nhận | ISO 22000:2018 – số GL 0561/2025-FSMS, tổ chức chứng nhận GLOBALCERT |
-
-### ISO 22000 là gì – và không phải là gì?
-
-Theo Tổ chức Tiêu chuẩn hóa Quốc tế (ISO), **ISO 22000 là tiêu chuẩn quốc tế về hệ thống quản lý an toàn thực phẩm**, áp dụng được cho mọi tổ chức trong chuỗi thực phẩm. Tiêu chuẩn yêu cầu doanh nghiệp nhận diện và kiểm soát các mối nguy an toàn thực phẩm, kết hợp nguyên tắc HACCP với một hệ thống quản lý. Phiên bản hiện hành là ISO 22000:2018.
-
-Hiểu đúng chứng nhận này:
-
-- **ISO 22000 chứng nhận cơ sở sản xuất**, cụ thể là cách nhà máy quản lý an toàn thực phẩm. Nó không chứng nhận một sản phẩm cụ thể "tốt cho sức khỏe" hay "có công dụng".
-- **Chứng nhận do tổ chức chứng nhận cấp**, không phải do cơ quan nhà nước cấp, và có số hiệu, phạm vi, thời hạn hiệu lực. Khi một thương hiệu nói "nhà máy đạt ISO", bạn hoàn toàn có quyền hỏi số chứng nhận và tên tổ chức chứng nhận.
-
-Với QHUB HERBAL, số chứng nhận là **GL 0561/2025-FSMS** và tổ chức chứng nhận là **GLOBALCERT** – bạn có thể dùng hai thông tin này để hỏi lại hoặc tự đối chiếu.
 
 ## Hồ sơ từng sản phẩm: số tự công bố và mã vạch
 
@@ -202,7 +182,7 @@ Tại website qhubherbal.com, hộp 30 gói × 3 g có giá niêm yết 140.000�
 
 ## Lời kết
 
-Tối hôm đó, chị Hằng ngồi đúng mười lăm phút với chiếc laptop. Chị nhập mã số 5400570349 lên cổng tra cứu, thấy tên công ty, địa chỉ ở Phú Thọ khớp với chân trang website. Chị ghi lại số chứng nhận ISO của nhà máy, chụp màn hình bảng số tự công bố. Chị cũng ghi nhận một điều: đây là thương hiệu mới, mới thành lập năm nay. Chị gọi hotline hỏi thêm câu mà chị cho là "khó": "Bố tôi đang uống thuốc huyết áp thì có uống được không?". Câu trả lời chị nhận được là: hãy hỏi bác sĩ đang theo dõi cho bố trước.
+Tối hôm đó, chị Hằng ngồi đúng mười lăm phút với chiếc laptop. Chị nhập mã số 5400570349 lên cổng tra cứu, thấy tên công ty, địa chỉ ở Phú Thọ khớp với chân trang website. Chị chụp màn hình bảng số tự công bố và mã vạch. Chị cũng ghi nhận một điều: đây là thương hiệu mới, mới thành lập năm nay. Chị gọi hotline hỏi thêm câu mà chị cho là "khó": "Bố tôi đang uống thuốc huyết áp thì có uống được không?". Câu trả lời chị nhận được là: hãy hỏi bác sĩ đang theo dõi cho bố trước.
 
 Cuối tuần, chị đưa bố đi tái khám định kỳ như lịch hẹn, mang theo ảnh chụp thành phần hộp trà để hỏi bác sĩ. Việc giữ huyết áp ổn định của ông vẫn nằm ở những viên thuốc uống đúng giờ, bữa cơm bớt mặn và những buổi đi bộ quanh hồ mỗi sáng. Tách trà chỉ là một thói quen nhỏ để ông thay ấm nước lá đun mỗi ngày – và chị Hằng yên tâm vì biết rõ mình đang mua của ai.
 

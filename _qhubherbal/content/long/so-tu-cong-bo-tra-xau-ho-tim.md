@@ -63,7 +63,7 @@ Hồ sơ được nộp đến cơ quan quản lý nhà nước có thẩm quy�
 
 ### Chặng 6: được bán ngay, và ai chịu trách nhiệm
 
-Ngay sau khi tự công bố, tổ chức được sản xuất, kinh doanh và chịu trách nhiệm hoàn toàn về an toàn thực phẩm của sản phẩm. Với Trà Xấu Hổ Tím – Tâm Sen, tổ chức chịu trách nhiệm in trên nhãn là CÔNG TY TNHH QHUB COMMERCE (MST 5400570349); sản phẩm được sản xuất tại nhà máy đạt ISO 22000:2018 (GLOBALCERT) ở Thanh Hóa.
+Ngay sau khi tự công bố, tổ chức được sản xuất, kinh doanh và chịu trách nhiệm hoàn toàn về an toàn thực phẩm của sản phẩm. Với Trà Xấu Hổ Tím – Tâm Sen, tổ chức chịu trách nhiệm in trên nhãn là CÔNG TY TNHH QHUB COMMERCE (MST 5400570349).
 
 ### Chặng 7: đổi công thức thì phải tự công bố lại
 

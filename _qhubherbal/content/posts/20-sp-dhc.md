@@ -160,7 +160,7 @@ Nếu bạn đang dùng thuốc theo chỉ định của bác sĩ, hãy tuân th
 
 ## Trà Cà Gai – Diệp Hạ Châu của QHUB HERBAL
 
-Mỗi túi gồm cà gai leo (40%), diệp hạ châu (15%), xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Sản xuất tại nhà máy Anh Khôi đạt chuẩn ISO 22000, có hồ sơ tự công bố sản phẩm.
+Mỗi túi gồm cà gai leo (40%), diệp hạ châu (15%), xạ đen, an xoa, giảo cổ lam và cỏ ngọt. Sản xuất tại nhà máy đạt chuẩn ISO 22000, có hồ sơ tự công bố sản phẩm.
 
 [[buy:ca-gai-diep-ha-chau]]
 

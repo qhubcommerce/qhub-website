@@ -20,7 +20,7 @@ Mô hình hợp tác: 2–4% doanh thu cho vận hành hệ thống; 7–15% ng�
 - [Tư vấn tối ưu sản xuất và nguồn hàng cho thương hiệu bán online](https://qhub.com.vn/dich-vu/tu-van-toi-uu-san-xuat/): QHUB tư vấn tối ưu sản xuất: kết nối nhà máy gia công đạt chuẩn, rà soát giá vốn, quy cách đóng gói, bao bì cho thương mại điện tử và hồ sơ công bố sản phẩm.
 - [Tư vấn phát triển kênh offline: nhà phân phối, siêu thị, điểm bán](https://qhub.com.vn/dich-vu/phat-trien-kenh-offline/): QHUB tư vấn phát triển kênh offline cho thương hiệu: chính sách phân phối, tìm và phát triển nhà phân phối theo vùng, chuẩn bị hồ sơ làm việc với siêu thị và chuỗi bán lẻ.
 - [Chuẩn hóa hóa đơn và đối soát thuế cho bán hàng thương mại điện tử](https://qhub.com.vn/dich-vu/hoa-don-thue-thuong-mai-dien-tu/): QHUB tư vấn chuẩn hóa hóa đơn và đối soát cho bán hàng đa sàn: khớp doanh thu, phí sàn, đơn hoàn hủy với hóa đơn điện tử, quy trình xuất hóa đơn và chứng từ.
-- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 780 bài viết thực chiến
+- [Kiến thức thương mại điện tử](https://qhub.com.vn/kien-thuc/): 790 bài viết thực chiến
 - [Tác giả Nguyễn Văn Quang](https://qhub.com.vn/tac-gia/nguyen-van-quang/): Founder & CEO
 - [QHUB HERBAL](https://qhub.com.vn/qhub-herbal.html): thương hiệu trà thảo mộc do QHUB xây dựng
 - [Chính sách](https://qhub.com.vn/chinh-sach.html)
@@ -266,6 +266,7 @@ Các loại phí TikTok Shop, cách tính trên từng đơn, cách định giá
 ## Vận hành Shopee
 Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho vận, đánh giá, chỉ số shop và Shopee Mall.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/van-hanh-shopee/
+- [Quy trình xử lý đơn hàng Shopee: từ lúc có đơn đến khi giao xong](https://qhub.com.vn/kien-thuc/quy-trinh-xu-ly-don-hang-shopee/): Quy trình xử lý đơn hàng Shopee 6 bước: xác nhận, chuẩn bị hàng, in phiếu, bàn giao, theo dõi giao, hoàn tất; kèm sơ đồ trạng thái và bảng phân công 2–3 người.
 - [Chế độ tạm nghỉ Shopee dịp Tết 2027: bật khi nào, cần lưu ý gì](https://qhub.com.vn/kien-thuc/che-do-tam-nghi-shopee-dip-tet/): Chế độ tạm nghỉ Shopee dịp Tết 2027: bật sau khi giao hết đơn, đơn đang có xử lý ra sao, ảnh hưởng hiển thị, quảng cáo, cách vẫn bán và tắt sau Tết.
 - [Đăng ký bán hàng Shopee cho cá nhân 2026: hồ sơ và các bước](https://qhub.com.vn/kien-thuc/dang-ky-ban-hang-shopee-ca-nhan/): Đăng ký bán hàng Shopee cho cá nhân 2026: hồ sơ cần có, các bước xác minh danh tính, cài vận chuyển, ngân hàng, đăng 10 sản phẩm đầu và nghĩa vụ thuế.
 - [Đăng nhập Kênh Người Bán Shopee trên máy tính: tour các mục chính](https://qhub.com.vn/kien-thuc/dang-nhap-kenh-nguoi-ban-shopee-tren-may-tinh/): Đăng nhập Kênh Người Bán Shopee trên máy tính qua banhang.shopee.vn: nhận diện trang giả, xác minh đăng nhập, tour 8 mục chính và cách xử lý khi không vào được.
@@ -305,7 +306,6 @@ Vận hành gian hàng Shopee: SEO sản phẩm, chương trình, voucher, kho v
 - [Tối ưu sản phẩm Shopee: ảnh, video và mô tả sao cho ra đơn](https://qhub.com.vn/kien-thuc/toi-uu-anh-video-va-mo-ta-san-pham-tren-shopee/): Tối ưu sản phẩm Shopee qua ba thứ: bộ 9 ảnh, video ngắn và mô tả đủ ý. Bảng thông số, bố cục từng ảnh, khung mô tả mẫu và lỗi hay gặp.
 - [Shop Yêu thích và Shop Yêu thích+: tiêu chí và cách đạt](https://qhub.com.vn/kien-thuc/shop-yeu-thich-va-shop-yeu-thich-tieu-chi-va-cach-dat/): Tiêu chí Shop Yêu thích Shopee và Shop Yêu thích+ áp dụng từ 01/07/2026: bảng ngưỡng theo ngành, chu kỳ xét nhãn, quyền lợi và kế hoạch 30–60 ngày để đạt.
 - [SEO Shopee: đặt tên sản phẩm lên top tìm kiếm](https://qhub.com.vn/kien-thuc/seo-shopee-dat-ten-san-pham-len-top-tim-kiem/): SEO Shopee bắt đầu từ tên sản phẩm: công thức đặt tên, giới hạn ký tự, chọn từ khóa, ngành hàng, thuộc tính, mô tả, ảnh và các lỗi spam khiến sản phẩm bị ẩn.
-- [Shopee Mall: điều kiện, phí, hồ sơ đăng ký năm 2026](https://qhub.com.vn/kien-thuc/shopee-mall-dieu-kien-phi-ho-so-dang-ky/): Shopee Mall 2026: điều kiện chỉ số vận hành, hồ sơ thương hiệu theo từng mô hình, các bước đăng ký, phí cố định, phí xử lý giao dịch 6% và đổi trả 15 ngày.
 
 ## Quảng cáo Shopee
 Shopee Ads: quảng cáo tìm kiếm, khám phá, Shop+ Ads, GMV Max, giá thầu, từ khóa và cách đọc ROAS.
@@ -624,6 +624,7 @@ Thuê ngoài vận hành gian hàng, mô hình chia doanh thu, cách chọn đ�
 ## Bắt đầu bán hàng online
 Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ A đến Z và những sai lầm người mới hay gặp.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/khoi-nghiep-online/
+- [Sai lầm khi bán hàng online: 12 lỗi người mới hay mắc](https://qhub.com.vn/kien-thuc/sai-lam-khi-ban-hang-online-nguoi-moi/): Sai lầm khi bán hàng online người mới hay mắc: 12 lỗi từ nhập quá nhiều hàng, định giá quên phí, mua đơn ảo đến bỏ khách cũ, kèm dấu hiệu, hậu quả, cách sửa.
 - [Phần mềm quản lý bán hàng online: 10 tiêu chí chọn cho shop nhỏ](https://qhub.com.vn/kien-thuc/phan-mem-quan-ly-ban-hang-online-tieu-chi-chon/): Phần mềm quản lý bán hàng online cho shop nhỏ: khi nào cần, 10 tiêu chí chọn từ kết nối sàn, tồn kho đến hóa đơn điện tử, kèm bảng tự chấm điểm trước khi trả tiền.
 - [Bị bom hàng khi bán online: cách giảm và xử lý từng trường hợp](https://qhub.com.vn/kien-thuc/bi-bom-hang-khi-ban-online/): Bị bom hàng khi bán online thì làm gì: dấu hiệu đơn dễ bom, kịch bản xác nhận đơn, khi nào thu cọc, có cho xem hàng, xử lý hàng hoàn và ghi sổ khách bom đúng luật.
 - [Những câu nói bán hàng online hay: 60 câu dùng được ngay](https://qhub.com.vn/kien-thuc/nhung-cau-noi-ban-hang-online-hay/): Những câu nói bán hàng online hay: 60 câu mẫu chia 6 nhóm từ tạo tin tưởng, xử lý chê đắt tới chốt đơn, cảm ơn, xin đánh giá thật, dùng cho bình luận, live, sàn.
@@ -643,6 +644,7 @@ Bán gì, lấy hàng ở đâu, chọn kênh, quy trình bán hàng online từ
 ## Thuế & pháp lý bán hàng online
 Thuế hộ kinh doanh và cá nhân bán hàng online, hóa đơn, đăng ký kinh doanh, giấy tờ theo ngành, khuyến mại và quảng cáo đúng luật.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/thue-phap-ly/
+- [Luật Quảng cáo sửa đổi 2026: người bán online và KOC cần biết](https://qhub.com.vn/kien-thuc/luat-quang-cao-sua-doi-2026-nguoi-ban-online-va-koc/): Luật quảng cáo sửa đổi hiệu lực 01/01/2026: trách nhiệm người bán online, KOC, kiểm tra tài liệu, quảng cáo trên mạng, từ tuyệt đối, mức phạt và việc theo vai trò.
 - [Thủ tục tự công bố sản phẩm thực phẩm từng bước](https://qhub.com.vn/kien-thuc/thu-tuc-tu-cong-bo-san-pham-thuc-pham-tung-buoc/): Thủ tục tự công bố sản phẩm thực phẩm 4 bước: kiểm nghiệm, lập bản tự công bố Mẫu 01, đăng tải, nộp hồ sơ. Kèm chỉ tiêu, chi phí, thời gian, khi nào công bố lại.
 - [Giấy chứng nhận đủ điều kiện an toàn thực phẩm: ai cần, ai miễn](https://qhub.com.vn/kien-thuc/giay-chung-nhan-du-dieu-kien-attp-ai-can-ai-mien/): Giấy chứng nhận đủ điều kiện an toàn thực phẩm: cơ sở nào phải có, 10 nhóm được miễn, hồ sơ, nơi cấp, thời hạn 3 năm, thuê gia công thì giấy của ai, bảng tự kiểm.
 - [Đăng ký hộ kinh doanh online 2026: hồ sơ, các bước, lệ phí](https://qhub.com.vn/kien-thuc/dang-ky-ho-kinh-doanh-online-2026-ho-so-cac-buoc/): Đăng ký hộ kinh doanh online 2026: nộp ở UBND xã, phường qua cổng dịch vụ công, khoảng 3 ngày làm việc. Hồ sơ, cách chọn tên, mã ngành, lệ phí và việc làm sau đó.
@@ -688,6 +690,7 @@ Cách bán từng ngành hàng trên TikTok Shop, Shopee: thực phẩm, trà, m
 ## Livestream bán hàng
 Setup phòng live, kịch bản, host, chỉ số và những lỗi vi phạm cần tránh khi livestream bán hàng trên TikTok Shop, Shopee, Facebook.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/livestream/
+- [Dịch vụ livestream bán hàng trọn gói hay tự làm: so chi phí 3 tháng](https://qhub.com.vn/kien-thuc/dich-vu-livestream-ban-hang-tron-goi-hay-tu-lam/): Thuê livestream hay tự làm? Bảng so chi phí 3 tháng gồm thiết bị, phòng, host, trợ live, quảng cáo live, quản lý, kèm câu hỏi trước khi ký và chỉ số nên cam kết.
 - [Từ cấm khi livestream bán hàng: danh sách dễ bị cắt sóng](https://qhub.com.vn/kien-thuc/tu-cam-khi-livestream-ban-hang/): Từ cấm khi livestream chia 4 nhóm: cam kết công dụng, so sánh nhất, nhắc giá kênh khác, dẫn khách ra ngoài sàn. Bảng câu thay thế, cách nhắc host và soát ghi âm.
 - [Câu chốt đơn livestream: 35 mẫu tạo thúc giục mà không nói sai](https://qhub.com.vn/kien-thuc/cau-chot-don-livestream/): Câu chốt đơn livestream hiệu quả nói rõ giá, ưu đãi, thời hạn và cách bấm mua. 35 mẫu chia 5 nhóm, kèm những câu thúc giục bị coi là gian dối cần tránh.
 - [Livestream dịp Tết 2027: có nên live đêm Giao thừa và mùng 1–3?](https://qhub.com.vn/kien-thuc/livestream-dip-tet-co-nen-live-giao-thua/): Livestream ngày Tết 2027 có nên làm? Lịch nghỉ vận chuyển, nhóm hàng còn bán được, kịch bản phiên Giao thừa, lì xì đúng luật, lương host và phiên mở hàng.
@@ -722,6 +725,7 @@ Chạy affiliate, booking KOC cho thương hiệu và hướng dẫn làm affili
 ## Xây thương hiệu & sản phẩm riêng
 Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra mắt sản phẩm và bảo vệ thương hiệu trên sàn.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/thuong-hieu/
+- [Tự công bố sản phẩm thực phẩm: hồ sơ, nơi nộp và 5 lỗi hay gặp](https://qhub.com.vn/kien-thuc/tu-cong-bo-san-pham-thuc-pham/): Tự công bố sản phẩm thực phẩm: nhóm nào được tự công bố, hồ sơ gồm gì, nộp ở đâu, khi nào dùng nhãn và 5 lỗi hay gặp. Quy định cập nhật đến 01/01/2027.
 - [Đăng ký mã vạch sản phẩm GS1: hồ sơ, phí duy trì, thời gian cấp](https://qhub.com.vn/kien-thuc/dang-ky-ma-so-ma-vach-gs1/): Đăng ký mã vạch GS1 ở đâu, hồ sơ gồm gì, nộp trực tuyến thế nào, phí cấp và phí duy trì từng loại mã, bao lâu có mã. Cập nhật Nghị định 13/2022 và 37/2026.
 - [Bao bì phiên bản Tết: có nên làm và làm sao không tồn kho](https://qhub.com.vn/kien-thuc/bao-bi-phien-ban-tet-co-nen-lam/): Bao bì Tết có nên in hộp riêng? So sánh hộp Tết riêng, đai hoặc túi bọc ngoài, thiệp kèm hộp thường; công thức tính số lượng, chi phí, lịch in và cách không tồn kho.
 - [Nhãn hàng hóa bắt buộc ghi gì: checklist cho thực phẩm, trà](https://qhub.com.vn/kien-thuc/nhan-hang-hoa-bat-buoc-ghi-gi/): Nhãn hàng hóa thực phẩm, trà bắt buộc ghi gì: checklist 9 nội dung, vị trí, cỡ chữ, ghi thành phần theo tỷ lệ, cập nhật Nghị định 37/2026 thay Nghị định 43/2017.
@@ -740,6 +744,7 @@ Gia công OEM, đặt tên, đăng ký nhãn hiệu, bao bì, mã vạch, ra m�
 ## Hiểu đúng & chọn mua trà thảo mộc
 Trà thảo mộc là gì, có caffeine không, uống thế nào cho hợp lý, đọc nhãn, chọn trà túi lọc và mua ở đâu cho yên tâm.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-thao-moc/
+- [Không đường, không thêm đường, ít đường: nhãn trà khác gì nhau?](https://qhub.com.vn/kien-thuc/khong-duong-khong-them-duong-it-duong-tren-nhan-tra/): Không đường và không thêm đường khác nhau ở con số gram đường: bảng 3 cụm từ trên nhãn trà, cỏ ngọt, la hán, trái cây sấy và cách đọc dòng carbohydrate.
 - [Số tự công bố trên hộp trà: tra cứu thế nào cho đúng](https://qhub.com.vn/kien-thuc/tra-cuu-so-tu-cong-bo-tren-hop-tra/): Tra cứu tự công bố sản phẩm trà thảo mộc: số trên hộp nghĩa là gì, tra ở đâu (12/2026), cách đối chiếu nhãn với bản công bố và dấu hiệu nhãn đáng ngờ.
 - [Trà thảo mộc cô đặc là gì? Khác trà túi lọc thế nào](https://qhub.com.vn/kien-thuc/tra-thao-moc-co-dac-la-gi/): Trà thảo mộc cô đặc là nước chiết đã cô lại, pha loãng khi uống. So với trà túi lọc: quy trình, đường, chất bảo quản, cất sau mở nắp, giá mỗi ly, tỷ lệ pha.
 - [Nên chọn trà túi lọc hay trà hòa tan? So sánh dễ hiểu](https://qhub.com.vn/kien-thuc/nen-chon-tra-tui-loc-hay-tra-hoa-tan/): Nên chọn trà túi lọc hay trà hòa tan? Bảng so sánh thành phần, đường, giá mỗi ly, cách pha, bảo quản; cách đọc nhãn trà hòa tan và câu hỏi tự kiểm tra trước khi mua.
@@ -792,6 +797,7 @@ Chọn mua nguyên liệu khô đạt chuẩn, phân biệt hàng kém, sấy v�
 ## Cách pha & công thức đồ uống
 Pha trà túi lọc đúng cách, trà lạnh, trà hoa quả, mocktail, trà sữa ít đường và món ăn dùng trà, làm được ngay ở nhà.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/cong-thuc-tra/
+- [Trà sữa ít đường tự làm từ trà thảo mộc: công thức cơ bản](https://qhub.com.vn/kien-thuc/tra-sua-it-duong-tu-lam/): Trà sữa ít đường tự làm từ trà thảo mộc: công thức ly 500 ml có định lượng, cách pha cốt đậm, chọn sữa tươi, sữa đặc hay sữa hạt, bảng mức đường 0–30–50%.
 - [Trà ăn kèm mứt Tết: chọn trà theo từng loại mứt](https://qhub.com.vn/kien-thuc/tra-an-kem-mut-tet/): Trà ăn kèm mứt Tết chọn theo độ ngọt, độ béo và vị phụ của từng loại mứt: bảng ghép mứt gừng, dừa, sen, quất, hạt dưa; nhiệt độ, độ đậm và lượng mứt mỗi lượt.
 - [Thạch rau câu trà thảo mộc: công thức 2 lớp cho mâm Tết](https://qhub.com.vn/kien-thuc/thach-rau-cau-tra/): Công thức thạch rau câu trà thảo mộc 2 lớp cho khuôn 1 lít: 10 g bột rau câu, lớp trà và lớp nước cốt dừa, cách đổ không tách, tạo hình hoa mai, bảo quản 3 ngày.
 - [Mời khách uống gì thay bia rượu ngày Tết: 8 đồ uống tự pha](https://qhub.com.vn/kien-thuc/uong-gi-thay-bia-ruou-ngay-tet/): Uống gì thay bia rượu ngày Tết: 8 đồ uống không cồn tự pha có định lượng ml, gram, phút, °C, cách mời khách lái xe khéo léo và bày ly sang như rượu.
@@ -863,6 +869,9 @@ Gợi ý quà Tết, quà biếu, quà doanh nghiệp, quà 8/3, Valentine theo 
 ## Trà cho từng người, từng khoảnh khắc
 Chọn vị trà theo nhóm người, thời điểm trong ngày và khẩu vị: dân văn phòng, nam giới bận rộn, người lớn tuổi, ngày Tết, buổi tối.
 - Trang chủ đề: https://qhub.com.vn/kien-thuc/chu-de/tra-theo-nhu-cau/
+- [Mang trà túi lọc lên máy bay được không? Quy định và cách đóng gói](https://qhub.com.vn/kien-thuc/mang-tra-tui-loc-len-may-bay/): Mang trà túi lọc lên máy bay được: trà khô xách tay hay ký gửi đều thường được, trà đã pha theo quy định chất lỏng; khai báo khi đến Úc, Nhật, Mỹ.
+- [Lái xe về quê ăn Tết: chuẩn bị đồ uống, điểm dừng cho người cầm lái](https://qhub.com.vn/kien-thuc/lai-xe-ve-que-an-tet-chuan-bi-gi/): Lái xe về quê ăn Tết 300–700 km: lịch dừng nghỉ mỗi 2 tiếng, đồ uống và đồ ăn trong xe, đổi lái, mức phạt nồng độ cồn hiện hành, checklist xe trước khi đi.
+- [Đi chúc Tết bằng xe máy cả ngày: từ chối rượu, mang theo nước gì](https://qhub.com.vn/kien-thuc/di-chuc-tet-bang-xe-may-tu-choi-ruou/): Đi chúc Tết bằng xe máy cả ngày: xếp lịch theo cụm nhà, câu từ chối rượu mẫu, mức phạt nồng độ cồn xe máy hiện hành, nên mang và nhận đồ uống gì, checklist túi đồ.
 - [Sau khi ăn trưa nên làm gì: 15 phút cho dân văn phòng](https://qhub.com.vn/kien-thuc/sau-khi-an-trua-nen-lam-gi/): Sau khi ăn trưa nên làm gì ở văn phòng: đi bộ nhẹ vài phút, uống nước hoặc trà ấm thay trà sữa, ngủ ngắn 10–20 phút, tránh gục xuống bàn; kèm lịch 12h–13h30.
 - [Ngồi máy tính nhiều: lịch nghỉ 5 phút mỗi giờ gắn với tách trà](https://qhub.com.vn/kien-thuc/ngoi-may-tinh-nhieu-lich-nghi-5-phut/): Ngồi máy tính nhiều 8 tiếng mỗi ngày: lịch 8 khoảng nghỉ 5 phút, quy tắc 20-20-20 cho mắt, 2 động tác giãn cơ tại chỗ và lấy việc pha trà làm cớ rời ghế.
 - [Làm việc tại nhà hiệu quả: dùng giờ pha trà để chia nhịp ngày làm](https://qhub.com.vn/kien-thuc/lam-viec-tai-nha-hieu-qua-chia-nhip-ngay/): Làm việc tại nhà hiệu quả: chia ngày thành khối 90 phút có điểm nghỉ cố định, dùng 5 phút pha trà làm tín hiệu chuyển việc, lịch mẫu 8h–18h, tách góc làm, góc nghỉ.

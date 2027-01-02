@@ -9190,3 +9190,19 @@ SRC['ch_so_tu_cong_bo'] = [
 ]
 NEW_RULES_CH2.append(('ch_so_tu_cong_bo', ['tự công bố', '15/2018', 'bảo vệ sức khỏe', 'anh khoi', 'đăng ký bản công bố', 'nghị định 46', 'cấp phép'], 60))
 RULES[:0] = NEW_RULES_CH2
+
+
+# Ngày 3/10 (02/01/2027): cụm "đọc nhãn hộp" – URL lấy từ kết quả WebSearch
+NEW_RULES_CH3 = []
+SRC['ch_doc_nhan_hop'] = [
+    ('EY Việt Nam – Yêu cầu ghi nhãn cập nhật theo Nghị định 37/2026/NĐ-CP (thay thế Nghị định 43/2017/NĐ-CP và 111/2021/NĐ-CP)', 'https://www.ey.com/vi_vn/technical/tax/tax-and-law-updates/yeu-cau-ghi-nhan-cap-nhat-theo-nghi-dinh-37-2026-nd-cp'),
+    ('Luật Việt An – Kinh doanh thực phẩm tuân thủ quy định ghi nhãn mới theo Nghị định 37/2026/NĐ-CP', 'https://luatvietan.vn/kinh-doanh-thuc-pham-tuan-thu-quy-dinh-ghi-nhan-moi-theo-nghi-dinh-37-2026-nd-cp.html'),
+    ('VOH – Quy định mới về vị trí nhãn hàng hóa từ 23/1/2026', 'https://voh.com.vn/phap-luat/quy-dinh-moi-ve-vi-tri-nhan-hang-hoa-tu-2312026-646911.html'),
+    ('Thư viện Pháp luật – Decree 37/2026/ND-CP guiding the implementation of the Law on product and goods quality', 'https://thuvienphapluat.vn/van-ban/Thuong-mai/Decree-37-2026-ND-CP-guiding-the-implementation-of-the-Law-on-product-and-goods-quality-695602.aspx'),
+    ('Cổng TTĐT Chính phủ – Thông tư 30/2026/TT-BYT hướng dẫn nội dung, cách ghi thành phần dinh dưỡng, giá trị dinh dưỡng trên nhãn thực phẩm', 'https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/7/30-byt.signed.pdf'),
+    ('Báo Đầu tư – Bộ Y tế siết quy định ghi nhãn thực phẩm, bắt buộc công bố giá trị dinh dưỡng', 'https://baodautu.vn/bo-y-te-siet-quy-dinh-ghi-nhan-thuc-pham-bat-buoc-cong-bo-gia-tri-dinh-duong-d642402.html'),
+    ('Thương hiệu & Công luận – Từ 1/1/2027 thực phẩm bao gói sẵn phải ghi rõ thành phần dinh dưỡng trên nhãn', 'https://thuonghieucongluan.com.vn/tu-1-1-2027-thuc-pham-bao-goi-san-phai-ghi-ro-thanh-phan-dinh-duong-tren-nhan-a326243.html'),
+    ('Chính phủ Việt Nam – Nghị định 15/2018/NĐ-CP hướng dẫn Luật An toàn thực phẩm (thủ tục tự công bố sản phẩm)', 'https://thuvienphapluat.vn/van-ban/The-thao-Y-te/Nghi-dinh-15-2018-ND-CP-huong-dan-Luat-an-toan-thuc-pham-341254.aspx'),
+]
+NEW_RULES_CH3.append(('ch_doc_nhan_hop', ['nghị định 37/2026', 'thông tư 30/2026', '43/2017', 'in phun', 'hông trái', 'hông phải', 'giá trị dinh dưỡng', 'khối lượng tịnh'], 40))
+RULES[:0] = NEW_RULES_CH3
